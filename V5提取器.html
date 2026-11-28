@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星空影仓 · API采集提取器 v5（智能更新版）</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.4.12/dist/hls.min.js"></script>
+<style>
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',Roboto,sans-serif;background:#0f172a;margin:0;padding:16px;color:#f1f5f9}
+.card{max-width:1600px;margin:0 auto;background:#1e293b;border-radius:24px;box-shadow:0 20px 35px -12px rgba(0,0,0,.5);overflow:hidden}
+.header{background:linear-gradient(145deg,#0f172a,#020617);color:#fff;padding:20px 28px;border-bottom:1px solid #334155}
+.header h1{margin:0 0 4px;font-size:1.5rem}
+.header p{margin:0;opacity:.6;font-size:.8rem}
+.content{padding:20px}
+.two-columns{display:flex;flex-wrap:wrap;gap:20px}
+.left-panel{flex:1.2;min-width:340px}
+.right-panel{flex:2;min-width:400px}
+.section-card{background:#0f172a;border-radius:18px;padding:18px;margin-bottom:18px;border:1px solid #334155}
+.section-title{font-weight:700;font-size:.95rem;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid #0ea5e9;color:#0ea5e9;display:flex;align-items:center;gap:8px}
+.input-group{margin-bottom:12px}
+.input-group label{font-size:.72rem;color:#94a3b8;margin-bottom:4px;display:block}
+input,select,textarea{background:#1e293b;border:1px solid #475569;padding:9px 13px;border-radius:14px;color:#f1f5f9;font-size:.82rem;width:100%;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#0ea5e9}
+button{background:#0ea5e9;color:#fff;border:none;padding:9px 18px;border-radius:40px;font-weight:600;cursor:pointer;transition:.2s;font-size:.78rem}
+button:hover{background:#0284c7;transform:translateY(-1px)}
+button:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn-success{background:#10b981}.btn-success:hover{background:#059669}
+.btn-purple{background:#8b5cf6}.btn-purple:hover{background:#7c3aed}
+.btn-red{background:#ef4444}.btn-red:hover{background:#dc2626}
+.btn-gold{background:#f59e0b;color:#0f172a}.btn-gold:hover{background:#d97706}
+.btn-outline{background:#334155;color:#e2e8f0;border:1px solid #475569}.btn-outline:hover{background:#475569}
+.flex-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;align-items:flex-end}
+.flex-row .input-group{margin-bottom:0}
+.log-area{background:#020617;border-radius:10px;padding:10px;font-size:.68rem;font-family:monospace;max-height:260px;overflow-y:auto;margin-top:10px;color:#a5f3fc;border:1px solid #1e293b;white-space:pre-wrap}
+.site-tag{display:inline-flex;align-items:center;gap:6px;background:#1e293b;border:1px solid #475569;border-radius:24px;padding:4px 12px;font-size:.72rem;margin:4px 4px 0 0;cursor:pointer}
+.site-tag.active{background:#0ea5e9;color:#fff;border-color:#0ea5e9}
+footer{text-align:center;padding:14px;font-size:.65rem;color:#64748b;border-top:1px solid #334155}
+.type-tag{display:inline-block;background:#1e293b;border:1px solid #475569;border-radius:20px;padding:3px 10px;font-size:.7rem;margin:3px 4px 0 0;cursor:pointer;color:#e2e8f0}
+.type-tag:hover{border-color:#0ea5e9}
+.type-tag.active{background:#10b981;color:#fff;border-color:#10b981}
+.site-panel{background:#0f172a;border-radius:14px;border:1px solid #334155;overflow:hidden;margin-bottom:12px}
+.site-panel-header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;cursor:pointer;font-weight:700;color:#0ea5e9;user-select:none}
+.site-panel-header:hover{background:#1e293b}
+.site-panel-body{padding:12px;display:block}
+.site-panel-body.collapsed{display:none}
+.modal-mask{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:999;justify-content:center;align-items:flex-start;padding-top:60px}
+.modal-mask.show{display:flex}
+.modal-box{background:#1e293b;border:1px solid #475569;border-radius:16px;width:90%;max-width:600px;max-height:80vh;display:flex;flex-direction:column;overflow:hidden}
+.modal-header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #334155}
+.modal-header h3{margin:0;color:#4CAF50;font-size:1rem}
+.modal-body{flex:1;overflow-y:auto;padding:14px}
+.modal-footer{display:flex;gap:10px;padding:12px 18px;border-top:1px solid #334155}
+.src-block{margin-bottom:10px;border:1px solid #334155;border-radius:10px;overflow:hidden}
+.src-head{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#0f172a;cursor:pointer}
+.src-head:hover{background:#1a2540}
+.src-head .arrow{font-size:10px;color:#888;transition:.2s}
+.src-head .arrow.open{transform:rotate(90deg)}
+.src-types{display:none;flex-wrap:wrap;gap:6px;padding:10px 12px;background:#111827}
+.src-types.open{display:flex}
+.type-check{display:flex;align-items:center;gap:4px;font-size:12px;color:#ccc;cursor:pointer;padding:3px 8px;border:1px solid #333;border-radius:4px}
+.type-check:hover{border-color:#4CAF50}
+.type-check input{width:auto;cursor:pointer}
+/* 更新预览统计 */
+.diff-stat{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.diff-chip{flex:1;min-width:110px;background:#0f172a;border:1px solid #334155;border-radius:12px;padding:10px 12px;text-align:center}
+.diff-chip .num{font-size:1.4rem;font-weight:700;display:block}
+.diff-chip .lbl{font-size:.65rem;color:#94a3b8}
+.diff-chip.merge .num{color:#8b5cf6}
+.diff-chip.replace .num{color:#f59e0b}
+.diff-chip.add .num{color:#10b981}
+.diff-chip.skip .num{color:#64748b}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div>
+        <h1>🌐 星空影仓 · API多站采集提取器 v5</h1>
+        <p>智能更新（多集合并/单集覆盖） | 导入FXB更新 | 页内播放 | <span style="color:#4CAF50;">✨完美适配FXB导入导出</span></p>
+    </div>
+    <button id="themeToggle" style="padding:8px 18px;font-size:.8rem;background:#334155;color:#f1f5f9;border:1px solid #475569;border-radius:8px;cursor:pointer;">🌙 暗色</button>
+</div>
+<div class="content">
+<div class="two-columns">
+    <div class="left-panel">
+        <!-- 索引加载区 -->
+        <div class="section-card" style="border-color:#4CAF50;">
+            <div class="section-title" style="border-bottom-color:#4CAF50;color:#4CAF50;">⚡ 索引提取（sources.json）</div>
+            <div class="flex-row">
+                <button id="idxRemoteBtn" class="btn-success">🌐 加载远程索引</button>
+                <label class="btn-outline" style="cursor:pointer;padding:9px 18px;border-radius:40px;font-size:.78rem;font-weight:600;">
+                    📂 导入本地索引
+                    <input type="file" id="idxLocalInput" accept=".json" style="display:none">
+                </label>
+                <button id="idxOpenSelectBtn" class="btn-purple" disabled>📋 选择提取源</button>
+            </div>
+            <div id="idxStatus" style="font-size:12px;color:#888;margin-top:6px;">未加载索引</div>
+            <div id="idxUrlRow" style="display:none;gap:6px;align-items:center;margin-top:8px;">
+                <input id="idxUrlInput" style="flex:1;padding:7px 12px;font-size:.78rem;" value="https://cdn.jsdelivr.net/gh/JGYSC/ysxl@main/sources.json" placeholder="自定义 sources.json 地址">
+                <button id="idxUrlConfirmBtn" class="btn-success" style="padding:7px 14px;font-size:.75rem;">确认</button>
+                <button id="idxUrlCancelBtn" class="btn-red" style="padding:7px 14px;font-size:.75rem;">取消</button>
+            </div>
+        </div>
+        <!-- 代理 -->
+        <div class="section-card" style="border-color:#8b5cf6;">
+            <div class="section-title" style="border-bottom-color:#8b5cf6;color:#8b5cf6;">🌍 代理配置（已内置多通道）</div>
+            <div class="flex-row">
+                <div class="input-group"><label>自定义代理（留空则自动切换公共代理）</label><input type="text" id="proxyInput" placeholder="http://..."></div>
+            </div>
+            <div id="proxyStatus" style="font-size:.65rem;color:#10b981;margin-top:4px;">✅ 网络请求已加入自动重试和公共代理机制</div>
+        </div>
+        <!-- 站点 -->
+        <div class="section-card">
+            <div class="site-panel">
+                <div class="site-panel-header" onclick="toggleSites()">
+                    <span>📡 采集站点（点击展开/收起）</span>
+                    <span id="siteToggleIcon">▼</span>
+                </div>
+                <div id="siteTags" class="site-panel-body"></div>
+            </div>
+            <div class="flex-row" style="margin-top:8px;">
+                <div class="input-group"><label>名称</label><input id="newSiteName" placeholder="自定义站点"></div>
+                <div class="input-group"><label>API地址</label><input id="newSiteUrl" placeholder="https://xxx.com/api.php/provide/vod/"></div>
+            </div>
+            <button id="addSiteBtn" class="btn-success">➕ 添加</button>
+        </div>
+        <!-- 提取设置 -->
+        <div class="section-card">
+            <div class="section-title" id="currentSiteLabel">⚙️ 提取设置</div>
+            <label style="font-size:.72rem;color:#94a3b8;">分类ID</label>
+            <div id="typeTags" style="margin-bottom:10px;"></div>
+            <div class="flex-row">
+                <div class="input-group"><label>自定义分类ID</label><input type="number" id="customTypeId" placeholder="如 6" style="width:90px;"><button id="addTypeBtn" class="btn-outline" style="padding:5px 12px;font-size:.7rem;margin-top:4px;">添加</button></div>
+                <div class="input-group"><label>起始页</label><input type="number" id="apiStartPage" value="1" min="1" style="width:80px;"></div>
+                <div class="input-group"><label>结束页</label><input type="number" id="apiEndPage" value="3" min="1" style="width:80px;"></div>
+            </div>
+            <div class="flex-row">
+                <button id="apiFetchBtn" class="btn-success">🚀 提取区间</button>
+                <button id="apiFetchCurrentBtn" class="btn-outline">📄 当前页</button>
+                <button id="apiFetchAllBtn" class="btn-purple">📚 全量</button>
+                <button id="detectTypesBtn" class="btn-gold" style="color:#0f172a;">🔍 探测分类</button>
+            </div>
+            <div class="log-area" id="logArea">就绪...</div>
+        </div>
+        <!-- 导入更新面板 -->
+        <div class="section-card" style="border-color:#f59e0b;">
+            <div class="section-title" style="border-bottom-color:#f59e0b;color:#f59e0b;">📥 导入更新（智能合并/覆盖）</div>
+            <div class="flex-row" style="align-items:center;">
+                <label class="btn-outline" style="cursor:pointer;padding:9px 18px;border-radius:40px;font-size:.78rem;font-weight:600;">
+                    📂 本地导入FXB文件
+                    <input type="file" id="importLocalFile" accept=".json" style="display:none">
+                </label>
+                <input id="importUrlInput" placeholder="粘贴FXB文件链接" style="flex:1;min-width:180px;padding:7px 12px;font-size:.78rem;">
+                <button id="importUrlBtn" class="btn-purple" style="padding:7px 14px;font-size:.75rem;">🔗 链接导入</button>
+            </div>
+            <div id="importStatus" style="font-size:12px;color:#888;margin:8px 0 4px;">暂无导入文件</div>
+            <div class="flex-row" style="margin-top:6px;">
+                <button id="updateByCategoryBtn" class="btn-gold" disabled>📂 按分类更新</button>
+                <button id="updateBySelectedBtn" class="btn-success" disabled>🎯 指定更新</button>
+                <button id="clearImportedBtn" class="btn-red" style="margin-left:auto;" disabled>清空导入</button>
+            </div>
+            <div id="importedPreview" style="font-size:.65rem;color:#94a3b8;margin-top:6px;max-height:80px;overflow-y:auto;background:#020617;padding:6px;border-radius:8px;display:none;"></div>
+        </div>
+    </div>
+    <!-- 右侧（播放器/已提取） -->
+    <div class="right-panel">
+        <div class="section-card">
+            <div class="section-title">📺 播放预览</div>
+            <div id="playerBox" style="background:#000;border-radius:12px;height:300px;width:100%;display:flex;align-items:center;justify-content:center;color:#666;overflow:hidden;position:relative;">
+                选择资源后播放
+            </div>
+        </div>
+        <div class="section-card">
+            <div class="section-title">📦 已提取资源 <span id="resourceCount" style="font-size:.75rem;color:#94a3b8;margin-left:8px;"></span> <button id="exportBtn" class="btn-outline" style="float:right;padding:4px 10px;font-size:.7rem;">导出FXB格式</button> <button id="clearBtn" class="btn-red" style="float:right;padding:4px 10px;font-size:.7rem;margin-right:6px;">清空</button></div>
+            <div id="vodList" style="max-height:400px;overflow-y:auto;"></div>
+        </div>
+    </div>
+</div>
+</div>
+<footer>星空影仓 · 极速资源提取器 v5（智能更新版）</footer>
+</div>
+
+<!-- 弹窗：选择提取源 -->
+<div class="modal-mask" id="selModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3>📋 选择提取源（多站多分类）</h3>
+      <input id="selSearch" placeholder="搜索站点/分类..." style="width:180px;padding:6px 10px;font-size:.75rem;">
+    </div>
+    <div class="modal-body" id="selBody"></div>
+    <div class="modal-footer">
+      <button id="selStartBtn" class="btn-success">🚀 确认勾选并开始（当前页）</button>
+      <button id="selCancelBtn" class="btn-red">取消</button>
+    </div>
+  </div>
+</div>
+
+<!-- 弹窗：更新选项（分类更新/指定更新 + diff预览） -->
+<div class="modal-mask" id="updateModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3 id="updateModalTitle">🔄 更新选项</h3>
+    </div>
+    <div class="modal-body" id="updateModalBody" style="max-height:400px;overflow-y:auto;">
+      <!-- 动态填充 -->
+    </div>
+    <div class="modal-footer">
+      <button id="updateConfirmBtn" class="btn-success">✅ 确认更新</button>
+      <button id="updateCancelBtn" class="btn-red">取消</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ========== 数据 ==========
+let SOURCES = [];
+let SELECTION = {};
+let CURRENT_SITE = null;
+let TYPE_CACHE = {};
+let EXTRACTED = JSON.parse(localStorage.getItem('extracted_vods')||'[]');
+let IMPORTED_VODS = [];
+let IMPORTED_FILE_NAME = '';
+
+const FALLBACK = [
+  {name:'爱奇艺资源',api:'https://api.qqzy.tv/api.php/provide/vod/',typeIds:{6:'动作片',26:'国产剧',20:'国产剧'},typeNames:{6:'动作片',26:'国产剧',20:'国产剧'}}
+];
+
+// ========== 多重网络请求代理机制 ==========
+function getProxy(){ return document.getElementById('proxyInput').value.trim() || ''; }
+
+async function fetchViaProxy(url){
+  let proxy = getProxy();
+  let finalUrl = '';
+  if (proxy) {
+    finalUrl = proxy + encodeURIComponent(url);
+    try { const res = await fetch(finalUrl); if(res.ok) return await res.json(); } catch(e) {}
+  }
+  if (!proxy) {
+    try { const res = await fetch(url); if(res.ok) return await res.json(); } catch(e) {}
+  }
+  const publicProxies = [
+    'http://192.168.1.8:5000/proxy.py?url='
+  ];
+  for (let p of publicProxies) {
+    try { finalUrl = p + encodeURIComponent(url); const res = await fetch(finalUrl); if (res.ok) return await res.json(); } catch(e) {}
+  }
+  throw new Error('网络通道全部瘫痪，请检查网络');
+}
+
+async function fetchTextViaProxy(url){
+  let proxy = getProxy();
+  let finalUrl = '';
+  if (proxy) {
+    finalUrl = proxy + encodeURIComponent(url);
+    try { const res = await fetch(finalUrl); if(res.ok) return await res.text(); } catch(e) {}
+  }
+  try { const res = await fetch(url); if(res.ok) return await res.text(); } catch(e) {}
+  const publicProxies = [
+    'http://192.168.1.8:5000/proxy.py?url=',
+    'https://corsproxy.io/?url=',
+    'https://cors-anywhere.herokuapp.com/'
+  ];
+  for (let p of publicProxies) {
+    try { finalUrl = p + encodeURIComponent(url); const res = await fetch(finalUrl); if (res.ok) return await res.text(); } catch(e) {}
+  }
+  throw new Error('无法获取文件内容');
+}
+
+// ========== 日志 ==========
+function log(msg, type='info'){
+  const el = document.getElementById('logArea');
+  const line = document.createElement('div');
+  line.style.color = type==='ok'?'#10b981':type==='warn'?'#f59e0b':type==='err'?'#ef4444':type==='merge'?'#8b5cf6':'#a5f3fc';
+  line.textContent = msg;
+  el.appendChild(line);
+  el.scrollTop = el.scrollHeight;
+}
+
+// ========== 索引加载 ==========
+async function loadRemoteIndex(u){
+  u = u || document.getElementById('idxUrlInput').value.trim();
+  const status = document.getElementById('idxStatus');
+  try{
+    log('🔄 加载远程索引...');
+    const proxy = getProxy();
+    const finalUrl = proxy ? proxy + encodeURIComponent(u) : u;
+    const res = await fetch(finalUrl);
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    const json = await res.json();
+    SOURCES = json.sources || json || [];
+    if(!SOURCES.length) throw new Error('索引为空');
+    status.innerHTML = `✅ 已加载 <span style="color:#4CAF50">${SOURCES.length}</span> 个采集站`;
+    status.style.color = '#4CAF50';
+    document.getElementById('idxOpenSelectBtn').disabled = false;
+    log(`✅ 索引加载成功（${SOURCES.length}站）`);
+    renderSiteTags();
+  }catch(e){
+    log(`❌ 远程加载失败：${e.message}，使用兜底站`, 'warn');
+    SOURCES = FALLBACK;
+    status.innerHTML = `⚠️ 远程失败，兜底 <span style="color:#f59e0b">${SOURCES.length}</span> 站`;
+    status.style.color = '#f59e0b';
+    document.getElementById('idxOpenSelectBtn').disabled = false;
+    renderSiteTags();
+  }
+}
+
+function loadLocalIndex(file){
+  const reader = new FileReader();
+  reader.onload = e => {
+    try{
+      const json = JSON.parse(e.target.result);
+      SOURCES = json.sources || json || [];
+      document.getElementById('idxStatus').innerHTML = `✅ 本地索引已加载（${SOURCES.length}站）`;
+      document.getElementById('idxStatus').style.color = '#4CAF50';
+      document.getElementById('idxOpenSelectBtn').disabled = false;
+      renderSiteTags();
+      log(`✅ 本地索引加载成功（${SOURCES.length}站）`);
+    }catch(err){ log('❌ 本地索引解析失败','err'); }
+  };
+  reader.readAsText(file);
+}
+
+// ========== 站点与分类 ==========
+function renderSiteTags(){
+  const box = document.getElementById('siteTags');
+  box.innerHTML = SOURCES.map((s,i)=>`<span class="site-tag" onclick="selectSite(${i})">${s.name}</span>`).join('');
+}
+function selectSite(i){
+  CURRENT_SITE = SOURCES[i];
+  document.querySelectorAll('.site-tag').forEach((t,idx)=>t.classList.toggle('active',idx===i));
+  document.getElementById('currentSiteLabel').textContent = `⚙️ 提取设置 · ${CURRENT_SITE.name}`;
+  loadTypesForCurrent();
+}
+
+async function loadTypesForCurrent(){
+  if(!CURRENT_SITE) return;
+  const box = document.getElementById('typeTags');
+  box.innerHTML = '<span style="color:#888;font-size:.7rem;">加载中...</span>';
+  try{
+    if(CURRENT_SITE.typeIds || CURRENT_SITE.typeNames){
+      const ids = Object.keys(CURRENT_SITE.typeIds || {});
+      const tags = ids.map(id => {
+        let name = CURRENT_SITE.typeNames?.[id] || CURRENT_SITE.typeIds?.[id] || '未知分类';
+        return `<span class="type-tag" data-id="${id}" onclick="toggleType('${id}')">${id}:${name}</span>`;
+      }).join('');
+      box.innerHTML = tags;
+      TYPE_CACHE[CURRENT_SITE.name] = CURRENT_SITE.typeNames || CURRENT_SITE.typeIds;
+    }else{
+      box.innerHTML = '<span style="color:#888;font-size:.7rem;">该站无分类索引，请下方手动输入分类ID</span>';
+    }
+  }catch(e){ box.innerHTML = '加载失败'; }
+}
+
+function toggleType(id){
+  const tag = document.querySelector(`.type-tag[data-id="${id}"]`);
+  if(tag) tag.classList.toggle('active');
+}
+
+// ========== 弹窗选择提取源 ==========
+function renderSelectModal(){
+  const body = document.getElementById('selBody');
+  body.innerHTML = '';
+  SOURCES.forEach((s,si)=>{
+    const types = s.typeNames || s.typeIds || {};
+    const typeArr = Object.entries(types);
+    if(!typeArr.length) return;
+    const block = document.createElement('div');
+    block.className = 'src-block';
+    block.innerHTML = `
+      <div class="src-head" onclick="toggleSrc(${si})">
+        <span class="arrow">▶</span><span>${s.name}</span>
+      </div>
+      <div class="src-types" id="srcTypes${si}">
+        ${typeArr.map(([id,name])=>`<label class="type-check"><input type="checkbox" data-si="${si}" data-ti="${id}" onchange="onTypeCheck(${si},'${id}','${name}')"> ${id}:${name}</label>`).join('')}
+      </div>`;
+    body.appendChild(block);
+  });
+  document.getElementById('selModal').classList.add('show');
+}
+function toggleSrc(si){ const el=document.getElementById('srcTypes'+si); const arrow=el.previousElementSibling.querySelector('.arrow'); el.classList.toggle('open'); arrow.classList.toggle('open'); }
+function onTypeCheck(si,ti,name){ if(!SELECTION[si]) SELECTION[si]=new Set(); SELECTION[si].has(ti)?SELECTION[si].delete(ti):SELECTION[si].add(ti); }
+
+// ========== 核心提取逻辑 ==========
+async function extractTask(source, typeId, typeName, pgStart, pgEnd){
+  const apiBase = source.api.endsWith('/')?source.api:source.api+'/';
+  let okCount = 0;
+
+  for(let pg=pgStart; pg<=pgEnd; pg++){
+    log(`→ [${source.name}·${typeName}] 第${pg}页...`);
+    let listRes;
+    let useDetailDirect = true;
+
+    try{
+      const detailUrl = `${apiBase}?ac=detail&pg=${pg}&t=${typeId}`;
+      listRes = await fetchViaProxy(detailUrl);
+    }catch(e){
+      useDetailDirect = false;
+    }
+
+    if(!useDetailDirect || !listRes?.list?.length){
+      try{
+        const listUrl = `${apiBase}?ac=list&pg=${pg}&t=${typeId}`;
+        listRes = await fetchViaProxy(listUrl);
+        if(!listRes?.list?.length){ log(`  △ 无数据`, 'warn'); continue; }
+
+        const ids = listRes.list.map(v => v.vod_id || v.id).filter(Boolean).join(',');
+        if(ids){
+          log(`  ↳ 尝试补详情(${ids.split(',').length}条)...`);
+          try{
+            const detUrl = `${apiBase}?ac=detail&ids=${ids}`;
+            const detRes = await fetchViaProxy(detUrl);
+            const detMap = {};
+            if(detRes.list) detRes.list.forEach(d => { detMap[d.vod_id || d.id] = d; });
+            listRes.list = listRes.list.map(v => {
+              const d = detMap[v.vod_id || v.id];
+              return d ? {...v, ...d} : v;
+            });
+          }catch(e){
+            log(`  ⚠️ 批量补详情失败：${e.message}`, 'warn');
+          }
+        }
+      }catch(e){
+        log(`  ❌ 列表拉取失败：${e.message}`, 'err');
+        continue;
+      }
+    }
+
+    for(const v of listRes.list){
+      const merged = {...v, source: source.name};
+      const url = merged.vod_play_url;
+      if(url){
+        saveVod(merged);
+        okCount++;
+        log(`  ✅ ${merged.vod_name || '未命名'} 有播放地址`, 'ok');
+      }else{
+        log(`  △ ${merged.vod_name || '未命名'} 无播放地址`, 'warn');
+      }
+      await new Promise(r => setTimeout(r, 80));
+    }
+  }
+  return okCount;
+}
+
+function saveVod(vod){
+  if(!EXTRACTED.find(x=>x.id===(vod.vod_id||vod.id) && x.source===vod.source)){
+    EXTRACTED.unshift(vod);
+    localStorage.setItem('extracted_vods', JSON.stringify(EXTRACTED.slice(0,500)));
+    renderVodList();
+  }
+}
+
+// ========== 按钮事件绑定 ==========
+document.getElementById('selStartBtn').onclick = async () => {
+  document.getElementById('selModal').classList.remove('show');
+  const tasks = [];
+  Object.entries(SELECTION).forEach(([si,cis])=>{
+    const s = SOURCES[si];
+    cis.forEach(ti=>{
+      const name = s.typeNames?.[ti] || s.typeIds?.[ti] || ('分类'+ti);
+      tasks.push({source:s, typeId:ti, typeName:name});
+    });
+  });
+  if(!tasks.length){ log('⚠️ 未勾选任何分类','warn'); return; }
+  const pg = parseInt(document.getElementById('apiStartPage').value)||1;
+  log(`🚀 开始提取，共 ${tasks.length} 个分类，当前页${pg}`,'ok');
+  let total=0;
+  for(let i=0;i<tasks.length;i++){
+    const t=tasks[i];
+    log(`\n[${i+1}/${tasks.length}] ${t.source.name}·${t.typeName}`);
+    total += await extractTask(t.source, t.typeId, t.typeName, pg, pg);
+  }
+  log(`\n🎉 完成！共入库 ${total} 部（含播放地址）`,'ok');
+};
+document.getElementById('selCancelBtn').onclick = ()=>document.getElementById('selModal').classList.remove('show');
+
+document.getElementById('apiFetchBtn').onclick = async ()=>{
+  if(!CURRENT_SITE){log('⚠️ 请先选站点','warn');return;}
+  const activeTypes = [...document.querySelectorAll('#typeTags .type-tag.active')].map(t=>t.getAttribute('data-id'));
+  if(!activeTypes.length){log('⚠️ 请先点分类标签','warn');return;}
+  const ps=parseInt(document.getElementById('apiStartPage').value)||1, pe=parseInt(document.getElementById('apiEndPage').value)||1;
+  let total=0;
+  for(const ti of activeTypes){
+    const tn = CURRENT_SITE.typeNames?.[ti] || CURRENT_SITE.typeIds?.[ti] || '未知';
+    total+=await extractTask(CURRENT_SITE, ti, tn, ps, pe);
+  }
+  log(`✅ 区间提取完成，入库${total}部`,'ok');
+};
+document.getElementById('apiFetchCurrentBtn').onclick = ()=>{ const p=parseInt(document.getElementById('apiStartPage').value)||1; document.getElementById('apiEndPage').value=p; document.getElementById('apiFetchBtn').click(); };
+document.getElementById('apiFetchAllBtn').onclick = ()=>{ document.getElementById('apiStartPage').value=1; document.getElementById('apiEndPage').value=999; document.getElementById('apiFetchBtn').click(); };
+document.getElementById('detectTypesBtn').onclick = async ()=>{
+  if(!CURRENT_SITE){log('⚠️ 先选站','warn');return;}
+  log(`🔍 探测 ${CURRENT_SITE.name}...`);
+  try{ const j=await fetchViaProxy(`${CURRENT_SITE.api}?ac=list&pg=1`); log(`✅ 列表通，总数${j.total||j.list?.length}，首条:${j.list?.[0]?.vod_name}`,'ok'); }catch(e){log(`❌ ${e.message}`,'err');}
+};
+
+document.getElementById('addTypeBtn').onclick = ()=>{
+  const v=document.getElementById('customTypeId').value.trim(); if(!v)return;
+  const tag=document.createElement('span'); tag.className='type-tag'; tag.textContent=`${v}:自定义`; tag.setAttribute('data-id', v); tag.onclick=()=>tag.classList.toggle('active');
+  document.getElementById('typeTags').appendChild(tag);
+};
+
+document.getElementById('addSiteBtn').onclick = ()=>{
+  const n=document.getElementById('newSiteName').value.trim(), u=document.getElementById('newSiteUrl').value.trim();
+  if(!n||!u)return; SOURCES.push({name:n,api:u,typeIds:{},typeNames:{}}); renderSiteTags(); log(`➕ 已添加站点：${n}`);
+};
+
+document.getElementById('idxRemoteBtn').onclick = ()=>{ const r=document.getElementById('idxUrlRow'); r.style.display=r.style.display==='none'?'flex':'none'; };
+document.getElementById('idxUrlConfirmBtn').onclick = ()=>{ loadRemoteIndex(); document.getElementById('idxUrlRow').style.display='none'; };
+document.getElementById('idxUrlCancelBtn').onclick = ()=>document.getElementById('idxUrlRow').style.display='none';
+document.getElementById('idxLocalInput').onchange = e=>{ if(e.target.files[0])loadLocalIndex(e.target.files[0]); e.target.value=''; };
+document.getElementById('idxOpenSelectBtn').onclick = renderSelectModal;
+
+document.getElementById('selSearch').oninput = e=>{
+  const k=e.target.value.toLowerCase();
+  document.querySelectorAll('.src-block').forEach(b=>{
+    const txt=b.textContent.toLowerCase();
+    b.style.display = txt.includes(k)?'':'none';
+  });
+};
+
+function toggleSites(){ const b=document.getElementById('siteTags'), i=document.getElementById('siteToggleIcon'); b.classList.toggle('collapsed'); i.textContent=b.classList.contains('collapsed')?'▶':'▼'; }
+
+// ========== 渲染与预览播放 ==========
+let hls = null;
+
+function renderVodList(){
+  const box=document.getElementById('vodList');
+  box.innerHTML = EXTRACTED.slice(0,50).map((v, index)=>`<div style="padding:8px;border-bottom:1px solid #334155;font-size:.75rem;cursor:pointer;" onclick="playVodByIndex(${index})">${v.source||'?'} · ${v.vod_name||v.name||'未命名'}</div>`).join('');
+  document.getElementById('resourceCount').textContent = `(${EXTRACTED.length})`;
+}
+
+function playVodByIndex(index) {
+  const v = EXTRACTED[index];
+  if (!v) return;
+  let rawUrl = v.vod_play_url || '';
+  let realUrl = '';
+  const urlMatch = rawUrl.match(/(https?:\/\/[^\s#]+\.(?:m3u8|mp4)[^\s#]*)/i);
+  if (urlMatch) {
+    realUrl = urlMatch[0];
+  } else {
+    const parts = rawUrl.split('#');
+    if (parts.length > 0) {
+      const subParts = parts[0].split('$');
+      if (subParts.length > 1) realUrl = subParts[1];
+      else realUrl = subParts[0];
+    }
+  }
+  realUrl = realUrl.trim();
+  if (!realUrl || !realUrl.startsWith('http')) {
+    document.getElementById('playerBox').innerHTML = `<div style="color:red;padding:20px;">解析播放地址失败</div>`;
+    return;
+  }
+  log(`▶️ 尝试播放：${realUrl}`, 'ok');
+  initPlayer(realUrl);
+}
+
+function initPlayer(url) {
+  const playerBox = document.getElementById('playerBox');
+  playerBox.innerHTML = `<video id="localVideo" controls autoplay style="width:100%;height:100%;object-fit:contain;"></video>`;
+  let video = document.getElementById('localVideo');
+  if (hls) { hls.destroy(); hls = null; }
+  if (url.includes('.m3u8')) {
+    if (Hls.isSupported()) {
+      hls = new Hls();
+      hls.loadSource(url);
+      hls.attachMedia(video);
+      hls.on(Hls.Events.MANIFEST_PARSED, () => video.play().catch(e=>console.log(e)));
+    } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+      video.src = url;
+      video.play().catch(e=>console.log(e));
+    } else {
+      playerBox.innerHTML = `<div style="color:red;padding:20px;">您的浏览器不支持 M3U8 播放</div>`;
+    }
+  } else {
+    video.src = url;
+    video.play().catch(e=>console.log(e));
+  }
+}
+
+// ========== 完美适配 FXB 导出 ==========
+document.getElementById('exportBtn').onclick = () => {
+  const vodSeries = EXTRACTED.map(vod => {
+    const episodes = [];
+    if (vod.vod_play_url) {
+      const items = vod.vod_play_url.split('#');
+      items.forEach((item, index) => {
+        const parts = item.split('$');
+        if (parts.length > 1) {
+          episodes.push({ title: parts[0], url: parts[1] });
+        } else if (parts[0].startsWith('http')) {
+          episodes.push({ title: `第${index + 1}集`, url: parts[0] });
+        }
+      });
+    }
+    return {
+      id: vod.vod_id || Date.now() + Math.random(),
+      title: vod.vod_name,
+      category: vod.type_name || "提取资源",
+      cover: vod.vod_pic || "",
+      content: (vod.vod_content || "").replace(/<[^>]+>/g, ''),
+      episodes: episodes
+    };
+  });
+  const fxbData = { "vodSeries": vodSeries };
+  const blob = new Blob([JSON.stringify(fxbData, null, 2)], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'starry_import.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  log('✅ 已导出完美适配星空影仓(fxb)的 JSON 文件', 'ok');
+};
+
+document.getElementById('clearBtn').onclick = ()=>{ EXTRACTED=[]; localStorage.removeItem('extracted_vods'); renderVodList(); log('🗑️ 已清空'); };
+
+// ========== 导入更新功能 ==========
+// 解析剧集字符串 "标题$URL#标题$URL" 为 [{title,url}]
+function parseEpisodes(vod_play_url) {
+  if (!vod_play_url) return [];
+  const items = vod_play_url.split('#');
+  const result = [];
+  items.forEach((item, idx) => {
+    const parts = item.split('$');
+    if (parts.length > 1 && parts[1].startsWith('http')) {
+      result.push({ title: parts[0], url: parts[1] });
+    } else if (parts[0].startsWith('http')) {
+      result.push({ title: `第${idx + 1}集`, url: parts[0] });
+    }
+  });
+  return result;
+}
+
+// 判断是否为多集资源（集数 > 1）
+function isMultiEpisode(vod) {
+  let count = 0;
+  if (vod.episodes && Array.isArray(vod.episodes)) {
+    count = vod.episodes.length;
+  } else if (vod.vod_play_url) {
+    count = parseEpisodes(vod.vod_play_url).length;
+  }
+  return count > 1;
+}
+
+function getEpisodeCount(vod) {
+  if (vod.episodes && Array.isArray(vod.episodes)) return vod.episodes.length;
+  if (vod.vod_play_url) return parseEpisodes(vod.vod_play_url).length;
+  return 0;
+}
+
+function parseFXBData(json) {
+  if (!json || !json.vodSeries) throw new Error('无效FXB格式：缺少vodSeries字段');
+  const vodList = json.vodSeries;
+  if (!Array.isArray(vodList)) throw new Error('vodSeries不是数组');
+  return vodList.map(item => {
+    let vod_play_url = '';
+    if (item.episodes && item.episodes.length) {
+      vod_play_url = item.episodes.map(ep => `${ep.title}$${ep.url}`).join('#');
+    }
+    return {
+      vod_id: item.id || Date.now() + Math.random(),
+      vod_name: item.title || '未命名',
+      type_name: item.category || '导入资源',
+      vod_pic: item.cover || '',
+      vod_content: item.content || '',
+      vod_play_url: vod_play_url,
+      source: '导入',
+      _isImported: true
+    };
+  });
+}
+
+function setImportedVods(vods, fileName) {
+  IMPORTED_VODS = vods;
+  IMPORTED_FILE_NAME = fileName;
+  document.getElementById('importStatus').innerHTML = `✅ 已导入 <span style="color:#4CAF50">${vods.length}</span> 个资源 (${fileName})`;
+  document.getElementById('clearImportedBtn').disabled = false;
+  document.getElementById('updateByCategoryBtn').disabled = vods.length === 0;
+  document.getElementById('updateBySelectedBtn').disabled = vods.length === 0;
+  const preview = document.getElementById('importedPreview');
+  preview.style.display = 'block';
+  preview.innerHTML = vods.slice(0, 5).map(v => {
+    const cnt = getEpisodeCount(v);
+    return `<div>• ${v.vod_name || '未命名'} [${v.type_name}] ${cnt > 1 ? `共${cnt}集` : '单集'}</div>`;
+  }).join('') + (vods.length > 5 ? `<div>...还有${vods.length - 5}条</div>` : '');
+  log(`📥 导入资源 ${vods.length} 条`, 'ok');
+}
+
+function clearImported() {
+  IMPORTED_VODS = [];
+  IMPORTED_FILE_NAME = '';
+  document.getElementById('importStatus').innerHTML = '暂无导入文件';
+  document.getElementById('clearImportedBtn').disabled = true;
+  document.getElementById('updateByCategoryBtn').disabled = true;
+  document.getElementById('updateBySelectedBtn').disabled = true;
+  document.getElementById('importedPreview').style.display = 'none';
+  document.getElementById('importedPreview').innerHTML = '';
+  log('🗑️ 已清空导入资源', 'warn');
+}
+
+// 本地导入
+document.getElementById('importLocalFile').onchange = e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    try {
+      const json = JSON.parse(ev.target.result);
+      const vods = parseFXBData(json);
+      setImportedVods(vods, file.name);
+    } catch (err) {
+      log('❌ 导入文件解析失败：' + err.message, 'err');
+      alert('导入失败：' + err.message);
+    }
+  };
+  reader.readAsText(file);
+  e.target.value = '';
+};
+
+// 链接导入
+document.getElementById('importUrlBtn').onclick = async () => {
+  const url = document.getElementById('importUrlInput').value.trim();
+  if (!url) { alert('请输入FXB文件链接'); return; }
+  try {
+    log(`🔗 从链接导入：${url} ...`);
+    const text = await fetchTextViaProxy(url);
+    const json = JSON.parse(text);
+    const vods = parseFXBData(json);
+    setImportedVods(vods, '链接导入');
+  } catch (err) {
+    log('❌ 链接导入失败：' + err.message, 'err');
+    alert('链接导入失败：' + err.message);
+  }
+};
+
+document.getElementById('clearImportedBtn').onclick = clearImported;
+
+// ========== 更新逻辑（智能多集合并/单集覆盖） ==========
+let updateMode = 'category';
+
+// 计算 diff 预览统计
+function computeDiff(newVods) {
+  let mergeCount = 0, replaceCount = 0, addCount = 0, unchangedCount = 0;
+  const details = [];
+
+  newVods.forEach(nv => {
+    const newId = String(nv.vod_id || nv.id);
+    const oldVod = EXTRACTED.find(v => String(v.vod_id || v.id) === newId);
+
+    if (!oldVod) {
+      addCount++;
+      details.push({ type: 'add', name: nv.vod_name, msg: `新增（${getEpisodeCount(nv)}集）` });
+      return;
+    }
+
+    const multi = isMultiEpisode(nv) || isMultiEpisode(oldVod);
+    if (multi) {
+      const oldEps = parseEpisodes(oldVod.vod_play_url);
+      const newEps = parseEpisodes(nv.vod_play_url);
+      const epMap = new Map();
+      oldEps.forEach(e => epMap.set(e.title, e));
+      let newEpAdded = 0;
+      newEps.forEach(e => {
+        if (!epMap.has(e.title)) newEpAdded++;
+        epMap.set(e.title, e);
+      });
+      const oldCount = oldEps.length;
+      const newCount = epMap.size;
+      if (newEpAdded > 0) {
+        mergeCount++;
+        details.push({ type: 'merge', name: nv.vod_name, msg: `合并：${oldCount}集 → ${newCount}集（新增${newEpAdded}集）` });
+      } else {
+        unchangedCount++;
+        details.push({ type: 'unchanged', name: nv.vod_name, msg: `集数无变化（${oldCount}集）` });
+      }
+    } else {
+      replaceCount++;
+      details.push({ type: 'replace', name: nv.vod_name, msg: `单集覆盖` });
+    }
+  });
+
+  return { mergeCount, replaceCount, addCount, unchangedCount, details };
+}
+
+function renderDiffStat(diff) {
+  return `
+    <div class="diff-stat">
+      <div class="diff-chip merge"><span class="num">${diff.mergeCount}</span><span class="lbl">多集合并</span></div>
+      <div class="diff-chip replace"><span class="num">${diff.replaceCount}</span><span class="lbl">单集覆盖</span></div>
+      <div class="diff-chip add"><span class="num">${diff.addCount}</span><span class="lbl">新增资源</span></div>
+      <div class="diff-chip skip"><span class="num">${diff.unchangedCount}</span><span class="lbl">无变化</span></div>
+    </div>
+  `;
+}
+
+function openUpdateModal(mode) {
+  if (!IMPORTED_VODS.length) { alert('没有导入资源'); return; }
+  updateMode = mode;
+  const modal = document.getElementById('updateModal');
+  const body = document.getElementById('updateModalBody');
+  const title = document.getElementById('updateModalTitle');
+
+  if (mode === 'category') {
+    title.textContent = '📂 按分类更新';
+    const categories = [...new Set(IMPORTED_VODS.map(v => v.type_name || '未分类'))];
+    // 每个分类的 diff 预览
+    const catDiffs = categories.map(cat => {
+      const catVods = IMPORTED_VODS.filter(v => (v.type_name || '未分类') === cat);
+      const diff = computeDiff(catVods);
+      return { cat, count: catVods.length, diff };
+    });
+    body.innerHTML = `
+      <p style="color:#94a3b8;font-size:0.8rem;margin-bottom:12px;">勾选分类后更新。多集资源会合并剧集（新增集追加，同名集用新URL覆盖），单集资源直接覆盖。</p>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        ${catDiffs.map(({cat, count, diff}) => `
+          <label style="display:block;padding:10px 12px;background:#0f172a;border-radius:10px;cursor:pointer;border:1px solid #334155;">
+            <div style="display:flex;align-items:center;gap:8px;">
+              <input type="checkbox" value="${cat}" checked class="update-cat-checkbox" style="width:auto;">
+              <span style="font-weight:600;">${cat}</span>
+              <span style="font-size:.7rem;color:#94a3b8;">(${count}条)</span>
+            </div>
+            <div style="font-size:.65rem;color:#94a3b8;margin-top:6px;margin-left:22px;">
+              🔀合并${diff.mergeCount} · ✏️覆盖${diff.replaceCount} · ➕新增${diff.addCount} · ⚪不变${diff.unchangedCount}
+            </div>
+          </label>
+        `).join('')}
+      </div>
+    `;
+  } else {
+    title.textContent = '🎯 指定更新';
+    const diff = computeDiff(IMPORTED_VODS);
+    body.innerHTML = `
+      <p style="color:#94a3b8;font-size:0.8rem;margin-bottom:8px;">勾选要更新的具体资源。多集资源会合并剧集，单集资源直接覆盖。</p>
+      ${renderDiffStat(diff)}
+      <div style="display:flex;flex-direction:column;gap:6px;margin-top:10px;">
+        ${IMPORTED_VODS.map((v, idx) => {
+          const newId = String(v.vod_id || v.id);
+          const oldVod = EXTRACTED.find(x => String(x.vod_id || x.id) === newId);
+          const cnt = getEpisodeCount(v);
+          let tag = '';
+          if (!oldVod) tag = '<span style="color:#10b981;">[新增]</span>';
+          else if (isMultiEpisode(v) || isMultiEpisode(oldVod)) tag = '<span style="color:#8b5cf6;">[合并]</span>';
+          else tag = '<span style="color:#f59e0b;">[覆盖]</span>';
+          return `
+            <label style="display:flex;align-items:center;gap:8px;padding:6px 12px;background:#0f172a;border-radius:8px;cursor:pointer;">
+              <input type="checkbox" value="${idx}" class="update-item-checkbox" style="width:auto;" checked>
+              <span>${tag} ${v.vod_name || '未命名'} [${v.type_name}] ${cnt > 1 ? `共${cnt}集` : '单集'}</span>
+            </label>
+          `;
+        }).join('')}
+      </div>
+    `;
+  }
+
+  modal.classList.add('show');
+}
+
+document.getElementById('updateConfirmBtn').onclick = () => {
+  const modal = document.getElementById('updateModal');
+  modal.classList.remove('show');
+
+  let toUpdate = [];
+  if (updateMode === 'category') {
+    const checkboxes = document.querySelectorAll('.update-cat-checkbox:checked');
+    const selectedCategories = new Set([...checkboxes].map(cb => cb.value));
+    if (!selectedCategories.size) { alert('请至少选择一个分类'); return; }
+    toUpdate = IMPORTED_VODS.filter(v => selectedCategories.has(v.type_name || '未分类'));
+  } else {
+    const checkboxes = document.querySelectorAll('.update-item-checkbox:checked');
+    const selectedIndices = [...checkboxes].map(cb => parseInt(cb.value));
+    if (!selectedIndices.length) { alert('请至少选择一个资源'); return; }
+    toUpdate = selectedIndices.map(i => IMPORTED_VODS[i]);
+  }
+
+  applyUpdates(toUpdate);
+};
+
+document.getElementById('updateCancelBtn').onclick = () => {
+  document.getElementById('updateModal').classList.remove('show');
+};
+
+// ========== 核心：智能更新（多集合并/单集覆盖） ==========
+function applyUpdates(newVods) {
+  let mergedCount = 0, replacedCount = 0, addedCount = 0, unchangedCount = 0;
+  const logLines = [];
+
+  newVods.forEach(newVod => {
+    const newId = String(newVod.vod_id || newVod.id);
+    const oldIndex = EXTRACTED.findIndex(v => String(v.vod_id || v.id) === newId);
+
+    if (oldIndex === -1) {
+      // 新增
+      EXTRACTED.unshift({ ...newVod, source: '导入', _isImported: true });
+      addedCount++;
+      logLines.push({ type: 'ok', msg: `➕ 新增：${newVod.vod_name}（${getEpisodeCount(newVod)}集）` });
+      return;
+    }
+
+    const oldVod = EXTRACTED[oldIndex];
+    const multi = isMultiEpisode(newVod) || isMultiEpisode(oldVod);
+
+    if (multi) {
+      // 多集：合并剧集
+      const oldEps = parseEpisodes(oldVod.vod_play_url);
+      const newEps = parseEpisodes(newVod.vod_play_url);
+      const epMap = new Map();
+      oldEps.forEach(e => epMap.set(e.title, e));
+      let newEpAdded = 0;
+      let newEpReplaced = 0;
+      newEps.forEach(e => {
+        if (!epMap.has(e.title)) newEpAdded++;
+        else if (epMap.get(e.title).url !== e.url) newEpReplaced++;
+        epMap.set(e.title, e); // 同名集用新URL覆盖
+      });
+      const oldCount = oldEps.length;
+      const mergedEps = [...epMap.values()];
+      const mergedUrl = mergedEps.map(e => `${e.title}$${e.url}`).join('#');
+
+      if (newEpAdded === 0 && newEpReplaced === 0 && oldCount === mergedEps.length) {
+        unchangedCount++;
+        logLines.push({ type: 'info', msg: `⚪ ${newVod.vod_name}：集数无变化（${oldCount}集）` });
+      } else {
+        EXTRACTED[oldIndex] = {
+          ...oldVod,
+          vod_name: newVod.vod_name || oldVod.vod_name,
+          type_name: newVod.type_name || oldVod.type_name,
+          vod_pic: newVod.vod_pic || oldVod.vod_pic,
+          vod_content: newVod.vod_content || oldVod.vod_content,
+          vod_play_url: mergedUrl,
+          source: oldVod.source || '导入更新',
+          _updated: true
+        };
+        mergedCount++;
+        let msg = `🔀 合并：${newVod.vod_name} ${oldCount}集 → ${mergedEps.length}集`;
+        if (newEpAdded > 0) msg += `（新增${newEpAdded}集`;
+        if (newEpReplaced > 0) msg += `${newEpAdded > 0 ? '，' : '（'}更新${newEpReplaced}集源`;
+        if (newEpAdded > 0 || newEpReplaced > 0) msg += '）';
+        logLines.push({ type: 'merge', msg });
+      }
+    } else {
+      // 单集：直接覆盖（视为重新提取）
+      EXTRACTED[oldIndex] = {
+        ...newVod,
+        source: oldVod.source || '导入更新',
+        _updated: true
+      };
+      replacedCount++;
+      logLines.push({ type: 'warn', msg: `✏️ 覆盖单集：${newVod.vod_name}` });
+    }
+  });
+
+  localStorage.setItem('extracted_vods', JSON.stringify(EXTRACTED.slice(0, 500)));
+  renderVodList();
+
+  // 输出日志
+  logLines.forEach(l => log(l.msg, l.type === 'merge' ? 'merge' : l.type));
+  log(`\n🔄 更新完成：合并 ${mergedCount} 部多集 / 覆盖 ${replacedCount} 部单集 / 新增 ${addedCount} 部 / 无变化 ${unchangedCount} 部`, 'ok');
+
+  // 汇总弹窗
+  alert(`更新完成！\n\n🔀 多集合并：${mergedCount} 部\n✏️ 单集覆盖：${replacedCount} 部\n➕ 新增资源：${addedCount} 部\n⚪ 无变化：${unchangedCount} 部`);
+}
+
+// 绑定更新按钮
+document.getElementById('updateByCategoryBtn').onclick = () => openUpdateModal('category');
+document.getElementById('updateBySelectedBtn').onclick = () => openUpdateModal('selected');
+
+// ========== 启动 ==========
+renderVodList();
+loadRemoteIndex();
+
+document.getElementById('themeToggle').onclick = ()=>{
+  document.body.style.background = document.body.style.background==='#f1f5f9'?'#0f172a':'#f1f5f9';
+};
+</script>
+</body>
+</html>
