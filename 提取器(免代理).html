@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星空影仓 · API采集提取器 v9（云端直连版）</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.4.12/dist/hls.min.js"></script>
+<style>
+/* 省略多余样式，保持原样 */
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',Roboto,sans-serif;background:#0f172a;margin:0;padding:16px;color:#f1f5f9}
+.card{max-width:1600px;margin:0 auto;background:#1e293b;border-radius:24px;box-shadow:0 20px 35px -12px rgba(0,0,0,.5);overflow:hidden}
+.header{background:linear-gradient(145deg,#0f172a,#020617);color:#fff;padding:20px 28px;border-bottom:1px solid #334155}
+.header h1{margin:0 0 4px;font-size:1.5rem}
+.content{padding:20px}
+.two-columns{display:flex;flex-wrap:wrap;gap:20px}
+.left-panel{flex:1.2;min-width:340px}
+.right-panel{flex:2;min-width:400px}
+.section-card{background:#0f172a;border-radius:18px;padding:18px;margin-bottom:18px;border:1px solid #334155}
+.section-title{font-weight:700;font-size:.95rem;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid #0ea5e9;color:#0ea5e9;display:flex;align-items:center;gap:8px}
+.input-group{margin-bottom:12px}
+.input-group label{font-size:.72rem;color:#94a3b8;margin-bottom:4px;display:block}
+input,select,textarea{background:#1e293b;border:1px solid #475569;padding:9px 13px;border-radius:14px;color:#f1f5f9;font-size:.82rem;width:100%;outline:none}
+button{background:#0ea5e9;color:#fff;border:none;padding:9px 18px;border-radius:40px;font-weight:600;cursor:pointer;transition:.2s;font-size:.78rem}
+button:hover{background:#0284c7;transform:translateY(-1px)}
+.btn-success{background:#10b981}.btn-success:hover{background:#059669}
+.btn-purple{background:#8b5cf6}.btn-red{background:#ef4444}.btn-gold{background:#f59e0b;color:#0f172a}
+.btn-outline{background:#334155;color:#e2e8f0;border:1px solid #475569}
+.flex-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;align-items:flex-end}
+.log-area{background:#020617;border-radius:10px;padding:10px;font-size:.68rem;font-family:monospace;max-height:260px;overflow-y:auto;margin-top:10px;color:#a5f3fc;border:1px solid #1e293b;white-space:pre-wrap}
+.site-tag{display:inline-flex;align-items:center;gap:6px;background:#1e293b;border:1px solid #475569;border-radius:24px;padding:4px 12px;font-size:.72rem;margin:4px 4px 0 0;cursor:pointer}
+.site-tag.active{background:#0ea5e9;color:#fff;border-color:#0ea5e9}
+.type-tag{display:inline-block;background:#1e293b;border:1px solid #475569;border-radius:20px;padding:3px 10px;font-size:.7rem;margin:3px 4px 0 0;cursor:pointer;color:#e2e8f0}
+.type-tag.active{background:#10b981;color:#fff;border-color:#10b981}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="header">
+    <h1>🌐 星空影仓 · API采集提取器 v9</h1>
+    <p>公网直连（无需本地代理） | 15秒超时中断 | 完美适配FXB导出</p>
+</div>
+<div class="content">
+<div class="two-columns">
+    <div class="left-panel">
+        <div class="section-card" style="border-color:#4CAF50;">
+            <div class="section-title" style="border-bottom-color:#4CAF50;color:#4CAF50;">⚡ 索引提取</div>
+            <div class="flex-row">
+                <button id="idxRemoteBtn" class="btn-success">🌐 加载默认索引</button>
+                <label class="btn-outline" style="cursor:pointer;padding:9px 18px;border-radius:40px;font-size:.78rem;font-weight:600;">
+                    📂 导入本地索引
+                    <input type="file" id="idxLocalInput" accept=".json" style="display:none">
+                </label>
+            </div>
+            <div id="idxStatus" style="font-size:12px;color:#888;margin-top:6px;">点击加载索引</div>
+        </div>
+        
+        <div class="section-card">
+            <div class="site-panel-header">📡 采集站点</div>
+            <div id="siteTags" style="padding:12px;"></div>
+        </div>
+
+        <div class="section-card">
+            <div class="section-title" id="currentSiteLabel">⚙️ 提取设置</div>
+            <label style="font-size:.72rem;color:#94a3b8;">分类ID</label>
+            <div id="typeTags" style="margin-bottom:10px;"></div>
+            <div class="flex-row">
+                <div class="input-group"><label>起始页</label><input type="number" id="apiStartPage" value="1" style="width:80px;"></div>
+                <div class="input-group"><label>结束页</label><input type="number" id="apiEndPage" value="1" style="width:80px;"></div>
+            </div>
+            <div class="flex-row">
+                <button id="apiFetchBtn" class="btn-success">🚀 提取区间</button>
+            </div>
+            <div class="log-area" id="logArea">就绪...</div>
+        </div>
+    </div>
+    
+    <div class="right-panel">
+        <div class="section-card">
+            <div class="section-title">📦 已提取资源 <span id="resourceCount" style="font-size:.75rem;color:#94a3b8;margin-left:8px;"></span> <button id="exportBtn" class="btn-outline" style="float:right;padding:4px 10px;font-size:.7rem;">导出FXB格式</button> <button id="clearBtn" class="btn-red" style="float:right;padding:4px 10px;font-size:.7rem;margin-right:6px;">清空</button></div>
+            <div id="vodList" style="max-height:600px;overflow-y:auto;"></div>
+        </div>
+    </div>
+</div>
+</div>
+</div>
+
+<script>
+let SOURCES = []; 
+let CURRENT_SITE = null;
+let EXTRACTED = JSON.parse(localStorage.getItem('extracted_vods')||'[]');
+
+// ========== 核心：内置公网代理池 ==========
+async function fetchViaProxy(url) {
+    // 云端代理池：按顺序尝试，直到成功
+    const proxies = [
+        `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
+        `https://corsproxy.io/?url=${encodeURIComponent(url)}`,
+        `https://cors-anywhere.herokuapp.com/${url}`
+    ];
+
+    for (let p of proxies) {
+        try {
+            console.log('尝试代理:', p);
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), 8000);
+            const res = await fetch(p, { signal: controller.signal });
+            clearTimeout(timeoutId);
+            if (res.ok) return await res.json();
+        } catch (e) {
+            console.warn('代理失败:', p);
+        }
+    }
+    throw new Error('所有云端代理均失败，请检查网络');
+}
+
+function log(msg, type='info'){
+  const el = document.getElementById('logArea');
+  const line = document.createElement('div');
+  line.style.color = type==='ok'?'#10b981':type==='warn'?'#f59e0b':type==='err'?'#ef4444':'#a5f3fc';
+  line.textContent = msg;
+  el.appendChild(line);
+  el.scrollTop = el.scrollHeight;
+}
+
+// 解析分类（兼容数组）
+function getParsedTypes(site) {
+    let types = {};
+    if (!site || (!site.typeIds && !site.typeNames)) return types;
+    if (site.typeNames && !Array.isArray(site.typeNames)) return site.typeNames;
+    if (Array.isArray(site.typeIds) && Array.isArray(site.typeNames)) {
+        for (let i = 0; i < site.typeIds.length; i++) {
+            types[site.typeIds[i]] = site.typeNames[i] || ('未知' + site.typeIds[i]);
+        }
+        return types;
+    }
+    if (site.typeIds && !Array.isArray(site.typeIds)) return site.typeIds;
+    return types;
+}
+
+function renderSiteTags(){
+  const box = document.getElementById('siteTags');
+  box.innerHTML = SOURCES.map((s,i)=>`<span class="site-tag" onclick="selectSite(${i})">${s.name}</span>`).join('');
+}
+
+function selectSite(i){
+  CURRENT_SITE = SOURCES[i];
+  document.querySelectorAll('.site-tag').forEach((t,idx)=>t.classList.toggle('active',idx===i));
+  document.getElementById('currentSiteLabel').textContent = `⚙️ 提取设置 · ${CURRENT_SITE.name}`;
+  loadTypesForCurrent();
+}
+
+async function loadTypesForCurrent(){
+  if(!CURRENT_SITE) return;
+  const box = document.getElementById('typeTags');
+  box.innerHTML = '<span style="color:#888;font-size:.7rem;">加载中...</span>';
+  const parsedTypes = getParsedTypes(CURRENT_SITE);
+  if(Object.keys(parsedTypes).length > 0){
+    box.innerHTML = Object.entries(parsedTypes).map(([id,name]) => {
+      return `<span class="type-tag" data-id="${id}" onclick="this.classList.toggle('active')">${id}:${name}</span>`;
+    }).join('');
+  }else{
+    box.innerHTML = '<span style="color:#888;font-size:.7rem;">无分类数据</span>';
+  }
+}
+
+async function extractTask(source, typeId, typeName, pgStart, pgEnd){
+  const apiBase = source.api.endsWith('/')?source.api:source.api+'/';
+  let okCount = 0;
+
+  for(let pg=pgStart; pg<=pgEnd; pg++){
+    log(`→ [${source.name}·${typeName}] 第${pg}页...`);
+    try{
+      const detailUrl = `${apiBase}?ac=detail&pg=${pg}&t=${typeId}`;
+      const listRes = await fetchViaProxy(detailUrl);
+      
+      if(!listRes?.list?.length){ log(`  △ 无数据`, 'warn'); continue; }
+
+      for(const v of listRes.list){
+        const merged = {...v, source: source.name};
+        if(merged.vod_play_url){
+          saveVod(merged);
+          okCount++;
+          log(`  ✅ ${merged.vod_name || '未命名'} 有播放地址`, 'ok');
+        }else{
+          log(`  △ ${merged.vod_name || '未命名'} 无播放地址`, 'warn');
+        }
+        await new Promise(r => setTimeout(r, 50));
+      }
+    }catch(e){
+      log(`  ❌ 请求失败：${e.message}`, 'err');
+    }
+  }
+  return okCount;
+}
+
+function saveVod(vod){
+  if(!EXTRACTED.find(x=>x.id===(vod.vod_id||vod.id) && x.source===vod.source)){
+    EXTRACTED.unshift(vod);
+    localStorage.setItem('extracted_vods', JSON.stringify(EXTRACTED.slice(0,500)));
+    renderVodList();
+  }
+}
+
+document.getElementById('apiFetchBtn').onclick = async ()=>{
+  if(!CURRENT_SITE){log('⚠️ 请先选站点','warn');return;}
+  const activeTypes = [...document.querySelectorAll('#typeTags .type-tag.active')].map(t=>t.getAttribute('data-id'));
+  if(!activeTypes.length){log('⚠️ 请先点分类标签','warn');return;}
+  
+  const parsedTypes = getParsedTypes(CURRENT_SITE);
+  const ps=parseInt(document.getElementById('apiStartPage').value)||1, pe=parseInt(document.getElementById('apiEndPage').value)||1;
+  
+  let total=0;
+  for(const ti of activeTypes){
+    const tn = parsedTypes[ti] || '未知';
+    total+=await extractTask(CURRENT_SITE, ti, tn, ps, pe);
+  }
+  log(`🎉 区间提取完成，入库${total}部`,'ok');
+};
+
+function renderVodList(){
+  const box=document.getElementById('vodList');
+  box.innerHTML = EXTRACTED.slice(0,100).map((v, index)=>`<div style="padding:8px;border-bottom:1px solid #334155;font-size:.75rem;">${v.source||'?'} · ${v.vod_name||v.name||'未命名'}</div>`).join('');
+  document.getElementById('resourceCount').textContent = `(${EXTRACTED.length})`;
+}
+
+document.getElementById('exportBtn').onclick = () => {
+  const vodSeries = EXTRACTED.map(vod => {
+    const episodes = [];
+    if (vod.vod_play_url) {
+      const items = vod.vod_play_url.split('#');
+      items.forEach((item, index) => {
+        const parts = item.split('$');
+        if (parts.length > 1) episodes.push({ title: parts[0], url: parts[1] });
+        else if (parts[0].startsWith('http')) episodes.push({ title: `第${index + 1}集`, url: parts[0] });
+      });
+    }
+    return {
+      id: vod.vod_id || Date.now() + Math.random(),
+      title: vod.vod_name,
+      category: vod.type_name || "提取资源",
+      cover: vod.vod_pic || "",
+      content: (vod.vod_content || "").replace(/<[^>]+>/g, ''),
+      episodes: episodes
+    };
+  });
+
+  const blob = new Blob([JSON.stringify({ "vodSeries": vodSeries }, null, 2)], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'starry_import.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  log('✅ 已导出 FXB 格式', 'ok');
+};
+
+document.getElementById('clearBtn').onclick = ()=>{ EXTRACTED=[]; localStorage.removeItem('extracted_vods'); renderVodList(); log('🗑️ 已清空'); };
+
+document.getElementById('idxLocalInput').onchange = e=>{ 
+  if(e.target.files[0]) {
+    const reader = new FileReader();
+    reader.onload = ev => {
+      try{
+        const json = JSON.parse(ev.target.result.replace(/^\uFEFF/, ''));
+        SOURCES = json.sources || json || [];
+        document.getElementById('idxStatus').innerHTML = `✅ 加载成功（${SOURCES.length}站）`;
+        renderSiteTags();
+        log(`✅ 索引加载成功（${SOURCES.length}站）`);
+      }catch(err){ log('❌ 解析失败: ' + err.message,'err'); }
+    };
+    reader.readAsText(e.target.files[0]); 
+  }
+  e.target.value=''; 
+};
+
+// 远程加载默认索引
+document.getElementById('idxRemoteBtn').onclick = async () => {
+    log('🔄 加载远程索引...');
+    try {
+        const res = await fetch('https://cdn.jsdelivr.net/gh/JGYSC/ysxl@main/sources.json');
+        const json = await res.json();
+        SOURCES = json.sources || json || [];
+        document.getElementById('idxStatus').innerHTML = `✅ 加载成功（${SOURCES.length}站）`;
+        renderSiteTags();
+        log(`✅ 索引加载成功（${SOURCES.length}站）`);
+    } catch(e) {
+        log(`❌ 加载索引失败: ${e.message}`, 'err');
+    }
+};
+
+renderVodList();
+</script>
+</body>
+</html>
