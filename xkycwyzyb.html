@@ -2207,8 +2207,56 @@ function cycleAspectRatio(){
             return { added: liveAdded, total: currentLive.length };
         }
 
-        async function processImportData(text, filename) {
+                async function processImportData(text, filename) {
             try {
+                // ================= 新增：兼容 MV 导入 TXT 音乐列表 =================
+                if (currentImportTarget === 'mv' && !text.trim().startsWith('{') && !text.trim().startsWith('[')) {
+                    let currentMvObj = JSON.parse(localStorage.getItem('starry_mv') || '{}');
+                    if (!currentMvObj['车载视频']) currentMvObj['车载视频'] = [];
+                    
+                    let addedCount = 0;
+                    let lines = text.split(/\r?\n/);
+                    
+                    lines.forEach(line => {
+                        line = line.trim();
+                        // 跳过空行、频道分类标记（如 #genre#）、注释
+                        if (!line || line.includes('#genre#') || line.startsWith('#')) return;
+                        
+                        let parts = line.split(',');
+                        if (parts.length >= 2) {
+                            let title = parts[0].trim();
+                            let url = parts.slice(1).join(',').trim(); // 防止 url 里包含逗号被截断
+                            
+                            // 简单校验一下是不是有效链接
+                            if (url.startsWith('http')) {
+                                let id = 'mv_' + Date.now() + '_' + Math.floor(Math.random()*10000);
+                                // 去重：如果标题一样，不重复添加
+                                if (!currentMvObj['车载视频'].some(m => m.title === title)) {
+                                    currentMvObj['车载视频'].push({
+                                        title: title,
+                                        id: id,
+                                        cover: '', // TXT 没有封面
+                                        duration: '',
+                                        url: url
+                                    });
+                                    addedCount++;
+                                }
+                            }
+                        }
+                    });
+                    
+                    if (addedCount > 0) {
+                        localStorage.setItem('starry_mv', JSON.stringify(currentMvObj));
+                        renderMVList();
+                        hideLoading();
+                        return toast(`✅ 音乐 TXT 导入成功：新增 ${addedCount} 首歌曲`);
+                    } else {
+                        hideLoading();
+                        return toast('⚠️ TXT 解析完成，但无新增有效链接');
+                    }
+                }
+                // ================= 新增结束 =================
+
                 if (currentImportTarget === 'live' && !text.trim().startsWith('{')) {
                     let added = await parseAndMergeLive(text);
                     hideLoading();
@@ -2324,10 +2372,38 @@ function cycleAspectRatio(){
                     localStorage.setItem('starry_bili', JSON.stringify(currentBili));
                     renderBili();
                 }
-
+                
+                                // ================= 核心升级版 MV 数据处理 =================
                 let mvItemsFound = false;
                 let currentMvObj = JSON.parse(localStorage.getItem('starry_mv') || '{}');
-                if (json.mv && typeof json.mv === 'object') { mvItemsFound = true; json = json.mv; }
+
+                // 1. 优先处理车载视频提取器导出的特定格式
+                if (json['车载视频'] && Array.isArray(json['车载视频'])) {
+                    let convertedMv = {};
+                    json['车载视频'].forEach(item => {
+                        // 强制归入“车载视频”分类，不拆分
+                        let singerName = '车载视频';
+                        
+                        if (!convertedMv[singerName]) convertedMv[singerName] = [];
+                        
+                        convertedMv[singerName].push({
+                            title: item.title || '未知视频',
+                            id: item.id || '',
+                            cover: item.coverImg || item.cover || '',      // 兼容 coverImg
+                            duration: item.duration || '',
+                            url: item.m3u8Url || item.url || ''            // 兼容 m3u8Url
+                        });
+                    });
+                    // 将转换后的数据合并到主逻辑中
+                    json = convertedMv;
+                    mvItemsFound = true;
+                } 
+                // 2. 处理标准的 json.mv 格式
+                else if (json.mv && typeof json.mv === 'object') { 
+                    mvItemsFound = true; 
+                    json = json.mv; 
+                } 
+                // 3. 兜底探测其他数组格式
                 else if (!json.vodSeries && !json.sites) {
                     for (let key in json) {
                         if (Array.isArray(json[key]) && json[key].length > 0 && json[key][0].title && json[key][0].id) {
@@ -2337,23 +2413,39 @@ function cycleAspectRatio(){
                     }
                 }
 
+                // 4. 写入数据并渲染
                 if (mvItemsFound) {
                     if (Array.isArray(json)) {
+                        // 如果是纯数组格式（无歌手分类）
                         if (!currentMvObj['未知歌手']) currentMvObj['未知歌手'] = [];
                         json.forEach(item => {
                             if (!currentMvObj['未知歌手'].some(m => m.id === item.id || m.title === item.title)) {
-                                currentMvObj['未知歌手'].push({ title: item.title, id: item.id, cover: item.img || item.cover || '', duration: item.duration || '' });
+                                currentMvObj['未知歌手'].push({ 
+                                    title: item.title, 
+                                    id: item.id, 
+                                    cover: item.img || item.cover || item.coverImg || '', 
+                                    duration: item.duration || '',
+                                    url: item.m3u8Url || item.url || ''
+                                });
                                 mvAdded++;
                             }
                         });
                     } else {
+                        // 如果是对象格式（按歌手分类）
                         for (let singer in json) {
                             if (singer === 'exportTime' || singer === 'name' || singer === 'version' || singer === 'notice') continue;
                             if (!Array.isArray(json[singer])) continue;
+                            
                             if (!currentMvObj[singer]) currentMvObj[singer] = [];
                             json[singer].forEach(item => {
                                 if (!currentMvObj[singer].some(m => m.id === item.id || m.title === item.title)) {
-                                    currentMvObj[singer].push({ title: item.title, id: item.id, cover: item.img || item.cover || '', duration: item.duration || '' });
+                                    currentMvObj[singer].push({ 
+                                        title: item.title, 
+                                        id: item.id, 
+                                        cover: item.img || item.cover || item.coverImg || '', 
+                                        duration: item.duration || '',
+                                        url: item.m3u8Url || item.url || '' // 统一保存 url 字段
+                                    });
                                     mvAdded++;
                                 }
                             });
@@ -2362,6 +2454,7 @@ function cycleAspectRatio(){
                     localStorage.setItem('starry_mv', JSON.stringify(currentMvObj));
                     renderMVList();
                 }
+                // ================= 核心升级版结束 =================
 
                 if (liveAdded > 0) msgArr.push(`直播 ${liveAdded} 条线路`);
                 if (vodAdded > 0) msgArr.push(`点播 ${vodAdded} 部`);
@@ -2378,7 +2471,7 @@ function cycleAspectRatio(){
             }
         }
 
-        async function importVodFromUrl(url, sourceName = '') {
+          async function importVodFromUrl(url, sourceName = '') {
             try {
                 let text = await fetchTextWithFallback(url);
                 let json = JSON.parse(text);
