@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>星空影仓 | 纯净导航 · 星空幻彩版</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    
+    body {
+      background: #030514;
+      color: #fff;
+      min-height: 100vh;
+      position: relative;
+    }
+    
+    .background.fixed {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      background: radial-gradient(ellipse at 30% 40%, #0c1b2e 0%, #030514 60%, #010409 100%);
+    }
+    
+    .background.fixed::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 70% 30%, rgba(76, 98, 157, 0.15) 0%, transparent 50%),
+                  radial-gradient(circle at 20% 80%, rgba(138, 92, 158, 0.12) 0%, transparent 50%),
+                  radial-gradient(circle at 90% 70%, rgba(42, 82, 120, 0.1) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    
+    #startrack {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.9;
+    }
+    
+    .cover {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 50% 50%, transparent 40%, rgba(0,5,15,0.4) 100%);
+      backdrop-filter: blur(1px);
+    }
+    
+    .main {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      width: 100%;
+    }
+    
+    .top-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    
+    .clock-container {
+      background: rgba(8, 20, 40, 0.6);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 50px;
+      padding: 12px 25px;
+      border: 1px solid rgba(100, 150, 255, 0.25);
+      box-shadow: 0 8px 25px rgba(0, 20, 60, 0.6);
+    }
+    
+    .clock {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      color: #fff;
+    }
+    
+    .clock-time {
+      font-size: 2rem;
+      font-weight: 300;
+      letter-spacing: 3px;
+      text-shadow: 0 0 15px rgba(120, 180, 255, 0.8);
+      font-family: 'Courier New', monospace;
+      color: #e0f0ff;
+    }
+    
+    .clock-date {
+      font-size: 1rem;
+      color: #aac0e0;
+      border-left: 1px solid rgba(100, 150, 255, 0.3);
+      padding-left: 15px;
+    }
+    
+    .clock-week {
+      background: rgba(60, 100, 200, 0.25);
+      padding: 5px 12px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      color: #b8d4ff;
+      border: 1px solid rgba(100, 160, 255, 0.3);
+    }
+    
+    /* ===== 新的视频播放器区域 ===== */
+    .video-section {
+      background: rgba(8, 18, 35, 0.6);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border-radius: 32px;
+      padding: 25px 25px;
+      border: 1px solid rgba(80, 140, 255, 0.25);
+      box-shadow: 0 20px 40px rgba(0, 10, 30, 0.8), 0 0 0 1px rgba(120, 180, 255, 0.1) inset;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    /* 播放器容器 */
+    #player-container {
+      border-radius: 20px;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      display: none;
+    }
+    
+    /* ===== 修改1：h3 改为 flex 同行溢出隐藏 ===== */
+    #player-container h3 {
+      margin: 0;
+      padding: 12px 18px;
+      font-size: 1rem;
+      color: #fff;
+      background: rgba(10, 25, 50, 0.8);
+      backdrop-filter: blur(5px);
+      border-bottom: 1px solid rgba(100, 170, 255, 0.3);
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    
+    /* ===== 新增：动态滚动+多变色标题样式 ===== */
+    .title-dynamic {
+      display: inline-block;
+      font-weight: 500;
+      padding-left: 100%;
+      animation: scrollText 38s linear infinite, colorChange 5s linear infinite;
+    }
+    #player-container h3:hover .title-dynamic {
+      animation-play-state: paused;
+    }
+    @keyframes scrollText {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+    @keyframes colorChange {
+  0%   { color: #ff9a9e; }
+  25%  { color: #fecfef; }
+  50%  { color: #a1c4fd; }
+  75%  { color: #c2e9fb; }
+  100% { color: #ff9a9e; }
+}
+    
+    #dplayer {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      height: auto;
+      min-height: 200px;
+      background: #000;
+    }
+    
+    /* 播放器控制栏 */
+    .video-controls {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 0 0 0;
+      border-top: 1px solid rgba(70, 130, 230, 0.2);
+    }
+    
+    .video-controls button {
+      padding: 8px 18px;
+      background: rgba(20, 45, 80, 0.7);
+      border: 1px solid rgba(100, 170, 255, 0.4);
+      border-radius: 30px;
+      color: #d0e5ff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      backdrop-filter: blur(5px);
+    }
+    .video-controls button:hover {
+      background: rgba(50, 100, 180, 0.6);
+      border-color: #a0d0ff;
+      box-shadow: 0 0 15px rgba(80, 160, 255, 0.4);
+    }
+    .video-controls select {
+      padding: 8px 16px;
+      background: rgba(10, 25, 50, 0.7);
+      border: 1px solid rgba(100, 170, 255, 0.4);
+      border-radius: 30px;
+      color: #d0e5ff;
+      font-size: 0.9rem;
+      outline: none;
+      cursor: pointer;
+      backdrop-filter: blur(5px);
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path fill='%238ac0ff' d='M6 8L2 4h8z'/></svg>");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      padding-right: 34px;
+    }
+    .video-controls select option {
+      background: #0c1b2e;
+      color: #d0e5ff;
+    }
+    
+    .playlist-info {
+      font-size: 0.85rem;
+      color: #8aa0c0;
+      margin-left: auto;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    
+    .hint {
+      font-size: 0.85rem;
+      color: #8aa5c5;
+      margin-top: 10px;
+      text-align: center;
+    }
+    
+    .hint span {
+      color: #aac9ff;
+      text-shadow: 0 0 8px rgba(80, 160, 255, 0.5);
+    }
+    
+    .ch.intro {
+      padding: 30px 0 30px;
+      text-align: center;
+    }
+    
+    .hello {
+      animation: fadeIn 1.2s ease-out;
+    }
+    
+    .hello h1 {
+      font-size: clamp(1.3rem, 4vw, 2rem);
+      line-height: 1.5;
+      margin-bottom: 20px;
+      color: rgba(255, 255, 255, 0.95);
+      text-shadow: 0 0 20px rgba(80, 160, 255, 0.5);
+      font-weight: 400;
+      letter-spacing: 1px;
+    }
+    
+    .circle {
+      display: inline-flex;
+      gap: 8px;
+      margin-right: 15px;
+    }
+    
+    .circle span {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+    
+    .circle span:nth-child(1) { background: #ffb56b; box-shadow: 0 0 15px #ff9f4a; }
+    .circle span:nth-child(2) { background: #ffd966; box-shadow: 0 0 15px #ffd27f; animation-delay: 0.3s; }
+    .circle span:nth-child(3) { background: #8ac0ff; box-shadow: 0 0 15px #6ca2ff; animation-delay: 0.6s; }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.3); opacity: 1; box-shadow: 0 0 25px currentColor; }
+    }
+    
+    h2 {
+      font-size: clamp(1.3rem, 3.5vw, 1.8rem);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 400;
+      text-shadow: 0 0 15px rgba(100, 180, 255, 0.6);
+    }
+    
+    .find, .gate {
+      padding: 30px 0;
+    }
+    
+    .links {
+      background: rgba(8, 18, 35, 0.6);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border-radius: 32px;
+      padding: 35px 30px;
+      border: 1px solid rgba(70, 130, 230, 0.25);
+      box-shadow: 0 20px 40px rgba(0, 5, 20, 0.8), 0 0 0 1px rgba(100, 170, 255, 0.1) inset;
+    }
+    
+    .chtitle {
+      font-size: 1.6rem;
+      margin-bottom: 30px;
+      color: #e0f0ff;
+      text-align: center;
+      font-weight: 400;
+      letter-spacing: 1px;
+      text-shadow: 0 0 15px rgba(80, 160, 255, 0.5);
+    }
+    
+    .chtitle span {
+      font-size: 1rem;
+      color: #aac0e0;
+      margin-left: 12px;
+      background: rgba(30, 60, 110, 0.4);
+      padding: 4px 12px;
+      border-radius: 30px;
+      display: inline-block;
+      border: 1px solid rgba(80, 140, 230, 0.3);
+    }
+    
+    .clear.col-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    
+    .item {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    
+    .item:hover {
+      transform: translateY(-6px);
+    }
+    
+    .bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.25;
+      transition: opacity 0.3s;
+    }
+    
+    .item:hover .bg {
+      opacity: 0.4;
+    }
+    
+    .inner {
+      position: relative;
+      padding: 24px 20px;
+      background: rgba(15, 30, 55, 0.5);
+      border: 1px solid rgba(70, 130, 230, 0.3);
+      border-radius: 24px;
+      text-align: center;
+      color: #fff;
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .inner span {
+      font-size: 1.2rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+    
+    .copy-btn .inner {
+      min-height: 100px;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    
+    .avatar {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 16px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: rgba(10, 25, 50, 0.6);
+      border: 1px solid rgba(80, 140, 240, 0.4);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    }
+    
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .inner h5 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      color: #d0e5ff;
+      font-weight: 500;
+    }
+    
+    .inner p {
+      font-size: 0.85rem;
+      color: #a0b8d0;
+      line-height: 1.5;
+      max-width: 200px;
+    }
+    
+    #hans-bolang {
+      height: 40px;
+      margin-top: 30px;
+    }
+    
+    .push {
+      height: 60px;
+    }
+    
+    .footer {
+      margin-top: auto;
+      padding: 30px 0;
+      text-align: center;
+      background: rgba(3, 8, 20, 0.7);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(60, 120, 220, 0.3);
+    }
+    
+    .footer h4 {
+      color: #a0b8d0;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+      font-weight: 400;
+    }
+    
+    .footer a {
+      display: inline-block;
+      color: #b8d4ff;
+      font-size: 1.1rem;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    
+    .footer a:hover {
+      color: #ffd966;
+    }
+    
+    .footer mark {
+      background: none;
+      color: #ffd27f;
+      font-weight: 400;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    @media (max-width: 768px) {
+      .top-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .clock-container {
+        width: 100%;
+      }
+      .clock {
+        justify-content: space-between;
+      }
+      .clock-time {
+        font-size: 1.5rem;
+      }
+      .clock-date {
+        font-size: 0.8rem;
+        padding-left: 10px;
+      }
+      .video-controls {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .video-controls button,
+      .video-controls select {
+        width: 100%;
+        justify-content: center;
+      }
+      .playlist-info {
+        margin-left: 0;
+        text-align: center;
+        width: 100%;
+      }
+      .links {
+        padding: 25px 15px;
+        border-radius: 24px;
+      }
+      .chtitle {
+        font-size: 1.3rem;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .chtitle span {
+        margin-left: 0;
+        font-size: 0.9rem;
+      }
+      .clear.col-3 {
+        grid-template-columns: 1fr;
+      }
+      .hello h1 {
+        font-size: 1.2rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+      .avatar {
+        width: 60px;
+        height: 60px;
+      }
+      .video-section {
+        padding: 15px;
+        border-radius: 24px;
+      }
+    }
+    
+    mark {
+      background-color: transparent;
+      color: #ffd966;
+      font-weight: 500;
+    }
+    
+    .copy-success {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(10, 25, 50, 0.9);
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 40px;
+      font-size: 0.95rem;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(100, 170, 255, 0.5);
+      box-shadow: 0 0 30px rgba(60, 140, 255, 0.4);
+      z-index: 9999;
+      animation: slideDown 0.3s ease;
+    }
+    
+    @keyframes slideDown {
+      from { opacity: 0; transform: translate(-50%, -20px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    
+    * {
+      -webkit-user-select: auto !important;
+      user-select: auto !important;
+    }
+
+    .download-select-wrapper {
+      position: relative;
+      display: inline-block;
+      width: 100%;
+      margin-top: 12px;
+    }
+    
+    .download-select-wrapper select {
+      width: 100%;
+      padding: 10px 16px;
+      background: rgba(8, 20, 40, 0.8);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(100, 170, 255, 0.4);
+      border-radius: 30px;
+      color: #e0f0ff;
+      font-size: 0.95rem;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+    
+    .download-select-wrapper select:hover,
+    .download-select-wrapper select:focus {
+      border-color: #8abaff;
+      box-shadow: 0 0 20px rgba(60, 140, 255, 0.3);
+    }
+    
+    .download-select-wrapper select option {
+      background: #0c1b2e;
+      color: #d0e5ff;
+    }
+    
+    .download-select-wrapper::after {
+      content: '▼';
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #8abaff;
+      pointer-events: none;
+      font-size: 0.8rem;
+    }
+    
+    .download-btn-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: 100%;
+    }
+    
+    .download-action-btn {
+      padding: 8px 20px;
+      background: rgba(30, 70, 140, 0.5);
+      border: 1px solid #7ab0ff;
+      border-radius: 30px;
+      color: #c0dcff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 0.9rem;
+      width: 100%;
+      margin-top: 4px;
+    }
+    
+    .download-action-btn:hover {
+      background: rgba(50, 110, 220, 0.6);
+      border-color: #a0c8ff;
+      box-shadow: 0 0 20px rgba(70, 150, 255, 0.5);
+    }
+
+    .web-version-btn {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: rgba(20, 60, 130, 0.5);
+      border: 2px solid #8ac0ff;
+      border-radius: 50px;
+      color: #e0f0ff;
+      font-size: 1.1rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 0 25px rgba(60, 140, 255, 0.2);
+      width: 100%;
+      text-align: center;
+    }
+    .web-version-btn:hover {
+      background: rgba(40, 100, 200, 0.5);
+      border-color: #aad0ff;
+      transform: scale(1.02);
+      box-shadow: 0 0 40px rgba(60, 140, 255, 0.5);
+    }
+    .web-version-btn:active {
+      transform: scale(0.97);
+    }
+
+    .music-section .tab-container,
+    .music-section .add-form,
+    .music-section .playlist-container,
+    .music-section .hint,
+    .music-section .player-main .control-buttons,
+    .music-section .player-main .volume-slider {
+      display: none !important;
+    }
+  </style>
+  <!-- DPlayer 与 hls.js 库 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dplayer@1.27.1/dist/DPlayer.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.0/dist/hls.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dplayer@1.27.1/dist/DPlayer.min.js"></script>
+  <script>
+    window.addEventListener('load', function() {
+      const canvas = document.getElementById('startrack');
+      if (!canvas) return;
+      
+      const ctx = canvas.getContext('2d');
+      let width = window.innerWidth;
+      let height = window.innerHeight;
+      
+      canvas.width = width;
+      canvas.height = height;
+      
+      const stars = [];
+      const numStars = Math.floor(width * height / 6000);
+      
+      const starColors = [
+        'rgba(255, 255, 255, ',
+        'rgba(255, 245, 210, ',
+        'rgba(210, 230, 255, ',
+        'rgba(245, 235, 255, '
+      ];
+      
+      for (let i = 0; i < numStars; i++) {
+        const colorIndex = Math.floor(Math.random() * starColors.length);
+        const opacity = Math.random() * 0.8 + 0.3;
+        
+        stars.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          radius: Math.random() * 2.2 + 0.3,
+          speed: Math.random() * 0.15 + 0.05,
+          twinkle: Math.random() * 0.5,
+          color: starColors[colorIndex] + opacity + ')',
+          baseOpacity: opacity
+        });
+      }
+      
+      function drawStars() {
+        ctx.clearRect(0, 0, width, height);
+        
+        stars.forEach(star => {
+          const twinkleFactor = 0.7 + Math.sin(Date.now() * 0.002 + star.twinkle * 10) * 0.2;
+          ctx.beginPath();
+          ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+          ctx.fillStyle = star.color.replace(/, [0-9.]+\)/, `, ${star.baseOpacity * twinkleFactor})`);
+          ctx.fill();
+          
+          star.y += star.speed * 0.3;
+          
+          if (star.y > height) {
+            star.y = 0;
+            star.x = Math.random() * width;
+            star.radius = Math.random() * 2.2 + 0.3;
+          }
+        });
+        
+        requestAnimationFrame(drawStars);
+      }
+      
+      drawStars();
+      
+      window.addEventListener('resize', function() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width;
+        canvas.height = height;
+      });
+    });
+  </script>
+</head>
+
+<body>
+  <div class="background fixed"> 
+    <canvas id="startrack"></canvas> 
+    <div class="cover"></div> 
+  </div>
+  
+  <div class="main"> 
+    <div class="container">
+      <div class="top-toolbar">
+        <div class="clock-container">
+          <div class="clock">
+            <span class="clock-time" id="clockTime">00:00:00</span>
+            <span class="clock-date" id="clockDate">2026年3月1日</span>
+            <span class="clock-week" id="clockWeek">星期日</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- ===== 替换后的视频播放区域 ===== -->
+      <div class="video-section">
+        <!-- 播放器容器（默认隐藏，解析后显示） -->
+        <div id="player-container">
+          <!-- ===== 修改2：h3 结构拆分，前缀固定，标题动态滚动 ===== -->
+          <h3>
+            <span style="color:#fff;flex-shrink:0;">星空资料👉</span>
+            <span class="title-dynamic" id="player-title">等待加载...</span>
+          </h3>
+          <div id="dplayer"></div>
+          <div class="video-controls">
+            <button id="prevBtn">⏮ 上一集</button>
+            <button id="nextBtn">下一集 ⏭</button>
+            <select id="playMode">
+              <option value="list">📋 列表循环</option>
+              <option value="single">🔂 单曲循环</option>
+              <option value="random">🔀 随机播放</option>
+            </select>
+            <span class="playlist-info" id="playlist-info"></span>
+          </div>
+        </div>
+        <!-- 加载提示（初始显示） -->
+        <div id="loading-indicator" style="text-align:center; padding: 30px; color:#8ac0ff; font-size:1rem;">
+          ⏳ 正在自动解析视频资源，请稍候...
+        </div>
+        <!-- 错误提示 -->
+        <div id="error-indicator" style="display:none; text-align:center; padding: 30px; color:#ff8a9a; font-size:1rem;">
+          ❌ 解析失败，请检查网络或资源链接。
+        </div>
+      </div>
+      <!-- ===== 视频播放区域结束 ===== -->
+    </div>
+    
+    <div class="ch intro"> 
+      <div class="container"> 
+        <div class="hello"> 
+          <h1 id="slogan">任时光匆匆流去，我只在乎你<br>在星空下聆听你的故事</h1> 
+          <h2> 
+            <div class="circle"> 
+              <span></span> 
+              <span></span> 
+              <span></span> 
+            </div> 
+            星空影仓 · 银河MV版
+          </h2> 
+        </div> 
+      </div> 
+    </div>
+    
+    <div class="find ch"> 
+      <div class="container links"> 
+        <h2 class="chtitle">【TVbox、影视仓、蜂蜜、OK影视都可用】<span>接口（点击复制）</span></h2> 
+        <div class="clear col-3"> 
+          <div class="item copy-btn" id="main-interface" data-clipboard-text="https://raw.giteeusercontent.com/JG131-KJ/colorful-life/raw/master/XKZLCK1.json"> 
+            <div class="bg" style="background-color:#1a3a6a"></div> 
+            <div class="inner"> 
+              <span>星空资料接口1</span> 
+            </div> 
+          </div> 
+          <div class="item copy-btn" id="backup-interface" data-clipboard-text="https://raw.giteeusercontent.com/JG131-KJ/colorful-life/raw/master/XKZLCK2.json"> 
+            <div class="bg" style="background-color:#2a4a7a"></div> 
+            <div class="inner"> 
+              <span>星空资料接口2
+              </span> 
+            </div> 
+          </div> 
+          <div class="item copy-btn" id="backup-interface" data-clipboard-text="http://zo.gt.tc/o/i/XKCK3.txt"> 
+            <div class="bg" style="background-color:#2a4a7a"></div> 
+            <div class="inner"> 
+              <span>其他接口3
+             </span> 
+            </div> 
+          </div> 
+         
+         <!-- 新增：星空影仓网页版 按钮 -->
+        <button class="web-version-btn" id="webVersionBtn">🌌 星空影仓网页版</button>
+      </div> 
+    </div>
+    
+    <div class="gate ch"> 
+      <div class="container links"> 
+        <h2 class="chtitle">开源壳子 <span>TVbox相关免费软件下载</span></h2> 
+        <div class="clear col-3"> 
+          <a href="https://pan.quark.cn/s/d8a6a0a6c957" target="_blank" rel="noopener noreferrer"> 
+            <div class="item"> 
+              <div class="avatar"> 
+                <img src="http://pic.qqtf.com/up/2023-9/2023918101238304.png" alt="星空影仓内置版" loading="lazy"> 
+              </div> 
+              <div class="inner"> 
+                <h5>星空影仓内置版(TV软件)</h5> 
+                <p>安装即用！无需配置接口！适合小白</p> 
+              </div> 
+            </div> 
+          </a> 
+          
+          <a href="https://pan.quark.cn/s/2cf3c0359a7c" target="_blank" rel="noopener noreferrer"> 
+            <div class="item"> 
+              <div class="avatar"> 
+                <img src="http://pic.qqtf.com/up/2023-9/2023918101238304.png" alt="影视仓原版" loading="lazy"> 
+              </div> 
+              <div class="inner"> 
+                <h5>影视仓原版</h5> 
+                <p>适合老玩家！需要自行配置接口</p> 
+              </div> 
+            </div> 
+          </a> 
+          
+          <a href="https://drive.uc.cn/s/780b370d1fb74?public=1" target="_blank" rel="noopener noreferrer"> 
+            <div class="item"> 
+              <div class="avatar"> 
+                <img src="http://pic.289.com/up/2025-4/20254191448517084.png" alt="内置OK影视" loading="lazy"> 
+              </div> 
+              <div class="inner"> 
+                <h5>内置OK影视<br>[含手机竖屏]</h5> 
+                <p>安装即用！无需配置接口！适合小白</p> 
+              </div> 
+            </div> 
+          </a> 
+          
+          <a href="https://drive.uc.cn/s/8e746513c0944?public=1" target="_blank" rel="noopener noreferrer"> 
+            <div class="item"> 
+              <div class="avatar"> 
+                <img src="http://pic.289.com/up/2025-4/20254191448517084.png" alt="原版OK影视" loading="lazy"> 
+              </div> 
+              <div class="inner"> 
+                <h5>原版OK影视<br>[含手机竖屏]</h5> 
+                <p>适合老玩家！需要自行配置接口</p> 
+              </div> 
+            </div> 
+          </a> 
+          
+          <a href="https://drive.uc.cn/s/5d3eb9d3db234?public=1" target="_blank" rel="noopener noreferrer"> 
+            <div class="item"> 
+              <div class="avatar"> 
+                <img src="http://pic.289.com/up/2025-4/20254191448517084.png" alt="老设备专用版" loading="lazy"> 
+              </div> 
+              <div class="inner"> 
+                <h5>老设备安卓4.X专用</h5> 
+                <p>如果安装时提示"无法解析"，可使用此版本</p> 
+              </div> 
+            </div> 
+          </a>  
+        </div> 
+        
+        <div id="hans-bolang"></div>
+      </div> 
+      <div class="push"></div> 
+    </div> 
+    
+    <div class="footer ch"> 
+      <div class="container"> 
+        <h4>© 2025-2026 星空影仓 | 银河MV版 · 深邃星空</h4> 
+        <a href="#" title="星空影仓">2026 <mark>影视仓</mark></a> 
+      </div> 
+    </div> 
+  </div>
+  
+  <script>
+    (function() {
+      function updateClock() {
+        const now = new Date();
+        
+        const hours = String(now.getHours()).padStart(2, '0');
+        const minutes = String(now.getMinutes()).padStart(2, '0');
+        const seconds = String(now.getSeconds()).padStart(2, '0');
+        document.getElementById('clockTime').textContent = `${hours}:${minutes}:${seconds}`;
+        
+        const year = now.getFullYear();
+        const month = String(now.getMonth() + 1).padStart(2, '0');
+        const day = String(now.getDate()).padStart(2, '0');
+        document.getElementById('clockDate').textContent = `${year}年${month}月${day}日`;
+        
+        const weekdays = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+        document.getElementById('clockWeek').textContent = weekdays[now.getDay()];
+      }
+      
+      updateClock();
+      setInterval(updateClock, 1000);
+    })();
+  </script>
+  
+  <!-- 视频播放逻辑，自动解析指定链接 -->
+  <script>
+    (function() {
+      // ================= 配置 =================
+      const TARGET_URL = 'https://cdn.jsdelivr.net/gh/JGYSC/ysxl@main/%E8%BD%A6%E8%BD%BD%E8%A7%86%E9%A2%91.txt';
+      
+      // ================= 全局变量 =================
+      let dp = null;
+      let PLAYLIST = [];
+      let PLAY_INDEX = -1;
+      let PLAY_MODE = 'list';
+      
+      // 获取DOM元素
+      const playerContainer = document.getElementById('player-container');
+      const loadingIndicator = document.getElementById('loading-indicator');
+      const errorIndicator = document.getElementById('error-indicator');
+      const playerTitle = document.getElementById('player-title');
+      const playlistInfo = document.getElementById('playlist-info');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const playModeSelect = document.getElementById('playMode');
+      
+      // ================= 工具函数 =================
+      function updatePlaylistInfo() {
+        if (PLAYLIST.length === 0) {
+          playlistInfo.textContent = '';
+          return;
+        }
+        const modeText = PLAY_MODE === 'list' ? '列表循环' : (PLAY_MODE === 'single' ? '单曲循环' : '随机播放');
+        playlistInfo.textContent = `📋 共 ${PLAYLIST.length} 个 | ${modeText} | 当前第 ${PLAY_INDEX + 1} 个`;
+      }
+      
+      // 初始化播放器
+      function initPlayer(url, title, fromList) {
+        if (!url) {
+          console.warn('播放链接为空');
+          return;
+        }
+        
+        // 显示播放器容器
+        playerContainer.style.display = 'block';
+        loadingIndicator.style.display = 'none';
+        errorIndicator.style.display = 'none';
+        
+        // 更新标题 ===== 修改3：加一行 offsetWidth 重置跑马灯动画 =====
+        playerTitle.textContent = title || '未知标题';
+        void playerTitle.offsetWidth; // 强制重绘，跑马灯每次切歌重新从头滚动
+        
+        // 如果是从列表触发的，同步索引
+        if (!fromList && PLAYLIST.length > 0) {
+          const idx = PLAYLIST.findIndex(p => p.url === url);
+          if (idx >= 0) PLAY_INDEX = idx;
+        }
+        
+        // 销毁旧播放器
+        if (dp) {
+          dp.destroy();
+          dp = null;
+        }
+        
+        // 判断视频类型
+        let videoType = 'auto';
+        if (url.indexOf('.m3u8') > -1) {
+          videoType = 'hls';
+        }
+        
+        // 创建DPlayer
+        dp = new DPlayer({
+          container: document.getElementById('dplayer'),
+          autoplay: true,
+          theme: '#8ac0ff',
+          video: {
+            url: url,
+            type: videoType
+          },
+          title: title || '[星空资料]👉'
+        });
+        
+        dp.on('ended', function() {
+          if (PLAY_MODE === 'single') {
+            dp.play();
+          } else {
+            playNext();
+          }
+        });
+        
+        dp.on('error', function() {
+          console.error('播放出错');
+        });
+        
+        updatePlaylistInfo();
+      }
+      
+      // 播放上一个
+      function playPrev() {
+        if (PLAYLIST.length === 0) return;
+        if (PLAY_INDEX <= 0) PLAY_INDEX = PLAYLIST.length - 1;
+        else PLAY_INDEX--;
+        const item = PLAYLIST[PLAY_INDEX];
+        initPlayer(item.url, item.title, true);
+      }
+      
+      // 播放下一个
+      function playNext() {
+        if (PLAYLIST.length === 0) return;
+        if (PLAY_MODE === 'random') {
+          PLAY_INDEX = Math.floor(Math.random() * PLAYLIST.length);
+        } else if (PLAY_MODE === 'single') {
+          const item = PLAYLIST[PLAY_INDEX];
+          initPlayer(item.url, item.title, true);
+          return;
+        } else {
+          if (PLAY_INDEX >= PLAYLIST.length - 1) PLAY_INDEX = 0;
+          else PLAY_INDEX++;
+        }
+        const item = PLAYLIST[PLAY_INDEX];
+        initPlayer(item.url, item.title, true);
+      }
+      
+      // 解析车载视频格式（从HTML源码中提取）
+      function parseCarVideos(html) {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+        const items = [];
+        const aTags = doc.querySelectorAll('a');
+        
+        aTags.forEach(a => {
+          const title = (a.getAttribute('title') || '').trim();
+          const href = a.getAttribute('href') || '';
+          const imgEl = a.querySelector('img');
+          
+          if (href.includes('/shipin/') && href.endsWith('.html') && imgEl) {
+            const imgSrc = imgEl.getAttribute('src') || '';
+            const idMatch = href.match(/\/(\d+)\.html/);
+            const id = idMatch ? idMatch[1] : '';
+            const pathMatch = imgSrc.match(/\/upload\/(.+?)\.(jpg|png|jpeg|webp)/i);
+            const m3u8Url = pathMatch ? 'https://ct.haiqu.vip/hls/' + pathMatch[1] + '/playlist.m3u8' : '';
+            
+            if (id && m3u8Url && !items.some(item => item.id === id)) {
+              items.push({
+                id: id,
+                title: title || '视频 ' + id,
+                url: m3u8Url
+              });
+            }
+          }
+        });
+        
+        return items;
+      }
+      
+      // 加载目标链接并自动解析
+      async function loadAndParse() {
+        try {
+          loadingIndicator.style.display = 'block';
+          errorIndicator.style.display = 'none';
+          
+          const response = await fetch(TARGET_URL, { cache: 'no-store' });
+          if (!response.ok) throw new Error('网络请求失败: ' + response.status);
+          const html = await response.text();
+          
+          const items = parseCarVideos(html);
+          
+          if (items.length === 0) {
+            throw new Error('未解析到视频数据，可能页面结构已变化');
+          }
+          
+          PLAYLIST = items.map((item, index) => ({
+            id: item.id,
+            title: item.title,
+            url: item.url
+          }));
+          
+          playerContainer.style.display = 'block';
+          loadingIndicator.style.display = 'none';
+          
+          if (PLAYLIST.length > 0) {
+            PLAY_INDEX = 0;
+            initPlayer(PLAYLIST[0].url, PLAYLIST[0].title, true);
+          }
+          
+        } catch (err) {
+          console.error('加载解析失败:', err);
+          loadingIndicator.style.display = 'none';
+          errorIndicator.style.display = 'block';
+          errorIndicator.textContent = '❌ 解析失败：' + err.message + '，请刷新重试或检查网络。';
+        }
+      }
+      
+      // ================= 事件绑定 =================
+      prevBtn.addEventListener('click', playPrev);
+      nextBtn.addEventListener('click', playNext);
+      
+      playModeSelect.addEventListener('change', function() {
+        PLAY_MODE = this.value;
+        updatePlaylistInfo();
+      });
+      
+      // ================= 启动 =================
+      window.addEventListener('load', function() {
+        setTimeout(loadAndParse, 300);
+      });
+      
+    })();
+  </script>
+  
+  <!-- 复制功能 & 本地包下拉下载功能 & 星空影仓网页版按钮 -->
+  <script>
+    (function() {
+      function copyTextToClipboard(text) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, 99999);
+        try {
+          const successful = document.execCommand('copy');
+          const toast = document.createElement('div');
+          toast.className = 'copy-success';
+          toast.textContent = successful ? '✅ 复制成功，请前往APP粘贴接口' : '❌ 复制失败，请手动复制';
+          document.body.appendChild(toast);
+          setTimeout(() => { toast.remove(); }, 3000);
+        } catch (err) {
+          alert('复制失败，请手动复制');
+        }
+        document.body.removeChild(textarea);
+      }
+      
+      document.querySelectorAll('.copy-btn').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+          e.preventDefault();
+          const text = this.getAttribute('data-clipboard-text');
+          if (text) copyTextToClipboard(text);
+        });
+      });
+      
+      const webBtn = document.getElementById('webVersionBtn');
+      if (webBtn) {
+        webBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          const link = 'https://jgysc.github.io/xkzl/xkycwyfxb.html';
+          copyTextToClipboard(link);
+          const toast = document.createElement('div');
+          toast.className = 'copy-success';
+          toast.textContent = '🔗 链接已复制，请在浏览器或微信中搜索打开';
+          document.body.appendChild(toast);
+          setTimeout(() => { toast.remove(); }, 3500);
+        });
+      }
+    })();
+  </script>
+  
+  <div style="position: fixed; bottom: 10px; right: 10px; background: rgba(8, 20, 40, 0.7); padding: 8px 15px; border-radius: 30px; font-size: 0.8rem; color: #aac0e0; backdrop-filter: blur(5px); border: 1px solid rgba(100, 160, 255, 0.3); z-index: 9999;">
+    ✨ 公众号星空资料接口 ✨· 自定义版
+  </div>
+</body>
+</html>
+
+
+
+
+
