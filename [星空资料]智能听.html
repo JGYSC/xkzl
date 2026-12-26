@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星空资料听更新 · 折叠目录版</title>
+<style>
+  * { box-sizing: border-box; }
+  body { background: #111; color: #fff; font-family: 'Microsoft YaHei', sans-serif; margin: 0; padding: 15px; max-width: 650px; margin: 0 auto; }
+  .import-area { background: #222; padding: 15px; border-radius: 8px; margin-bottom: 20px; }
+  .import-area label { display: block; margin-bottom: 8px; color: #aaa; font-size: 13px; }
+  .import-area input[type="text"], .import-area textarea { width: 100%; padding: 10px; background: #333; color: #fff; border: 1px solid #444; border-radius: 4px; margin-bottom: 10px; font-size: 13px; }
+  .import-area textarea { height: 70px; resize: vertical; }
+  .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn { background: #ff5500; color: #fff; border: none; padding: 8px 14px; border-radius: 4px; cursor: pointer; font-size: 13px; }
+  .btn.secondary { background: #444; }
+  .btn:hover { opacity: 0.85; }
+  .proxy-toggle { color: #f9ca24; cursor: pointer; font-size: 12px; margin: 8px 0; user-select: none; }
+  .proxy-settings { display: none; background: #1a1a1a; padding: 12px; border-radius: 6px; margin-bottom: 10px; border: 1px solid #333; }
+  .proxy-settings.show { display: block; }
+  .proxy-presets { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .proxy-preset { background: #333; color: #aaa; border: 1px solid #555; padding: 4px 10px; border-radius: 12px; cursor: pointer; font-size: 11px; }
+  .proxy-preset:hover, .proxy-preset.active { background: #ff5500; color: #fff; border-color: #ff5500; }
+  .export-toggle { color: #27ae60; cursor: pointer; font-size: 12px; margin: 8px 0; user-select: none; }
+  .export-settings { display: none; background: #1a1a1a; padding: 12px; border-radius: 6px; margin-bottom: 10px; border: 1px solid #333; }
+  .export-settings.show { display: block; }
+  .export-options { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .export-btn { background: #27ae60; color: #fff; border: none; padding: 8px 14px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+
+  .player-wrapper { position: relative; width: 320px; height: 320px; margin: 20px auto; display: flex; align-items: center; justify-content: center; }
+  .breath-ring { position: absolute; border-radius: 50%; pointer-events: none; opacity: 0; transition: opacity 0.5s; }
+  .breath-ring.r1 { width: 280px; height: 280px; animation: breath1 3s ease-in-out infinite; }
+  .breath-ring.r2 { width: 310px; height: 310px; animation: breath2 4s ease-in-out infinite; }
+  .breath-ring.r3 { width: 340px; height: 340px; animation: breath3 5s ease-in-out infinite; }
+  @keyframes breath1 { 0%,100%{transform:scale(1);opacity:.15;box-shadow:0 0 30px var(--glow-color,#ff5500),0 0 60px var(--glow-color,#ff5500);} 50%{transform:scale(1.05);opacity:.35;box-shadow:0 0 50px var(--glow-color,#ff5500),0 0 100px var(--glow-color,#ff5500);} }
+  @keyframes breath2 { 0%,100%{transform:scale(1);opacity:.1;box-shadow:0 0 20px var(--glow-color2,#ff0080),inset 0 0 30px var(--glow-color2,#ff0080);} 50%{transform:scale(1.08);opacity:.25;box-shadow:0 0 40px var(--glow-color2,#ff0080),inset 0 0 60px var(--glow-color2,#ff0080);} }
+  @keyframes breath3 { 0%,100%{transform:scale(.95);opacity:.05;box-shadow:0 0 15px var(--glow-color,#ff5500);} 50%{transform:scale(1.12);opacity:.2;box-shadow:0 0 80px var(--glow-color,#ff5500),0 0 120px var(--glow-color,#ff5500);} }
+  .player-wrapper.playing .breath-ring { opacity: 1; }
+  .player-wrapper.paused .breath-ring { animation-play-state: paused; opacity: 0.08; }
+  .player-panel { background: #222; border-radius: 50%; width: 260px; height: 260px; display: flex; align-items: center; justify-content: center; position: relative; box-shadow: 0 0 20px rgba(255,85,0,0.3); z-index: 2; }
+  .vinyl { width: 220px; height: 220px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; animation: spin 4s linear infinite; animation-play-state: paused; border: 5px solid #333; }
+  .vinyl.playing { animation-play-state: running; border-color: #ff5500; }
+  .vinyl-label { width: 80px; height: 80px; background: #ff5500; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; text-align: center; padding: 5px; color: #fff; transition: background 0.5s; overflow: hidden; }
+  @keyframes spin { 100% { transform: rotate(360deg); } }
+
+  .controls { display: flex; justify-content: center; gap: 15px; margin: 20px 0; }
+  .ctrl-btn { background: #333; color: #fff; border: none; width: 45px; height: 45px; border-radius: 50%; font-size: 18px; cursor: pointer; }
+  .ctrl-btn.play-pause { background: #ff5500; width: 55px; height: 55px; }
+  .progress { background: #333; height: 4px; border-radius: 2px; margin: 10px 0; cursor: pointer; }
+  .prog-bar { background: linear-gradient(to right, #ff5500, #f9ca24); height: 100%; width: 0%; border-radius: 2px; transition: width 0.3s; }
+  .time { display: flex; justify-content: space-between; font-size: 12px; color: #aaa; }
+
+  .list-area { margin-top: 20px; }
+  .list-header { font-size: 14px; color: #aaa; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .list-header .right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .book-group { background: #1a1a1a; border-radius: 8px; margin-bottom: 10px; overflow: hidden; border: 1px solid #2a2a2a; }
+  .book-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+    background: #1e1e1e;
+    border-left: 4px solid #f9ca24;
+    transition: background .2s;
+  }
+  .book-header:hover { background: #262626; }
+  .book-header .title {
+    flex: 1;
+    font-size: 14px;
+    color: #f9ca24;
+    font-weight: 500;
+    line-height: 1.4;
+    word-break: break-word;
+  }
+  .book-header .meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #999;
+    flex-shrink: 0;
+  }
+  .book-header .arrow {
+    display: inline-block;
+    transition: transform .25s;
+    font-size: 12px;
+    color: #888;
+  }
+  .book-group.open .book-header .arrow { transform: rotate(90deg); }
+  .book-body {
+    display: none;
+    border-top: 1px solid #2a2a2a;
+  }
+  .book-group.open .book-body { display: block; }
+  .book-body ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 360px;
+    overflow-y: auto;
+  }
+  .book-body li {
+    padding: 10px 14px;
+    border-bottom: 1px solid #2a2a2a;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background .2s;
+  }
+  .book-body li:last-child { border-bottom: none; }
+  .book-body li:hover { background: #2a2a2a; }
+  .book-body li.active { color: #ff5500; background: #2a2a2a; border-left: 3px solid #ff5500; }
+  .id-badge { font-size: 10px; color: #666; background: #222; padding: 2px 5px; border-radius: 3px; margin-left: 6px; }
+  .link-status { font-size: 10px; color: #27ae60; margin-left: 5px; }
+  .link-status.pending { color: #f9ca24; }
+
+  #status { font-size: 12px; color: #f9ca24; margin-top: 10px; min-height: 18px; text-align: center; }
+  #title { text-align: center; font-size: 16px; font-weight: bold; margin-top: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 10px; }
+</style>
+</head>
+<body>
+
+<div class="import-area">
+  <label>📋 粘贴源码文本 / 输入链接地址 / 导入合集TXT：</label>
+  <textarea id="urlInput" placeholder="可粘贴：&#10;1. 合集TXT（书名：xxx 或 分类名,#genre# 后跟 集名 URL）&#10;2. DJ耶耶耶列表源码&#10;3. https://www.djyyy.com/jiaoyi/x_1.html 链接"></textarea>
+  <div class="btn-group">
+    <button class="btn" onclick="document.getElementById('fileInput').click()">📁 导入文件</button>
+    <input type="file" id="fileInput" style="display:none" accept=".txt,.html,.htm">
+    <button class="btn" onclick="fetchByUrl()">🔗 解析</button>
+    <button class="btn secondary" onclick="testProxy()">🧪 测试代理</button>
+  </div>
+  <div class="proxy-toggle" onclick="toggleProxy()">⚙️ 自定义CORS代理设置（点击展开）</div>
+  <div class="proxy-settings" id="proxySettings">
+    <label style="font-size:12px;">代理地址：</label>
+    <input type="text" id="proxyInput" placeholder="例如：https://api.allorigins.win/raw?url=" value="https://api.allorigins.win/raw?url=">
+    <div class="proxy-presets">
+      <span class="proxy-preset active" onclick="setProxy('https://api.allorigins.win/raw?url=', this)">allorigins</span>
+      <span class="proxy-preset" onclick="setProxy('https://cors-anywhere.herokuapp.com/', this)">cors-anywhere</span>
+      <span class="proxy-preset" onclick="setProxy('https://thingproxy.freeboard.io/fetch/', this)">thingproxy</span>
+      <span class="proxy-preset" onclick="setProxy('https://corsproxy.io/?', this)">corsproxy.io</span>
+      <span class="proxy-preset" onclick="setProxy('', this)">不使用代理</span>
+    </div>
+  </div>
+  <div class="export-toggle" onclick="toggleExport()">📤 导出歌曲链接（点击展开）</div>
+  <div class="export-settings" id="exportSettings">
+    <label style="font-size:12px;">选择导出格式：</label>
+    <div class="export-options">
+      <button class="export-btn" onclick="exportAs('txt')">📄 TXT</button>
+      <button class="export-btn" onclick="exportAs('json')">📊 JSON</button>
+      <button class="export-btn" onclick="exportAs('m3u')">🎵 M3U</button>
+      <button class="export-btn" onclick="exportAs('csv')">📑 CSV</button>
+    </div>
+  </div>
+  <div id="status">支持本地文件导入、粘贴合集文本、或粘贴链接自动提取</div>
+</div>
+
+<div id="title">黑胶播放面板</div>
+<div class="player-wrapper paused" id="playerWrapper">
+  <div class="breath-ring r1"></div>
+  <div class="breath-ring r2"></div>
+  <div class="breath-ring r3"></div>
+  <div class="player-panel">
+    <div class="vinyl" id="vinyl"><div class="vinyl-label" id="coverText">DJ</div></div>
+  </div>
+</div>
+<div class="controls">
+  <button class="ctrl-btn" onclick="prev()">⏮</button>
+  <button class="ctrl-btn play-pause" id="playBtn" onclick="togglePlay()">▶</button>
+  <button class="ctrl-btn" onclick="next()">⏭</button>
+</div>
+<div class="progress" id="progBg"><div class="prog-bar" id="progBar"></div></div>
+<div class="time"><span id="cur">00:00</span><span id="dur">00:00</span></div>
+
+<div class="list-area">
+  <div class="list-header">
+    <span>📋 播放列表</span>
+    <span class="right">
+      <span id="count">0 首</span>
+      <button onclick="batchFetchAll()" style="background:#333;color:#aaa;border:none;padding:4px 10px;border-radius:4px;cursor:pointer;font-size:11px;">🔄 批量获取直链</button>
+    </span>
+  </div>
+  <div id="bookList"></div>
+</div>
+<audio id="audio"></audio>
+
+<script>
+const audio = document.getElementById('audio');
+let books = [];          // [{ name, episodes: [{id,title,audioUrl,fetched,playPage}] }]
+let playlist = [];       // 扁平化：方便 prev/next 和导出（当前所有集）
+let curBookIdx = -1;
+let curEpIdx = -1;
+let curIdx = 0;          // 扁平索引（对应 playlist）
+let activeBookOpen = -1; // 当前展开的书索引
+
+// ========== 颜色方案 ==========
+const glowColors = [
+  { main: '#ff5500', sub: '#ff0080' },
+  { main: '#00d2ff', sub: '#7b2ff7' },
+  { main: '#27ae60', sub: '#00d2ff' },
+  { main: '#f9ca24', sub: '#ff5500' },
+  { main: '#ff0080', sub: '#7b2ff7' },
+  { main: '#00ff88', sub: '#00d2ff' },
+  { main: '#ff4444', sub: '#ff8800' },
+];
+let colorIdx = 0;
+function setGlowColor(index) {
+  const c = glowColors[index % glowColors.length];
+  const wrapper = document.getElementById('playerWrapper');
+  wrapper.style.setProperty('--glow-color', c.main);
+  wrapper.style.setProperty('--glow-color2', c.sub);
+  document.getElementById('coverText').style.background = c.main;
+  document.getElementById('playBtn').style.background = c.main;
+}
+
+// ========== 代理管理 ==========
+function getProxy() { return document.getElementById('proxyInput').value.trim(); }
+function toggleProxy() { document.getElementById('proxySettings').classList.toggle('show'); }
+function toggleExport() { document.getElementById('exportSettings').classList.toggle('show'); }
+function setProxy(url, el) {
+  document.getElementById('proxyInput').value = url;
+  document.querySelectorAll('.proxy-preset').forEach(p => p.classList.remove('active'));
+  el.classList.add('active');
+}
+function wrapProxy(url) {
+  const proxy = getProxy();
+  if (!proxy) return url;
+  if (proxy.includes('?url=') || proxy.includes('?')) return proxy + encodeURIComponent(url);
+  return proxy + url;
+}
+async function testProxy() {
+  const proxy = getProxy();
+  if (!proxy) { setStatus('❌ 请先输入代理地址', '#f44336'); return; }
+  setStatus('🧪 测试代理连通性...');
+  try {
+    const res = await fetch(wrapProxy('https://www.djyyy.com/'), { signal: AbortSignal.timeout(8000) });
+    if (res.ok) setStatus('✅ 代理测试成功！', '#27ae60');
+    else setStatus('⚠️ 代理返回 ' + res.status, '#ff9800');
+  } catch(e) { setStatus('❌ 代理测试失败：' + e.message, '#f44336'); }
+}
+
+// ========== 合集TXT解析（支持多本书 + #genre# 分类 + 跨行URL） ==========
+function parseCollectionTxt(text) {
+  const lines = text.split(/\r?\n/);
+  const bookMap = new Map();
+  let currentBook = '';
+  const seen = new Set();
+  let genreCount = 0;
+  let pendingTitle = '';   // 暂存"有标题但还没拿到URL"的集名
+
+  for (let raw of lines) {
+    const line = raw.trim();
+    if (!line) continue;
+
+    // 1) 书名行：书名：xxx
+    const bm = line.match(/^书名[:：]\s*(.+)$/);
+    if (bm) {
+      currentBook = bm[1].trim() || '未命名书籍';
+      if (!bookMap.has(currentBook)) bookMap.set(currentBook, []);
+      pendingTitle = '';
+      continue;
+    }
+
+    // 2) #genre# 分类行：支持三种写法
+    //    a) #genre# 分类名
+    //    b) #genre#分类名
+    //    c) 分类名,#genre#   （你给的格式）
+    const gm1 = line.match(/^#genre#\s*(.*)$/i);
+    const gm2 = line.match(/^(.+?)[,，]\s*#genre#\s*$/i);
+    if (gm1 || gm2) {
+      genreCount++;
+      const gname = (gm1 ? gm1[1] : gm2[1]).trim();
+      currentBook = gname || ('分类' + genreCount);
+      if (!bookMap.has(currentBook)) bookMap.set(currentBook, []);
+      pendingTitle = '';
+      continue;
+    }
+
+    // 3) 跳过导出头/分隔线
+    if (/^集数[:：]/.test(line) || /^导出时间[:：]/.test(line) || /^={5,}$/.test(line)) continue;
+
+    // 4) 纯 URL 行：可能是独立行，也可能是上一行标题的配对 URL
+    if (/^https?:\/\//i.test(line)) {
+      let title = pendingTitle;
+      if (!title) {
+        try {
+          title = decodeURIComponent(new URL(line).pathname.split('/').pop() || '音频');
+        } catch(e) { title = '音频'; }
+      }
+      pendingTitle = '';
+      if (seen.has(line)) continue;
+      seen.add(line);
+      if (!currentBook) currentBook = '未命名书籍';
+      if (!bookMap.has(currentBook)) bookMap.set(currentBook, []);
+      bookMap.get(currentBook).push({
+        id: 'col',
+        title: title || ('第' + (bookMap.get(currentBook).length + 1) + '集'),
+        playPage: '',
+        audioUrl: line,
+        fetched: true
+      });
+      continue;
+    }
+
+    // 5) 集名 + 同行 URL：标题 空格/制表符 URL 或 标题,URL
+    let title = '', url = '';
+    const m = line.match(/^(.+?)[\s\u3000]+(https?:\/\/\S+)$/i);
+    if (m) {
+      title = m[1].trim();
+      url = m[2].trim();
+    } else {
+      const sep = line.match(/^(.+?)[$，,]\s*(https?:\/\/\S+)$/i);
+      if (sep) {
+        title = sep[1].trim();
+        url = sep[2].trim();
+      }
+    }
+
+    if (url) {
+      pendingTitle = '';
+      if (seen.has(url)) continue;
+      seen.add(url);
+      if (!currentBook) currentBook = '未命名书籍';
+      if (!bookMap.has(currentBook)) bookMap.set(currentBook, []);
+      bookMap.get(currentBook).push({
+        id: 'col',
+        title: title || ('第' + (bookMap.get(currentBook).length + 1) + '集'),
+        playPage: '',
+        audioUrl: url,
+        fetched: true
+      });
+      continue;
+    }
+
+    // 6) 既不是 URL 也不是分类/书名：当作"待配对标题"暂存
+    pendingTitle = line;
+  }
+
+  // 把"只有标题没有URL"的残留也丢掉（避免误判）
+  const arr = [];
+  bookMap.forEach((episodes, name) => {
+    if (episodes.length > 0) arr.push({ name, episodes });
+  });
+  return arr;
+}
+
+// ========== 原 DJ 列表解析 ==========
+function parseListHtml(html) {
+  const items = [];
+  const seen = new Set();
+  const reg = /<li data-id="(\d+)">[\s\S]*?<a href="(\/play\/\d+\.html)">[\s\S]*?<font[^>]*>([^<]+)<\/font>/g;
+  let m;
+  while ((m = reg.exec(html)) !== null) {
+    const id = m[1];
+    if (seen.has(id)) continue;
+    seen.add(id);
+    const title = m[3].replace(/<[^>]+>/g, '').trim();
+    items.push({ id, title, playPage: 'https://www.djyyy.com' + m[2], audioUrl: '', fetched: false });
+  }
+  return items;
+}
+function extractM4a(text) {
+  return [...new Set(text.match(/https:\/\/ct\.haiqu\.vip\/jy\/[^\s"']+\.m4a/gi) || [])];
+}
+function extractPathFromText(text) {
+  const m = text.match(/\/(jy|zw)\/\d{4}\/\d{2}\/\d{2}\/[^\s"'<>]+\.m4a/gi);
+  if (!m) return null;
+  return m[m.length - 1].replace(/^\//, '');
+}
+async function fetchRealM4a(item) {
+  if (item.fetched && item.audioUrl) return item.audioUrl;
+  const candidates = [item.playPage, `https://www.djyyy.com/t/${item.id}/`];
+  for (const url of candidates) {
+    try {
+      const res = await fetch(wrapProxy(url), { signal: AbortSignal.timeout(10000) });
+      if (!res.ok) continue;
+      const txt = await res.text();
+      const path = extractPathFromText(txt);
+      if (path) { item.audioUrl = 'https://ct.haiqu.vip/' + path; item.fetched = true; return item.audioUrl; }
+    } catch (e) {}
+  }
+  item.audioUrl = '';
+  item.fetched = false;
+  return '';
+}
+
+// ========== 批量获取 ==========
+async function batchFetchAll() {
+  if (!playlist.length) { setStatus('❌ 列表为空', '#f44336'); return; }
+  setStatus('🔄 批量获取直链中...');
+  let success = 0;
+  for (let i = 0; i < playlist.length; i++) {
+    const url = await fetchRealM4a(playlist[i]);
+    if (url) success++;
+    await new Promise(r => setTimeout(r, 500));
+  }
+  renderBooks();
+  setStatus(`✅ 完成！成功 ${success}/${playlist.length} 首`, '#27ae60');
+}
+
+// ========== 统一处理入口 ==========
+function processContent(content, sourceLabel = '') {
+  // 1. 先尝试合集TXT解析
+  const cols = parseCollectionTxt(content);
+  if (cols.length > 0) {
+    books = cols;
+    rebuildFlat();
+    activeBookOpen = -1; // 默认全部折叠
+    renderBooks();
+    setStatus(`✅ ${sourceLabel}：识别到 ${books.length} 个分类/书名，共 ${playlist.length} 集`, '#27ae60');
+    loadAndPlay(0);
+    return true;
+  }
+
+  // 2. 尝试直接提取 djyyy 的 m4a 直链
+  const direct = extractM4a(content);
+  if (direct.length > 0) {
+    const episodes = direct.map(u => ({
+      id: 'direct',
+      title: decodeURIComponent(u.split('/').pop().replace(/\.[a-f0-9]{6,}\.m4a$/i, '')),
+      playPage: '', audioUrl: u, fetched: true
+    }));
+    books = [{ name: '直接链接', episodes }];
+    rebuildFlat();
+    activeBookOpen = -1;
+    renderBooks();
+    loadAndPlay(0);
+    setStatus(`✅ ${sourceLabel}：直接提取 ${episodes.length} 首`, '#27ae60');
+    return true;
+  }
+
+  // 3. 尝试 DJ 列表 HTML
+  const items = parseListHtml(content);
+  if (items.length > 0) {
+    books = [{ name: 'DJ列表', episodes: items }];
+    rebuildFlat();
+    activeBookOpen = -1;
+    renderBooks();
+    setStatus(`✅ ${sourceLabel}：列表提取 ${items.length} 首`, '#27ae60');
+    return true;
+  }
+
+  return false;
+}
+
+// 把 books 扁平化成 playlist（用于 prev/next/批量/导出）
+function rebuildFlat() {
+  playlist = [];
+  books.forEach((b, bi) => {
+    b.episodes.forEach((ep, ei) => {
+      ep._bookIdx = bi;
+      ep._epIdx = ei;
+      ep._flatIdx = playlist.length;
+      playlist.push(ep);
+    });
+  });
+}
+
+// ========== 导入 ==========
+document.getElementById('fileInput').addEventListener('change', e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  setStatus('📖 解析文件中...');
+  const reader = new FileReader();
+  reader.onload = ev => {
+    const ok = processContent(ev.target.result, file.name);
+    if (!ok) setStatus('❌ 未识别到有效内容（合集/列表）', '#f44336');
+  };
+  reader.readAsText(file, 'UTF-8');
+});
+
+async function fetchByUrl() {
+  const val = document.getElementById('urlInput').value.trim();
+  if (!val) return;
+  setStatus('⏳ 处理中...');
+
+  if (!val.startsWith('http')) {
+    const ok = processContent(val, '粘贴文本');
+    if (!ok) setStatus('❌ 未识别到合集或列表结构', '#f44336');
+    return;
+  }
+
+  try {
+    const res = await fetch(wrapProxy(val), { signal: AbortSignal.timeout(12000) });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const text = await res.text();
+    const ok = processContent(text, '网络链接');
+    if (!ok) setStatus('❌ 链接内容未识别到合集或列表', '#f44336');
+  } catch(err) {
+    setStatus('❌ 请求失败：' + err.message, '#f44336');
+  }
+}
+
+// ========== 渲染折叠目录 ==========
+function renderBooks() {
+  document.getElementById('count').innerText = playlist.length + ' 首';
+  const box = document.getElementById('bookList');
+  box.innerHTML = '';
+
+  books.forEach((book, bi) => {
+    const group = document.createElement('div');
+    group.className = 'book-group' + (bi === activeBookOpen ? ' open' : '');
+    group.dataset.bi = bi;
+
+    // 头部
+    const header = document.createElement('div');
+    header.className = 'book-header';
+    const titleEl = document.createElement('span');
+    titleEl.className = 'title';
+    titleEl.textContent = '📖 ' + book.name;
+    const meta = document.createElement('span');
+    meta.className = 'meta';
+    meta.innerHTML = `共 ${book.episodes.length} 集 <span class="arrow">▶</span>`;
+    header.appendChild(titleEl);
+    header.appendChild(meta);
+
+    // 头部点击：展开/收起
+    header.onclick = () => {
+      if (activeBookOpen === bi) {
+        activeBookOpen = -1;
+      } else {
+        activeBookOpen = bi;
+      }
+      renderBooks();
+    };
+
+    // 集数列表
+    const body = document.createElement('div');
+    body.className = 'book-body';
+    const ul = document.createElement('ul');
+
+    book.episodes.forEach((ep, ei) => {
+      const li = document.createElement('li');
+      const isActive = (ep._bookIdx === curBookIdx && ep._epIdx === curEpIdx);
+      if (isActive) li.classList.add('active');
+      const hasLink = ep.fetched && ep.audioUrl && ep.audioUrl.includes('.m4a');
+
+      const left = document.createElement('span');
+      left.textContent = ep.title;
+
+      const right = document.createElement('span');
+      right.innerHTML = `<span class="link-status ${hasLink?'':'pending'}">${hasLink?'✓':'⏳'}</span>
+        <span class="id-badge">${ei + 1}</span>`;
+
+      li.appendChild(left);
+      li.appendChild(right);
+      li.onclick = (e) => {
+        e.stopPropagation();
+        loadAndPlay(ep._flatIdx);
+      };
+      ul.appendChild(li);
+    });
+
+    body.appendChild(ul);
+    group.appendChild(header);
+    group.appendChild(body);
+    box.appendChild(group);
+  });
+}
+
+// 播放（按扁平索引）
+async function loadAndPlay(flatIdx) {
+  if (flatIdx < 0 || flatIdx >= playlist.length) return;
+  const item = playlist[flatIdx];
+  curIdx = flatIdx;
+  curBookIdx = item._bookIdx;
+  curEpIdx = item._epIdx;
+
+  // 展开当前书
+  activeBookOpen = curBookIdx;
+  renderBooks();
+  updateActive();
+
+  // 滚动到当前高亮项
+  setTimeout(() => {
+    const group = document.querySelector(`.book-group[data-bi="${curBookIdx}"]`);
+    const activeLi = group ? group.querySelector('li.active') : null;
+    if (activeLi) activeLi.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, 100);
+
+  document.getElementById('title').innerText = item.title;
+  document.getElementById('coverText').innerText = books[curBookIdx].name.substring(0, 2) || 'DJ';
+
+  colorIdx++;
+  setGlowColor(colorIdx);
+
+  if (!item.audioUrl) {
+    setStatus('🔍 获取直链...');
+    const url = await fetchRealM4a(item);
+    if (!url) { setStatus('⚠️ 未获取到直链，请手动获取或换代理', '#ff9800'); return; }
+  }
+
+  audio.src = item.audioUrl;
+  audio.play().catch(()=>{});
+  document.getElementById('vinyl').classList.add('playing');
+  document.getElementById('playBtn').innerText = '⏸';
+  const wrapper = document.getElementById('playerWrapper');
+  wrapper.classList.remove('paused');
+  wrapper.classList.add('playing');
+  setStatus('▶️ ' + item.title);
+}
+
+function togglePlay() {
+  const wrapper = document.getElementById('playerWrapper');
+  if (audio.paused) {
+    audio.play();
+    document.getElementById('vinyl').classList.add('playing');
+    document.getElementById('playBtn').innerText = '⏸';
+    wrapper.classList.remove('paused');
+    wrapper.classList.add('playing');
+  } else {
+    audio.pause();
+    document.getElementById('vinyl').classList.remove('playing');
+    document.getElementById('playBtn').innerText = '▶';
+    wrapper.classList.remove('playing');
+    wrapper.classList.add('paused');
+  }
+}
+function prev(){ loadAndPlay(curIdx - 1); }
+function next(){ loadAndPlay(curIdx + 1); }
+
+function updateActive() {
+  document.querySelectorAll('.book-body li').forEach(li => li.classList.remove('active'));
+  const group = document.querySelector(`.book-group[data-bi="${curBookIdx}"]`);
+  if (group) {
+    const lis = group.querySelectorAll('.book-body li');
+    if (lis[curEpIdx]) lis[curEpIdx].classList.add('active');
+  }
+}
+
+// ========== 导出 ==========
+function exportAs(format) {
+  if (!playlist.length) { setStatus('❌ 列表为空', '#f44336'); return; }
+  let content = '';
+  let filename = 'xingkong_' + new Date().toISOString().slice(0,10) + '.' + format;
+  let mimeType = 'text/plain;charset=utf-8;';
+
+  switch(format) {
+    case 'txt':
+      content = '';
+      books.forEach(b => {
+        content += `#genre# ${b.name}\n`;
+        b.episodes.forEach(ep => {
+          if (ep.audioUrl) content += `${ep.title}\n    ${ep.audioUrl}\n`;
+        });
+        content += '\n';
+      });
+      break;
+    case 'json':
+      content = JSON.stringify({
+        books: books.map(b => ({
+          name: b.name,
+          episodes: b.episodes.map((ep, i) => ({
+            index: i + 1,
+            title: ep.title,
+            audioUrl: ep.audioUrl || null,
+            fetched: ep.fetched
+          }))
+        }))
+      }, null, 2);
+      mimeType = 'application/json;charset=utf-8;';
+      break;
+    case 'm3u':
+      content = '#EXTM3U\n';
+      playlist.filter(it => it.audioUrl).forEach(it => {
+        content += `#EXTINF:-1,${it.title}\n${it.audioUrl}\n`;
+      });
+      break;
+    case 'csv':
+      content = '\uFEFF书名,序号,集名,音频直链,状态\n';
+      books.forEach(b => {
+        b.episodes.forEach((it, i) => {
+          content += `"${b.name.replace(/"/g,'""')}","${i+1}","${it.title.replace(/"/g,'""')}","${it.audioUrl || ''}","${it.fetched?'已获取':'待获取'}"\n`;
+        });
+      });
+      mimeType = 'text/csv;charset=utf-8;';
+      break;
+  }
+  const blob = new Blob([content], { type: mimeType });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  setStatus(`📤 已导出 ${filename}`, '#27ae60');
+}
+
+function setStatus(msg, color) {
+  const el = document.getElementById('status');
+  el.innerText = msg;
+  el.style.color = color || '#f9ca24';
+}
+
+audio.ontimeupdate = () => {
+  if (audio.duration) {
+    document.getElementById('progBar').style.width = (audio.currentTime / audio.duration * 100) + '%';
+    document.getElementById('cur').innerText = fmt(audio.currentTime);
+  }
+};
+audio.onloadedmetadata = () => document.getElementById('dur').innerText = fmt(audio.duration);
+audio.onended = () => next();
+document.getElementById('progBg').onclick = e => {
+  const r = e.currentTarget.getBoundingClientRect();
+  audio.currentTime = (e.clientX - r.left) / r.width * audio.duration;
+};
+function fmt(s){ if(!s) return '00:00'; return new Date(s*1000).toISOString().substr(14,5); }
+</script>
+</body>
+</html>
