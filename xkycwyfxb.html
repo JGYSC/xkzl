@@ -949,10 +949,39 @@
                         renderVod();
                     }
                 }
-                let biliItems = [];
-                if (json.bili && Array.isArray(json.bili)) biliItems = json.bili;
-                else if (json.VideoClassInfoList) { for (let className in json.VideoClassInfoList) { let list = json.VideoClassInfoList[className]; if (Array.isArray(list)) list.forEach(item => { biliItems.push({ title: item.title || 'B站视频', bvid: item.bvid, cover: item.picUrl || item.cover || '', category: className, videoCount: item.videoCount || 1 }); }); } }
-                if (biliItems.length > 0) { let currentBili = JSON.parse(localStorage.getItem('starry_bili') || '[]'); biliItems.forEach(item => { if (item.bvid && !currentBili.some(b => b.bvid === item.bvid)) { currentBili.push(item); biliAdded++; } }); localStorage.setItem('starry_bili', JSON.stringify(currentBili)); biliData = currentBili; renderBili(); }
+                
+           let biliItems = [];
+const normalizeBiliItem = (item, category) => ({
+    title: item.title || item.name || 'B站视频',
+    bvid: item.bvid || item.bv || '',
+    cover: item.picUrl || item.pic || item.cover || item.img || item.thumbnail || item.coverImg || '',
+    category: category || item.category || item.type || '',
+    videoCount: item.videoCount || 1
+});
+
+if (json.bili && Array.isArray(json.bili)) {
+    biliItems = json.bili.map(item => normalizeBiliItem(item, item.category || ''));
+} else if (json.VideoClassInfoList) {
+    for (let className in json.VideoClassInfoList) {
+        let list = json.VideoClassInfoList[className];
+        if (Array.isArray(list)) list.forEach(item => biliItems.push(normalizeBiliItem(item, className)));
+    }
+} else if (Array.isArray(json)) {
+    biliItems = json.map(item => normalizeBiliItem(item, ''));
+}
+
+if (biliItems.length > 0) {
+    let currentBili = JSON.parse(localStorage.getItem('starry_bili') || '[]');
+    biliItems.forEach(item => {
+        if (item.bvid && !currentBili.some(b => b.bvid === item.bvid)) {
+            currentBili.push(item);
+            biliAdded++;
+        }
+    });
+    localStorage.setItem('starry_bili', JSON.stringify(currentBili));
+    biliData = currentBili;
+    renderBili();
+}            
                 if (json.mv && typeof json.mv === 'object') {
                     const { obj } = parseMvImport(JSON.stringify(json.mv));
                     const currentMvObj = JSON.parse(localStorage.getItem('starry_mv') || '{}');
@@ -1055,23 +1084,41 @@
             renderVod();
             return added;
         }
-
+        
         async function importBiliFromUrl(url) {
-            try {
-                let text = await fetchTextWithFallback(url);
-                let json = JSON.parse(text);
-                let biliItems = [];
-                if (json.bili && Array.isArray(json.bili)) biliItems = json.bili;
-                else if (json.VideoClassInfoList) { for (let className in json.VideoClassInfoList) { let list = json.VideoClassInfoList[className]; if (Array.isArray(list)) list.forEach(item => { biliItems.push({ title: item.title || 'B站视频', bvid: item.bvid, cover: item.picUrl || item.cover || '', category: className, videoCount: item.videoCount || 1 }); }); } }
-                else if (Array.isArray(json)) biliItems = json;
-                if (biliItems.length === 0) return;
-                let currentBili = JSON.parse(localStorage.getItem('starry_bili') || '[]');
-                biliItems.forEach(item => { if (item.bvid && !currentBili.some(b => b.bvid === item.bvid)) currentBili.push(item); });
-                localStorage.setItem('starry_bili', JSON.stringify(currentBili));
-                biliData = currentBili;
-                renderBili();
-            } catch(e) {}
+    try {
+        let text = await fetchTextWithFallback(url);
+        let json = JSON.parse(text);
+        const normalizeBiliItem = (item, category) => ({
+            title: item.title || item.name || 'B站视频',
+            bvid: item.bvid || item.bv || '',
+            cover: item.picUrl || item.pic || item.cover || item.img || item.thumbnail || item.coverImg || '',
+            category: category || item.category || item.type || '',
+            videoCount: item.videoCount || 1
+        });
+
+        let biliItems = [];
+        if (json.bili && Array.isArray(json.bili)) {
+            biliItems = json.bili.map(item => normalizeBiliItem(item, item.category || ''));
+        } else if (json.VideoClassInfoList) {
+            for (let className in json.VideoClassInfoList) {
+                let list = json.VideoClassInfoList[className];
+                if (Array.isArray(list)) list.forEach(item => biliItems.push(normalizeBiliItem(item, className)));
+            }
+        } else if (Array.isArray(json)) {
+            biliItems = json.map(item => normalizeBiliItem(item, ''));
         }
+
+        if (biliItems.length === 0) return;
+        let currentBili = JSON.parse(localStorage.getItem('starry_bili') || '[]');
+        biliItems.forEach(item => {
+            if (item.bvid && !currentBili.some(b => b.bvid === item.bvid)) currentBili.push(item);
+        });
+        localStorage.setItem('starry_bili', JSON.stringify(currentBili));
+        biliData = currentBili;
+        renderBili();
+    } catch(e) {}
+}   
 
         async function importMvFromUrl(url) {
             try {
@@ -1452,12 +1499,32 @@
             else { video.src = url; video.play().catch(err => console.warn('自动播放被拦截:', err)); }
         }
 
-        function renderBili() {
-            biliData = JSON.parse(localStorage.getItem('starry_bili') || '[]');
-            let grid = document.getElementById('biliGrid');
-            if (biliData.length === 0) { grid.innerHTML = '<div style="text-align:center;color:#666;padding:20px;">暂无B站数据</div>'; return; }
-            grid.innerHTML = biliData.map((item, idx) => `<div class="media-card" onclick="openPlayer('https://player.bilibili.com/player.html?bvid=${jsStr(item.bvid)}&page=1', 'B站视频')"><div class="media-thumb"><img src="${getCoverUrl(item, idx, 200, 300)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${encodeURIComponent(item.bvid || idx)}/200/300'"><span class="media-badge" style="background:#fb7299;">B站</span>${item.category ? `<span style="position:absolute;top:4px;right:4px;background:rgba(0,0,0,0.6);color:#fff;padding:2px 6px;border-radius:4px;font-size:0.55rem;">${escapeHtml(item.category)}</span>` : ''}</div><div class="media-info"><div class="media-title gold"><span>${escapeHtml(item.title || 'B站视频')}</span></div></div></div>`).join('');
-        }
+       function renderBili() {
+    biliData = JSON.parse(localStorage.getItem('starry_bili') || '[]');
+    let grid = document.getElementById('biliGrid');
+    if (biliData.length === 0) {
+        grid.innerHTML = '<div style="text-align:center;color:#666;padding:20px;">暂无B站数据</div>';
+        return;
+    }
+
+    grid.innerHTML = biliData.map((item, idx) => {
+        const cover = item.cover || item.picUrl || item.pic || item.img || item.thumbnail || item.coverImg || '';
+        const coverUrl = (cover && /^https?:\/\//i.test(String(cover).trim()))
+            ? String(cover).trim()
+            : `https://picsum.photos/seed/${encodeURIComponent(item.bvid || item.title || idx)}/200/300`;
+
+        return `<div class="media-card" onclick="openPlayer('https://player.bilibili.com/player.html?bvid=${jsStr(item.bvid)}&page=1', 'B站视频')">
+            <div class="media-thumb">
+                <img src="${coverUrl}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${encodeURIComponent(item.bvid || idx)}/200/300'">
+                <span class="media-badge" style="background:#fb7299;">B站</span>
+                ${item.category ? `<span style="position:absolute;top:4px;right:4px;background:rgba(0,0,0,0.6);color:#fff;padding:2px 6px;border-radius:4px;font-size:0.55rem;">${escapeHtml(item.category)}</span>` : ''}
+            </div>
+            <div class="media-info">
+                <div class="media-title gold"><span>${escapeHtml(item.title || 'B站视频')}</span></div>
+            </div>
+        </div>`;
+    }).join('');
+}      
 
         function renderMVList() {
             let list = document.getElementById('mvList'); let mvObj = JSON.parse(localStorage.getItem('starry_mv') || '{}'); mvData = mvObj; let singers = Object.keys(mvObj);
