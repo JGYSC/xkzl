@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星空影仓 · API采集提取器 v2（完美适配FXB导出版）</title>
+<!-- Hls.js 升级到 latest，兼容性更好 -->
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<style>
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',Roboto,sans-serif;background:#0f172a;margin:0;padding:16px;color:#f1f5f9}
+.card{max-width:1600px;margin:0 auto;background:#1e293b;border-radius:24px;box-shadow:0 20px 35px -12px rgba(0,0,0,.5);overflow:hidden}
+.header{background:linear-gradient(145deg,#0f172a,#020617);color:#fff;padding:20px 28px;border-bottom:1px solid #334155}
+.header h1{margin:0 0 4px;font-size:1.5rem}
+.header p{margin:0;opacity:.6;font-size:.8rem}
+.content{padding:20px}
+.two-columns{display:flex;flex-wrap:wrap;gap:20px}
+.left-panel{flex:1.2;min-width:340px}
+.right-panel{flex:2;min-width:400px}
+.section-card{background:#0f172a;border-radius:18px;padding:18px;margin-bottom:18px;border:1px solid #334155}
+.section-title{font-weight:700;font-size:.95rem;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid #0ea5e9;color:#0ea5e9;display:flex;align-items:center;gap:8px}
+.input-group{margin-bottom:12px}
+.input-group label{font-size:.72rem;color:#94a3b8;margin-bottom:4px;display:block}
+input,select,textarea{background:#1e293b;border:1px solid #475569;padding:9px 13px;border-radius:14px;color:#f1f5f9;font-size:.82rem;width:100%;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#0ea5e9}
+button{background:#0ea5e9;color:#fff;border:none;padding:9px 18px;border-radius:40px;font-weight:600;cursor:pointer;transition:.2s;font-size:.78rem}
+button:hover{background:#0284c7;transform:translateY(-1px)}
+.btn-success{background:#10b981}.btn-success:hover{background:#059669}
+.btn-purple{background:#8b5cf6}.btn-purple:hover{background:#7c3aed}
+.btn-red{background:#ef4444}.btn-red:hover{background:#dc2626}
+.btn-gold{background:#f59e0b;color:#0f172a}.btn-gold:hover{background:#d97706}
+.btn-outline{background:#334155;color:#e2e8f0;border:1px solid #475569}.btn-outline:hover{background:#475569}
+.flex-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;align-items:flex-end}
+.flex-row .input-group{margin-bottom:0}
+.log-area{background:#020617;border-radius:10px;padding:10px;font-size:.68rem;font-family:monospace;max-height:260px;overflow-y:auto;margin-top:10px;color:#a5f3fc;border:1px solid #1e293b;white-space:pre-wrap}
+.site-tag{display:inline-flex;align-items:center;gap:6px;background:#1e293b;border:1px solid #475569;border-radius:24px;padding:4px 12px;font-size:.72rem;margin:4px 4px 0 0;cursor:pointer}
+.site-tag.active{background:#0ea5e9;color:#fff;border-color:#0ea5e9}
+.cache-bar{background:#1e293b;border-radius:14px;padding:8px 14px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:.75rem}
+footer{text-align:center;padding:14px;font-size:.65rem;color:#64748b;border-top:1px solid #334155}
+.type-tag{display:inline-block;background:#1e293b;border:1px solid #475569;border-radius:20px;padding:3px 10px;font-size:.7rem;margin:3px 4px 0 0;cursor:pointer;color:#e2e8f0}
+.type-tag:hover{border-color:#0ea5e9}
+.type-tag.active{background:#10b981;color:#fff;border-color:#10b981}
+.site-panel{background:#0f172a;border-radius:14px;border:1px solid #334155;overflow:hidden;margin-bottom:12px}
+.site-panel-header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;cursor:pointer;font-weight:700;color:#0ea5e9;user-select:none}
+.site-panel-header:hover{background:#1e293b}
+.site-panel-body{padding:12px;display:block}
+.site-panel-body.collapsed{display:none}
+.modal-mask{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:999;justify-content:center;align-items:flex-start;padding-top:60px}
+.modal-mask.show{display:flex}
+.modal-box{background:#1e293b;border:1px solid #475569;border-radius:16px;width:90%;max-width:600px;max-height:80vh;display:flex;flex-direction:column;overflow:hidden}
+.modal-header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #334155}
+.modal-header h3{margin:0;color:#4CAF50;font-size:1rem}
+.modal-body{flex:1;overflow-y:auto;padding:14px}
+.modal-footer{display:flex;gap:10px;padding:12px 18px;border-top:1px solid #334155}
+.src-block{margin-bottom:10px;border:1px solid #334155;border-radius:10px;overflow:hidden}
+.src-head{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#0f172a;cursor:pointer}
+.src-head:hover{background:#1a2540}
+.src-head .arrow{font-size:10px;color:#888;transition:.2s}
+.src-head .arrow.open{transform:rotate(90deg)}
+.src-types{display:none;flex-wrap:wrap;gap:6px;padding:10px 12px;background:#111827}
+.src-types.open{display:flex}
+.type-check{display:flex;align-items:center;gap:4px;font-size:12px;color:#ccc;cursor:pointer;padding:3px 8px;border:1px solid #333;border-radius:4px}
+.type-check:hover{border-color:#4CAF50}
+.type-check input{width:auto;cursor:pointer}
+.export-group{display:flex;gap:6px;flex-wrap:wrap;float:right;}
+.ep-btn{padding:4px 10px;font-size:.7rem;border-radius:16px;background:#334155;color:#fff;border:1px solid #475569;cursor:pointer;white-space:nowrap}
+.ep-btn.active{background:#0ea5e9;border-color:#0ea5e9}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div>
+        <h1>🌐 星空影仓 · API多站采集提取器 v2</h1>
+        <p>极速资源内置 | 分类下拉 | 多线路适配 | 代理已内置 | <span style="color:#4CAF50;">✨已完美适配FXB导出及播放</span></p>
+    </div>
+    <button id="themeToggle" style="padding:8px 18px;font-size:.8rem;background:#334155;color:#f1f5f9;border:1px solid #475569;border-radius:8px;cursor:pointer;">🌙 暗色</button>
+</div>
+<div class="content">
+<div class="two-columns">
+    <div class="left-panel">
+        <!-- 索引加载区 -->
+        <div class="section-card" style="border-color:#4CAF50;">
+            <div class="section-title" style="border-bottom-color:#4CAF50;color:#4CAF50;">⚡ 索引提取（sources.json）</div>
+            <div class="flex-row">
+                <button id="idxRemoteBtn" class="btn-success">🌐 加载远程索引</button>
+                <label class="btn-outline" style="cursor:pointer;padding:9px 18px;border-radius:40px;font-size:.78rem;font-weight:600;">
+                    📂 导入本地索引
+                    <input type="file" id="idxLocalInput" accept=".json" style="display:none">
+                </label>
+                <button id="idxOpenSelectBtn" class="btn-purple" disabled>📋 选择提取源</button>
+            </div>
+            <div id="idxStatus" style="font-size:12px;color:#888;margin-top:6px;">未加载索引</div>
+            <div id="idxUrlRow" style="display:none;gap:6px;align-items:center;margin-top:8px;">
+                <input id="idxUrlInput" style="flex:1;padding:7px 12px;font-size:.78rem;" value="https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/ysxl/main/sources.json" placeholder="自定义 sources.json 地址">
+                <button id="idxUrlConfirmBtn" class="btn-success" style="padding:7px 14px;font-size:.75rem;">确认</button>
+                <button id="idxUrlCancelBtn" class="btn-red" style="padding:7px 14px;font-size:.75rem;">取消</button>
+            </div>
+        </div>
+        <!-- 代理 -->
+        <div class="section-card" style="border-color:#8b5cf6;">
+            <div class="section-title" style="border-bottom-color:#8b5cf6;color:#8b5cf6;">
+            </div>
+            <div class="flex-row">
+                <div class="input-group"><label>代理地址</label><input type="text" id="proxyInput" value="http://192.168.1.10:5000/proxy?url="></div>
+            </div>
+            <div id="proxyStatus" style="font-size:.65rem;color:#10b981;margin-top:4px;">
+            </div>
+        </div>
+        <!-- 站点 -->
+        <div class="section-card">
+            <div class="site-panel">
+                <div class="site-panel-header" onclick="toggleSites()">
+                    <span>📡 采集站点（点击展开/收起）</span>
+                    <span id="siteToggleIcon">▼</span>
+                </div>
+                <div id="siteTags" class="site-panel-body"></div>
+            </div>
+            <div class="flex-row" style="margin-top:8px;">
+                <div class="input-group"><label>名称</label><input id="newSiteName" placeholder="自定义站点"></div>
+                <div class="input-group"><label>API地址</label><input id="newSiteUrl" placeholder="https://xxx.com/api.php/provide/vod/"></div>
+            </div>
+            <button id="addSiteBtn" class="btn-success">➕ 添加</button>
+        </div>
+        <!-- 提取设置 -->
+        <div class="section-card">
+            <div class="section-title" id="currentSiteLabel">⚙️ 提取设置</div>
+            <label style="font-size:.72rem;color:#94a3b8;">分类ID</label>
+            <div id="typeTags" style="margin-bottom:10px;"></div>
+            <div class="flex-row">
+                <div class="input-group"><label>自定义分类ID</label><input type="number" id="customTypeId" placeholder="如 6" style="width:90px;"><button id="addTypeBtn" class="btn-outline" style="padding:5px 12px;font-size:.7rem;margin-top:4px;">添加</button></div>
+                <div class="input-group"><label>起始页</label><input type="number" id="apiStartPage" value="1" min="1" style="width:80px;"></div>
+                <div class="input-group"><label>结束页</label><input type="number" id="apiEndPage" value="5" min="1" style="width:80px;"></div>
+            </div>
+            <div class="flex-row">
+                <button id="apiFetchBtn" class="btn-success">🚀 提取区间</button>
+                <button id="apiFetchCurrentBtn" class="btn-outline">📄 当前页</button>
+                <button id="apiFetchAllBtn" class="btn-purple">📚 全量</button>
+                <button id="detectTypesBtn" class="btn-gold" style="color:#0f172a;">🔍 探测分类</button>
+            </div>
+            <div class="log-area" id="logArea">就绪...</div>
+        </div>
+    </div>
+    <!-- 右侧（播放器/已提取） -->
+    <div class="right-panel">
+        <div class="section-card">
+            <div class="section-title">📺 播放预览</div>
+            <div id="playerBox" style="background:#000;border-radius:12px;height:300px;width:100%;display:flex;align-items:center;justify-content:center;color:#666;overflow:hidden;position:relative;">
+                选择资源后播放
+            </div>
+            <div id="episodeBar" style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;max-height:96px;overflow-y:auto;"></div>
+        </div>
+        <div class="section-card">
+            <div class="section-title">
+                📦 已提取资源
+                <span class="export-group">
+                    <button id="exportBtn" class="btn-outline" style="padding:4px 10px;font-size:.7rem;">导出FXB格式</button>
+                    <button id="exportNameLinkBtn" class="btn-gold" style="padding:4px 10px;font-size:.7rem;">导出名称+链接</button>
+                    <button id="clearBtn" class="btn-red" style="padding:4px 10px;font-size:.7rem;">清空</button>
+                </span>
+            </div>
+            <div id="vodList" style="max-height:400px;overflow-y:auto;"></div>
+        </div>
+    </div>
+</div>
+</div>
+<footer>星空影仓 · 智能提取器 v2（FXB完美适配版）</footer>
+</div>
+
+<!-- 弹窗：选择提取源 -->
+<div class="modal-mask" id="selModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3>📋 选择提取源（多站多分类）</h3>
+      <input id="selSearch" placeholder="搜索站点/分类..." style="width:180px;padding:6px 10px;font-size:.75rem;">
+    </div>
+    <div class="modal-body" id="selBody"></div>
+    <div class="modal-footer">
+      <button id="selStartBtn" class="btn-success">🚀 确认勾选并开始（当前页）</button>
+      <button id="selCancelBtn" class="btn-red">取消</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ========== 数据 ==========
+let SOURCES = [];
+let SELECTION = {};
+let CURRENT_SITE = null;
+let TYPE_CACHE = {};
+let EXTRACTED = JSON.parse(localStorage.getItem('extracted_vods')||'[]');
+
+const FALLBACK = [
+  {name:'爱奇艺资源',api:'https://api.qqzy.tv/api.php/provide/vod/',typeIds:{6:'动作片',26:'国产剧',20:'国产剧'},typeNames:{6:'动作片',26:'国产剧',20:'国产剧'}}
+];
+
+// ========== 代理（仅 API 提取用） ==========
+function getProxy(){ return document.getElementById('proxyInput').value.trim() || ''; }
+async function fetchViaProxy(url){
+  const proxy = getProxy();
+  const finalUrl = proxy ? proxy + encodeURIComponent(url) : url;
+  const res = await fetch(finalUrl);
+  if(!res.ok) throw new Error('HTTP '+res.status);
+  return res.json();
+}
+
+// ========== 日志 ==========
+function log(msg, type='info'){
+  const el = document.getElementById('logArea');
+  const line = document.createElement('div');
+  line.style.color = type==='ok'?'#10b981':type==='warn'?'#f59e0b':type==='err'?'#ef4444':'#a5f3fc';
+  line.textContent = msg;
+  el.appendChild(line);
+  el.scrollTop = el.scrollHeight;
+}
+
+// ========== 索引加载 ==========
+async function loadRemoteIndex(u){
+  u = u || document.getElementById('idxUrlInput').value.trim();
+  const status = document.getElementById('idxStatus');
+  try{
+    log('🔄 加载远程索引...');
+    const res = await fetch(u);
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    const json = await res.json();
+    SOURCES = json.sources || json || [];
+    if(!SOURCES.length) throw new Error('索引为空');
+    status.innerHTML = `✅ 已加载 <span style="color:#FF888F">${SOURCES.length}</span> 个采集站`;
+    status.style.color = '#FF888F';
+    document.getElementById('idxOpenSelectBtn').disabled = false;
+    log(`✅ 索引加载成功（${SOURCES.length}站）`);
+    renderSiteTags();
+  }catch(e){
+    log(`❌ 远程加载失败：${e.message}，使用兜底1站`, 'warn');
+    SOURCES = FALLBACK;
+    status.innerHTML = `⚠️ 远程失败，兜底 <span style="color:#f59e0b">${SOURCES.length}</span> 站`;
+    status.style.color = '#f59e0b';
+    document.getElementById('idxOpenSelectBtn').disabled = false;
+    renderSiteTags();
+  }
+}
+function loadLocalIndex(file){
+  const reader = new FileReader();
+  reader.onload = e => {
+    try{
+      const json = JSON.parse(e.target.result);
+      SOURCES = json.sources || json || [];
+      document.getElementById('idxStatus').innerHTML = `✅ 本地索引已加载（${SOURCES.length}站）`;
+      document.getElementById('idxStatus').style.color = '#4CAF50';
+      document.getElementById('idxOpenSelectBtn').disabled = false;
+      renderSiteTags();
+      log(`✅ 本地索引加载成功（${SOURCES.length}站）`);
+    }catch(err){ log('❌ 本地索引解析失败','err'); }
+  };
+  reader.readAsText(file);
+}
+
+// ========== 站点标签 ==========
+function renderSiteTags(){
+  const box = document.getElementById('siteTags');
+  box.innerHTML = SOURCES.map((s,i)=>`<span class="site-tag" onclick="selectSite(${i})">${s.name}</span>`).join('');
+}
+function selectSite(i){
+  CURRENT_SITE = SOURCES[i];
+  document.querySelectorAll('.site-tag').forEach((t,idx)=>t.classList.toggle('active',idx===i));
+  document.getElementById('currentSiteLabel').textContent = `⚙️ 提取设置 · ${CURRENT_SITE.name}`;
+  loadTypesForCurrent();
+}
+
+// ========== 分类 ==========
+async function loadTypesForCurrent(){
+  if(!CURRENT_SITE) return;
+  const box = document.getElementById('typeTags');
+  box.innerHTML = '<span style="color:#888;font-size:.7rem;">加载中...</span>';
+  try{
+    if(CURRENT_SITE.typeIds){
+      const tags = Object.entries(CURRENT_SITE.typeIds).map(([id,name])=>`<span class="type-tag" onclick="toggleType('${id}','${name}')">${id}:${name}</span>`).join('');
+      box.innerHTML = tags;
+      TYPE_CACHE[CURRENT_SITE.name] = CURRENT_SITE.typeIds;
+    }else{
+      box.innerHTML = '<span style="color:#888;font-size:.7rem;">该站无分类索引，请下方手动输入分类ID</span>';
+    }
+  }catch(e){ box.innerHTML = '加载失败'; }
+}
+function toggleType(id,name){
+  event.target.classList.toggle('active');
+}
+
+// ========== 弹窗选择 ==========
+function renderSelectModal(){
+  const body = document.getElementById('selBody');
+  body.innerHTML = '';
+  SOURCES.forEach((s,si)=>{
+    const types = s.typeIds || {};
+    const typeArr = Object.entries(types);
+    if(!typeArr.length) return;
+    const block = document.createElement('div');
+    block.className = 'src-block';
+    block.innerHTML = `
+      <div class="src-head" onclick="toggleSrc(${si})">
+        <span class="arrow">▶</span><span>${s.name}</span>
+      </div>
+      <div class="src-types" id="srcTypes${si}">
+        ${typeArr.map(([id,name])=>`<label class="type-check"><input type="checkbox" data-si="${si}" data-ti="${id}" onchange="onTypeCheck(${si},'${id}','${name}')"> ${id}:${name}</label>`).join('')}
+      </div>`;
+    body.appendChild(block);
+  });
+  document.getElementById('selModal').classList.add('show');
+}
+function toggleSrc(si){ const el=document.getElementById('srcTypes'+si); const arrow=el.previousElementSibling.querySelector('.arrow'); el.classList.toggle('open'); arrow.classList.toggle('open'); }
+function onTypeCheck(si,ti,name){ if(!SELECTION[si]) SELECTION[si]=new Set(); SELECTION[si].has(ti)?SELECTION[si].delete(ti):SELECTION[si].add(ti); }
+
+// ========== 核心：解析 vod_play_url → episodes ==========
+// 规则：多线路($$$)只取第一条有效线路；直链优先；播放页补 /index.m3u8；按集数去重排序
+
+function parsePlayUrl(rawUrl){
+  if(!rawUrl) return [];
+
+  const lines = rawUrl.split('$$$');
+  let directResult = [];   // 真正直链线路的结果
+  let fallbackResult = []; // 网页播放页兜底
+
+  for(const line of lines){
+    const items = line.split('#').filter(Boolean);
+    const directTmp = [];
+    const fallbackTmp = [];
+
+    items.forEach((item, idx)=>{
+      const parts = item.split('$');
+      const title = parts.length > 1 ? parts[0].trim() : `第${idx+1}集`;
+      let url = (parts.length > 1 ? parts[1] : parts[0]).trim();
+      if(!url) return;
+
+      // 1. 明确是 m3u8 / mp4 直链
+      const m = url.match(/https?:\/\/[^\s#]+?\.(?:m3u8|mp4)[^\s#]*/i);
+      if(m){
+        directTmp.push({ title, url: m[0], idx });
+        return;
+      }
+
+      // 2. 旧规则： /play/xxx 补 index.m3u8
+      const p = url.match(/^(https?:\/\/[^\s#]+?\/play\/[a-zA-Z0-9_-]+)/i);
+      if(p){
+        directTmp.push({ title, url: p[1] + '/index.m3u8', idx });
+        return;
+      }
+
+      // 3. 其他 http 链接（包括 /share/xxx 分享页）先放兜底
+      if(/^https?:\/\//i.test(url)){
+        fallbackTmp.push({ title, url, idx });
+      }
+    });
+
+    // 只要这一条线路里出现了直链，就记录下来
+    if(directTmp.length > directResult.length){
+      directResult = directTmp;
+    }
+    if(fallbackTmp.length > fallbackResult.length){
+      fallbackResult = fallbackTmp;
+    }
+  }
+
+  // 优先用直链线路；没有直链才兜底用分享页
+  const chosen = directResult.length ? directResult : fallbackResult;
+  if(!chosen.length) return [];
+
+  // 按集数去重 + 排序
+  const seen = new Map();
+  chosen.forEach(e=>{
+    const numMatch = e.title.match(/\d+/);
+    const epNum = numMatch ? parseInt(numMatch[0],10) : (e.idx + 1);
+    if(!seen.has(epNum)){
+      seen.set(epNum, { title: e.title, url: e.url, epNum });
+    }
+  });
+
+  return Array.from(seen.values())
+    .sort((a,b)=>a.epNum - b.epNum)
+    .map(e=>({ title: e.title, url: e.url }));
+}
+
+// ========== 核心：提取（直接拉详情带播放地址） ==========
+async function extractTask(source, typeId, typeName, pgStart, pgEnd){
+  const apiBase = source.api.endsWith('/')?source.api:source.api+'/';
+  let okCount = 0;
+
+  for(let pg=pgStart; pg<=pgEnd; pg++){
+    log(`→ [${source.name}·${typeName}] 第${pg}页...`);
+
+    let listRes;
+    let useDetailDirect = true;
+
+    try{
+      const detailUrl = `${apiBase}?ac=detail&pg=${pg}&t=${typeId}`;
+      listRes = await fetchViaProxy(detailUrl);
+    }catch(e){
+      useDetailDirect = false;
+      log(`  ⚠️ 详情接口超时，尝试切换列表接口...`, 'warn');
+    }
+
+    if(!useDetailDirect || !listRes?.list?.length){
+      try{
+        const listUrl = `${apiBase}?ac=list&pg=${pg}&t=${typeId}`;
+        listRes = await fetchViaProxy(listUrl);
+        if(!listRes?.list?.length){ log(`  △ 无数据`, 'warn'); continue; }
+
+        const ids = listRes.list.map(v => v.vod_id || v.id).filter(Boolean).join(',');
+        if(ids){
+          log(`  ↳ 尝试补全详情...`);
+          try{
+            const detUrl = `${apiBase}?ac=detail&ids=${ids}`;
+            const detRes = await fetchViaProxy(detUrl);
+            const detMap = {};
+            if(detRes.list) detRes.list.forEach(d => { detMap[d.vod_id || d.id] = d; });
+            listRes.list = listRes.list.map(v => {
+              const d = detMap[v.vod_id || v.id];
+              return d ? {...v, ...d} : v;
+            });
+          }catch(e){
+            log(`  ⚠️ 批量补详情失败，将使用列表数据`, 'warn');
+          }
+        }
+      }catch(e){
+        log(`  ❌ 列表拉取失败：${e.message}，跳过本页`, 'err');
+        continue;
+      }
+    }
+
+    if(listRes && listRes.list) {
+      for(const v of listRes.list){
+        try {
+          const merged = {...v, source: source.name};
+          if(merged.vod_play_url){
+            const ok = saveVod(merged);
+            if(ok){
+              okCount++;
+              log(`  ✅ ${merged.vod_name || '未命名'}（${merged.episodes.length}集）`, 'ok');
+            }else{
+              log(`  △ ${merged.vod_name || '未命名'} 无可解析 m3u8 直链`, 'warn');
+            }
+          }else{
+            log(`  △ ${merged.vod_name || '未命名'} 无播放地址`, 'warn');
+          }
+        } catch(err) {
+          log(`  ❌ 单条数据解析出错: ${err.message}`, 'err');
+        }
+        await new Promise(r => setTimeout(r, 300));
+      }
+    }
+  }
+  return okCount;
+}
+
+// ========== 入库：解析 episodes + 去重 ==========
+function saveVod(vod){
+  vod.episodes = parsePlayUrl(vod.vod_play_url || '');
+  if(!vod.episodes.length) return false;
+
+  const vid = vod.vod_id || vod.id || vod.vod_name;
+  const existingIndex = EXTRACTED.findIndex(x => {
+    const xid = x.vod_id || x.id || x.vod_name;
+    return xid === vid && x.source === vod.source;
+  });
+
+  if(existingIndex > -1) EXTRACTED[existingIndex] = vod;
+  else EXTRACTED.unshift(vod);
+
+  renderVodList();
+  return true;
+}
+
+// ========== 触发提取（弹窗确认） ==========
+document.getElementById('selStartBtn').onclick = async () => {
+  document.getElementById('selModal').classList.remove('show');
+  const tasks = [];
+  Object.entries(SELECTION).forEach(([si,cis])=>{
+    const s = SOURCES[si];
+    cis.forEach(ti=>{
+      const name = s.typeNames?.[ti] || s.typeIds?.[ti] || ('分类'+ti);
+      tasks.push({source:s, typeId:ti, typeName:name});
+    });
+  });
+  if(!tasks.length){ log('⚠️ 未勾选任何分类','warn'); return; }
+  const pg = parseInt(document.getElementById('apiStartPage').value)||1;
+  log(`🚀 开始提取，共 ${tasks.length} 个分类，当前页${pg}`,'ok');
+  let total=0;
+  for(let i=0;i<tasks.length;i++){
+    const t=tasks[i];
+    log(`\n[${i+1}/${tasks.length}] ${t.source.name}·${t.typeName}`);
+    total += await extractTask(t.source, t.typeId, t.typeName, pg, pg);
+  }
+  log(`\n🎉 完成！共入库 ${total} 部（含播放地址）`,'ok');
+};
+document.getElementById('selCancelBtn').onclick = ()=>document.getElementById('selModal').classList.remove('show');
+
+document.getElementById('apiFetchBtn').onclick = async ()=>{
+  if(!CURRENT_SITE){log('⚠️ 请先选站点','warn');return;}
+  const activeTypes = [...document.querySelectorAll('#typeTags .type-tag.active')].map(t=>t.textContent.split(':')[0]);
+  if(!activeTypes.length){log('⚠️ 请先点分类标签','warn');return;}
+  const ps=parseInt(document.getElementById('apiStartPage').value)||1, pe=parseInt(document.getElementById('apiEndPage').value)||1;
+  let total=0;
+  for(const ti of activeTypes){
+    const tn = CURRENT_SITE.typeIds?.[ti]||'未知';
+    total+=await extractTask(CURRENT_SITE, ti, tn, ps, pe);
+  }
+  log(`✅ 区间提取完成，入库${total}部`,'ok');
+};
+document.getElementById('apiFetchCurrentBtn').onclick = ()=>{ const p=parseInt(document.getElementById('apiStartPage').value)||1; document.getElementById('apiEndPage').value=p; document.getElementById('apiFetchBtn').click(); };
+document.getElementById('apiFetchAllBtn').onclick = ()=>{ document.getElementById('apiStartPage').value=1; document.getElementById('apiEndPage').value=999; document.getElementById('apiFetchBtn').click(); };
+document.getElementById('detectTypesBtn').onclick = async ()=>{
+  if(!CURRENT_SITE){log('⚠️ 先选站','warn');return;}
+  log(`🔍 探测 ${CURRENT_SITE.name}...`);
+  try{ const j=await fetchViaProxy(`${CURRENT_SITE.api}?ac=list&pg=1`); log(`✅ 列表通，总数${j.total||j.list?.length}，首条:${j.list?.[0]?.vod_name}`,'ok'); }catch(e){log(`❌ ${e.message}`,'err');}
+};
+
+document.getElementById('addTypeBtn').onclick = ()=>{
+  const v=document.getElementById('customTypeId').value.trim(); if(!v)return;
+  const tag=document.createElement('span'); tag.className='type-tag'; tag.textContent=`${v}:自定义`; tag.onclick=()=>tag.classList.toggle('active');
+  document.getElementById('typeTags').appendChild(tag);
+};
+
+document.getElementById('addSiteBtn').onclick = ()=>{
+  const n=document.getElementById('newSiteName').value.trim(), u=document.getElementById('newSiteUrl').value.trim();
+  if(!n||!u)return; SOURCES.push({name:n,api:u,typeIds:{},typeNames:{}}); renderSiteTags(); log(`➕ 已添加站点：${n}`);
+};
+
+document.getElementById('idxRemoteBtn').onclick = ()=>{ const r=document.getElementById('idxUrlRow'); r.style.display=r.style.display==='none'?'flex':'none'; };
+document.getElementById('idxUrlConfirmBtn').onclick = ()=>{ loadRemoteIndex(); document.getElementById('idxUrlRow').style.display='none'; };
+document.getElementById('idxUrlCancelBtn').onclick = ()=>document.getElementById('idxUrlRow').style.display='none';
+document.getElementById('idxLocalInput').onchange = e=>{ if(e.target.files[0])loadLocalIndex(e.target.files[0]); e.target.value=''; };
+document.getElementById('idxOpenSelectBtn').onclick = renderSelectModal;
+
+document.getElementById('selSearch').oninput = e=>{
+  const k=e.target.value.toLowerCase();
+  document.querySelectorAll('.src-block').forEach(b=>{
+    const txt=b.textContent.toLowerCase();
+    b.style.display = txt.includes(k)?'':'none';
+  });
+};
+
+function toggleSites(){ const b=document.getElementById('siteTags'), i=document.getElementById('siteToggleIcon'); b.classList.toggle('collapsed'); i.textContent=b.classList.contains('collapsed')?'▶':'▼'; }
+
+// ========== 渲染与页内预览播放（支持选集） ==========
+let hls = null;
+let currentVodIndex = -1;
+
+function renderVodList(){
+  const box=document.getElementById('vodList');
+  box.innerHTML = EXTRACTED.slice(0,50).map((v, index)=>`
+    <div style="padding:8px;border-bottom:1px solid #334155;font-size:.75rem;cursor:pointer;" onclick="playVodByIndex(${index}, 0)">
+      ${v.source||'?'} · ${v.vod_name||v.name||'未命名'} <span style="color:#64748b;">（${(v.episodes||[]).length}集）</span>
+    </div>
+  `).join('');
+}
+
+function playVodByIndex(index, epIndex = 0) {
+  const v = EXTRACTED[index];
+  if (!v) return;
+  currentVodIndex = index;
+
+  const eps = v.episodes || [];
+  const bar = document.getElementById('episodeBar');
+  if (!eps.length) {
+    document.getElementById('playerBox').innerHTML =
+      `<div style="color:#ef4444;padding:20px;text-align:center;font-size:.8rem;">该资源无可用 m3u8 直链</div>`;
+    bar.innerHTML = '';
+    return;
+  }
+
+  // 选集栏
+  bar.innerHTML = eps.map((ep, i) => `
+    <button class="ep-btn ${i===epIndex?'active':''}" onclick="playVodByIndex(${index}, ${i})">
+      ${ep.title || '第'+(i+1)+'集'}
+    </button>
+  `).join('');
+
+  const ep = eps[epIndex] || eps[0];
+  log(`▶️ 播放：${v.vod_name} - ${ep.title}`, 'ok');
+  initPlayer(ep.url);
+}
+
+function initPlayer(url) {
+  const playerBox = document.getElementById('playerBox');
+  playerBox.innerHTML = `<video id="localVideo" controls autoplay playsinline style="width:100%;height:100%;object-fit:contain;background:#000;"></video>`;
+  const video = document.getElementById('localVideo');
+
+  // 彻底清理旧实例
+  if (hls) { hls.destroy(); hls = null; }
+  video.pause();
+  video.removeAttribute('src');
+  try { video.load(); } catch(e) {}
+
+  if (url.includes('.m3u8')) {
+    if (Hls.isSupported()) {
+      hls = new Hls({
+        enableWorker: true,
+        maxBufferLength: 60,
+        maxMaxBufferLength: 120
+      });
+      hls.loadSource(url);
+      hls.attachMedia(video);
+      hls.on(Hls.Events.MANIFEST_PARSED, () => video.play().catch(()=>{}));
+      hls.on(Hls.Events.ERROR, (_, data) => {
+        if (data.fatal) {
+          console.error('HLS fatal:', data);
+          playerBox.innerHTML = `<div style="color:#ef4444;padding:20px;text-align:center;font-size:.8rem;">播放失败：${data.details || data.type}</div>`;
+        }
+      });
+    } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+      video.src = url;
+      video.play().catch(()=>{});
+    } else {
+      playerBox.innerHTML = `<div style="color:#ef4444;padding:20px;text-align:center;">浏览器不支持 M3U8</div>`;
+    }
+  } else {
+    video.src = url;
+    video.onerror = () => {
+      playerBox.innerHTML = `<div style="color:#ef4444;padding:20px;text-align:center;font-size:.8rem;">视频加载失败（链接失效或非直链）</div>`;
+    };
+    video.play().catch(()=>{});
+  }
+}
+
+// ========== 导出 FXB 格式（用已解析的 episodes） ==========
+document.getElementById('exportBtn').onclick = () => {
+  if(!EXTRACTED.length){ log('⚠️ 没有可导出的资源','warn'); return; }
+
+  const vodSeries = EXTRACTED.map(vod => {
+    const eps = (vod.episodes || []).map(ep => ({ title: ep.title, url: ep.url }));
+    return {
+      id: vod.vod_id || Date.now() + Math.random(),
+      title: vod.vod_name,
+      category: vod.type_name || "提取资源",
+      cover: vod.vod_pic || "",
+      content: (vod.vod_content || "").replace(/<[^>]+>/g, ''),
+      episodes: eps
+    };
+  }).filter(v => v.episodes.length > 0);
+
+  const fxbData = { "vodSeries": vodSeries };
+  const blob = new Blob([JSON.stringify(fxbData, null, 2)], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'starry_import.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  log(`✅ 已导出 FXB：${vodSeries.length} 部`, 'ok');
+};
+
+// ========== 导出名称+链接 ==========
+document.getElementById('exportNameLinkBtn').onclick = () => {
+  if (!EXTRACTED.length) { log('⚠️ 没有可导出的资源', 'warn'); return; }
+
+  const lines = [];
+  EXTRACTED.forEach(vod => {
+    const vodName = vod.vod_name || vod.name || '未命名';
+    (vod.episodes || []).forEach(ep => {
+      lines.push(`${vodName} - ${ep.title} ${ep.url}`);
+    });
+  });
+
+  if (lines.length === 0) { log('⚠️ 没有解析到任何可用的 m3u8 链接', 'warn'); return; }
+
+  const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = '名称_链接.txt';
+  a.click();
+  URL.revokeObjectURL(url);
+  log(`✅ 已导出 ${lines.length} 条“名称 + 链接”记录`, 'ok');
+};
+
+document.getElementById('clearBtn').onclick = ()=>{
+  if(!confirm('确定清空所有已提取资源？')) return;
+  EXTRACTED = [];
+  localStorage.removeItem('extracted_vods');
+  renderVodList();
+  document.getElementById('playerBox').innerHTML = '选择资源后播放';
+  document.getElementById('episodeBar').innerHTML = '';
+  log('🗑️ 已清空');
+};
+
+// 持久化到 localStorage（saveVod 后自动）
+const _origSaveVod = saveVod;
+saveVod = function(vod){
+  const ok = _origSaveVod(vod);
+  if(ok) localStorage.setItem('extracted_vods', JSON.stringify(EXTRACTED));
+  return ok;
+};
+
+// 启动
+renderVodList();
+loadRemoteIndex();
+
+document.getElementById('themeToggle').onclick = ()=>{ document.body.style.background = document.body.style.background==='#f1f5f9'?'#0f172a':'#f1f5f9'; };
+</script>
+</body>
+</html>
