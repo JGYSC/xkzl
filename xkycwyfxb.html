@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=yes,viewport-fit=cover">
-    <title> ✨星空影仓✨ · 分享版</title>
+    <title>✨星空影仓✨ · 分享版</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
     <style>
@@ -53,10 +53,10 @@
         .right-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
         .app-download,.search-icon{background:rgba(76,175,80,.3);backdrop-filter:blur(4px);color:#fff;padding:5px 8px;border-radius:30px;font-size:.7rem;font-weight:bold;display:inline-flex;align-items:center;gap:4px;cursor:pointer;white-space:nowrap;border:1px solid rgba(76,175,80,.5);transition:.2s;text-decoration:none;}
         .app-download:active,.search-icon:active{transform:scale(.95);background:rgba(76,175,80,.5)}
-        .top-nav{background:rgba(76,175,80,.2);backdrop-filter:blur(12px);border-radius:40px;margin:8px 0 12px;padding:6px 8px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:2px;border:1px solid rgba(76,175,80,.3)}
+        .top-nav{background:rgba(76,175,80,.2);backdrop-filter:blur(12px);border-radius:40px;margin:6px 0 8px;padding:5px 8px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:2px;border:1px solid rgba(76,175,80,.3)}
         .nav-item{display:inline-flex;align-items:center;gap:4px;background:0;border:0;color:rgba(255,255,255,.8);font-size:.9rem;cursor:pointer;padding:6px 12px;border-radius:30px;white-space:nowrap}
         .nav-item.active{color:#4CAF50;background:rgba(76,175,80,.4);font-weight:bold}
-        .content-panel{display:none;margin-top:12px}
+        .content-panel{display:none;margin-top:6px}
         .content-panel.active{display:block}
         .section-header{display:flex;justify-content:space-between;align-items:center;margin:16px 0 12px;flex-wrap:wrap;gap:8px}
         .section-title{font-size:1rem;color:#4CAF50;font-weight:bold;display:flex;align-items:center;gap:6px;cursor:pointer;}
@@ -68,18 +68,9 @@
         .btn-sm{padding:5px 12px;font-size:.75rem}
         .input{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px;color:#fff;width:100%;font-size:.85rem;margin-bottom:10px}
 
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 10px;
-        }
-        @media (min-width: 600px) {
-            .grid-3 { grid-template-columns: repeat(4, 1fr); gap: 10px; }
-        }
-        @media (min-width: 667px) and (orientation: landscape),
-               (min-width: 768px) {
-            .grid-3 { grid-template-columns: repeat(5, 1fr); gap: 12px; }
-        }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+        @media (min-width: 600px) { .grid-3 { grid-template-columns: repeat(4, 1fr); gap: 10px; } }
+        @media (min-width: 667px) and (orientation: landscape), (min-width: 768px) { .grid-3 { grid-template-columns: repeat(5, 1fr); gap: 12px; } }
 
         .media-card{background:rgba(255,255,255,0.05);border-radius:12px;overflow:hidden;cursor:pointer;border:1px solid rgba(255,255,255,0.1);position:relative;}
         .media-thumb{position:relative;aspect-ratio:3/4;background:#1a2a3a;display:flex;align-items:center;justify-content:center}
@@ -116,7 +107,7 @@
         .episode-item{background:rgba(76,175,80,.15);border:1px solid rgba(76,175,80,.3);border-radius:20px;padding:6px 14px;font-size:.85rem;color:#e2e8f0;cursor:pointer;transition:all .15s;white-space:nowrap}
         .episode-item:active{transform:scale(.95);background:rgba(76,175,80,.4)}
         .episode-item .ep-num{color:#4CAF50;font-weight:bold;margin-right:4px}
-        .back-btn-inline{background:rgba(76,175,80,.3);border:1px solid rgba(76,175,80,.4);color:#fff;padding:6px 14px;border-radius:30px;cursor:pointer;font-size:.8rem;flex-shrink:0}
+        .back-btn-inline{background:rgba(76,175,80,.3);border:1px solid rgba(76,175,80,.4);color:#fff;padding:6px 14px;border-radius:30px;cursor:pointer;font-size:.8rem;flex-shrink:0;white-space:nowrap}
         .player-container{position:fixed;top:0;left:0;right:0;bottom:0;background:#000;z-index:1000;display:none;flex-direction:column}
         .player-container.active{display:flex}
         .player-header{ position: absolute; top: -70px; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 12px; background: linear-gradient(to bottom, rgba(0,0,0,0.85), rgba(0,0,0,0)); color:#fff; z-index:10; transition: top 0.3s ease; }
@@ -203,14 +194,6 @@
             .media-title { font-size: .78rem; }
             .media-footer span { font-size: .55rem; }
         }
-
-        /* ===== 压缩顶部间距，让内容上移 ===== */
-        #vodPanel .section-header { margin: 6px 0 8px; }
-        #vodCategories { margin-bottom: 6px; }
-        .top-nav { margin: 6px 0 8px; padding: 5px 8px; }
-        .content-panel { margin-top: 6px; }
-
-        /* ===== 手机横屏 MV：右边播放器自动适应横屏大小 ===== */
         @media (orientation: landscape) and (max-width: 900px) {
             .mv-panel {
                 grid-template-columns: minmax(120px, 27%) 1fr;
@@ -219,52 +202,20 @@
                 height: calc(100dvh - 100px);
                 align-items: stretch;
             }
-            .mv-list-area {
-                height: 100%;
-                max-height: none;
-                overflow-y: auto;
-                padding: 6px;
-            }
-            .mv-player-area {
-                height: 100%;
-                min-height: 0;
-                overflow: hidden;
-                border-radius: 10px;
-            }
-            .mv-video-wrap {
-                height: 100%;
-                min-height: 0;
-                display: flex;
-                flex-direction: column;
-            }
+            .mv-list-area { height: 100%; max-height: none; overflow-y: auto; padding: 6px; }
+            .mv-player-area { height: 100%; min-height: 0; overflow: hidden; border-radius: 10px; }
+            .mv-video-wrap { height: 100%; min-height: 0; display: flex; flex-direction: column; }
             .mv-video-titlebar { padding: 6px 10px; flex-shrink: 0; }
             .mv-video-title-main { font-size: .88rem; }
             .mv-video-title-sub { font-size: .7rem; }
-            .mv-video-box {
-                flex: 1;
-                min-height: 0;
-                height: 0;
-                overflow: hidden;
-                background: #000;
-            }
-            .mv-video-box video {
-                width: 100%;
-                height: 100%;
-                max-height: none;
-                object-fit: contain;
-                background: #000;
-                display: block;
-            }
+            .mv-video-box { flex: 1; min-height: 0; height: 0; overflow: hidden; background: #000; }
+            .mv-video-box video { width: 100%; height: 100%; max-height: none; object-fit: contain; background: #000; display: block; }
             .mv-item { padding: 5px; gap: 6px; margin-bottom: 4px; }
             .mv-cover { width: 34px; height: 34px; }
             .mv-song-title { font-size: .76rem; }
             .mv-song-meta { font-size: .64rem; }
         }
-
-        /* 去掉原生下载按钮，避免和全屏按钮挤在一起 */
-        .mv-video-box video::-webkit-media-controls-download-button {
-            display: none !important;
-        }
+        .mv-video-box video::-webkit-media-controls-download-button { display: none !important; }
     </style>
 </head>
 <body class="default-bg">
@@ -332,7 +283,7 @@
                     </div>
                 </div>
                 <div class="right-actions">
-                    <a href="http://110.000.pe//i/%E6%98%9F%E7%A9%BA%E5%BD%B1%E4%BB%93%E6%8E%A5%E5%8F%A3_1.htm" target="_blank" class="app-download"><i class="fas fa-download"></i> ✨APP✨</a>
+                    <a href="https://jgysc.github.io/xkzl/xkycjk.html " target="_blank" class="app-download"><i class="fas fa-download"></i> ✨APP✨</a>
                     <div class="search-icon" onclick="toggleSearch()"><i class="fas fa-search"></i> 搜索</div>
                 </div>
             </div>
@@ -355,17 +306,14 @@
     </div>
     <main class="container">
         <div id="vodPanel" class="content-panel active">
-            <div class="section-header">
-                <span class="section-title" id="vodSectionTitle" onclick="openSourceDialog()">✨主页✨ <i class="fas fa-caret-down" style="font-size:0.8rem;"></i></span>
-                <div style="display:flex;gap:8px;">
-                    <button class="btn btn-primary btn-sm" onclick="openImportModal('vod')">导入资源</button>
-                </div>
-            </div>
             <div id="vodCategories"></div>
             <div class="grid-3" id="vodGrid"></div>
             <div id="vodEpisodesArea" style="display:none;">
                 <div class="episodes-header" id="episodesHeader">
-                    <button class="back-btn-inline" onclick="backToVodList()">← 返回</button>
+                    <div style="display:flex;gap:6px;flex-shrink:0;">
+                        <button class="back-btn-inline" onclick="backToVodList()">← 返回</button>
+                        <button class="back-btn-inline" id="episodeReverseBtn" onclick="toggleEpisodeReverse()">⇅ 倒序</button>
+                    </div>
                     <img id="episodesCover" class="episodes-cover" src="" alt="封面" onerror="this.style.display='none'" style="display: none;">
                     <div class="episodes-info">
                         <span class="series-title" id="currentSeriesTitle"></span>
@@ -423,7 +371,6 @@
                 </div>
             </div>
         </div>
-
         <div id="localPanel" class="content-panel">
             <div class="section-header">
                 <span class="section-title">📂 本地播放</span>
@@ -443,6 +390,24 @@
         </div>
         <div id="settingsPanel" class="content-panel">
             <div class="section-header"><span class="section-title">⚙️ 设置</span></div>
+            <div class="setting-card">
+                <h4><i class="fas fa-download"></i> 资源导入</h4>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                    <button class="btn btn-primary" onclick="openImportModal('vod')">📺 导入点播资源</button>
+                    <button class="btn btn-secondary" onclick="openImportModal('live')">📡 导入直播源</button>
+                    <button class="btn btn-secondary" onclick="openImportModal('bili')">📺 导入B站数据</button>
+                    <button class="btn btn-secondary" onclick="openImportModal('mv')">🎵 导入MV数据</button>
+                </div>
+                <div style="font-size:.72rem;color:#94a3b8;margin-top:8px;">导入多仓索引后只保存线路配置；点击具体线路时完整加载该线路内容。</div>
+            </div>
+            <div class="setting-card">
+                <h4>🏠 线路内“主页”内容来源</h4>
+                <div class="marquee-options">
+                    <div class="marquee-opt active" data-home-mode="global" onclick="setLineHomeMode('global')">全局主页推荐</div>
+                    <div class="marquee-opt" data-home-mode="line" onclick="setLineHomeMode('line')">当前线路内容</div>
+                </div>
+                <div style="font-size:.72rem;color:#94a3b8;margin-top:8px;">点击具体线路时会完整加载该线路所有内容；这里只控制线路最前面的“主页”按钮显示全局推荐还是当前线路全部内容。</div>
+            </div>
             <div class="setting-card">
                 <h4><i class="fas fa-film"></i> 剧集标题滚动方式</h4>
                 <div class="marquee-options">
@@ -513,27 +478,27 @@
             <button class="btn btn-secondary" onclick="closeBgSelector()" style="width:100%;">关闭</button>
         </div>
     </div>
-    <div id="exUpdateModal" class="modal">
-        <div class="modal-content" style="max-width:640px;max-height:80vh;display:flex;flex-direction:column;">
-            <h3 id="exUpdateTitle" style="color:#4CAF50;margin-bottom:12px;">更新选项</h3>
-            <div id="exUpdateBody" style="flex:1;overflow-y:auto;"></div>
-            <div style="display:flex;gap:8px;margin-top:12px;">
-                <button class="btn btn-primary" style="flex:1;" onclick="exConfirmUpdate()">✅ 确认更新</button>
-                <button class="btn btn-danger" style="flex:1;" onclick="document.getElementById('exUpdateModal').classList.remove('active')">取消</button>
-            </div>
-        </div>
-    </div>
     <script>
         let vodData = JSON.parse(localStorage.getItem('starry_vod') || '{"categories":{}, "all":[]}');
+        // 刷新后只保留主页数据
+        vodData.all = (vodData.all || []).filter(v => (v.source || '本地资源') === '✨主页✨');
+
         let liveData = JSON.parse(localStorage.getItem('starry_live') || '[]');
         let biliData = JSON.parse(localStorage.getItem('starry_bili') || '[]');
         let mvData = JSON.parse(localStorage.getItem('starry_mv') || '{}');
         let sourcesList = JSON.parse(localStorage.getItem('starry_sources_list') || '[]');
-        let currentSource = localStorage.getItem('starry_current_source') || '✨主页✨';
+        let sourcesConfig = JSON.parse(localStorage.getItem('starry_sources_config') || '{}');
+
+        let currentSource = '✨主页✨';
+        localStorage.setItem('starry_current_source', currentSource);
+
         let currentLiveSource = localStorage.getItem('starry_current_live_source') || '本地资源';
         let currentImportTarget = 'vod';
-        let currentVodCategory = '全部';
+        let currentVodCategory = '主页';
         let currentSeriesId = null;
+        let episodeReverse = false;
+        let lineHomeMode = localStorage.getItem('starry_line_home_mode') || 'global';
+
         let hls = null;
         let currentLiveGroup = null;
         let currentMvHls = null;
@@ -545,12 +510,13 @@
         let playerHeaderTimer = null;
         let titleMarqueeMode = localStorage.getItem('starry_title_marquee_mode') || 'click';
         let currentPlayInfo = null;
+
         const DEFAULT_LIVE_COVER = 'https://mpimg.cn/down.php/8d612c48bf5b5908444e71fd298857eb.png&xkzl';
         const HOME_RECOMMEND_URL = 'https://gh-proxy.com/https://raw.githubusercontent.com/JGYSC/xkzl/main/ZY.json';
         let homeRecommendData = [];
         const BUILTIN_HOME_RECOMMEND = [
-          {"id":1794543562662,"title":"小城良方","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://img.jisuimage.com/cover/d6cb92c82f82f5234fac99f025937ef4.jpg"},
-          {"id":1794543562674,"title":"予苍龙","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://img.jisuimage.com/cover/17ffa8fad012a66eba508715ad0fec7a.jpg"},
+          {"id":1794543562662,"title":"晋公的君团","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://img.jisuimage.com/cover/65d198b41d18485cb23ba085a7c4cbba.jpg"},
+          {"id":1794543562674,"title":"三年错付，我转身离开","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://hhmage.com/cover/55cfa0129290c40ebbf819fb912fdf0d.jpg"},
           {"id":1794543562675,"title":"宝庆码头第一季","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://img.jisuimage.com/cover/a88ed24d01e3e9fe9ade3c262f4b32ae.jpg"},
           {"id":1794543562676,"title":"富闺可期","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://img.jisuimage.com/cover/31b538fb5863bb2579d3d7bd2be0b8aa.jpg"},
           {"id":1794543562678,"title":"相纱","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://img.jisuimage.com/cover/5860fc776aa3628be6d4bad02e093937.jpg"},
@@ -564,6 +530,7 @@
           {"id":1794543562687,"title":"谈话到此结束","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://img.jisuimage.com/cover/1f2aa24b1e72eb3a377047b1f366297a.jpg"},
           {"id":1794543562688,"title":"破煞","category":"推荐","episodes":[{"num":1,"title":"","url":""}],"cover":"https://img.jisuimage.com/cover/dd1e93400ab5c768b59968788f376d66.jpg"}
         ];
+
         let currentAspectMode = localStorage.getItem('starry_aspect_mode') || 'contain';
         const ASPECT_MODES = ['contain', 'cover', 'fill'];
         const ASPECT_LABELS = { contain:'原始比例', cover:'裁剪填充', fill:'拉伸填满' };
@@ -597,6 +564,26 @@
         function getLiveCover(ch) { let logo = ch && ch.logo ? String(ch.logo).trim() : ''; if (!logo) return DEFAULT_LIVE_COVER; if (/^(javascript|vbscript|about):/i.test(logo)) return DEFAULT_LIVE_COVER; return logo; }
         function isHomeSource() { return currentSource === '✨主页✨' || currentSource === '主页'; }
 
+        function getCoverUrl(item, idx, w = 300, h = 400) {
+            const cover = item && item.cover ? String(item.cover).trim() : '';
+            if (cover && /^https?:\/\//i.test(cover)) return cover;
+            const seed = encodeURIComponent(item && (item.id || item.title) ? (item.id || item.title) : ('item' + idx));
+            return `https://picsum.photos/seed/${seed}/${w}/${h}`;
+        }
+        function hasRealEpisodes(series) {
+            return Array.isArray(series && series.episodes) && series.episodes.some(ep => ep && ep.url && /^https?:\/\//i.test(ep.url.trim()));
+        }
+
+        function setLineHomeMode(mode) {
+            lineHomeMode = mode;
+            localStorage.setItem('starry_line_home_mode', mode);
+            document.querySelectorAll('.marquee-opt[data-home-mode]').forEach(el => {
+                el.classList.toggle('active', el.dataset.homeMode === mode);
+            });
+            toast(mode === 'global' ? '线路主页显示全局推荐' : '线路主页显示当前线路内容');
+            renderVod();
+        }
+
         function normalizeHomeData(json) {
             let arr = [];
             if (Array.isArray(json)) arr = json;
@@ -625,7 +612,7 @@
                     if (item.cover && existing.cover !== item.cover) { existing.cover = item.cover; changed = true; }
                 }
             });
-            if (changed) localStorage.setItem('starry_vod', JSON.stringify(vodData));
+            if (changed) { try { localStorage.setItem('starry_vod', JSON.stringify(vodData)); } catch(e) {} }
         }
         function loadHomeRecommend() {
             try { const cache = localStorage.getItem('starry_home_recommend'); if (cache) { const arr = normalizeHomeData(JSON.parse(cache)); if (arr.length) homeRecommendData = arr; } } catch (e) {}
@@ -639,7 +626,7 @@
                 const arr = normalizeHomeData(JSON.parse(text));
                 if (!arr.length) throw new Error('数据为空');
                 homeRecommendData = arr; localStorage.setItem('starry_home_recommend', JSON.stringify(arr)); mergeHomeIntoVod();
-                if (isHomeSource()) renderVod();
+                if (isHomeSource() || currentVodCategory === '主页') renderVod();
                 if (!silent) toast(`✅ 主页推荐已更新（${arr.length} 部）`);
             } catch (e) { if (!silent) toast('❌ 更新失败，已使用缓存数据'); }
         }
@@ -653,18 +640,34 @@
         function setTitleMarqueeMode(mode) { titleMarqueeMode = mode; localStorage.setItem('starry_title_marquee_mode', mode); document.querySelectorAll('.marquee-opt').forEach(el => { el.classList.toggle('active', el.dataset.marquee === mode); }); document.querySelectorAll('.media-card').forEach(card => { card.classList.remove('title-scrolling', 'always-scroll'); if (mode === 'always') card.classList.add('always-scroll'); }); toast('标题滚动已设置为：' + (mode==='click'?'点击封面':mode==='always'?'始终滚动':'关闭')); }
         function handleCardClick(e, card) { if (titleMarqueeMode !== 'click') return; const titleEl = card.querySelector('.media-title'); if (!titleEl || !titleEl.classList.contains('long')) return; card.classList.toggle('title-scrolling'); }
 
-        function handleHomeCardClick(e, title) {
-            if (titleMarqueeMode === 'click') { const card = e && e.currentTarget; const titleEl = card && card.querySelector('.media-title'); if (titleEl && titleEl.classList.contains('long')) card.classList.toggle('title-scrolling'); }
-            let homeItem = homeRecommendData.find(v => v.title === title);
-            let series = null;
-            if (homeItem && Array.isArray(homeItem.episodes) && homeItem.episodes.length > 0) {
-                series = vodData.all.find(v => v.title === title && v.source === '✨主页✨');
-                if (!series) { series = { title: homeItem.title, category: homeItem.category, cover: homeItem.cover, content: homeItem.content, episodes: homeItem.episodes, source: '✨主页✨' }; vodData.all.push(series); localStorage.setItem('starry_vod', JSON.stringify(vodData)); }
+        async function handleHomeCardClick(e, title) {
+            if (titleMarqueeMode === 'click') {
+                const card = e && e.currentTarget;
+                const titleEl = card && card.querySelector('.media-title');
+                if (titleEl && titleEl.classList.contains('long')) card.classList.toggle('title-scrolling');
             }
-            if (!series || !series.episodes || series.episodes.length === 0) { const matches = vodData.all.filter(v => v.title && v.title.includes(title)); if (matches.length > 0) { series = matches.find(v => v.source === '🔮提取器') || matches[0]; toast(`🔍 已在「${series.source}」源中为您找到资源`); } }
-            if (!series || !Array.isArray(series.episodes) || series.episodes.length === 0) { toast(`「${title}」暂无播放资源，请先导入对应资源`); return; }
-            if ((series.source || '本地资源') !== currentSource) { currentSource = series.source || '本地资源'; localStorage.setItem('starry_current_source', currentSource); updateTitleUI(); }
-            showVodEpisodes(series.title);
+
+            // 1. 主页推荐本身如果有真实可播剧集，直接进
+            const homeSeries = vodData.all.find(v => v.title === title && v.source === '✨主页✨');
+            if (homeSeries && hasRealEpisodes(homeSeries)) {
+                if ((homeSeries.source || '本地资源') !== currentSource) {
+                    currentSource = '✨主页✨';
+                    localStorage.setItem('starry_current_source', currentSource);
+                    updateTitleUI();
+                }
+                showVodEpisodes(homeSeries.title);
+                return;
+            }
+
+            // 2. 当前线路里如果有同名且可播，直接进
+            const currentSeries = vodData.all.find(v => v.title === title && (v.source || '本地资源') === currentSource);
+            if (currentSeries && hasRealEpisodes(currentSeries)) {
+                await openSeriesDetail(currentSeries.title, currentSeries.source || currentSource);
+                return;
+            }
+
+            // 3. 当前没有资源，按需搜索其它线路
+            await searchOtherSources(title);
         }
 
         function openSourceDialog() {
@@ -677,19 +680,47 @@
             grid.innerHTML = html; document.getElementById('sourceDialog').classList.add('active');
         }
         function closeSourceDialog() { document.getElementById('sourceDialog').classList.remove('active'); }
-        function switchSource(sourceName) { currentSource = sourceName; localStorage.setItem('starry_current_source', currentSource); closeSourceDialog(); currentVodCategory = '全部'; backToVodList(); renderVod(); updateTitleUI(); toast(`已切换至 ${sourceName}`); }
+    
+    async function switchSource(sourceName) {
+    // 清掉其它线路数据，只保留主页
+    vodData.all = (vodData.all || []).filter(v => (v.source || '本地资源') === '✨主页✨');
+    try { localStorage.setItem('starry_vod', JSON.stringify(vodData)); } catch(e) {}
+
+    currentSource = sourceName;
+    localStorage.setItem('starry_current_source', currentSource);
+    closeSourceDialog();
+    currentVodCategory = '主页';
+    backToVodList();
+    updateTitleUI();
+
+    if (isHomeSource()) {
+        renderVod();
+        toast('已切换至 ✨主页✨');
+        return;
+    }
+
+    const cfg = sourcesConfig[sourceName];
+    if (!cfg || !cfg.vodUrl) {
+        renderVod();
+        toast(`线路「${sourceName}」未配置点播地址，请重新导入索引 JSON`);
+        return;
+    }
+
+    // 点击具体线路时始终完整加载该线路所有内容
+    showLoading(`正在加载线路：${sourceName}`);
+    try {
+        await importVodFromUrl(cfg.vodUrl, sourceName);
+        renderVod(); updateTitleUI(); hideLoading();
+        toast(`✅ ${sourceName} 加载完成`);
+    } catch (e) { hideLoading(); toast(`❌ ${sourceName} 加载失败：${e.message}`); }
+}
+
         function updateNavVodText() {
             const navText = document.getElementById('navVodText');
             const navBtn = document.getElementById('navVodBtn');
-            const titleEl = document.getElementById('vodSectionTitle');
             const isHome = isHomeSource() || sourcesList.length === 0;
             if (navText) navText.innerText = isHome ? '主页' : currentSource;
-            if (navBtn) navBtn.title = isHome ? '主页推荐' : `当前线路：${currentSource}`;
-            if (titleEl) {
-                titleEl.innerHTML = isHome
-                    ? `✨主页✨ <i class="fas fa-caret-down" style="font-size:0.8rem;"></i>`
-                    : `🎬 ${escapeHtml(currentSource)} <i class="fas fa-caret-down" style="font-size:0.8rem;"></i>`;
-            }
+            if (navBtn) navBtn.title = isHome ? '主页推荐（点击可切换线路）' : `当前线路：${currentSource}（点击可切换线路）`;
         }
         function updateTitleUI() { updateNavVodText(); }
 
@@ -727,26 +758,34 @@
         }
 
         async function fetchTextWithFallback(url) {
-            url = encodeURI(decodeURI(url));
+            url = decodeURI(url);
             let proxyMode = 'auto';
             const proxySelect = document.getElementById('proxySelect');
             if (proxySelect) proxyMode = proxySelect.value;
+
             const candidates = [];
             const localProxy = 'http://192.168.1.10:5000/proxy?url=';
-            if (proxyMode !== 'direct') candidates.push(localProxy + encodeURIComponent(url));
-            if (url.includes('raw.githubusercontent.com') && !url.includes('gh-proxy')) {
-                candidates.push('https://gh-proxy.org/' + url);
-                candidates.push('https://gh-proxy.com/' + url);
+
+            if (url.startsWith('https://gh-proxy.org/') || url.startsWith('https://gh-proxy.com/')) {
+                candidates.push(url);
+            } else {
+                if (proxyMode !== 'direct') candidates.push(localProxy + encodeURIComponent(url));
+                if (url.includes('raw.githubusercontent.com')) {
+                    candidates.push('https://gh-proxy.org/' + url);
+                    candidates.push('https://gh-proxy.com/' + url);
+                }
+                candidates.push(url);
+                candidates.push(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`);
             }
-            candidates.push(url);
-            candidates.push(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`);
+
             if (proxyMode === 'direct') { candidates.length = 0; candidates.push(url); }
+
             let lastErr = null;
             for (const u of [...new Set(candidates)]) {
                 try {
                     const ctrl = new AbortController();
                     const isLocal = u.startsWith('http://192.168.1.10:5000');
-                    const t = setTimeout(() => ctrl.abort(), isLocal ? 6000 : 12000);
+                    const t = setTimeout(() => ctrl.abort(), isLocal ? 6000 : 15000);
                     const res = await fetch(u, { cache: 'no-store', signal: ctrl.signal });
                     clearTimeout(t);
                     if (res.ok) return await res.text();
@@ -767,7 +806,7 @@
                 let target = liveMap.get(name);
                 if (!target.logo && logo) target.logo = logo;
                 if ((!target.group || target.group === '其他') && group) target.group = group;
-                item.episodes.forEach((ep, idx) => { if (!ep || !ep.url) return; let url = ep.url.trim(); if (!url) return; if (target.lines.some(l => l.url === url)) return; target.lines.push({ name: ep.title || ('线路' + (target.lines.length + 1)), url: url }); });
+                item.episodes.forEach((ep) => { if (!ep || !ep.url) return; let u = ep.url.trim(); if (!u) return; if (target.lines.some(l => l.url === u)) return; target.lines.push({ name: ep.title || ('线路' + (target.lines.length + 1)), url: u }); });
             });
             for (let [name, ch] of liveMap.entries()) {
                 if (ch.lines.length === 0) continue;
@@ -780,7 +819,7 @@
                     if (!existing.source) existing.source = sourceName;
                 } else { currentLive.push(ch); nameIndex.set(name, ch); liveAdded += ch.lines.length; }
             }
-            localStorage.setItem('starry_live', JSON.stringify(currentLive));
+            try { localStorage.setItem('starry_live', JSON.stringify(currentLive)); } catch(e) {}
             liveData = currentLive; renderLiveCategories();
             return { added: liveAdded, total: currentLive.length };
         }
@@ -855,21 +894,40 @@
                 }
 
                 if (json.sources && Array.isArray(json.sources) && json.sources.length > 0) {
-                    toast(`检测到多仓配置，共 ${json.sources.length} 个源，开始拉取...`);
-                    let okLive = 0, okVod = 0, okBili = 0, okMv = 0;
-                    for (let source of json.sources) {
+                    toast(`检测到多仓索引，共 ${json.sources.length} 个源`);
+                    sourcesList = [];
+                    sourcesConfig = {};
+                    json.sources.forEach(source => {
                         let sourceName = source.name || '未知源';
                         if (!sourcesList.includes(sourceName)) sourcesList.push(sourceName);
-                        if (source.liveUrl && source.liveUrl.trim() !== '') { try { let t = await fetchTextWithFallback(source.liveUrl); okLive += await parseAndMergeLive(t, sourceName); } catch(e) { console.error('live失败', e); } }
-                        if (source.vodUrl && source.vodUrl.trim() !== '') { try { await importVodFromUrl(source.vodUrl, sourceName); okVod++; } catch(e) { console.error('vod失败', e); } }
-                        if (source.biliUrl && source.biliUrl.trim() !== '') { try { await importBiliFromUrl(source.biliUrl); okBili++; } catch(e) { console.error('bili失败', e); } }
-                        if (source.mvUrl && source.mvUrl.trim() !== '') { try { await importMvFromUrl(source.mvUrl); okMv++; } catch(e) { console.error('mv失败', e); } }
-                    }
+                        sourcesConfig[sourceName] = {
+                            name: sourceName,
+                            vodUrl: source.vodUrl || source.vod || source.api || source.url || '',
+                            liveUrl: source.liveUrl || source.live || '',
+                            biliUrl: source.biliUrl || source.bili || '',
+                            mvUrl: source.mvUrl || source.mv || ''
+                        };
+                    });
                     localStorage.setItem('starry_sources_list', JSON.stringify(sourcesList));
-                    // 不自动切源，导入完成后弹出线路选择
-                    renderVod(); renderLiveCategories(); renderBili(); updateTitleUI(); hideLoading();
-                    setTimeout(() => openSourceDialog(), 300);
-                    return toast(`多仓导入完成：直播 ${okLive} 条，点播 ${okVod}，B站 ${okBili}，MV ${okMv}`);
+                    localStorage.setItem('starry_sources_config', JSON.stringify(sourcesConfig));
+
+                    // 后台导入直播 / B站 / MV
+                    (async () => {
+                        let liveAdded = 0;
+                        for (const source of json.sources) {
+                            const name = source.name || '未知源';
+                            const cfg = sourcesConfig[name];
+                            if (cfg.liveUrl) { try { const t = await fetchTextWithFallback(cfg.liveUrl); liveAdded += await parseAndMergeLive(t, name); } catch(e) {} }
+                            if (cfg.biliUrl) { try { await importBiliFromUrl(cfg.biliUrl); } catch(e) {} }
+                            if (cfg.mvUrl) { try { await importMvFromUrl(cfg.mvUrl); } catch(e) {} }
+                        }
+                        renderLiveCategories(); renderBili(); renderMVList();
+                        if (liveAdded > 0) toast(`后台补充直播 ${liveAdded} 条线路`);
+                    })();
+
+                    updateTitleUI(); hideLoading();
+                    setTimeout(() => openSourceDialog(), 200);
+                    return toast(`索引导入完成，共 ${sourcesList.length} 条线路，请选择线路`);
                 }
 
                 let msgArr = []; let liveAdded = 0, vodAdded = 0, biliAdded = 0, mvAdded = 0;
@@ -886,8 +944,9 @@
                     });
                     if (liveArr.length > 0) { let r = importLiveFromJsonVodSeries(liveArr, currentSource); liveAdded += r.added; }
                     if (vodArr.length > 0) {
-                        vodArr.forEach(item => { if (item.title && item.episodes) { let existing = vodData.all.find(v => v.title === item.title && v.source === currentSource); if(!existing) { vodData.all.push({ title: item.title, category: item.category || '点播', cover: item.cover || '', content: item.content || '', episodes: item.episodes, source: currentSource }); vodAdded++; } } });
-                        localStorage.setItem('starry_vod', JSON.stringify(vodData)); renderVod();
+                        vodArr.forEach(item => { if (item.title && item.episodes) { let existing = vodData.all.find(v => v.title === item.title && v.source === currentSource); if(!existing) { vodData.all.push({ title: item.title, category: item.category || '点播', cover: item.cover || '', content: item.content || '', episodes: item.episodes, source: currentSource, api: item.api || '', vodId: item.id || '', detailUrl: item.detailUrl || '' }); vodAdded++; } } });
+                        try { localStorage.setItem('starry_vod', JSON.stringify(vodData)); } catch(e) {}
+                        renderVod();
                     }
                 }
                 let biliItems = [];
@@ -905,36 +964,96 @@
                 if (biliAdded > 0) msgArr.push(`B站 ${biliAdded} 个`);
                 if (mvAdded > 0) msgArr.push(`MV ${mvAdded} 首`);
                 hideLoading();
-                if (msgArr.length > 0) {
-                    toast(`导入成功：${msgArr.join('，')}`);
-                    if (sourcesList.length > 0 || vodData.all.length > 0) setTimeout(() => openSourceDialog(), 300);
-                } else toast('导入完成，无新增有效数据');
+                if (msgArr.length > 0) toast(`导入成功：${msgArr.join('，')}`); else toast('导入完成，无新增有效数据');
             } catch(e) { hideLoading(); toast('解析失败: ' + e.message); }
         }
 
+        function extractVodArray(json) {
+            if (!json) return [];
+            if (Array.isArray(json)) return json;
+            if (Array.isArray(json.vodSeries)) return json.vodSeries;
+            if (Array.isArray(json.sites)) return json.sites;
+            if (Array.isArray(json.list)) return json.list;
+            if (Array.isArray(json.data)) return json.data;
+            if (json.data && Array.isArray(json.data.list)) return json.data.list;
+            if (Array.isArray(json.results)) return json.results;
+            if (Array.isArray(json.items)) return json.items;
+            if (json.data && typeof json.data === 'object') {
+                for (const k in json.data) if (Array.isArray(json.data[k])) return json.data[k];
+            }
+            for (const k in json) {
+                if (Array.isArray(json[k]) && json[k].length && typeof json[k][0] === 'object') return json[k];
+            }
+            return [];
+        }
+
         async function importVodFromUrl(url, sourceName = '') {
-            try {
-                let text = await fetchTextWithFallback(url);
-                let json = JSON.parse(text);
-                let arr = json.vodSeries || json.sites || json;
-                if (!Array.isArray(arr)) return 0;
-                let added = 0;
-                arr.forEach(item => {
-                    let originalTitle = item.title || item.name;
-                    if (!originalTitle) return;
-                    let newTitle = sourceName ? `【${sourceName}】${originalTitle}` : originalTitle;
-                    if (!vodData.all.some(v => v.title === newTitle && v.source === sourceName)) {
-                        let episodes = item.episodes || (item.api ? [{ num: 1, title: '播放', url: item.api }] : []);
-                        if (episodes.length > 0) {
-                            vodData.all.push({ title: newTitle, category: item.category || '点播', cover: item.cover || '', content: item.content || '', episodes: episodes, source: sourceName });
-                            added++;
-                        }
-                    }
+            let text = await fetchTextWithFallback(url);
+            let json;
+            try { json = JSON.parse(text); } catch (e) { throw new Error('返回不是合法 JSON'); }
+            let arr = extractVodArray(json);
+            if (!Array.isArray(arr) || arr.length === 0) {
+                throw new Error('未找到剧集数组');
+            }
+            let added = 0;
+            const list = [];
+            arr.forEach(item => {
+                const originalTitle = item.title || item.name || item.vod_name;
+                if (!originalTitle) return;
+                const newTitle = sourceName ? `【${sourceName}】${originalTitle}` : originalTitle;
+
+                let episodes = [];
+                if (Array.isArray(item.episodes)) {
+                    episodes = item.episodes.map((ep, i) => ({
+                        num: ep.num != null ? ep.num : (i + 1),
+                        title: ep.title || ('第' + (ep.num != null ? ep.num : (i + 1)) + '集'),
+                        url: (ep.url || ep.playUrl || '').trim()
+                    })).filter(ep => ep.url && /^https?:\/\//i.test(ep.url));
+                } else if (typeof item.vod_play_url === 'string' && item.vod_play_url.includes('$')) {
+                    item.vod_play_url.split('#').forEach((seg, i) => {
+                        const parts = seg.split('$');
+                        const u = parts.length > 1 ? parts[1] : parts[0];
+                        if (u && /^https?:\/\//i.test(u.trim())) episodes.push({ num: i + 1, title: parts[0] || ('第' + (i + 1) + '集'), url: u.trim() });
+                    });
+                }
+                if (episodes.length === 0 && item.api && /^https?:\/\//i.test(String(item.api).trim())) {
+                    episodes = [{ num: 1, title: '播放', url: String(item.api).trim() }];
+                }
+
+                list.push({
+                    title: newTitle,
+                    category: item.category || item.type_name || '点播',
+                    cover: item.cover || item.vod_pic || item.pic || '',
+                    content: item.content || item.vod_content || item.desc || '',
+                    episodes: episodes,
+                    source: sourceName,
+                    api: item.api || '',
+                    vodId: item.id || item.vod_id || '',
+                    detailUrl: item.detailUrl || ''
                 });
+                added++;
+            });
+
+            // 只保留主页 + 当前线路
+            vodData.all = (vodData.all || []).filter(v => (v.source || '本地资源') === '✨主页✨');
+            vodData.all.push(...list);
+
+            try {
                 localStorage.setItem('starry_vod', JSON.stringify(vodData));
-                renderVod();
-                return added;
-            } catch(e) { console.error('点播拉取失败', url, e); throw e; }
+            } catch (e) {
+                const slim = {
+                    categories: vodData.categories || {},
+                    all: vodData.all.map(v => ({
+                        title: v.title, category: v.category, cover: v.cover, source: v.source,
+                        episodes: (v.episodes || []).map(ep => ({ num: ep.num, title: ep.title, url: ep.url })),
+                        api: v.api || '', vodId: v.vodId || '', detailUrl: v.detailUrl || ''
+                    }))
+                };
+                try { localStorage.setItem('starry_vod', JSON.stringify(slim)); } catch (e2) { console.warn('存储超限，已保留内存数据'); }
+            }
+
+            renderVod();
+            return added;
         }
 
         async function importBiliFromUrl(url) {
@@ -1008,21 +1127,20 @@
                 let namePart = line.slice(0, urlM.index).replace(/[,，\s]+$/, '').trim(); let name = namePart || ('频道' + (currentLive.length + 1));
                 let ch = getOrCreateChannel(name, '', currentGroup); addLine(ch, urlM[1], '线路' + (ch.lines.length + 1));
             }
-            if (addedCount > 0) { liveData = currentLive; localStorage.setItem('starry_live', JSON.stringify(liveData)); renderLiveCategories(); }
+            if (addedCount > 0) { liveData = currentLive; try { localStorage.setItem('starry_live', JSON.stringify(liveData)); } catch(e) {} renderLiveCategories(); }
             return addedCount;
         }
 
         function renderVod() {
             let catBox = document.getElementById('vodCategories'); let grid = document.getElementById('vodGrid');
             if (isHomeSource()) {
-                // 主页模式：隐藏多余分类按钮行，减少一行，整体上移
                 catBox.innerHTML = '';
                 catBox.style.display = 'none';
                 let list = homeRecommendData.length ? homeRecommendData : BUILTIN_HOME_RECOMMEND;
                 if (!list.length) { grid.innerHTML = '<div style="text-align:center;color:#666;padding:20px;grid-column:1/-1;">暂无主页推荐</div>'; return; }
                 grid.innerHTML = list.map((item, idx) => `
                     <div class="media-card ${titleMarqueeMode==='always'?'always-scroll':''}" onclick="handleHomeCardClick(event, '${jsStr(item.title)}')">
-                        <div class="media-thumb"><img src="${item.cover || 'https://picsum.photos/300/400?random=' + idx}" onerror="this.src='https://picsum.photos/300/400?random=' + idx"></div>
+                        <div class="media-thumb"><img src="${getCoverUrl(item, idx, 300, 400)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${encodeURIComponent(item.title || idx)}/300/400'"></div>
                         <div class="media-info">
                             <div class="media-title ${item.title.length > 6 ? 'long gold' : 'gold'}" style="--card-w:${Math.max(80, item.title.length*16)}px;"><span>${escapeHtml(item.title)}</span></div>
                             <div class="media-footer"><span><span class="gold-text">星空影仓</span></span></div>
@@ -1030,58 +1148,268 @@
                     </div>`).join('');
                 return;
             }
+
             catBox.style.display = 'flex';
             let sourceVods = vodData.all.filter(v => (v.source || '本地资源') === currentSource);
-            let cats = ['全部', ...new Set(sourceVods.map(v => v.category || '未分类'))];
-            let htmlCats = `<button class="btn btn-sm ${currentVodCategory==='主页'?'btn-primary':'btn-secondary'}" onclick="switchSource('✨主页✨')">✨主页✨</button>`;
+            let cats = [...new Set(sourceVods.map(v => v.category || '未分类'))];
+
+            let htmlCats = `<button class="btn btn-sm ${currentVodCategory==='主页'?'btn-primary':'btn-secondary'}" style="flex-shrink:0; white-space:nowrap;" onclick="filterVod('主页')">主页</button>`;
             htmlCats += cats.map(c => `<button class="btn btn-sm ${c===currentVodCategory?'btn-primary':'btn-secondary'}" style="flex-shrink:0; white-space:nowrap;" onclick="filterVod('${jsStr(c)}')">${escapeHtml(c)}</button>`).join('');
             catBox.innerHTML = htmlCats;
-            let filtered = currentVodCategory === '全部' ? sourceVods : sourceVods.filter(v => (v.category || '未分类') === currentVodCategory);
-            if(filtered.length === 0) { grid.innerHTML = '<div style="text-align:center;color:#666;padding:20px;grid-column:1/-1;">当前源暂无资源</div>'; return; }
+
+            if (currentVodCategory === '主页') {
+                if (lineHomeMode === 'global') {
+                    let list = homeRecommendData.length ? homeRecommendData : BUILTIN_HOME_RECOMMEND;
+                    grid.innerHTML = list.map((item, idx) => `
+                        <div class="media-card ${titleMarqueeMode==='always'?'always-scroll':''}" onclick="handleHomeCardClick(event, '${jsStr(item.title)}')">
+                            <div class="media-thumb"><img src="${getCoverUrl(item, idx, 300, 400)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${encodeURIComponent(item.title || idx)}/300/400'"></div>
+                            <div class="media-info">
+                                <div class="media-title ${item.title.length > 6 ? 'long gold' : 'gold'}" style="--card-w:${Math.max(80, item.title.length*16)}px;"><span>${escapeHtml(item.title)}</span></div>
+                                <div class="media-footer"><span><span class="gold-text">星空影仓</span></span></div>
+                            </div>
+                        </div>`).join('');
+                    return;
+                }
+                if (sourceVods.length === 0) {
+    grid.innerHTML = '<div style="text-align:center;color:#666;padding:20px;grid-column:1/-1;">当前源暂无资源</div>';
+    return;
+}
+                grid.innerHTML = sourceVods.map((item, idx) => {
+                    const displayTitle = item.title.replace(/^【[^】]+】/, '');
+                    const isLong = displayTitle.length > 6;
+                    const colorClass = isLong ? 'long ' + (Math.random() > 0.5 ? 'gold' : 'purple') : 'gold';
+                    return `
+                    <div class="media-card ${titleMarqueeMode==='always'?'always-scroll':''}" onclick="handleCardClick(event,this);openSeriesDetail('${jsStr(item.title)}', '${jsStr(currentSource)}')">
+                        <div class="media-thumb">
+                            <img src="${getCoverUrl(item, idx, 200, 300)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${encodeURIComponent(item.title || idx)}/200/300'">
+                            <span class="media-badge">${escapeHtml(item.category || '点播')}</span>
+                            <button class="media-delete-btn" onclick="event.stopPropagation();deleteVod('${jsStr(item.title)}')"><i class="fas fa-times"></i></button>
+                        </div>
+                        <div class="media-info">
+                            <div class="media-title ${colorClass}" style="--card-w:${Math.max(80, displayTitle.length * 16)}px;"><span>${escapeHtml(displayTitle)}</span></div>
+                            <div class="media-footer"><span><span class="gold-text">星空影仓</span>(${item.episodes?.length || 0}集)</span></div>
+                        </div>
+                    </div>`;
+                }).join('');
+                return;
+            }
+
+            let filtered = sourceVods.filter(v => (v.category || '未分类') === currentVodCategory);
+            if (filtered.length === 0) {
+                grid.innerHTML = '<div style="text-align:center;color:#666;padding:20px;grid-column:1/-1;">当前分类暂无资源</div>';
+                return;
+            }
             grid.innerHTML = filtered.map((item, idx) => {
                 const displayTitle = item.title.replace(/^【[^】]+】/, '');
                 const isLong = displayTitle.length > 6;
                 const colorClass = isLong ? 'long ' + (Math.random() > 0.5 ? 'gold' : 'purple') : 'gold';
                 return `
-                <div class="media-card ${titleMarqueeMode==='always'?'always-scroll':''}" onclick="handleCardClick(event,this);showVodEpisodes('${jsStr(item.title)}')">
+                <div class="media-card ${titleMarqueeMode==='always'?'always-scroll':''}" onclick="handleCardClick(event,this);openSeriesDetail('${jsStr(item.title)}', '${jsStr(currentSource)}')">
                     <div class="media-thumb">
-                        <img src="${item.cover || 'https://picsum.photos/200/300?random=' + idx}" onerror="this.src='https://picsum.photos/200/300?random=' + idx">
+                        <img src="${getCoverUrl(item, idx, 200, 300)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${encodeURIComponent(item.title || idx)}/200/300'">
                         <span class="media-badge">${escapeHtml(item.category || '点播')}</span>
                         <button class="media-delete-btn" onclick="event.stopPropagation();deleteVod('${jsStr(item.title)}')"><i class="fas fa-times"></i></button>
                     </div>
                     <div class="media-info">
-                        <div class="media-title ${colorClass}" style="--card-w:${Math.max(80, displayTitle.length * 16)}px;">
-                            <span>${escapeHtml(displayTitle)}</span>
-                        </div>
-                        <div class="media-footer">
-                            <span><span class="gold-text">星空影仓</span>(${item.episodes?.length || 0}集)</span>
-                        </div>
+                        <div class="media-title ${colorClass}" style="--card-w:${Math.max(80, displayTitle.length * 16)}px;"><span>${escapeHtml(displayTitle)}</span></div>
+                        <div class="media-footer"><span><span class="gold-text">星空影仓</span>(${item.episodes?.length || 0}集)</span></div>
                     </div>
                 </div>`;
             }).join('');
         }
+        
+     function filterVod(cat) {
+    currentVodCategory = cat;
+    renderVod();
+}  
 
-        function filterVod(cat) { currentVodCategory = cat; renderVod(); }
+        async function openSeriesByTitle(title, source) {
+            let series = vodData.all.find(v => v.title === title && (v.source || '本地资源') === source);
+            if (!series && source === '✨主页✨') {
+                const homeItem = homeRecommendData.find(v => v.title === title);
+                if (homeItem) {
+                    series = { title: homeItem.title, category: homeItem.category, cover: homeItem.cover, content: homeItem.content, episodes: Array.isArray(homeItem.episodes) ? homeItem.episodes : [], source: '✨主页✨' };
+                    vodData.all.push(series);
+                    try { localStorage.setItem('starry_vod', JSON.stringify(vodData)); } catch(e) {}
+                }
+            }
+            if (!series) {
+                const matches = vodData.all.filter(v => v.title && v.title.includes(title));
+                if (matches.length > 0) { series = matches.find(v => v.source === '🔮提取器') || matches[0]; toast(`🔍 已在「${series.source}」源中为您找到资源`); }
+            }
+            if (!series) { toast(`「${title}」暂无播放资源`); return; }
+            if ((series.source || '本地资源') !== currentSource) { currentSource = series.source || '本地资源'; localStorage.setItem('starry_current_source', currentSource); updateTitleUI(); }
+            await openSeriesDetail(series.title, series.source || '本地资源');
+        }
+        
+               async function searchOtherSources(targetTitle) {
+            // 先再查一遍当前内存（防止刚加载过）
+            const localMatch = vodData.all.find(v =>
+                v.title && (v.title === targetTitle || v.title.includes(targetTitle)) && hasRealEpisodes(v)
+            );
+            if (localMatch) {
+                if ((localMatch.source || '本地资源') !== currentSource) {
+                    currentSource = localMatch.source || '本地资源';
+                    localStorage.setItem('starry_current_source', currentSource);
+                    updateTitleUI();
+                }
+                toast(`🔍 已在「${localMatch.source || '本地资源'}」找到资源`);
+                showVodEpisodes(localMatch.title);
+                return;
+            }
+
+            const otherNames = (sourcesList || []).filter(name => name !== currentSource);
+            if (otherNames.length === 0) {
+                toast(`「${targetTitle}」暂无播放资源`);
+                return;
+            }
+
+            showLoading('正在其他线路搜索资源...');
+
+            // 并发拉取其它线路，找到第一个就足够，但仍收集结果方便提示
+            const results = await Promise.all(otherNames.map(async name => {
+                const cfg = sourcesConfig[name];
+                if (!cfg || !cfg.vodUrl) return null;
+                try {
+                    const text = await fetchTextWithFallback(cfg.vodUrl);
+                    const json = JSON.parse(text);
+                    const arr = extractVodArray(json);
+                    if (!Array.isArray(arr)) return null;
+
+                    for (const item of arr) {
+                        const t = String(item.title || item.name || '').trim();
+                        if (!t) continue;
+                        if (t === targetTitle || t.includes(targetTitle) || targetTitle.includes(t)) {
+                            return { source: name, title: t };
+                        }
+                    }
+                } catch (e) {
+                    console.warn('搜索线路失败:', name, e.message);
+                }
+                return null;
+            }));
+
+            hideLoading();
+
+            const found = results.filter(Boolean);
+            if (found.length === 0) {
+                toast(`未在其他线路找到「${targetTitle}」`);
+                return;
+            }
+
+            const first = found[0];
+            toast(found.length > 1
+                ? `🔍 找到 ${found.length} 条线路，已切换至「${first.source}」`
+                : `🔍 已在「${first.source}」找到资源`);
+
+            // 切到对应线路并完整加载
+            await switchSource(first.source);
+
+            // 切换后尝试直接进详情
+            await openSeriesByTitle(first.title, first.source);
+        } 
+
+        async function openSeriesDetail(key, source) {
+            const list = vodData.all.filter(v => (v.source || '本地资源') === source);
+            let series = list.find(v => v.title === key || (v.vodId && String(v.vodId) === String(key)));
+            if (!series) { toast('未找到该剧条目'); return; }
+            if (hasRealEpisodes(series)) { showVodEpisodes(series.title); return; }
+
+            if (series.detailUrl || series.api || series.vodId) {
+                showLoading('正在加载剧集...');
+                try {
+                    await loadSeriesEpisodes(series);
+                    hideLoading();
+                    if (hasRealEpisodes(series)) showVodEpisodes(series.title);
+                    else toast('该剧暂无可用剧集');
+                } catch (e) { hideLoading(); toast('剧集加载失败：' + e.message); }
+                return;
+            }
+            toast(`「${series.title}」暂无播放资源`);
+        }
+
+        async function loadSeriesEpisodes(series) {
+            const detailUrl = series.detailUrl || series.api;
+            if (!detailUrl) return;
+            let text = await fetchTextWithFallback(detailUrl);
+            let json = JSON.parse(text);
+            let arr = json.vodSeries || json.list || json.data || (Array.isArray(json) ? json : []);
+            if (!Array.isArray(arr)) arr = [];
+            const plainTitle = series.title.replace(/^【[^】]+】/, '');
+            const found = arr.find(x =>
+                (x.id && series.vodId && String(x.id) === String(series.vodId)) ||
+                (x.title || x.name) === plainTitle
+            );
+            if (!found) return;
+            series.episodes = (found.episodes || [])
+                .map((ep, i) => ({ num: ep.num != null ? ep.num : (i + 1), title: ep.title || ('第' + (i + 1) + '集'), url: ep.url || ep.playUrl || '' }))
+                .filter(ep => ep.url && /^https?:\/\//i.test(ep.url.trim()));
+            series.content = found.content || series.content || '';
+            if (!series.cover && found.cover) series.cover = found.cover;
+            try { localStorage.setItem('starry_vod', JSON.stringify(vodData)); } catch(e) {}
+        }
+
+        function renderEpisodeGrid(series) {
+            const epGrid = document.getElementById('vodEpisodesGrid');
+            if (!series || !Array.isArray(series.episodes)) { epGrid.innerHTML = ''; return; }
+            let list = series.episodes.map((ep, index) => ({ ep, index }));
+            if (episodeReverse) list.reverse();
+
+            epGrid.innerHTML = list.map(({ ep, index }) => {
+                const hasUrl = ep.url && /^https?:\/\//i.test(ep.url.trim());
+                return `<span class="episode-item" ${hasUrl ? `onclick="playVodEpisode('${jsStr(series.title)}', ${index})"` : 'style="opacity:.5;cursor:not-allowed;"'}>
+                    <span class="ep-num">${ep.num || (index + 1)}</span> ${escapeHtml(ep.title || '第' + (index + 1) + '集')}
+                </span>`;
+            }).join('');
+
+            const btn = document.getElementById('episodeReverseBtn');
+            if (btn) btn.innerText = episodeReverse ? '⇅ 正序' : '⇅ 倒序';
+        }
+
+        function toggleEpisodeReverse() {
+            episodeReverse = !episodeReverse;
+            if (!currentSeriesId) return;
+            const s = vodData.all.find(x => x.title === currentSeriesId && (x.source || '本地资源') === currentSource);
+            if (!s) return;
+            renderEpisodeGrid(s);
+        }
+
         function showVodEpisodes(title) {
             let s = vodData.all.find(x => x.title === title && (x.source || '本地资源') === currentSource); if (!s) return;
             currentSeriesId = title;
-            document.getElementById('vodCategories').style.display = 'none'; document.getElementById('vodGrid').style.display = 'none'; document.getElementById('vodEpisodesArea').style.display = 'block';
+            document.getElementById('vodCategories').style.display = 'none';
+            document.getElementById('vodGrid').style.display = 'none';
+            document.getElementById('vodEpisodesArea').style.display = 'block';
             document.getElementById('currentSeriesTitle').innerText = s.title.replace(/^【[^】]+】/, '');
             document.getElementById('currentSeriesCategory').innerText = s.category || '未分类';
             document.getElementById('episodeCount').innerText = `共 ${s.episodes.length} 集`;
             document.getElementById('currentSeriesContent').innerText = s.content ? '📝 ' + s.content.substring(0, 80) : '';
-            let coverImg = document.getElementById('episodesCover'); if (s.cover && s.cover.startsWith('http')) { coverImg.src = s.cover; coverImg.style.display = 'block'; } else { coverImg.style.display = 'none'; }
-            let epGrid = document.getElementById('vodEpisodesGrid');
-            epGrid.innerHTML = s.episodes.map((ep, index) => `<span class="episode-item" onclick="playVodEpisode('${jsStr(s.title)}', ${index})"><span class="ep-num">${ep.num || (index + 1)}</span> ${escapeHtml(ep.title || '第'+(index+1)+'集')}</span>`).join('');
+            let coverImg = document.getElementById('episodesCover');
+            if (s.cover && s.cover.startsWith('http')) { coverImg.src = s.cover; coverImg.style.display = 'block'; } else { coverImg.style.display = 'none'; }
+            renderEpisodeGrid(s);
         }
-        function backToVodList() { currentSeriesId = null; document.getElementById('vodGrid').style.display = 'grid'; document.getElementById('vodEpisodesArea').style.display = 'none'; renderVod(); }
+
+        function backToVodList() {
+            currentSeriesId = null;
+            document.getElementById('vodGrid').style.display = 'grid';
+            document.getElementById('vodEpisodesArea').style.display = 'none';
+            renderVod();
+        }
+
         function playVodEpisode(title, index, isAuto) {
             let s = vodData.all.find(x => x.title === title && (x.source || '本地资源') === currentSource); if (!s || !s.episodes[index]) return;
-            let ep = s.episodes[index]; if (!ep.url) return toast('该剧集暂无播放地址');
+            let ep = s.episodes[index];
+            if (!ep.url || !/^https?:\/\//i.test(ep.url.trim())) return toast('该剧集暂无播放地址');
             openPlayer(ep.url, `${s.title} - ${ep.title || '第'+(index+1)+'集'}`, { type: 'vod', seriesTitle: s.title, source: s.source || '本地资源', index: index });
             if (isAuto) toast('▶ 自动播放第 ' + (index + 1) + ' 集');
         }
-        function deleteVod(title) { if (!confirm(`确定要删除「${title}」吗？`)) return; vodData.all = vodData.all.filter(v => !(v.title === title && (v.source || '本地资源') === currentSource)); localStorage.setItem('starry_vod', JSON.stringify(vodData)); renderVod(); }
+
+        function deleteVod(title) {
+            if (!confirm(`确定要删除「${title}」吗？`)) return;
+            vodData.all = vodData.all.filter(v => !(v.title === title && (v.source || '本地资源') === currentSource));
+            try { localStorage.setItem('starry_vod', JSON.stringify(vodData)); } catch(e) {}
+            renderVod();
+        }
 
         function renderLiveCategories() {
             let list = document.getElementById('liveList'); document.getElementById('liveBackBtn').style.display = 'none'; document.getElementById('liveTitle').innerText = '全部分类'; currentLiveGroup = null;
@@ -1128,7 +1456,7 @@
             biliData = JSON.parse(localStorage.getItem('starry_bili') || '[]');
             let grid = document.getElementById('biliGrid');
             if (biliData.length === 0) { grid.innerHTML = '<div style="text-align:center;color:#666;padding:20px;">暂无B站数据</div>'; return; }
-            grid.innerHTML = biliData.map((item, idx) => `<div class="media-card" onclick="openPlayer('https://player.bilibili.com/player.html?bvid=${jsStr(item.bvid)}&page=1', 'B站视频')"><div class="media-thumb"><img src="${item.cover || 'https://picsum.photos/200/300?random='+idx}" onerror="this.src='https://picsum.photos/200/300?random='+idx"><span class="media-badge" style="background:#fb7299;">B站</span>${item.category ? `<span style="position:absolute;top:4px;right:4px;background:rgba(0,0,0,0.6);color:#fff;padding:2px 6px;border-radius:4px;font-size:0.55rem;">${escapeHtml(item.category)}</span>` : ''}</div><div class="media-info"><div class="media-title gold"><span>${escapeHtml(item.title || 'B站视频')}</span></div></div></div>`).join('');
+            grid.innerHTML = biliData.map((item, idx) => `<div class="media-card" onclick="openPlayer('https://player.bilibili.com/player.html?bvid=${jsStr(item.bvid)}&page=1', 'B站视频')"><div class="media-thumb"><img src="${getCoverUrl(item, idx, 200, 300)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${encodeURIComponent(item.bvid || idx)}/200/300'"><span class="media-badge" style="background:#fb7299;">B站</span>${item.category ? `<span style="position:absolute;top:4px;right:4px;background:rgba(0,0,0,0.6);color:#fff;padding:2px 6px;border-radius:4px;font-size:0.55rem;">${escapeHtml(item.category)}</span>` : ''}</div><div class="media-info"><div class="media-title gold"><span>${escapeHtml(item.title || 'B站视频')}</span></div></div></div>`).join('');
         }
 
         function renderMVList() {
@@ -1136,7 +1464,7 @@
             if (singers.length === 0) { list.innerHTML = '<div class="mv-empty">暂无MV数据，请先导入</div>'; document.getElementById('mvPlayerArea').innerHTML = `<div class="mv-empty"><i class="fas fa-music" style="font-size:2rem;"></i><div>点击左侧歌手查看歌曲</div></div>`; return; }
             if (currentMvSinger && mvObj[currentMvSinger]) { showMvSingerSongs(currentMvSinger); return; }
             let html = `<div class="mv-cate-title"><i class="fas fa-users"></i> 歌手分类</div><div class="mv-singer-list">`;
-            singers.forEach((name, i) => { const list2 = mvObj[name] || []; const cover = (list2[0] && (list2[0].cover || list2[0].img)) || `https://picsum.photos/96/96?random=${i}`; html += `<div class="mv-singer-card" onclick="selectMvSinger('${encodeURIComponent(name)}')"><img class="mv-singer-avatar" src="${escapeHtml(cover)}" onerror="this.onerror=null;this.src='https://picsum.photos/96/96?random=${i}'" loading="lazy"><div class="mv-singer-info"><div class="mv-singer-name">${escapeHtml(name)}</div><div class="mv-singer-count">${list2.length} 首</div></div></div>`; });
+            singers.forEach((name, i) => { const list2 = mvObj[name] || []; const cover = (list2[0] && (list2[0].cover || list2[0].img)) || `https://picsum.photos/seed/${encodeURIComponent(name || i)}/96/96`; html += `<div class="mv-singer-card" onclick="selectMvSinger('${encodeURIComponent(name)}')"><img class="mv-singer-avatar" src="${escapeHtml(cover)}" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${encodeURIComponent(name || i)}/96/96'" loading="lazy" decoding="async"><div class="mv-singer-info"><div class="mv-singer-name">${escapeHtml(name)}</div><div class="mv-singer-count">${list2.length} 首</div></div></div>`; });
             html += `</div>`; list.innerHTML = html;
             document.getElementById('mvPlayerArea').innerHTML = `<div class="mv-empty"><i class="fas fa-music" style="font-size:2rem;"></i><div>点击左侧歌手查看歌曲</div></div>`;
         }
@@ -1145,7 +1473,7 @@
             let list = document.getElementById('mvList'); let mvObj = JSON.parse(localStorage.getItem('starry_mv') || '{}'); let songs = mvObj[singer] || [];
             let html = `<button class="mv-songs-back" onclick="backToMvSingers()"><i class="fas fa-arrow-left"></i> 返回歌手</button><div class="mv-cate-title">${escapeHtml(singer)}（${songs.length} 首）</div>`;
             if (songs.length === 0) html += `<div class="mv-empty">该歌手暂无歌曲</div>`;
-            else { songs.forEach((item, i) => { let coverImg = item.cover || item.img || `https://picsum.photos/84/84?random=${i}`; let durationStr = item.duration || ''; let playUrl = item.url && item.url.trim() !== '' ? item.url.trim() : (item.id ? `https://cfss.cc/api/kg/${item.id}.mp4` : ''); html += `<div class="mv-item" id="mv-item-${i}" onclick="playMV('${jsStr(playUrl)}', '${jsStr(item.title)}', '${jsStr(singer)}', ${i})"><img class="mv-cover" src="${coverImg}" onerror="this.src='https://picsum.photos/84/84?random=${i}'"><div class="mv-item-info"><div class="mv-song-title">${escapeHtml(item.title)}</div><div class="mv-song-meta">${durationStr ? `<span><i class="far fa-clock"></i> ${escapeHtml(durationStr)}</span>` : '<span>点击播放</span>'}</div></div></div>`; }); }
+            else { songs.forEach((item, i) => { let coverImg = item.cover || item.img || `https://picsum.photos/seed/${encodeURIComponent((item.title || singer || i))}/84/84`; let durationStr = item.duration || ''; let playUrl = item.url && item.url.trim() !== '' ? item.url.trim() : (item.id ? `https://cfss.cc/api/kg/${item.id}.mp4` : ''); html += `<div class="mv-item" id="mv-item-${i}" onclick="playMV('${jsStr(playUrl)}', '${jsStr(item.title)}', '${jsStr(singer)}', ${i})"><img class="mv-cover" src="${coverImg}" onerror="this.src='https://picsum.photos/seed/${encodeURIComponent((item.title || singer || i))}/84/84'" loading="lazy" decoding="async"><div class="mv-item-info"><div class="mv-song-title">${escapeHtml(item.title)}</div><div class="mv-song-meta">${durationStr ? `<span><i class="far fa-clock"></i> ${escapeHtml(durationStr)}</span>` : '<span>点击播放</span>'}</div></div></div>`; }); }
             list.innerHTML = html;
             document.getElementById('mvPlayerArea').innerHTML = `<div class="mv-empty"><i class="fas fa-play-circle" style="font-size:2rem;color:#4CAF50;"></i><div>点击左侧歌曲开始播放</div></div>`;
         }
@@ -1206,7 +1534,7 @@
         function showBgSelector() { document.getElementById('bgSelectorModal').classList.add('active'); }
         function closeBgSelector() { document.getElementById('bgSelectorModal').classList.remove('active'); }
         function setBackground(url) { if (url) document.body.style.background = `url('${url}') center/cover fixed`; else document.body.style.background = '#0f172a'; closeBgSelector(); }
-        function exportData() { let data = { vod: vodData, live: liveData, bili: biliData, mv: mvData, sourcesList: sourcesList, currentSource: currentSource, currentLiveSource: currentLiveSource }; let blob = new Blob([JSON.stringify(data, null, 2)], {type:'application/json'}); let a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'starry_backup_' + Date.now() + '.json'; a.click(); toast('导出成功'); }
+        function exportData() { let data = { vod: vodData, live: liveData, bili: biliData, mv: mvData, sourcesList: sourcesList, sourcesConfig: sourcesConfig, currentSource: currentSource, currentLiveSource: currentLiveSource }; let blob = new Blob([JSON.stringify(data, null, 2)], {type:'application/json'}); let a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'starry_backup_' + Date.now() + '.json'; a.click(); toast('导出成功'); }
         function importData(e) {
             let file = e.target.files[0]; if(!file) return;
             let reader = new FileReader();
@@ -1214,8 +1542,11 @@
                 try {
                     let data = JSON.parse(ev.target.result);
                     if(data.vod) vodData = data.vod; if(data.live) liveData = data.live; if(data.bili) biliData = data.bili; if(data.mv) mvData = data.mv;
-                    if(data.sourcesList) sourcesList = data.sourcesList; if(data.currentSource) currentSource = data.currentSource; if(data.currentLiveSource) currentLiveSource = data.currentLiveSource;
-                    localStorage.setItem('starry_vod', JSON.stringify(vodData)); localStorage.setItem('starry_live', JSON.stringify(liveData)); localStorage.setItem('starry_bili', JSON.stringify(biliData)); localStorage.setItem('starry_mv', JSON.stringify(mvData)); localStorage.setItem('starry_sources_list', JSON.stringify(sourcesList)); localStorage.setItem('starry_current_source', currentSource); localStorage.setItem('starry_current_live_source', currentLiveSource);
+                    if(data.sourcesList) sourcesList = data.sourcesList; if(data.sourcesConfig) sourcesConfig = data.sourcesConfig;
+                    if(data.currentLiveSource) currentLiveSource = data.currentLiveSource;
+                    currentSource = '✨主页✨';
+                    vodData.all = (vodData.all || []).filter(v => (v.source || '本地资源') === '✨主页✨');
+                    localStorage.setItem('starry_vod', JSON.stringify(vodData)); localStorage.setItem('starry_live', JSON.stringify(liveData)); localStorage.setItem('starry_bili', JSON.stringify(biliData)); localStorage.setItem('starry_mv', JSON.stringify(mvData)); localStorage.setItem('starry_sources_list', JSON.stringify(sourcesList)); localStorage.setItem('starry_sources_config', JSON.stringify(sourcesConfig)); localStorage.setItem('starry_current_source', currentSource); localStorage.setItem('starry_current_live_source', currentLiveSource);
                     renderVod(); renderLiveCategories(); renderBili(); renderMVList(); updateTitleUI(); document.getElementById('liveSectionTitle').innerHTML = `📡 ${escapeHtml(currentLiveSource)} <i class="fas fa-caret-down" style="font-size:0.8rem;"></i>`; toast('导入成功');
                 } catch(err) { toast('导入失败: 格式错误'); }
             };
@@ -1223,7 +1554,7 @@
         }
         function showRemoteImportDialog() { let url = prompt('请输入托管平台 JSON 链接'); if (!url) return; showLoading('正在加载托管数据...'); fetchTextWithFallback(url.trim()).then(text => processImportData(text, url.trim())).catch(e => { hideLoading(); toast('加载失败: ' + e.message); }); }
         function clearCategoryData(type) {
-            if (type === 'vod' || type === 'all') { localStorage.removeItem('starry_vod'); localStorage.removeItem('starry_current_source'); vodData = { categories: {}, all: [] }; currentSource = '✨主页✨'; }
+            if (type === 'vod' || type === 'all') { localStorage.removeItem('starry_vod'); localStorage.removeItem('starry_current_source'); localStorage.removeItem('starry_sources_config'); vodData = { categories: {}, all: [] }; currentSource = '✨主页✨'; sourcesConfig = {}; }
             if (type === 'live' || type === 'all') { localStorage.removeItem('starry_live'); localStorage.removeItem('starry_current_live_source'); liveData = []; currentLiveSource = '本地资源'; }
             if (type === 'bili' || type === 'all') { localStorage.removeItem('starry_bili'); biliData = []; }
             if (type === 'mv' || type === 'all') { localStorage.removeItem('starry_mv'); mvData = {}; currentMvSinger = null; }
@@ -1231,8 +1562,16 @@
             renderVod(); renderLiveCategories(); renderBili(); renderMVList(); updateTitleUI();
             toast(type === 'all' ? '已清除全部数据' : '已清除对应分类数据');
         }
+        
+             function keepOnlyHomeInStorage() {
+            vodData.all = (vodData.all || []).filter(v => (v.source || '本地资源') === '✨主页✨');
+            try { localStorage.setItem('starry_vod', JSON.stringify(vodData)); } catch(e) {}
+            currentSource = '✨主页✨';
+            localStorage.setItem('starry_current_source', currentSource);
+        }
+        window.addEventListener('pagehide', keepOnlyHomeInStorage);
+        window.addEventListener('beforeunload', keepOnlyHomeInStorage);
 
-        /* ===== 导航切换 & 初始化 ===== */
         document.querySelectorAll('.nav-item').forEach(btn => {
             btn.addEventListener('click', () => {
                 document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('active'));
@@ -1240,10 +1579,16 @@
                 document.querySelectorAll('.content-panel').forEach(p => p.classList.remove('active'));
                 const panel = document.getElementById(btn.dataset.panel + 'Panel');
                 if (panel) panel.classList.add('active');
+
+                if (btn.dataset.panel === 'vod') {
+                    const hasOtherSource = (vodData.all || []).some(v => v.source && v.source !== '✨主页✨');
+                    if (sourcesList.length > 0 || hasOtherSource) {
+                        openSourceDialog();
+                    }
+                }
             });
         });
 
-        // 初始化
         updateAutoNextUI();
         updateNavVodText();
         loadHomeRecommend();
@@ -1252,15 +1597,24 @@
         renderBili();
         renderMVList();
         renderLocalList();
+
         const bufferSlider = document.getElementById('bufferTargetSlider');
         if (bufferSlider) {
             const saved = localStorage.getItem('starry_buffer_target') || '60';
             bufferSlider.value = saved;
-            document.getElementById('bufferValueLabel').innerText = saved + '秒';
+            const label = document.getElementById('bufferValueLabel');
+            if (label) label.innerText = saved + '秒';
         }
+
         document.querySelectorAll('.marquee-opt[data-marquee]').forEach(el => {
             el.classList.toggle('active', el.dataset.marquee === titleMarqueeMode);
         });
+
+        document.querySelectorAll('.marquee-opt[data-home-mode]').forEach(el => {
+            el.classList.toggle('active', el.dataset.homeMode === lineHomeMode);
+        });
     </script>
 </body>
-</html>
+</html>   
+
+     
