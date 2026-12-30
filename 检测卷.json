@@ -1,0 +1,255 @@
+{
+  "title": "八上期末综合测试（截图整理版）",
+  "questions": [
+    {
+      "type": "choice",
+      "category": "分式概念",
+      "source": "期末测试第1题",
+      "prompt": "下列各式 $\\dfrac{1}{x}$，$\\dfrac{x}{3}$，$\\dfrac{4}{3b^2+5}$，$\\dfrac{5}{\\pi}$，$-\\dfrac{7xy}{x^2}$ 是分式的有（ ）个。",
+      "options": ["5", "4", "3", "2"],
+      "answer": "3",
+      "knowledge": "分式的定义：分母中含有字母",
+      "explanation": "分式有 $\\dfrac{1}{x}$，$\\dfrac{4}{3b^2+5}$，$-\\dfrac{7xy}{x^2}$，共 3 个。$\\dfrac{x}{3}$ 和 $\\dfrac{5}{\\pi}$ 分母不含字母，是整式。",
+      "tip": "$\\pi$ 是常数，不是字母。"
+    },
+    {
+      "type": "choice",
+      "category": "轴对称图形",
+      "source": "期末测试第2题",
+      "prompt": "下列体育运动的图标中，是轴对称图形的是（ ）。",
+      "options": ["A. 自行车", "B. 举重", "C. 击剑", "D. 游泳"],
+      "answer": "B. 举重",
+      "knowledge": "轴对称图形的判断",
+      "explanation": "举重图标可以找到一条竖直直线，使直线两旁部分完全重合，是轴对称图形；其余三个找不到这样的直线。",
+      "tip": "注意区分轴对称和中心对称。"
+    },
+    {
+      "type": "choice",
+      "category": "坐标与对称",
+      "source": "期末测试第3题",
+      "prompt": "在平面直角坐标系中，点 $M(-3,2)$ 关于 $y$ 轴对称的点的坐标为（ ）。",
+      "options": ["(-3,-2)", "(-2,-3)", "(3,2)", "(3,-2)"],
+      "answer": "(3,2)",
+      "knowledge": "关于 y 轴对称：横坐标变号，纵坐标不变",
+      "explanation": "关于 y 轴对称，横坐标变为相反数，纵坐标不变，所以 $(-3,2)$ 变为 $(3,2)$。",
+      "tip": "关于 x 轴对称是纵坐标变号；关于 y 轴对称是横坐标变号。"
+    },
+    {
+      "type": "choice",
+      "category": "整式运算",
+      "source": "期末测试第4题",
+      "prompt": "下列计算错误的是（ ）。",
+      "options": [
+        "$a^3 \\cdot a^2=a^5$",
+        "$a^3+a^3=2a^3$",
+        "$(2a)^3=6a^3$",
+        "$a^8 \\div a^4=a^4$"
+      ],
+      "answer": "$(2a)^3=6a^3$",
+      "knowledge": "同底数幂乘法、合并同类项、积的乘方、同底数幂除法",
+      "explanation": "$(2a)^3=8a^3$，不是 $6a^3$，所以 C 错误。",
+      "tip": "积的乘方：$(ab)^n=a^n b^n$，系数也要乘方。"
+    },
+    {
+      "type": "choice",
+      "category": "三角形三边关系",
+      "source": "期末测试第5题",
+      "prompt": "两根木棒的长分别是 $5\\mathrm{cm}$ 和 $11\\mathrm{cm}$，要选择第三根木棒，将它们首尾相接钉成一个三角形，则第三根木棒长的取值可能是（ ）。",
+      "options": ["16cm", "7cm", "6cm", "5cm"],
+      "answer": "7cm",
+      "knowledge": "三角形三边关系：两边之差 < 第三边 < 两边之和",
+      "explanation": "$11-5<x<11+5$，即 $6<x<16$，选项中只有 7cm 满足。",
+      "tip": "不能取等号，等于时三点共线。"
+    },
+    {
+      "type": "choice",
+      "category": "尺规作图与全等",
+      "source": "期末测试第6题",
+      "prompt": "用直尺和圆规作一个角的角平分线的示意图如图所示，其中说明 $\\triangle COE \\cong \\triangle DOE$ 的依据是（ ）。",
+      "options": ["SSS", "SAS", "ASA", "AAS"],
+      "answer": "SSS",
+      "knowledge": "角平分线尺规作图与 SSS 全等判定",
+      "explanation": "作图过程中 $OC=OD$，$CE=DE$，$OE=OE$，所以 $\\triangle OCE \\cong \\triangle ODE$（SSS），从而 $\\angle COE=\\angle DOE$。",
+      "tip": "尺规作角平分线用的是 SSS。"
+    },
+    {
+      "type": "choice",
+      "category": "直角三角形性质",
+      "source": "期末测试第7题",
+      "prompt": "在 $Rt\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$\\angle A=30^\\circ$，$CD\\perp AB$ 于点 $D$，$CE=CB$，若 $BD=1.5$，则 $CE$ 的长为（ ）。",
+      "options": ["1.5", "3", "4.5", "6"],
+      "answer": "3",
+      "knowledge": "30° 直角三角形、等边/等腰转化",
+      "explanation": "$\\angle B=60^\\circ$，$\\angle BCD=30^\\circ$，所以 $BC=2BD=3$。又 $CE=CB$，所以 $CE=3$。",
+      "tip": "含 30° 的直角三角形中，30° 所对直角边是斜边的一半。"
+    },
+    {
+      "type": "choice",
+      "category": "分式方程应用",
+      "source": "期末测试第8题",
+      "prompt": "绫布和罗布共 3 丈（1 丈=10 尺），分别全部售出收入 896 文，且各售一尺共收入 120 文。设绫布有 $x$ 尺，则下列方程正确的是（ ）。",
+      "options": [
+        "$\\dfrac{896}{x}+\\dfrac{896}{120-x}=3$",
+        "$\\dfrac{896}{x}+\\dfrac{896}{30-x}=120$",
+        "$\\dfrac{896}{x}+\\dfrac{896}{3-x}=120$",
+        "$\\dfrac{896}{x}+\\dfrac{896}{120-x}=30$"
+      ],
+      "answer": "$\\dfrac{896}{x}+\\dfrac{896}{30-x}=120$",
+      "knowledge": "分式方程建模",
+      "explanation": "总长 $3\\times 10=30$ 尺，罗布为 $(30-x)$ 尺。单价和为 $\\dfrac{896}{x}+\\dfrac{896}{30-x}=120$。",
+      "tip": "先把 3 丈换算成 30 尺。"
+    },
+    {
+      "type": "choice",
+      "category": "幂的运算",
+      "source": "期末测试第9题",
+      "prompt": "若 $2^n+2^n+2^n+2^n=2^6$，则 $n=$（ ）。",
+      "options": ["2", "3", "4", "5"],
+      "answer": "4",
+      "knowledge": "合并同类项与同底数幂",
+      "explanation": "左边 $=4\\times 2^n=2^2\\times 2^n=2^{n+2}$，所以 $n+2=6$，$n=4$。",
+      "tip": "4 个 $2^n$ 相加是 $4\\times 2^n$，不是 $2^{4n}$。"
+    },
+    {
+      "type": "choice",
+      "category": "因式分解与整数解",
+      "source": "期末测试第10题",
+      "prompt": "已知关于 $x$ 的整式 $x^2+mx+6=(x+a)(x+b)$，其中 $a,b$ 为整数，能使这个等式成立的 $m$ 的值共有（ ）个。",
+      "options": ["5个", "4个", "3个", "2个"],
+      "answer": "4个",
+      "knowledge": "十字相乘与整数因数分解",
+      "explanation": "$m=a+b$，$ab=6$。整数对 $(a,b)$ 为 $(1,6),(6,1),(-1,-6),(-6,-1),(2,3),(3,2),(-2,-3),(-3,-2)$，所以 $m=\\pm 7$ 或 $\\pm 5$，共 4 个值。",
+      "tip": "$m$ 是不同取值，不是数对个数。"
+    },
+    {
+      "type": "input",
+      "category": "直角三角形",
+      "source": "期末测试第11题",
+      "prompt": "在直角三角形中，一个锐角为 $38^\\circ$，则另一个锐角等于多少度？",
+      "answer": "52",
+      "knowledge": "直角三角形两锐角互余",
+      "explanation": "$90-38=52$。",
+      "tip": "填数字即可。"
+    },
+    {
+      "type": "input",
+      "category": "分式值为零",
+      "source": "期末测试第12题",
+      "prompt": "若分式 $\\dfrac{x^2-1}{x+1}$ 的值为 0，则 $x$ 的值为多少？",
+      "answer": "1",
+      "knowledge": "分式值为零：分子为 0 且分母不为 0",
+      "explanation": "$x^2-1=0$ 得 $x=\\pm 1$；又 $x+1\\ne 0$，所以 $x\\ne -1$，故 $x=1$。",
+      "tip": "一定要检验分母不为 0。"
+    },
+    {
+      "type": "input",
+      "category": "因式分解",
+      "source": "期末测试第13题",
+      "prompt": "分解因式：$3x^2-27=$？",
+      "answer": "3(x+3)(x-3)",
+      "knowledge": "提公因式 + 平方差公式",
+      "explanation": "$3x^2-27=3(x^2-9)=3(x+3)(x-3)$。",
+      "tip": "输入格式如 3(x+3)(x-3)。"
+    },
+    {
+      "type": "input",
+      "category": "分式化简",
+      "source": "期末测试第14题",
+      "prompt": "计算 $\\dfrac{3x}{x-1}-\\dfrac{3}{x-1}$ 的结果是多少？",
+      "answer": "3",
+      "knowledge": "同分母分式减法",
+      "explanation": "$\\dfrac{3x-3}{x-1}=\\dfrac{3(x-1)}{x-1}=3$。",
+      "tip": "结果要约分。"
+    },
+    {
+      "type": "input",
+      "category": "因式分解应用",
+      "source": "期末测试第15题",
+      "prompt": "利用因式分解计算：$2026\\times 2027-2027^2=$？",
+      "answer": "-2027",
+      "knowledge": "提公因式简化计算",
+      "explanation": "原式 $=2027\\times(2026-2027)=2027\\times(-1)=-2027$。",
+      "tip": "填 -2027。"
+    },
+    {
+      "type": "input",
+      "category": "等边三角形与全等",
+      "source": "期末测试第16题",
+      "prompt": "在等边三角形 $ABC$ 中，$D,E$ 分别是 $AC,BC$ 上的动点（不在端点），且 $AD=CE$，$AE$ 交 $BD$ 于点 $F$，则 $\\angle AFB$ 的大小为多少度？",
+      "answer": "120",
+      "knowledge": "等边三角形 + SAS 全等 + 外角",
+      "explanation": "$\\triangle ABD \\cong \\triangle CAE$（SAS），得 $\\angle ABD=\\angle CAE$。$\\angle AFD=\\angle BAE+\\angle ABD=60^\\circ$，所以 $\\angle AFB=180-60=120^\\circ$。",
+      "tip": "填 120。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线性质",
+      "source": "期末测试第17题",
+      "prompt": "在 $\\triangle ABC$ 中，$\\angle B=90^\\circ$，尺规作图得 $CD$ 平分 $\\angle ACB$ 交 $AB$ 于 $D$。若 $S_{\\triangle ACD}=6$，$AC=4$，则 $BD$ 的长为多少？",
+      "answer": "3",
+      "knowledge": "角平分线上的点到两边距离相等 + 面积求高",
+      "explanation": "过 $D$ 作 $DM\\perp AC$，由面积得 $DM=3$。角平分线性质得 $DB=DM=3$。",
+      "tip": "填 3。"
+    },
+    {
+      "type": "input",
+      "category": "规律探究",
+      "source": "期末测试第18题",
+      "prompt": "观察：$2^2-1^2=2+1=3$；$4^2-3^2+2^2-1^2=4+3+2+1=10$；$6^2-5^2+4^2-3^2+2^2-1^2=6+5+4+3+2+1=21$。则 $(2n)^2-(2n-1)^2+\\cdots+4^2-3^2+2^2-1^2$ 的结果为？（用 n 表示，输入如 2n^2+n）",
+      "answer": "2n^2+n",
+      "knowledge": "平方差规律与等差数列求和",
+      "explanation": "原式 $=2n+(2n-1)+\\cdots+2+1=\\dfrac{(1+2n)2n}{2}=n(2n+1)=2n^2+n$。",
+      "tip": "输入格式：2n^2+n。"
+    },
+    {
+      "type": "multi",
+      "category": "解分式方程",
+      "source": "期末测试第19(1)题",
+      "prompt": "解方程 $\\dfrac{4}{x}=\\dfrac{5}{x+2}$，依次填写：解得的 $x$ 值、检验时 $x(x+2)$ 的值。",
+      "answers": ["8", "80"],
+      "knowledge": "分式方程去分母与检验",
+      "explanation": "$4(x+2)=5x$，得 $x=8$。检验 $x(x+2)=8\\times 10=80\\ne 0$，所以 $x=8$ 是解。",
+      "tip": "依次填 8 和 80。"
+    },
+    {
+      "type": "input",
+      "category": "分式方程",
+      "source": "期末测试第19(2)题",
+      "prompt": "解方程 $\\dfrac{2x-1}{x-1}-\\dfrac{2}{x^2-1}=2$，该方程的解是什么？（若无解填“无解”）",
+      "answer": "无解",
+      "knowledge": "分式方程增根判断",
+      "explanation": "去分母得 $(2x-1)(x+1)-2=2(x-1)(x+1)$，化简得 $x=1$。检验 $x=1$ 使分母为 0，是增根，所以原方程无解。",
+      "tip": "答案是文字“无解”。"
+    },
+    {
+      "type": "multi",
+      "category": "分式化简求值",
+      "source": "期末测试第20题",
+      "prompt": "先化简 $(1-\\dfrac{4}{x+3})\\div\\dfrac{x^2-2x+1}{2x+6}$，再从 $-3,1,2$ 中选取合适的数代入求值。依次填写：化简结果、代入后原式的值。",
+      "answers": ["2/(x-1)", "2"],
+      "knowledge": "分式混合运算 + 取值限制",
+      "explanation": "化简得 $\\dfrac{2}{x-1}$。因为 $x\\ne -3$ 且 $x\\ne 1$，只能取 $x=2$，原式 $=2$。",
+      "tip": "化简结果输入格式如 2/(x-1)，再填 2。"
+    },
+    {
+      "type": "multi",
+      "category": "因式分解",
+      "source": "期末测试第21题",
+      "prompt": "分解因式：(1) $m^2-4$；(2) $3ax^2-6ax+3a$。依次填写两个结果。",
+      "answers": ["(m+2)(m-2)", "3a(x-1)^2"],
+      "knowledge": "平方差公式、提公因式与完全平方公式",
+      "explanation": "(1) $m^2-4=(m+2)(m-2)$；(2) $3ax^2-6ax+3a=3a(x^2-2x+1)=3a(x-1)^2$。",
+      "tip": "输入格式如 (m+2)(m-2) 和 3a(x-1)^2。"
+    },
+    {
+      "type": "multi",
+      "category": "配方法",
+      "source": "期末测试第25(1)(2)题",
+      "prompt": "阅读配方法材料后解答：(1) 分解因式 $a^2-4a-5$；(2) 多项式 $x^2-6x-k$ 有最小值为 1，求 $k$ 值。依次填写两个答案。",
+      "answers": ["(a+1)(a-5)", "-10"],
+      "knowledge": "配方法因式分解与求最值",
+      "explanation": "(1) $a^2-4a-5=(a-2)^2-9=(a+1)(a-5)$；(2) $x^2-6x-k=(x-3)^2-k-9$，最小值 $-k-9=1$，得 $k=-10$。",
+      "tip": "依次填 (a+1)(a-5) 和 -10。"
+    }
+  ]
+}

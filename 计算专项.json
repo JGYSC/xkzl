@@ -1,0 +1,492 @@
+
+{
+  "title": "人教版八上几何8大模型专项题库（每个模型6题）",
+  "questions": [
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "初二几何模型专项",
+      "prompt": "有三条线段长分别为 3，4，x，它们可以构成三角形，则 x 的取值范围中，大于 1 且小于多少？",
+      
+      "knowledge": "三角形三边关系：两边之和大于第三边，两边之差小于第三边",
+      "explanation": "4+3=7，4-3=1，所以 $1<x<7$。",
+      "tip": "牢记：第三边大于两边之差，小于两边之和。"
+    },
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "初二几何模型专项",
+      "prompt": "已知三角形两边长是 5 和 8，则第三边可以是正整数，求第三边最大的整数值。",
+      "answer": "12",
+      "knowledge": "三角形三边关系",
+      "explanation": "两边之和 13，所以第三边小于 13，最大正整数是 12。",
+      "tip": "不能取到等于两边之和的值。"
+    },
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "初二几何模型专项",
+      "prompt": "长度为 2，3，5 的三条线段能否组成三角形？能填 1，不能填 0。",
+      "answer": "0",
+      "knowledge": "三角形三边关系判定",
+      "explanation": "$2+3=5$，不满足两边之和大于第三边，不能构成三角形。",
+      "tip": "等于的时候是共线，不是三角形。"
+    },
+    {
+      "type": "multi",
+      "category": "三角形三边关系",
+      "source": "初二几何模型专项",
+      "prompt": "等腰三角形两边长为 4 和 9，先判断腰长，再求周长；依次填写腰长、周长。",
+      "answers": ["9", "22"],
+      "knowledge": "等腰三角形 + 三边关系分类讨论",
+      "explanation": "若腰为 4，则 4+4<9，舍去；腰只能是 9，周长 $9+9+4=22$。",
+      "tip": "等腰三角形一定要检验三边关系，很多同学直接两种情况都算。"
+    },
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "初二几何模型专项",
+      "prompt": "一个三角形两边为 6，10，第三边为偶数，求满足条件的第三边一共有几个。",
+      
+      "knowledge": "三边关系 + 偶数筛选",
+      "explanation": "范围：$4<x<16$，偶数：6、8、10、12、14，一共 5 个。答案改为 5。",
+      "answer": "5",
+      "tip": "看清题目要求是偶数、奇数还是整数。"
+    },
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "初二几何模型专项",
+      "prompt": "在 $\\triangle ABC$ 中，$AB=7$，$AC=3$，则边 $BC$ 长度的取值范围是大于多少？",
+      "answer": "4",
+      "knowledge": "三角形三边之差小于第三边",
+      "explanation": "$7-3=4$，所以 $BC>4$。",
+      "tip": "大于两边之差，小于两边之和。"
+    },
+    {
+      "type": "input",
+      "category": "三角形倒角模型（八字、飞镖）",
+      "source": "初二几何模型专项",
+      "prompt": "八字模型中，$\\angle A=30^\\circ$，$\\angle B=40^\\circ$，$\\angle C=35^\\circ$，求 $\\angle D$ 的度数。",
+      "answer": "35",
+      "knowledge": "八字模型：$\\angle A+\\angle B=\\angle C+\\angle D$",
+      "explanation": "$30+40=35+\\angle D$，算出 $\\angle D=35^\\circ$。",
+      "tip": "八字模型核心：对顶角相等，两组角之和相等。"
+    },
+    {
+      "type": "input",
+      "category": "三角形倒角模型（八字、飞镖）",
+      "source": "初二几何模型专项",
+      "prompt": "飞镖模型，$\\angle A=20^\\circ$，$\\angle B=30^\\circ$，$\\angle C=25^\\circ$，求 $\\angle BDC$ 的度数。",
+      "answer": "75",
+      "knowledge": "飞镖模型：$\\angle BDC=\\angle A+\\angle B+\\angle C$",
+      "explanation": "$20+30+25=75$。",
+      "tip": "飞镖口诀：一大等于三小之和。"
+    },
+    {
+      "type": "input",
+      "category": "三角形倒角模型（八字、飞镖）",
+      "source": "初二几何模型专项",
+      "prompt": "飞镖图形，$\\angle BDC=100^\\circ$，$\\angle B=30^\\circ$，$\\angle C=20^\\circ$，求 $\\angle A$。",
+      "answer": "50",
+      "knowledge": "飞镖模型变形",
+      "explanation": "$\\angle A=100-30-20=50$。",
+      "tip": "灵活逆用飞镖结论。"
+    },
+    {
+      "type": "input",
+      "category": "三角形倒角模型（八字、飞镖）",
+      "source": "初二几何模型专项",
+      "prompt": "八字模型，$\\angle A=50^\\circ$，$\\angle D=45^\\circ$，$\\angle C=30^\\circ$，求 $\\angle B$。",
+      "answer": "25",
+      "knowledge": "八字模型倒角",
+      "explanation": "$50+\\angle B=30+45$，$\\angle B=25$。",
+      "tip": "不要搞反等式两边。"
+    },
+    {
+      "type": "multi",
+      "category": "三角形倒角模型（八字、飞镖）",
+      "source": "初二几何模型专项",
+      "prompt": "飞镖模型，$\\angle A=35^\\circ$，$\\angle B=25^\\circ$，$\\angle C=30^\\circ$，先求 $\\angle BDC$；如果八字模型 $\\angle A=40^\\circ,\\angle B=50^\\circ,\\angle C=38^\\circ$，求 $\\angle D$，依次填写两个答案。",
+      "answers": ["90", "52"],
+      "knowledge": "飞镖+八字模型综合",
+      "explanation": "飞镖：$35+25+30=90$；八字：$40+50=38+\\angle D$，$\\angle D=52$。",
+      "tip": "分清图形是八字还是飞镖再套结论。"
+    },
+    {
+      "type": "input",
+      "category": "三角形倒角模型（八字、飞镖）",
+      "source": "初二几何模型专项",
+      "prompt": "飞镖模型，$\\angle BDC=110^\\circ$，$\\angle A=40^\\circ$，$\\angle B=35^\\circ$，求 $\\angle C$。",
+      "answer": "35",
+      "knowledge": "飞镖模型逆推",
+      "explanation": "$\\angle C=110-40-35=35$。",
+      "tip": "飞镖结论是考试高频倒角手段。"
+    },
+    {
+      "type": "input",
+      "category": "双角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "在 $\\triangle ABC$ 中，$BP、CP$ 平分内角 $\\angle ABC、\\angle ACB$，$\\angle A=60^\\circ$，求 $\\angle P$。",
+      "answer": "120",
+      "knowledge": "内角双分模型：$\\angle P=90^\\circ+\\dfrac12\\angle A$",
+      "explanation": "$90+30=120$，口诀：内加。",
+      "tip": "内加：内角平分线，90 加一半角 A。"
+    },
+    {
+      "type": "input",
+      "category": "双角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "BP、CP 平分两个外角，$\\angle A=60^\\circ$，求 $\\angle P$。",
+      "answer": "60",
+      "knowledge": "外角双分模型：$\\angle P=90^\\circ-\\dfrac12\\angle A$",
+      "explanation": "$90-30=60$，口诀：外减。",
+      "tip": "外减：两个外角平分线，90 减一半角 A。"
+    },
+    {
+      "type": "input",
+      "category": "双角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "BP 平分内角，CP 平分外角，$\\angle A=50^\\circ$，求 $\\angle P$。",
+      "answer": "25",
+      "knowledge": "内外角平分线模型：$\\angle P=\\dfrac12\\angle A$",
+      "explanation": "$50 \\div 2 = 25$，口诀：内外一半。",
+      "tip": "内外一半，这个模型最容易记错。"
+    },
+    {
+      "type": "input",
+      "category": "双角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "内角双分模型，$\\angle P=110^\\circ$，求 $\\angle A$ 的度数。",
+      "answer": "40",
+      "knowledge": "内角双分公式逆用",
+      "explanation": "$110=90+\\dfrac12\\angle A$，解得 $\\angle A=40$。",
+      "tip": "会正向套，也要会反过来求顶角 A。"
+    },
+    {
+      "type": "input",
+      "category": "双角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "内外角平分线模型，$\\angle P=35^\\circ$，求 $\\angle A$。",
+      "answer": "70",
+      "knowledge": "内外一半逆用",
+      "explanation": "$\\angle A=2\\angle P=70$。",
+      "tip": "内外模型，角 A 是角 P 的两倍。"
+    },
+    {
+      "type": "multi",
+      "category": "双角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "若 $\\angle A=80^\\circ$，依次求内角双分 $\\angle P$、外角双分 $\\angle P$、内外分 $\\angle P$。",
+      "answers": ["130", "50", "40"],
+      "knowledge": "三类双角平分线模型对比",
+      "explanation": "内：$90+40=130$；外：$90-40=50$；内外：$40$。",
+      "tip": "把三个结论放一起对比记忆不容易混淆。"
+    },
+    {
+      "type": "input",
+      "category": "全等的性质与判定",
+      "source": "初二几何模型专项",
+      "prompt": "$\\triangle ABC \\cong \\triangle DEF$，$\\angle A=50^\\circ$，$\\angle B=60^\\circ$，求 $\\angle F$。",
+      "answer": "70",
+      "knowledge": "全等三角形对应角相等，三角形内角和",
+      "explanation": "$\\angle C=180-50-60=70$，$\\angle F$ 对应 $\\angle C$。",
+      "tip": "字母顺序代表对应关系，不要随便找角。"
+    },
+    {
+      "type": "input",
+      "category": "全等的性质与判定",
+      "source": "初二几何模型专项",
+      "prompt": "$\\triangle ABC \\cong \\triangle ADE$，点 D 在 BC 上，$\\angle EAC=36^\\circ$，求 $\\angle ABD$。",
+      "answer": "72",
+      "knowledge": "全等性质 + 等腰三角形",
+      "explanation": "由全等得 $\\angle BAC=\\angle DAE$，推出 $\\angle BAD=\\angle EAC=36^\\circ$，$AB=AD$，等腰算出底角 72。",
+      "tip": "这是截图原题。"
+    },
+    {
+      "type": "input",
+      "category": "全等的性质与判定",
+      "source": "初二几何模型专项",
+      "prompt": "已知 $AB=DE$，$BC=EF$，要使用 SSS 证明 $\\triangle ABC \\cong \\triangle DEF$，还需要哪一组边相等？填写 $AC=DF$。",
+      "answer": "$AC=DF$",
+      "knowledge": "SSS 三边判定全等",
+      "explanation": "SSS 需要三组对应边全部相等。",
+      "tip": "SSS、SAS、ASA、AAS、HL 分清。"
+    },
+    {
+      "type": "input",
+      "category": "全等的性质与判定",
+      "source": "初二几何模型专项",
+      "prompt": "两个直角三角形斜边和一条直角边对应相等，简写判定定理名称。",
+      "answer": "HL",
+      "knowledge": "HL 判定，只适用于直角三角形",
+      "explanation": "HL 是直角三角形特有的判定。",
+      "tip": "普通三角形不能用 HL。"
+    },
+    {
+      "type": "input",
+      "category": "全等的性质与判定",
+      "source": "初二几何模型专项",
+      "prompt": "$\\triangle ABC \\cong \\triangle MNP$，$AB=8$，则对应边 $MN$ 的长度是多少？",
+      "answer": "8",
+      "knowledge": "全等三角形对应边相等",
+      "explanation": "A 对应 M，B 对应 N，所以 $MN=AB=8$。",
+      "tip": "看书写顺序找对应顶点。"
+    },
+    {
+      "type": "multi",
+      "category": "全等的性质与判定",
+      "source": "初二几何模型专项",
+      "prompt": "SAS 需要两边和什么相等；ASA 是两角和什么相等，依次填写。",
+      "answers": ["夹角", "夹边"],
+      "knowledge": "全等判定文字概念",
+      "explanation": "SAS：两边及其夹角；ASA：两角及其夹边。",
+      "tip": "SSA 不能判定全等，是易错坑。"
+    },
+    {
+      "type": "input",
+      "category": "全等模型",
+      "source": "初二几何模型专项",
+      "prompt": "一线三等角模型，三个相等的角都是 90 度，属于直角一线三等角，若一条直角边为 5，另一条为 3，则线段差为多少？",
+      "answer": "2",
+      "knowledge": "一线三等角全等模型",
+      "explanation": "对应边相等，$5-3=2$。",
+      "tip": "一线三等角优先找两组角相等证全等。"
+    },
+    {
+      "type": "input",
+      "category": "全等模型",
+      "source": "初二几何模型专项",
+      "prompt": "手拉手模型，两个等边三角形共顶点，请问产生的一组旋转全等三角形的证明依靠哪个判定？",
+      "answer": "SAS",
+      "knowledge": "手拉手旋转全等，等边等角推夹角相等",
+      "explanation": "两边相等，夹角都是 60 加减公共角，SAS。",
+      "tip": "手拉手结论：全等 + 夹角等于顶角。"
+    },
+    {
+      "type": "input",
+      "category": "全等模型",
+      "source": "初二几何模型专项",
+      "prompt": "倍长中线模型，延长中线一倍，构造全等，用的判定是？",
+      "answer": "SAS",
+      "knowledge": "倍长中线构造对顶角全等",
+      "explanation": "中线相等，对顶角相等，一组对边相等，SAS。",
+      "tip": "倍长中线目的：转移线段。"
+    },
+    {
+      "type": "input",
+      "category": "全等模型",
+      "source": "初二几何模型专项",
+      "prompt": "截长补短模型，截长或者补短，最终目标构造什么图形？",
+      "answer": "全等三角形",
+      "knowledge": "截长补短模型思想",
+      "explanation": "截长补短就是构造全等，转化线段。",
+      "tip": "多用于线段和差证明题。"
+    },
+    {
+      "type": "input",
+      "category": "全等模型",
+      "source": "初二几何模型专项",
+      "prompt": "角平分线模型里截边构造对称全等，本质是哪一种全等模型思路？",
+      "answer": "截长补短",
+      "knowledge": "角平分线 + 截长补短",
+      "explanation": "沿着角平分线对称截取，构造全等。",
+      "tip": "角平分线天然自带对称。"
+    },
+    {
+      "type": "multi",
+      "category": "全等模型",
+      "source": "初二几何模型专项",
+      "prompt": "手拉手模型的两个关键结论：全等之后，对应线段相等，夹角等于什么？一线三等角的核心是找几组相等的角。依次填写。",
+      "answers": ["顶角", "两"],
+      "knowledge": "手拉手、一线三等角模型总结",
+      "explanation": "手拉手旋转夹角等于顶角；一线三等角找两组等角证全等。",
+      "tip": "全等模型重在识别图形结构。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "角平分线上一点向两边作垂线，两条垂线段大小关系？填相等或不等。",
+      "answer": "相等",
+      "knowledge": "角平分线性质：角平分线上的点到角两边距离相等",
+      "explanation": "角平分线 + 垂两边，距离相等，对称全等。",
+      "tip": "这是第一个角平分线模型：垂两边。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "角平分线 + 垂直于角平分线，延长之后得到什么特殊三角形？",
+      "answer": "等腰三角形",
+      "knowledge": "角平分线+垂中间模型，对称全等+等腰",
+      "explanation": "垂直角平分线，三线合一，得到等腰。",
+      "tip": "口诀：角分垂，等腰归。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "如图，$\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$，$AD \\perp BD$，$S_{\\triangle ADC}=4$，求 $S_{\\triangle ABC}$。",
+      "answer": "8",
+      "knowledge": "角平分线+垂中间面积模型，截图原题",
+      "explanation": "延长 BD 交 AC，得到等腰，D 是中点，$\\triangle ABC$ 面积是两倍。",
+      "tip": "这个题是经典面积模型。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "在角的内部，到角两边距离相等的点，一定在什么线上？",
+      "answer": "角平分线",
+      "knowledge": "角平分线判定定理",
+      "explanation": "判定：距离相等 ⇒ 在角平分线上。",
+      "tip": "性质和判定不要搞反。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "角平分线 + 在角边上截取等长线段，构造出什么？",
+      "answer": "全等三角形",
+      "knowledge": "角平分线+等两边，对称全等",
+      "explanation": "两边等，夹角等，公共边，SAS 全等。",
+      "tip": "截图里第三类角平分线模型。"
+    },
+    {
+      "type": "multi",
+      "category": "角平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "角平分线三大模型：垂两边得到距离相等；垂中间得到等腰；截等线段得到？；角平分线性质用什么判定全等。依次填写。",
+      "answers": ["全等三角形", "AAS"],
+      "knowledge": "角平分线三大模型汇总",
+      "explanation": "垂两边证全等一般用 AAS。",
+      "tip": "三大模型：垂两边、垂中间、等两边。"
+    },
+    {
+      "type": "input",
+      "category": "垂直平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "线段垂直平分线上任意一点，到线段两个端点的距离？",
+      "answer": "相等",
+      "knowledge": "垂直平分线性质",
+      "explanation": "垂直平分线上点到两端距离相等。",
+      "tip": "经常用来转化等线段。"
+    },
+    {
+      "type": "input",
+      "category": "垂直平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "在 $\\triangle ABC$ 中，$AB=AC$，$\\angle A=120^\\circ$，$BC=9\\mathrm{cm}$，AB、AC 的垂直平分线交 BC 于 M、N，则 MN 的长度是多少 cm？",
+      "answer": "3",
+      "knowledge": "垂直平分线 + 等腰 + 等边三角形，截图原题",
+      "explanation": "得到 $BM=AM，CN=AN$，$\\angle AMN=\\angle ANM=60^\\circ$，$\\triangle AMN$ 等边，三等分 BC，$MN=3$。",
+      "tip": "垂直平分线带来等线段，进而等角。"
+    },
+    {
+      "type": "input",
+      "category": "垂直平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "若一个点到线段两端距离相等，这个点在线段的什么上？",
+      "answer": "垂直平分线",
+      "knowledge": "垂直平分线判定定理",
+      "explanation": "到两端距离相等 ⇒ 在垂直平分线上。",
+      "tip": "判定：两个点才能确定一条垂直平分线。"
+    },
+    {
+      "type": "input",
+      "category": "垂直平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "线段 AB 的垂直平分线交 AB 于 E，$AE=5$，则 AB 的长是？",
+      "answer": "10",
+      "knowledge": "垂直平分线平分线段本身",
+      "explanation": "E 是中点，$AB=2AE=10$。",
+      "tip": "垂直平分线既垂直，又平分线段。"
+    },
+    {
+      "type": "input",
+      "category": "垂直平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "$\\triangle ABC$，DE 是 AC 的垂直平分线，$AD=7$，则 $DC$ 的长度是？",
+      "answer": "7",
+      "knowledge": "垂直平分线性质转化线段",
+      "explanation": "D 在 AC 垂直平分线上，所以 $DC=AD=7$。",
+      "tip": "经常用来转移周长。"
+    },
+    {
+      "type": "multi",
+      "category": "垂直平分线模型",
+      "source": "初二几何模型专项",
+      "prompt": "垂直平分线的两个作用：平分线段，还有什么；垂直平分线上点到两端点？依次填写。",
+      "answers": ["垂直于线段", "距离相等"],
+      "knowledge": "垂直平分线定义+性质",
+      "explanation": "定义：垂直并且平分一条线段；性质：点到两端距离相等。",
+      "tip": "区分定义和性质。"
+    },
+    {
+      "type": "input",
+      "category": "将军饮马模型",
+      "source": "初二几何模型专项",
+      "prompt": "将军饮马基础模型：直线同侧两点，求直线上一点使距离和最小，方法是作其中一个点的什么？",
+      "answer": "对称点",
+      "knowledge": "将军饮马核心思路：对称转化折线为直线",
+      "explanation": "作对称点，两点之间线段最短。",
+      "tip": "口诀：过定点作对称，对称轴是动点所在直线。"
+    },
+    {
+      "type": "input",
+      "category": "将军饮马模型",
+      "source": "初二几何模型专项",
+      "prompt": "点 P 为定点，$\\angle AOB=30^\\circ$，$OP=5$，在 OA、OB 上找点 C、D，使 $\\triangle PCD$ 周长最小，则最小周长是多少？",
+      "answer": "5",
+      "knowledge": "双动点将军饮马（两个对称轴），截图原题",
+      "explanation": "分别作 P 关于 OA、OB 的对称点，两点连线等于 OP，夹角 60°，等边三角形，最小周长等于 5。",
+      "tip": "两个对称轴，作两次对称。"
+    },
+    {
+      "type": "input",
+      "category": "将军饮马模型",
+      "source": "初二几何模型专项",
+      "prompt": "将军饮马求最短路径，原理是哪一条基本事实？",
+      "answer": "两点之间线段最短",
+      "knowledge": "将军饮马底层原理",
+      "explanation": "对称之后，折线和转化为两点之间线段。",
+      "tip": "不要写成垂线段最短（那是另一种题型）。"
+    },
+    {
+      "type": "input",
+      "category": "将军饮马模型",
+      "source": "初二几何模型专项",
+      "prompt": "基础将军饮马，A、B 在直线 l 同侧，A 对称点是 A'，则 $PA+PB$ 的最小值等于哪一条线段长？",
+      "answer": "$A'B$",
+      "knowledge": "单对称轴将军饮马",
+      "explanation": "$PA=PA'$，$PA+PB=PA'+PB$，最小值 $A'B$。",
+      "tip": "对称之后连线。"
+    },
+    {
+      "type": "input",
+      "category": "将军饮马模型",
+      "source": "初二几何模型专项",
+      "prompt": "将军饮马，动点在一条直线上，求两条线段之和最小，两个定点在直线的同侧还是异侧需要对称？",
+      "answer": "同侧",
+      "knowledge": "同侧对称，异侧直接连线",
+      "explanation": "异侧两点直接连线交直线就是答案；同侧才要对称。",
+      "tip": "先判断同侧还是异侧。"
+    },
+    {
+      "type": "multi",
+      "category": "将军饮马模型",
+      "source": "初二几何模型专项",
+      "prompt": "将军饮马核心操作：动点所在直线作为什么；目标是把折线转化成？依次填写。",
+      "answers": ["对称轴", "直线段"],
+      "knowledge": "将军饮马思想总结",
+      "explanation": "对称轴是动点所在直线，折线化直，两点之间线段最短。",
+      "tip": "截图原话：过定点作对称，对称轴是动点所在直线。"
+    }
+  ]
+}
+
+
+
+
+

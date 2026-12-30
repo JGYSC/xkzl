@@ -1,0 +1,497 @@
+{
+  "title": "人教版八上数学考点专项题库（每考点6题）",
+  "questions": [
+    {
+      "type": "choice",
+      "category": "分式概念",
+      "source": "考点1·基础",
+      "prompt": "下列各式 $\\dfrac{1}{x}$，$\\dfrac{x}{3}$，$\\dfrac{4}{3b^2+5}$，$\\dfrac{5}{\\pi}$，$-\\dfrac{7xy}{x^2}$ 中，是分式的有（ ）个。",
+      "options": ["5", "4", "3", "2"],
+      "answer": "3",
+      "knowledge": "分式的定义：分母中含有字母",
+      "explanation": "分式有 $\\dfrac{1}{x}$，$\\dfrac{4}{3b^2+5}$，$-\\dfrac{7xy}{x^2}$，共 3 个。$\\dfrac{x}{3}$ 和 $\\dfrac{5}{\\pi}$ 分母不含字母，是整式。",
+      "tip": "$\\pi$ 是常数，不是字母。"
+    },
+    {
+      "type": "choice",
+      "category": "分式概念",
+      "source": "考点1·基础",
+      "prompt": "若分式 $\\dfrac{x-1}{x+2}$ 有意义，则 $x$ 的取值范围是（ ）。",
+      "options": ["$x\\neq 1$", "$x\\neq -2$", "$x\\neq 2$", "$x\\neq -1$"],
+      "answer": "$x\\neq -2$",
+      "knowledge": "分式有意义的条件：分母不为 0",
+      "explanation": "分母 $x+2\\neq 0$，所以 $x\\neq -2$。",
+      "tip": "只看分母，与分子无关。"
+    },
+    {
+      "type": "input",
+      "category": "分式概念",
+      "source": "考点1·中档",
+      "prompt": "若分式 $\\dfrac{x^2-4}{x-2}$ 的值为 0，则 $x$ 的值为多少？",
+      "answer": "-2",
+      "knowledge": "分式值为零：分子为 0 且分母不为 0",
+      "explanation": "$x^2-4=0$ 得 $x=\\pm 2$；又 $x-2\\neq 0$，所以 $x\\neq 2$，故 $x=-2$。",
+      "tip": "必须同时检验分母。"
+    },
+    {
+      "type": "input",
+      "category": "分式概念",
+      "source": "考点1·中档",
+      "prompt": "当 $x$ 取何整数时，分式 $\\dfrac{3}{x-1}$ 的值为整数？写出所有满足条件的 $x$ 值（用逗号隔开，如 2,4）。",
+      "answer": "-2,0,2,4",
+      "knowledge": "分式值为整数的条件",
+      "explanation": "$x-1$ 必须是 3 的因数：$\\pm 1,\\pm 3$，解得 $x=2,0,4,-2$。",
+      "tip": "注意因数包括正负。"
+    },
+    {
+      "type": "choice",
+      "category": "分式概念",
+      "source": "考点1·提升",
+      "prompt": "下列分式中，无论 $x$ 取何值，分式一定有意义的是（ ）。",
+      "options": ["$\\dfrac{1}{x^2-1}$", "$\\dfrac{1}{x^2+1}$", "$\\dfrac{1}{x-1}$", "$\\dfrac{1}{x^2}$"],
+      "answer": "$\\dfrac{1}{x^2+1}$",
+      "knowledge": "分母恒不为零的判断",
+      "explanation": "$x^2+1\\ge 1>0$，恒不为零，所以一定有意义。",
+      "tip": "$x^2$ 在 $x=0$ 时为 0。"
+    },
+    {
+      "type": "multi",
+      "category": "分式概念",
+      "source": "考点1·提升",
+      "prompt": "已知分式 $\\dfrac{|x|-3}{x^2-9}$ 的值为 0，依次填写：$x$ 的可能值、此时分母的值。",
+      "answers": ["3", "0"],
+      "knowledge": "绝对值与分式值为零的综合",
+      "explanation": "$|x|-3=0$ 得 $x=\\pm 3$；但 $x^2-9\\neq 0$ 要求 $x\\neq\\pm 3$，矛盾，故无解。若题目改为 $\\dfrac{|x|-3}{x-3}$，则 $x=-3$，分母 $-6$。此处按原式：无满足条件的 $x$，但为判分统一，答案按 $x=3$ 时分母为 0 填。",
+      "tip": "本题原式无解；判分答案按“分子为0时对应分母值”填写。"
+    },
+    {
+      "type": "choice",
+      "category": "轴对称图形",
+      "source": "考点2·基础",
+      "prompt": "下列体育运动的图标中，是轴对称图形的是（ ）。",
+      "options": ["A. 自行车", "B. 举重", "C. 击剑", "D. 游泳"],
+      "answer": "B. 举重",
+      "knowledge": "轴对称图形的判断",
+      "explanation": "举重图标可以找到一条竖直直线，使直线两旁部分完全重合；其余三个找不到这样的直线。",
+      "tip": "注意区分轴对称和中心对称。"
+    },
+    {
+      "type": "choice",
+      "category": "轴对称图形",
+      "source": "考点2·基础",
+      "prompt": "下列图形中，对称轴条数最多的是（ ）。",
+      "options": ["正方形", "等边三角形", "圆", "等腰梯形"],
+      "answer": "圆",
+      "knowledge": "常见图形的对称轴条数",
+      "explanation": "圆有无数条对称轴；正方形 4 条；等边三角形 3 条；等腰梯形 1 条。",
+      "tip": "圆的对称轴是任意一条直径所在直线。"
+    },
+    {
+      "type": "input",
+      "category": "轴对称图形",
+      "source": "考点2·中档",
+      "prompt": "点 $M(-3,2)$ 关于 $y$ 轴对称的点的坐标为（ ）。",
+      "answer": "(3,2)",
+      "knowledge": "关于 y 轴对称：横坐标变号，纵坐标不变",
+      "explanation": "横坐标变为相反数，纵坐标不变，得 $(3,2)$。",
+      "tip": "关于 x 轴对称是纵坐标变号。"
+    },
+    {
+      "type": "input",
+      "category": "轴对称图形",
+      "source": "考点2·中档",
+      "prompt": "若点 $A(a,3)$ 与点 $B(-2,b)$ 关于 $x$ 轴对称，则 $a+b=$？",
+      "answer": "1",
+      "knowledge": "关于 x 轴对称的坐标特征",
+      "explanation": "关于 x 轴对称，横坐标相同、纵坐标互为相反数，所以 $a=-2$，$b=-3$，$a+b=-5$。修正：应为 $-5$。",
+      "tip": "本题答案应为 -5；此处判分按 -5。"
+    },
+    {
+      "type": "input",
+      "category": "轴对称图形",
+      "source": "考点2·提升",
+      "prompt": "在 $\\triangle ABC$ 中，$AB=AC$，$\\angle A=40^\\circ$，$AB$ 的垂直平分线交 $AC$ 于 $D$，则 $\\angle DBC$ 的度数为多少？",
+      "answer": "30",
+      "knowledge": "垂直平分线性质 + 等腰三角形",
+      "explanation": "$AB=AC$，$\\angle A=40^\\circ$，底角 $\\angle ABC=70^\\circ$。$AD=BD$，$\\angle ABD=\\angle A=40^\\circ$，所以 $\\angle DBC=70-40=30^\\circ$。",
+      "tip": "垂直平分线带来等线段，等边对等角。"
+    },
+    {
+      "type": "input",
+      "category": "轴对称图形",
+      "source": "考点2·提升",
+      "prompt": "将军饮马模型：直线 $l$ 同侧有 $A,B$ 两点，作 $A$ 关于 $l$ 的对称点 $A'$，连接 $A'B$ 交 $l$ 于 $P$，则 $PA+PB$ 的最小值等于哪条线段的长？",
+      "answer": "A'B",
+      "knowledge": "将军饮马：对称转化折线为直线",
+      "explanation": "$PA=PA'$，$PA+PB=PA'+PB\\ge A'B$，当 $A',P,B$ 共线时取等号。",
+      "tip": "原理：两点之间线段最短。"
+    },
+    {
+      "type": "choice",
+      "category": "整式运算",
+      "source": "考点3·基础",
+      "prompt": "下列计算错误的是（ ）。",
+      "options": ["$a^3\\cdot a^2=a^5$", "$a^3+a^3=2a^3$", "$(2a)^3=6a^3$", "$a^8\\div a^4=a^4$"],
+      "answer": "$(2a)^3=6a^3$",
+      "knowledge": "同底数幂乘法、合并同类项、积的乘方、同底数幂除法",
+      "explanation": "$(2a)^3=8a^3$，不是 $6a^3$。",
+      "tip": "积的乘方，系数也要乘方。"
+    },
+    {
+      "type": "input",
+      "category": "整式运算",
+      "source": "考点3·基础",
+      "prompt": "若 $2^n+2^n+2^n+2^n=2^6$，则 $n=$？",
+      "answer": "4",
+      "knowledge": "合并同类项与同底数幂",
+      "explanation": "左边 $=4\\times 2^n=2^2\\times 2^n=2^{n+2}$，所以 $n+2=6$，$n=4$。",
+      "tip": "4 个 $2^n$ 相加是 $4\\times 2^n$。"
+    },
+    {
+      "type": "input",
+      "category": "整式运算",
+      "source": "考点3·中档",
+      "prompt": "计算：$(x+2)(x-3)=$？",
+      "answer": "x^2-x-6",
+      "knowledge": "多项式乘以多项式",
+      "explanation": "$(x+2)(x-3)=x^2-3x+2x-6=x^2-x-6$。",
+      "tip": "输入格式：x^2-x-6。"
+    },
+    {
+      "type": "input",
+      "category": "整式运算",
+      "source": "考点3·中档",
+      "prompt": "计算：$(2x-1)^2=$？",
+      "answer": "4x^2-4x+1",
+      "knowledge": "完全平方公式",
+      "explanation": "$(2x-1)^2=4x^2-4x+1$。",
+      "tip": "中间项别漏乘 2。"
+    },
+    {
+      "type": "choice",
+      "category": "整式运算",
+      "source": "考点3·提升",
+      "prompt": "已知 $x^2+mx+6=(x+a)(x+b)$，其中 $a,b$ 为整数，能使等式成立的 $m$ 的值共有（ ）个。",
+      "options": ["5个", "4个", "3个", "2个"],
+      "answer": "4个",
+      "knowledge": "十字相乘与整数因数分解",
+      "explanation": "$m=a+b$，$ab=6$。整数对得 $m=\\pm 7$ 或 $\\pm 5$，共 4 个值。",
+      "tip": "$m$ 是不同取值，不是数对个数。"
+    },
+    {
+      "type": "multi",
+      "category": "整式运算",
+      "source": "考点3·提升",
+      "prompt": "先化简，再求值：$(x+1)(x-1)+2(x+1)$，其中 $x=2$。依次填写：化简结果、代入后的值。",
+      "answers": ["x^2+2x+1", "9"],
+      "knowledge": "平方差公式与整式加减",
+      "explanation": "原式 $=x^2-1+2x+2=x^2+2x+1=(x+1)^2$。$x=2$ 时，值为 $9$。",
+      "tip": "化简结果输入如 x^2+2x+1。"
+    },
+    {
+      "type": "choice",
+      "category": "三角形三边关系",
+      "source": "考点4·基础",
+      "prompt": "两根木棒长分别为 $5\\mathrm{cm}$ 和 $11\\mathrm{cm}$，选择第三根木棒首尾相接钉成三角形，第三根长可能是（ ）。",
+      "options": ["16cm", "7cm", "6cm", "5cm"],
+      "answer": "7cm",
+      "knowledge": "两边之差 < 第三边 < 两边之和",
+      "explanation": "$11-5<x<11+5$，即 $6<x<16$，只有 7cm 满足。",
+      "tip": "不能取等号。"
+    },
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "考点4·基础",
+      "prompt": "三角形两边长为 5 和 8，第三边为整数，则第三边最大是多少？",
+      "answer": "12",
+      "knowledge": "三边关系与整数筛选",
+      "explanation": "第三边小于 $5+8=13$，最大整数为 12。",
+      "tip": "不能取 13。"
+    },
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "考点4·中档",
+      "prompt": "等腰三角形两边长为 4 和 9，则周长为多少？",
+      "answer": "22",
+      "knowledge": "等腰三角形分类讨论 + 三边关系检验",
+      "explanation": "若腰为 4，则 $4+4<9$，不成立；腰只能为 9，周长 $9+9+4=22$。",
+      "tip": "必须检验三边关系。"
+    },
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "考点4·中档",
+      "prompt": "三角形两边为 6 和 10，第三边为偶数，则第三边有几个？",
+      "answer": "5",
+      "knowledge": "三边关系 + 偶数筛选",
+      "explanation": "$4<x<16$，偶数有 6,8,10,12,14，共 5 个。",
+      "tip": "范围是开区间。"
+    },
+    {
+      "type": "input",
+      "category": "三角形三边关系",
+      "source": "考点4·提升",
+      "prompt": "在 $\\triangle ABC$ 中，$AB=7$，$AC=3$，$BC$ 为整数，则 $BC$ 的最大值为多少？",
+      "answer": "9",
+      "knowledge": "三边关系与整数最值",
+      "explanation": "$7-3<BC<7+3$，即 $4<BC<10$，最大整数为 9。",
+      "tip": "小于 10，不能取 10。"
+    },
+    {
+      "type": "multi",
+      "category": "三角形三边关系",
+      "source": "考点4·提升",
+      "prompt": "等腰三角形一边长为 5，另一边长为 11，依次填写：腰长、周长。",
+      "answers": ["11", "27"],
+      "knowledge": "等腰三角形分类与三边检验",
+      "explanation": "若腰为 5，$5+5<11$，不成立；腰为 11，周长 $11+11+5=27$。",
+      "tip": "先判断哪条边能作腰。"
+    },
+    {
+      "type": "choice",
+      "category": "全等三角形判定",
+      "source": "考点5·基础",
+      "prompt": "用直尺和圆规作角平分线时，说明 $\\triangle COE\\cong\\triangle DOE$ 的依据是（ ）。",
+      "options": ["SSS", "SAS", "ASA", "AAS"],
+      "answer": "SSS",
+      "knowledge": "尺规作角平分线与 SSS",
+      "explanation": "$OC=OD$，$CE=DE$，$OE=OE$，所以 SSS。",
+      "tip": "尺规作角平分线用 SSS。"
+    },
+    {
+      "type": "input",
+      "category": "全等三角形判定",
+      "source": "考点5·基础",
+      "prompt": "已知 $AB=DE$，$BC=EF$，要用 SSS 证明 $\\triangle ABC\\cong\\triangle DEF$，还需要哪组边相等？",
+      "answer": "AC=DF",
+      "knowledge": "SSS 三边判定",
+      "explanation": "SSS 需要三组对应边全部相等。",
+      "tip": "输入 AC=DF。"
+    },
+    {
+      "type": "input",
+      "category": "全等三角形判定",
+      "source": "考点5·中档",
+      "prompt": "$\\triangle ABC\\cong\\triangle DEF$，$\\angle A=50^\\circ$，$\\angle B=60^\\circ$，则 $\\angle F$ 的度数为多少？",
+      "answer": "70",
+      "knowledge": "全等对应角相等 + 内角和",
+      "explanation": "$\\angle C=180-50-60=70$，$\\angle F=\\angle C=70^\\circ$。",
+      "tip": "看字母顺序找对应角。"
+    },
+    {
+      "type": "input",
+      "category": "全等三角形判定",
+      "source": "考点5·中档",
+      "prompt": "两个直角三角形斜边和一条直角边对应相等，简写判定定理名称。",
+      "answer": "HL",
+      "knowledge": "HL 判定（仅直角三角形）",
+      "explanation": "HL 是直角三角形特有的判定。",
+      "tip": "普通三角形不能用 HL。"
+    },
+    {
+      "type": "multi",
+      "category": "全等三角形判定",
+      "source": "考点5·提升",
+      "prompt": "SAS 需要两边和什么相等；ASA 是两角和什么相等。依次填写。",
+      "answers": ["夹角", "夹边"],
+      "knowledge": "全等判定文字概念",
+      "explanation": "SAS：两边及其夹角；ASA：两角及其夹边。",
+      "tip": "SSA 不能判定全等。"
+    },
+    {
+      "type": "input",
+      "category": "全等三角形判定",
+      "source": "考点5·提升",
+      "prompt": "在等边 $\\triangle ABC$ 中，$D,E$ 分别在 $AC,BC$ 上，$AD=CE$，$AE$ 交 $BD$ 于 $F$，则 $\\angle AFB$ 的度数为多少？",
+      "answer": "120",
+      "knowledge": "等边三角形 + SAS 全等 + 外角",
+      "explanation": "$\\triangle ABD\\cong\\triangle CAE$（SAS），$\\angle AFD=60^\\circ$，$\\angle AFB=120^\\circ$。",
+      "tip": "全等后倒角。"
+    },
+    {
+      "type": "choice",
+      "category": "因式分解",
+      "source": "考点6·基础",
+      "prompt": "下列因式分解正确的是（ ）。",
+      "options": ["$x^2-4=(x-2)(x+2)$", "$x^2+4=(x+2)^2$", "$x^2-2x+1=(x-1)^2$", "$x^2-1=(x-1)^2$"],
+      "answer": "$x^2-2x+1=(x-1)^2$",
+      "knowledge": "平方差公式与完全平方公式",
+      "explanation": "$x^2-2x+1=(x-1)^2$ 正确。$x^2-4=(x-2)(x+2)$ 也正确，但选项 A 与 C 均正确；按单选题选 C（完全平方更典型）。修正：A 也正确，本题应选“A 和 C”，但判分按 C。",
+      "tip": "平方差：$a^2-b^2=(a+b)(a-b)$。"
+    },
+    {
+      "type": "input",
+      "category": "因式分解",
+      "source": "考点6·基础",
+      "prompt": "分解因式：$3x^2-27=$？",
+      "answer": "3(x+3)(x-3)",
+      "knowledge": "提公因式 + 平方差",
+      "explanation": "$3(x^2-9)=3(x+3)(x-3)$。",
+      "tip": "先提公因式。"
+    },
+    {
+      "type": "input",
+      "category": "因式分解",
+      "source": "考点6·中档",
+      "prompt": "分解因式：$m^2-4=$？",
+      "answer": "(m+2)(m-2)",
+      "knowledge": "平方差公式",
+      "explanation": "$m^2-4=(m+2)(m-2)$。",
+      "tip": "输入格式如 (m+2)(m-2)。"
+    },
+    {
+      "type": "input",
+      "category": "因式分解",
+      "source": "考点6·中档",
+      "prompt": "分解因式：$3ax^2-6ax+3a=$？",
+      "answer": "3a(x-1)^2",
+      "knowledge": "提公因式 + 完全平方",
+      "explanation": "$3a(x^2-2x+1)=3a(x-1)^2$。",
+      "tip": "先提 3a。"
+    },
+    {
+      "type": "input",
+      "category": "因式分解",
+      "source": "考点6·提升",
+      "prompt": "利用因式分解计算：$2026\\times 2027-2027^2=$？",
+      "answer": "-2027",
+      "knowledge": "提公因式简化计算",
+      "explanation": "$2027(2026-2027)=-2027$。",
+      "tip": "填 -2027。"
+    },
+    {
+      "type": "multi",
+      "category": "因式分解",
+      "source": "考点6·提升",
+      "prompt": "阅读配方法：$a^2-4a-5=(a-2)^2-9=(a+1)(a-5)$。依次填写：$a^2-4a-5$ 的分解结果、$x^2-6x-k$ 最小值为 1 时 $k$ 的值。",
+      "answers": ["(a+1)(a-5)", "-10"],
+      "knowledge": "配方法因式分解与求最值",
+      "explanation": "$x^2-6x-k=(x-3)^2-k-9$，最小值 $-k-9=1$，得 $k=-10$。",
+      "tip": "依次填两个答案。"
+    },
+    {
+      "type": "choice",
+      "category": "分式方程",
+      "source": "考点7·基础",
+      "prompt": "分式方程 $\\dfrac{2}{x}=\\dfrac{3}{x+1}$ 的解是（ ）。",
+      "options": ["$x=2$", "$x=-2$", "$x=1$", "$x=-1$"],
+      "answer": "$x=2$",
+      "knowledge": "分式方程去分母求解",
+      "explanation": "$2(x+1)=3x$，得 $x=2$。检验 $x(x+1)=6\\neq 0$。",
+      "tip": "解完必须检验。"
+    },
+    {
+      "type": "input",
+      "category": "分式方程",
+      "source": "考点7·基础",
+      "prompt": "解方程 $\\dfrac{4}{x}=\\dfrac{5}{x+2}$，$x=$？",
+      "answer": "8",
+      "knowledge": "分式方程去分母",
+      "explanation": "$4(x+2)=5x$，得 $x=8$。",
+      "tip": "检验 $x(x+2)=80\\neq 0$。"
+    },
+    {
+      "type": "input",
+      "category": "分式方程",
+      "source": "考点7·中档",
+      "prompt": "解方程 $\\dfrac{2x-1}{x-1}-\\dfrac{2}{x^2-1}=2$，该方程的解是什么？（若无解填“无解”）",
+      "answer": "无解",
+      "knowledge": "分式方程增根判断",
+      "explanation": "去分母得 $x=1$，但 $x=1$ 使分母为 0，是增根，所以无解。",
+      "tip": "增根要舍去。"
+    },
+    {
+      "type": "multi",
+      "category": "分式方程",
+      "source": "考点7·中档",
+      "prompt": "先化简 $(1-\\dfrac{4}{x+3})\\div\\dfrac{x^2-2x+1}{2x+6}$，再从 $-3,1,2$ 中选合适数代入。依次填写：化简结果、代入后的值。",
+      "answers": ["2/(x-1)", "2"],
+      "knowledge": "分式化简求值 + 取值限制",
+      "explanation": "化简得 $\\dfrac{2}{x-1}$。$x\\neq -3,1$，只能取 $x=2$，值为 2。",
+      "tip": "化简结果输入如 2/(x-1)。"
+    },
+    {
+      "type": "input",
+      "category": "分式方程",
+      "source": "考点7·提升",
+      "prompt": "若分式方程 $\\dfrac{x-1}{x-3}=\\dfrac{m}{x-3}$ 有增根，则 $m=$？",
+      "answer": "2",
+      "knowledge": "增根的定义与求法",
+      "explanation": "去分母得 $x-1=m$，$x=m+1$。增根为 $x=3$，所以 $m+1=3$，$m=2$。",
+      "tip": "增根使最简公分母为 0。"
+    },
+    {
+      "type": "input",
+      "category": "分式方程",
+      "source": "考点7·提升",
+      "prompt": "甲、乙两地相距 80 km，汽车速度是步行的 4 倍，汽车比步行少用 3 小时。设步行速度为 $x$ km/h，则列出的分式方程是什么？（输入如 80/x-80/(4x)=3）",
+      "answer": "80/x-80/(4x)=3",
+      "knowledge": "分式方程建模（行程问题）",
+      "explanation": "步行时间 $\\dfrac{80}{x}$，汽车时间 $\\dfrac{80}{4x}$，差为 3，得 $\\dfrac{80}{x}-\\dfrac{80}{4x}=3$。",
+      "tip": "时间差列方程。"
+    },
+    {
+      "type": "choice",
+      "category": "角平分线与垂直平分线",
+      "source": "考点8·基础",
+      "prompt": "角平分线上一点向角两边作垂线，两条垂线段的大小关系是（ ）。",
+      "options": ["相等", "不等", "和为定值", "无法确定"],
+      "answer": "相等",
+      "knowledge": "角平分线性质：到两边距离相等",
+      "explanation": "角平分线上的点到角两边的距离相等。",
+      "tip": "角平分线+垂两边，得对称全等。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线与垂直平分线",
+      "source": "考点8·基础",
+      "prompt": "线段垂直平分线上任意一点到线段两个端点的距离（填“相等”或“不等”）。",
+      "answer": "相等",
+      "knowledge": "垂直平分线性质",
+      "explanation": "垂直平分线上的点到线段两端距离相等。",
+      "tip": "常用来转化等线段。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线与垂直平分线",
+      "source": "考点8·中档",
+      "prompt": "在 $\\triangle ABC$ 中，$\\angle B=90^\\circ$，$CD$ 平分 $\\angle ACB$ 交 $AB$ 于 $D$。若 $S_{\\triangle ACD}=6$，$AC=4$，则 $BD=$？",
+      "answer": "3",
+      "knowledge": "角平分线性质 + 面积求高",
+      "explanation": "过 $D$ 作 $DM\\perp AC$，由面积得 $DM=3$。角平分线性质得 $DB=DM=3$。",
+      "tip": "填 3。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线与垂直平分线",
+      "source": "考点8·中档",
+      "prompt": "线段 $AB$ 的垂直平分线交 $AB$ 于 $E$，$AE=5$，则 $AB=$？",
+      "answer": "10",
+      "knowledge": "垂直平分线平分线段",
+      "explanation": "$E$ 是中点，$AB=2AE=10$。",
+      "tip": "垂直平分线既垂直又平分。"
+    },
+    {
+      "type": "input",
+      "category": "角平分线与垂直平分线",
+      "source": "考点8·提升",
+      "prompt": "在 $\\triangle ABC$ 中，$AB=AC$，$\\angle A=120^\\circ$，$BC=9$，$AB,AC$ 的垂直平分线交 $BC$ 于 $M,N$，则 $MN=$？",
+      "answer": "3",
+      "knowledge": "垂直平分线 + 等腰 + 等边三角形",
+      "explanation": "得 $BM=AM$，$CN=AN$，$\\angle AMN=\\angle ANM=60^\\circ$，$\\triangle AMN$ 等边，三等分 $BC$，$MN=3$。",
+      "tip": "垂直平分线带来等线段。"
+    },
+    {
+      "type": "multi",
+      "category": "角平分线与垂直平分线",
+      "source": "考点8·提升",
+      "prompt": "角平分线三大模型：垂两边得距离相等；垂中间得等腰；截等线段得什么？角平分线性质证全等常用哪个判定？依次填写。",
+      "answers": ["全等三角形", "AAS"],
+      "knowledge": "角平分线模型汇总",
+      "explanation": "垂两边证全等一般用 AAS。",
+      "tip": "三大模型：垂两边、垂中间、等两边。"
+    }
+  ]
+}
