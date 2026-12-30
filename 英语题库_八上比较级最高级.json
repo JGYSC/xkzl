@@ -1,0 +1,485 @@
+{
+  "title": "八上 形容词/副词比较级与同级比较专项（30题）",
+  "questions": [
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "基础",
+      "knowledge": "比较级表示“更小的”",
+      "prompt": "—Oh, no! I have to lose weight. The sweater doesn’t fit me. Could you show me a ____ one?\n—Just a minute.",
+      "options": [
+        "bigger",
+        "biggest",
+        "smaller",
+        "smallest"
+      ],
+      "answer": "smaller",
+      "explanation": "毛衣不合身、要减肥，说明想要一件“更小的”，用比较级 smaller；句中隐含“与这件相比”，不用最高级。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "易错",
+      "knowledge": "比较级+and+比较级；less 修饰不可数名词",
+      "prompt": "Lots of people come to fish here, so the birds have ____ food to eat.",
+      "options": [
+        "more and more",
+        "less and less",
+        "fewer and fewer",
+        "healthier and healthier"
+      ],
+      "answer": "less and less",
+      "explanation": "food 是不可数名词，表示“越来越少”用 less and less；fewer and fewer 只修饰可数名词复数。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "常考",
+      "knowledge": "比较级+and+比较级（越来越……）",
+      "prompt": "The temperature is getting ____. We’d better wear thick coats.",
+      "options": [
+        "warmer and warmer",
+        "colder and colder",
+        "higher and higher",
+        "lower and lower"
+      ],
+      "answer": "colder and colder",
+      "explanation": "由“穿厚外套”可知天气越来越冷，用 colder and colder。“越来越……”结构为“比较级+and+比较级”。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "基础",
+      "knowledge": "多音节形容词的比较级",
+      "prompt": "—Your sister seems ____ than before. She used to be shy.\n—Yes. She has changed a lot. She is more active in class now.",
+      "options": [
+        "outgoing",
+        "more outgoing",
+        "shy",
+        "shyer"
+      ],
+      "answer": "more outgoing",
+      "explanation": "句中有 than，要用比较级；outgoing 是多音节词，比较级为 more outgoing。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "易错",
+      "knowledge": "the+比较级，the+比较级；fewer 修饰可数名词",
+      "prompt": "The more careful you are, the ____ mistakes you will make.",
+      "options": [
+        "less",
+        "fewer",
+        "more",
+        "most"
+      ],
+      "answer": "fewer",
+      "explanation": "“the+比较级，the+比较级”表示“越……就越……”；mistakes 是可数名词复数，用 fewer（更少），less 修饰不可数名词。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "易错",
+      "knowledge": "much 修饰比较级；friendly 的比较级",
+      "prompt": "The people in Kunming are ____ than you think.",
+      "options": [
+        "as friendly",
+        "much friendly",
+        "more friendlier",
+        "much friendlier"
+      ],
+      "answer": "much friendlier",
+      "explanation": "than 提示用比较级，friendly 的比较级是 friendlier（不是 more friendlier，避免双重比较级）；much 可放在比较级前表示“……得多”。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "易错",
+      "knowledge": "less 修饰不可数名词 water",
+      "prompt": "In the future, there will be ____ fresh water because of the pollution in the sea.",
+      "options": [
+        "little",
+        "less",
+        "few",
+        "fewer"
+      ],
+      "answer": "less",
+      "explanation": "water 为不可数名词，且暗含与现在比较，用 less（更少）；fewer 用于可数名词复数。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "基础",
+      "knowledge": "比较级表示“更小的”",
+      "prompt": "—Oh, no! I have to lose weight. The sweater doesn’t fit me. Could you show me a ____ one?\n—Just a second.",
+      "options": [
+        "bigger",
+        "biggest",
+        "smaller",
+        "smallest"
+      ],
+      "answer": "smaller",
+      "explanation": "不合身且要减肥，想要更小的一件，用 smaller；不用最高级 smallest。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "易错",
+      "knowledge": "副词修饰动词；even 修饰比较级",
+      "prompt": "The wind is blowing ____, and the weather will get even ____ in the afternoon.",
+      "options": [
+        "badly, bad",
+        "hardly, badly",
+        "strongly, worse",
+        "heavily, better"
+      ],
+      "answer": "strongly, worse",
+      "explanation": "修饰动词 blow 要用副词 strongly；even 后接比较级，由“风更大”可知天气更糟，用 worse。hardly 意为“几乎不”，不合句意。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "易错",
+      "knowledge": "much 修饰比较级",
+      "prompt": "The new kind of electric car has become much ____ with people in Shanghai.",
+      "options": [
+        "popular",
+        "more popular",
+        "most popular",
+        "the most popular"
+      ],
+      "answer": "more popular",
+      "explanation": "much 修饰比较级表示“……得多”，popular 的比较级为 more popular。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "易错",
+      "knowledge": "无 than 时用原级；语境判断",
+      "prompt": "—Look at that toy truck. It’s so beautiful.\n—Yes. It looks like a real one. It’s just ____.",
+      "options": [
+        "big",
+        "bigger",
+        "small",
+        "smaller"
+      ],
+      "answer": "small",
+      "explanation": "句中没有 than，不构成两者比较，用原级 small；“它看起来像真的，其实只是小（而已）”。若用 smaller 则需要明确的比较对象。本题按常见答案选 small，若语境强调“比真车小”则可能用 smaller，需结合句意判断。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 比较级的构成与修饰",
+      "source": "易错",
+      "knowledge": "much 修饰比较级；语境",
+      "prompt": "—How is your father feeling today?—Much ____. He can go to work today.",
+      "options": [
+        "bad",
+        "worse",
+        "well",
+        "better"
+      ],
+      "answer": "better",
+      "explanation": "由“今天能上班”可知身体好转，much 后接比较级 better（好得多）。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 比较级常见句型与综合运用",
+      "source": "易错",
+      "knowledge": "than 用比较级；as...as 中间用原级",
+      "prompt": "I am ____ than Nancy, but I can’t jump as ____ as she does. What a shame!",
+      "options": [
+        "taller; high",
+        "taller; higher",
+        "tall; higher",
+        "tall; high"
+      ],
+      "answer": "taller; high",
+      "explanation": "第一空有 than，用比较级 taller；第二空在 as...as 中间必须用原级 high。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 比较级常见句型与综合运用",
+      "source": "思维",
+      "knowledge": "比较级表示最高级含义",
+      "prompt": "—Kate, is Ma Long popular among young people?\n—Of course. I think I can’t find a ____ table tennis player in China.",
+      "options": [
+        "good",
+        "better",
+        "bad",
+        "worse"
+      ],
+      "answer": "better",
+      "explanation": "“can’t find a better...”意为“找不到更好的（=这是最好的）”，用比较级 better 表达最高级含义。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 比较级常见句型与综合运用",
+      "source": "易错",
+      "knowledge": "more/less 分别修饰可数与不可数名词",
+      "prompt": "Doctors often suggest: “____ vegetables and ____ meat can help you keep fit.”",
+      "options": [
+        "Less; fewer",
+        "More; less",
+        "More; fewer",
+        "Less; less"
+      ],
+      "answer": "More; less",
+      "explanation": "vegetables 是可数名词复数，“更多蔬菜”用 More；meat 是不可数名词，“更少肉”用 less。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 比较级常见句型与综合运用",
+      "source": "易错",
+      "knowledge": "even 修饰比较级；副词修饰动词",
+      "prompt": "After entering the cave, the crew members walked even ____ to avoid the sharp rocks.",
+      "options": [
+        "careful",
+        "more careful",
+        "carefully",
+        "more carefully"
+      ],
+      "answer": "more carefully",
+      "explanation": "修饰动词 walked 要用副词 carefully；even 后接比较级 more carefully。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 比较级常见句型与综合运用",
+      "source": "常考",
+      "knowledge": "比较级表“更多”",
+      "prompt": "To save the earth, we’d better use less water and plant ____ trees.",
+      "options": [
+        "many",
+        "more",
+        "few",
+        "fewer"
+      ],
+      "answer": "more",
+      "explanation": "与“少用水”相对，要种“更多”树，用 more（many 的比较级）。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 比较级常见句型与综合运用",
+      "source": "易错",
+      "knowledge": "than 用比较级；as...as 用原级",
+      "prompt": "—Is your bag ____ than Lucy’s, Lily?\n—No. Her bag is as ____ as mine.",
+      "options": [
+        "heavy; heavy",
+        "heavy; heavier",
+        "heavier; heavy",
+        "heavier; heavier"
+      ],
+      "answer": "heavier; heavy",
+      "explanation": "第一空有 than，用 heavier；第二空 as...as 中间用原级 heavy。注意 D 项第二空误用了比较级 heavier。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 比较级常见句型与综合运用",
+      "source": "易错",
+      "knowledge": "修饰比较级的词",
+      "prompt": "This book is ____ better than that one.",
+      "options": [
+        "even",
+        "a lot of",
+        "very",
+        "many"
+      ],
+      "answer": "even",
+      "explanation": "even 可修饰比较级表示“甚至更……”；very 不能修饰比较级，a lot of 修饰名词，many 修饰可数名词复数。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 比较级常见句型与综合运用",
+      "source": "易错",
+      "knowledge": "系动词后接形容词；even 修饰比较级",
+      "prompt": "—The cake looks ____.\n—Yes, and it tastes even ____.",
+      "options": [
+        "well, good",
+        "good, worse",
+        "better, best",
+        "nice, better"
+      ],
+      "answer": "nice, better",
+      "explanation": "look/taste 是系动词，后接形容词，第一空用 nice；even 后接比较级 better。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "基础",
+      "knowledge": "as...as 中间用原级；keep+形容词",
+      "prompt": "Please keep as ____ as possible while watching birds, as noise will make them afraid and fly away.",
+      "options": [
+        "quiet",
+        "quieter",
+        "quietly",
+        "most quietly"
+      ],
+      "answer": "quiet",
+      "explanation": "as...as 中间用原级；keep 后接形容词 quiet（保持安静）。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "思维",
+      "knowledge": "as...as 同级比较；价格高低的语境推断",
+      "prompt": "—The price of petrol (汽油) is not ____ that of last year.\n—Exactly! And some people plan to buy new energy cars instead.",
+      "options": [
+        "as good as",
+        "as cheap as",
+        "as high as",
+        "as low as"
+      ],
+      "answer": "as low as",
+      "explanation": "价格用 high/low 描述。由“人们改买新能源车”可推知油价比去年更高，即“没有去年那么低”，用 as low as。若选 as high as（没有去年那么高）则表示油价下降，与“改买新能源车”的因果不符。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "常考",
+      "knowledge": "not as/so...as 同级比较",
+      "prompt": "The new movie was ____ exciting ____ the last one we watched together.",
+      "options": [
+        "not as; so",
+        "not as; as",
+        "not such; as",
+        "as; not as"
+      ],
+      "answer": "not as; as",
+      "explanation": "“不如……”用 not as/so + 形容词原级 + as；正确结构为 not as exciting as。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "易错",
+      "knowledge": "副词 well 修饰动词 play",
+      "prompt": "Amy is young, but she plays ping-pong ____ her mother.",
+      "options": [
+        "as good as",
+        "as well as",
+        "as better as",
+        "as bad as"
+      ],
+      "answer": "as well as",
+      "explanation": "修饰动词 plays 要用副词 well；as well as 表示“和……一样好”。good 是形容词，不能修饰动词。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "常考",
+      "knowledge": "as...as 用原级；语境选词",
+      "prompt": "I lost your brother’s basketball, but he wasn’t angry. He is as ____ as you.",
+      "options": [
+        "less understanding",
+        "understanding",
+        "less hard-working",
+        "hard-working"
+      ],
+      "answer": "understanding",
+      "explanation": "as...as 中间用原级；由“没有生气”可知他“通情达理”，选 understanding（善解人意的）。hard-working（勤奋的）与语境不符。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "基础",
+      "knowledge": "as...as 中间用原级",
+      "prompt": "—Which do you like better, Chinese or English?\n—Both of them are my favorite subjects. I think Chinese is as ____ as English.",
+      "options": [
+        "more interesting",
+        "interesting",
+        "most interesting",
+        "less interesting"
+      ],
+      "answer": "interesting",
+      "explanation": "as...as 结构中用形容词原级 interesting，不能用比较级或最高级。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "常考",
+      "knowledge": "as much...as 同级比较",
+      "prompt": "He doesn’t eat ____ much junk food ____ he used to, so he is much healthier.",
+      "options": [
+        "as; as",
+        "too; to",
+        "so; that",
+        "such; that"
+      ],
+      "answer": "as; as",
+      "explanation": "as much junk food as he used to 表示“和过去一样多的垃圾食品”；much 修饰不可数名词。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "常考",
+      "knowledge": "as...as 中间用原级",
+      "prompt": "Don’t believe the advertisement. That camera is not ____ it says.",
+      "options": [
+        "so worse as",
+        "so better as",
+        "as good as",
+        "as best as"
+      ],
+      "answer": "as good as",
+      "explanation": "as...as / not so...as 中间都要用原级，不能用 worse/better/best 等比较级或最高级；选 as good as。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "思维",
+      "knowledge": "倍数表达；population 用 large",
+      "prompt": "The population in China is ____ that in the U.S.",
+      "options": [
+        "four times as many as",
+        "as four times many as",
+        "as four times large as",
+        "four times as large as"
+      ],
+      "answer": "four times as large as",
+      "explanation": "倍数表达为“倍数+as+形容词原级+as”；population（人口）用 large/small 描述，不用 many/much。故为 four times as large as。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 as...as 同级比较与倍数表达",
+      "source": "常考",
+      "knowledge": "as many...as 同级比较（可数名词）",
+      "prompt": "With light bulbs, people can do ____ in the evening as they can in the daytime.",
+      "options": [
+        "more things",
+        "many things as",
+        "so many things as",
+        "as many things"
+      ],
+      "answer": "as many things",
+      "explanation": "表示“和白天一样多的事情”，用 as many things as；句末已给出第二个 as，故空格处为 as many things。肯定句不用 so...as。",
+      "chapter": "c3"
+    }
+  ]
+}

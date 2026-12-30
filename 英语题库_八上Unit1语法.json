@@ -1,0 +1,1093 @@
+{
+  "title": "八上 Unit1 语法专项（复合不定代词·一般过去时·情态动词 can/could）",
+  "questions": [
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "易错",
+      "knowledge": "疑问句中的不定代词；形容词后置",
+      "prompt": "—Did you do ______ last Sunday?\n—Yes, I did.",
+      "options": [
+        "something interesting",
+        "interesting something",
+        "anything interesting",
+        "interesting anything"
+      ],
+      "answer": "anything interesting",
+      "explanation": "一般疑问句中用 anything 而非 something；形容词修饰复合不定代词要后置，即 anything interesting。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "常考",
+      "knowledge": "否定句中用 anything",
+      "prompt": "—Did you buy anything special in the shopping mall?\n—No, I didn't see ______ I like.",
+      "options": [
+        "anything",
+        "something",
+        "everything",
+        "nothing"
+      ],
+      "answer": "anything",
+      "explanation": "否定句中用 anything；didn't see anything 表示“什么也没看见”。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "常考",
+      "knowledge": "something 表示“某事/某物”",
+      "prompt": "—It's never too old to learn.\n— I can't agree more, there's always ______ to be learned.",
+      "options": [
+        "anything",
+        "nothing",
+        "something",
+        "everything"
+      ],
+      "answer": "something",
+      "explanation": "肯定句中表示“有一些东西要学”用 something；there's always something to be learned 学无止境。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "常考",
+      "knowledge": "nothing 表示“没有什么”",
+      "prompt": "Our teachers always tell us to believe that ______ is difficult if we keep trying hard.",
+      "options": [
+        "nothing",
+        "something",
+        "anything",
+        "everything"
+      ],
+      "answer": "nothing",
+      "explanation": "句意为“只要坚持努力，没有什么是困难的”，用 nothing。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "易错",
+      "knowledge": "everybody 作主语谓语用单数",
+      "prompt": "—______ wants to make their dreams come true, but few can make it.\n—Yes. But I think if we work hard, we can make it.",
+      "options": [
+        "Somebody",
+        "Anybody",
+        "Nobody",
+        "Everybody"
+      ],
+      "answer": "Everybody",
+      "explanation": "句意为“每个人都想实现梦想，但很少有人做到”，用 Everybody；复合不定代词作主语谓语用单数。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "基础",
+      "knowledge": "nobody 表示“没有人”",
+      "prompt": "—Who helped you clean the room yesterday?\n—______. I cleaned it all by myself.",
+      "options": [
+        "Everybody",
+        "Somebody",
+        "Nobody",
+        "Anybody"
+      ],
+      "answer": "Nobody",
+      "explanation": "由“我自己打扫的”可知没有人帮忙，用 Nobody。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "易错",
+      "knowledge": "nobody 与 everybody 的语义辨析",
+      "prompt": "—I heard that visitors in Liangdao Street stood in lines to buy different kinds of snacks there.\n—That's for sure! ______ could say no to the delicious local food in Wuhan.",
+      "options": [
+        "Everybody",
+        "Nobody",
+        "Somebody",
+        "Anybody"
+      ],
+      "answer": "Nobody",
+      "explanation": "句意为“没有人能拒绝武汉的美味小吃”，用 Nobody；Everybody（每个人）代入语义相反。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "常考",
+      "knowledge": "everything 表示“一切”",
+      "prompt": "Money is important to everyone, but it doesn't mean ______ to me.",
+      "options": [
+        "everything",
+        "anything",
+        "nothing",
+        "something"
+      ],
+      "answer": "everything",
+      "explanation": "句意为“钱对每个人都重要，但对我来说并不意味着一切”，用 everything。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "基础",
+      "knowledge": "一般疑问句中用 anything",
+      "prompt": "—Did you do ______ special on National Day, Paul?\n—Not really. I just stayed at home and did some reading.",
+      "options": [
+        "something",
+        "anything",
+        "everything",
+        "nothing"
+      ],
+      "answer": "anything",
+      "explanation": "一般疑问句中用 anything；形容词 special 后置修饰。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "易错",
+      "knowledge": "邀请句用 something；否定句用 anything",
+      "prompt": "—Would you like ______ to drink?\n—No, thanks. I don't want to drink ______.",
+      "options": [
+        "something; nothing",
+        "anything; everything",
+        "something; anything",
+        "anything; something"
+      ],
+      "answer": "something; anything",
+      "explanation": "Would you like...? 是表示邀请、希望得到肯定回答的句型，用 something；第二空在否定句中用 anything。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "常考",
+      "knowledge": "nothing to worry about",
+      "prompt": "—How is Tom at the new school?\n—He is doing well. There is ______ to worry about.",
+      "options": [
+        "something",
+        "anything",
+        "nothing",
+        "everything"
+      ],
+      "answer": "nothing",
+      "explanation": "由“他表现很好”可知“没有什么可担心的”，用 nothing。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "基础",
+      "knowledge": "nothing 表示“什么都没有”",
+      "prompt": "—What did you eat for breakfast?\n—______. I got up too late this morning.",
+      "options": [
+        "Nothing",
+        "Anything",
+        "Everything",
+        "Something"
+      ],
+      "answer": "Nothing",
+      "explanation": "由“起得太晚”可知没吃早饭，用 Nothing。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "易错",
+      "knowledge": "Would you like 邀请句用 something",
+      "prompt": "—Would you like ______ to drink?\n—Yes, thanks. Everything is OK.",
+      "options": [
+        "anyone",
+        "everything",
+        "something",
+        "nothing"
+      ],
+      "answer": "something",
+      "explanation": "Would you like...? 表示邀请，希望对方肯定回答，用 something 而不是 anything。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "易错",
+      "knowledge": "请求句用 something；冰箱空了用 nothing",
+      "prompt": "—Mom, can I have ______ to eat? I'm hungry.\n—Sorry, there is ______ in the fridge. But I think we can go out for dinner now.",
+      "options": [
+        "nothing; nothing",
+        "nothing; something",
+        "something; nothing",
+        "something; anything"
+      ],
+      "answer": "something; nothing",
+      "explanation": "can I have...? 是请求，用 something；冰箱里“什么也没有”用 nothing。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题一 复合不定代词",
+      "source": "基础",
+      "knowledge": "everything 表示“所有东西”（带齐）",
+      "prompt": "—Honey, do you get ______ with you, money, tickets and your phone?\n—Yeah. We can go now.",
+      "options": [
+        "anything",
+        "everything",
+        "something",
+        "nothing"
+      ],
+      "answer": "everything",
+      "explanation": "句意：——亲爱的，钱、票和手机这些东西你都带齐了吗？——带齐了，我们可以走了。此处询问是否把“所有需要的东西”都带上，用 everything（所有东西）。anything 多用于疑问句表示“任何东西”，但本句强调“全部带齐”，官方答案为 everything（B）。",
+      "chapter": "e1"
+    },
+    {
+      "type": "input",
+      "category": "专题一 复合不定代词",
+      "source": "易错",
+      "knowledge": "否定句中用 anyone/anybody",
+      "prompt": "16. Alice was quiet last night. She didn't talk to a______ at the party.",
+      "answer": [
+        "anyone",
+        "anybody"
+      ],
+      "explanation": "否定句中表示“任何人”用 anyone 或 anybody。",
+      "chapter": "e1"
+    },
+    {
+      "type": "input",
+      "category": "专题一 复合不定代词",
+      "source": "常考",
+      "knowledge": "nothing 表示“没有什么”",
+      "prompt": "17. The only problem was that there was n______ much to do but read.",
+      "answer": "nothing",
+      "explanation": "there was nothing much to do but read 表示“除了读书没什么可做”。",
+      "chapter": "e1"
+    },
+    {
+      "type": "input",
+      "category": "专题一 复合不定代词",
+      "source": "常考",
+      "knowledge": "nothing is more important than...",
+      "prompt": "18. Students should know, to their parents, n______ is more important than their health.",
+      "answer": "nothing",
+      "explanation": "句意为“对父母来说，没有什么比健康更重要”，用 nothing。",
+      "chapter": "e1"
+    },
+    {
+      "type": "input",
+      "category": "专题一 复合不定代词",
+      "source": "易错",
+      "knowledge": "肯定句中 something + 形容词后置",
+      "prompt": "19. —Could you please come to my office? I have s______ important to tell you.\n—Of course.",
+      "answer": "something",
+      "explanation": "肯定句用 something；形容词 important 后置，即 something important。",
+      "chapter": "e1"
+    },
+    {
+      "type": "input",
+      "category": "专题一 复合不定代词",
+      "source": "基础",
+      "knowledge": "nobody/no one 表示“没有人”",
+      "prompt": "20. There is n______ in the classroom because it is Sunday.",
+      "answer": [
+        "nobody",
+        "no one"
+      ],
+      "explanation": "周日教室里没有人，用 nobody 或 no one（注意 no one 是两个词）。",
+      "chapter": "e1"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "一般现在时三单与不规则过去式",
+      "prompt": "1. She often ______ after supper, but yesterday evening she ______ gifts in a shop.",
+      "options": [
+        "exercise; chose",
+        "exercises; choosed",
+        "exercises; chose",
+        "exercise; choosed"
+      ],
+      "answer": "exercises; chose",
+      "explanation": "often 表习惯性动作用一般现在时，主语 she 用 exercises；yesterday evening 用过去式，choose 的过去式是 chose（没有 choosed）。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "基础",
+      "knowledge": "be 动词过去式 was",
+      "prompt": "2. —How ______ your last vocation?\n—Wonderful. I had a nice time with my grandparents in the countryside.",
+      "options": [
+        "is",
+        "does",
+        "was",
+        "do"
+      ],
+      "answer": "was",
+      "explanation": "last vocation 是过去时间，主语 your last vocation 为单数，be 动词用 was。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "leave 的过去式 left；leave sth. at home",
+      "prompt": "3. —Where is my homework? I can't find it.\n— I think you ______ it at home.",
+      "options": [
+        "forget",
+        "forgot",
+        "leave",
+        "left"
+      ],
+      "answer": "left",
+      "explanation": "“把某物落在某地”用 leave，过去式为 left；forget 后不接地点状语。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "常考",
+      "knowledge": "一般过去时表过去发生的动作",
+      "prompt": "4. —How was your weekend, Judy?\n—Pretty good. I ______ a fantastic town in Hefei with my classmates.",
+      "options": [
+        "visit",
+        "will visit",
+        "visited",
+        "am visiting"
+      ],
+      "answer": "visited",
+      "explanation": "问句用一般过去时，答句描述过去的周末，用 visited。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "基础",
+      "knowledge": "have a party 的过去式 had",
+      "prompt": "5. They ______ a party in the garden yesterday afternoon.",
+      "options": [
+        "had",
+        "have",
+        "has",
+        "are having"
+      ],
+      "answer": "had",
+      "explanation": "yesterday afternoon 表过去，have 的过去式是 had。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "steal sth. from sb. 与 rob 的搭配",
+      "prompt": "6. Last night a man ______ an expensive diamond from the rich lady's house when she was out.",
+      "options": [
+        "steals",
+        "stole",
+        "robs",
+        "robbed"
+      ],
+      "answer": "stole",
+      "explanation": "steal sth. from sb./sp. 表示“从某人/某处偷走某物”，过去式 stole；rob 的搭配是 rob sb. of sth.。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "常考",
+      "knowledge": "decide 的过去式 decided",
+      "prompt": "7. Yesterday we had a discussion about the trip and ______ to go to Hong Kong.",
+      "options": [
+        "decide",
+        "decides",
+        "decided",
+        "deciding"
+      ],
+      "answer": "decided",
+      "explanation": "and 连接并列谓语，与 had 一致用过去式 decided。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "常考",
+      "knowledge": "wait 的过去式 waited",
+      "prompt": "8. We ______ over an hour, because there were too many people in the restaurant yesterday.",
+      "options": [
+        "waits",
+        "will wait",
+        "waited",
+        "waiting"
+      ],
+      "answer": "waited",
+      "explanation": "yesterday 与 were 提示一般过去时，wait 的过去式 waited。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "基础",
+      "knowledge": "go 的过去式 went",
+      "prompt": "9. —Where is Mom? I get her something beautiful.\n—Oh, she ______ for a walk just now.",
+      "options": [
+        "go",
+        "went",
+        "goes",
+        "going"
+      ],
+      "answer": "went",
+      "explanation": "just now（刚才）表过去，go 的过去式是 went。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "常考",
+      "knowledge": "walk 的过去式 walked",
+      "prompt": "10. Mr. Lin and his team ______ for 12 hours and finally they got out safely.",
+      "options": [
+        "walk",
+        "are walking",
+        "will walk",
+        "walked"
+      ],
+      "answer": "walked",
+      "explanation": "and 后 got 为过去式，并列谓语用 walked。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "一般现在时与一般过去时对比；eat-ate",
+      "prompt": "11. I often ______ an egg every morning. But this morning I ______ some bread.",
+      "options": [
+        "eat; eat",
+        "eat; ate",
+        "ate; ate",
+        "ate; eat"
+      ],
+      "answer": "eat; ate",
+      "explanation": "often/every morning 用一般现在时 eat；this morning 用过去式 ate。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "基础",
+      "knowledge": "visit 的过去式 visited",
+      "prompt": "12. The two children ______ the Great Wall with their parents five years ago.",
+      "options": [
+        "visit",
+        "will visit",
+        "visited",
+        "are visiting"
+      ],
+      "answer": "visited",
+      "explanation": "five years ago 表过去，用 visited。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "blow out 吹灭；blow-blew",
+      "prompt": "13. My father ______ the candles after he made a wish on his birthday.",
+      "options": [
+        "blew off",
+        "blows out",
+        "blew out",
+        "blows off"
+      ],
+      "answer": "blew out",
+      "explanation": "“吹灭蜡烛”是 blow out，过去式 blew out；blow off 意为“吹掉、轻视”，不合句意。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "go-went；buy-bought",
+      "prompt": "14. Frank ______ to the supermarket and ______ some apples yesterday.",
+      "options": [
+        "went; bought",
+        "goes; bought",
+        "went; buy",
+        "goes; buys"
+      ],
+      "answer": "went; bought",
+      "explanation": "yesterday 用一般过去时，go→went，buy→bought。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题二 一般过去时",
+      "source": "基础",
+      "knowledge": "特殊疑问句助动词 did",
+      "prompt": "15. —Where ______ he go on vacation?\n—He went to the beach.",
+      "options": [
+        "did",
+        "do",
+        "does",
+        "was"
+      ],
+      "answer": "did",
+      "explanation": "答句 went 是实义动词过去式，特殊疑问句借助助动词 did，其后动词用原形 go。",
+      "chapter": "e2"
+    },
+    {
+      "type": "input",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "put 的过去式仍为 put",
+      "prompt": "16. Tom ______ (put) a stamp on the cover of the letter and then gave it to the postman.",
+      "answer": "put",
+      "explanation": "and 后 gave 为过去式，put 的过去式与原形同形，仍写 put。",
+      "chapter": "e2"
+    },
+    {
+      "type": "input",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "lose 的过去式 lost",
+      "prompt": "17. Amy ______ (lose) her watch this morning. She is worried.",
+      "answer": "lost",
+      "explanation": "this morning 表过去，lose 的过去式是不规则变化 lost。",
+      "chapter": "e2"
+    },
+    {
+      "type": "input",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "shine 的过去式 shone",
+      "prompt": "18. After a couple of rainy days, the sun finally ______ (shine) brightly in the sky.",
+      "answer": "shone",
+      "explanation": "shine 的过去式是 shone（不规则变化），不是 shined。",
+      "chapter": "e2"
+    },
+    {
+      "type": "input",
+      "category": "专题二 一般过去时",
+      "source": "易错",
+      "knowledge": "stick 的过去式 stuck",
+      "prompt": "19. He ______ a stamp on the envelope and put it into the postbox. (stick)",
+      "answer": "stuck",
+      "explanation": "与 put 并列的过去式，stick 的过去式是 stuck。",
+      "chapter": "e2"
+    },
+    {
+      "type": "input",
+      "category": "专题二 一般过去时",
+      "source": "常考",
+      "knowledge": "listen 的过去式 listened",
+      "prompt": "20. The boys stopped talking and ______ (listen) to the teacher.",
+      "answer": "listened",
+      "explanation": "and 连接并列谓语，与 stopped 一致用 listened。",
+      "chapter": "e2"
+    },
+    {
+      "type": "multi",
+      "category": "专题二 一般过去时",
+      "source": "思维",
+      "knowledge": "对地点提问：Where did...go",
+      "prompt": "21. His friend went to Hong Kong in 2022.（对画线部分 Hong Kong 提问）\n______ ______ his friend ______ in 2022?",
+      "answers": [
+        "Where",
+        "did",
+        "go"
+      ],
+      "explanation": "对地点提问用 Where；一般过去时特殊疑问句结构为“疑问词+did+主语+动词原形”，故为 Where did his friend go。",
+      "chapter": "e2"
+    },
+    {
+      "type": "multi",
+      "category": "专题二 一般过去时",
+      "source": "思维",
+      "knowledge": "对形容词提问：How was",
+      "prompt": "22. The school trip was wonderful.（对画线部分 wonderful 提问）\n______ ______ the school trip?",
+      "answers": [
+        "How",
+        "was"
+      ],
+      "explanation": "对形容词 wonderful（怎么样）提问用 How；be 动词过去式 was 提前，即 How was。",
+      "chapter": "e2"
+    },
+    {
+      "type": "multi",
+      "category": "专题二 一般过去时",
+      "source": "思维",
+      "knowledge": "一般过去时一般疑问句：Did+主语+原形",
+      "prompt": "23. He usually did sports in the past.（改为一般疑问句）\n______ he usually ______ sports in the past?",
+      "answers": [
+        "Did",
+        "do"
+      ],
+      "explanation": "实义动词过去式变一般疑问句借助 Did，其后动词还原为原形 do。",
+      "chapter": "e2"
+    },
+    {
+      "type": "multi",
+      "category": "专题二 一般过去时",
+      "source": "思维",
+      "knowledge": "否定句：didn't+动词原形",
+      "prompt": "24. Tony put away his toys just now.（改为否定句）\nTony ______ ______ away his toys just now.",
+      "answers": [
+        "didn't",
+        "put"
+      ],
+      "explanation": "一般过去时否定句用 didn't+动词原形；put 原形与过去式同形，仍写 put。",
+      "chapter": "e2"
+    },
+    {
+      "type": "multi",
+      "category": "专题二 一般过去时",
+      "source": "思维",
+      "knowledge": "否定句：didn't+动词原形；read 过去式同形",
+      "prompt": "25. My father read some newspapers this morning.（改为否定句）\nMy father ______ ______ any newspapers this morning.",
+      "answers": [
+        "didn't",
+        "read"
+      ],
+      "explanation": "否定句用 didn't+动词原形 read；read 的过去式拼写不变（读音变为 /red/）。",
+      "chapter": "e2"
+    },
+    {
+      "type": "multi",
+      "category": "专题二 一般过去时",
+      "source": "思维",
+      "knowledge": "一般疑问句：Did+主语+原形",
+      "prompt": "26. Tony did exercise with his classmates after school yesterday.（改为一般疑问句）\n______ Tony ______ exercise with his classmates after school yesterday?",
+      "answers": [
+        "Did",
+        "do"
+      ],
+      "explanation": "借助 Did 构成疑问句，did 还原为原形 do。",
+      "chapter": "e2"
+    },
+    {
+      "type": "input",
+      "category": "专题二 一般过去时",
+      "source": "思维",
+      "knowledge": "用 yesterday 改写：go-went",
+      "prompt": "27. Mr. Li goes to Shanghai.（用 yesterday 改写句子）\nMr. Li ______ to Shanghai yesterday.",
+      "answer": "went",
+      "explanation": "yesterday 提示一般过去时，go 的过去式是 went。",
+      "chapter": "e2"
+    },
+    {
+      "type": "input",
+      "category": "专题二 一般过去时",
+      "source": "思维",
+      "knowledge": "根据答句补全特殊疑问句",
+      "prompt": "28. A: ______?\nB: I visited my uncle on vacation.",
+      "answer": [
+        "What did you do on vacation",
+        "Where did you go on vacation"
+      ],
+      "explanation": "答句是“拜访叔叔”这一动作，优先用 What did you do on vacation；若强调地点，也可用 Where did you go on vacation。",
+      "chapter": "e2"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "基础",
+      "knowledge": "Can I...? 请求许可",
+      "prompt": "1. —______ I ask you some questions about the Reading Festival?\n—Of course you can.",
+      "options": [
+        "Must",
+        "Can",
+        "Need",
+        "Should"
+      ],
+      "answer": "Can",
+      "explanation": "表示请求许可用 Can I...?，答句 Of course you can 也提示用 Can。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could 请求的肯定回答用 can",
+      "prompt": "2. —Mom, could I buy some food for sick children?\n—Yes, you ______. But you must finish your homework first.",
+      "options": [
+        "could",
+        "can",
+        "can't",
+        "couldn't"
+      ],
+      "answer": "can",
+      "explanation": "Could I...? 表示委婉请求，肯定回答用 Yes, you can（不用 could）。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "常考",
+      "knowledge": "can't 表示不能",
+      "prompt": "3. —Tom, could you help me do the dishes?\n—Sorry, I ______, Mom. I'm answering the phone.",
+      "options": [
+        "can't",
+        "needn't",
+        "mustn't",
+        "shouldn't"
+      ],
+      "answer": "can't",
+      "explanation": "表示“不能帮忙”用 can't；needn't 不必，mustn't 禁止，shouldn't 不应该。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "基础",
+      "knowledge": "Can you...? 发出邀请",
+      "prompt": "4. —Mike, ______ you play table tennis with me this weekend?\n—Sure. Sounds great.",
+      "options": [
+        "can",
+        "should",
+        "must",
+        "need"
+      ],
+      "answer": "can",
+      "explanation": "Can you...? 用于邀请/请求，答句 Sure 表示同意。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "May I...? 许可；can't 拒绝",
+      "prompt": "5. —______ I borrow the paintings from you, Miss Chen?\n—Sorry, you ______. These are only for members of the Art Club.",
+      "options": [
+        "Could; could",
+        "May; can't",
+        "Can; shouldn't",
+        "Can; needn't"
+      ],
+      "answer": "May; can't",
+      "explanation": "May I...? 表示请求许可；由“只对社团成员开放”可知不能借，用 can't。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Can 表邀请；must 表必须",
+      "prompt": "6. —______ you come to my party on Saturday?\n—Sorry. I'm not available. I ______ study for a math test.",
+      "options": [
+        "Can; must",
+        "Must; can",
+        "May; can",
+        "May; should"
+      ],
+      "answer": "Can; must",
+      "explanation": "邀请对方参加聚会用 Can you come...?；“我必须复习数学”用 must。May 表许可、should 表建议，均不贴切。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "基础",
+      "knowledge": "Can I...? 请求许可",
+      "prompt": "7. —John, ______ I join you in the volunteer program after school?\n—Of course you can. Shall we meet at five this afternoon?",
+      "options": [
+        "can",
+        "need",
+        "must",
+        "should"
+      ],
+      "answer": "can",
+      "explanation": "答句 Of course you can 提示问句用 Can。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could 委婉请求；否定回答 can't",
+      "prompt": "8. —______ I hang out with my friends now, Mom?\n—No, you ______. You should go to finish your homework first.",
+      "options": [
+        "Should; can't",
+        "Could; can't",
+        "Could; couldn't",
+        "Should; mustn't"
+      ],
+      "answer": "Could; can't",
+      "explanation": "Could I...? 是委婉请求；否定回答规范用 can't。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "常考",
+      "knowledge": "Could you please...? 礼貌请求",
+      "prompt": "9. —______ you please make your bed, Julia?\n—Sure.",
+      "options": [
+        "Must",
+        "Need",
+        "Could",
+        "Should"
+      ],
+      "answer": "Could",
+      "explanation": "Could you please do sth.? 是固定的礼貌请求句型。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could 委婉请求；can't 拒绝",
+      "prompt": "10. —Mom, ______ I invite my friends to a party?\n—Sorry, you ______. You have a test on Monday.",
+      "options": [
+        "could; couldn't",
+        "can; needn't",
+        "could; can't",
+        "can; don't have to"
+      ],
+      "answer": "could; can't",
+      "explanation": "Could I...? 委婉请求；因周一有考试而拒绝，用 can't（不必用 couldn't）。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "常考",
+      "knowledge": "Could you please...? 礼貌请求",
+      "prompt": "11. —______ you please clean the house, Tom? Your grandma is coming here.\n—Sure, no problem.",
+      "options": [
+        "Could",
+        "Should",
+        "Must",
+        "May"
+      ],
+      "answer": "Could",
+      "explanation": "Could you please do sth.? 表示礼貌地请对方做某事。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could 请求；选项中否定形式的选择",
+      "prompt": "12. —Mom, it's too hot. ______ I swim in the lake with my friends?\n—No, you ______. That's too dangerous!",
+      "options": [
+        "Could; mustn't",
+        "Need; couldn't",
+        "Must; needn't",
+        "Could; couldn't"
+      ],
+      "answer": "Could; couldn't",
+      "explanation": "Could I...? 为委婉请求；规范的否定回答应为 No, you can't，但本题四个选项中没有“Could; can't”，故按所给选项选 D（Could; couldn't）。若选项中有 can't，应优先选 can't。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "常考",
+      "knowledge": "Could you please...? 礼貌请求",
+      "prompt": "13. ______ you please clean your room?",
+      "options": [
+        "Could",
+        "Should",
+        "Must",
+        "Won't"
+      ],
+      "answer": "Could",
+      "explanation": "Could you please do sth.? 是固定礼貌请求句型。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could 请求；can't 拒绝",
+      "prompt": "14. —______ I borrow your knives?\n—Sorry, you ______. I lent them to Sandy.",
+      "options": [
+        "May; can",
+        "Can; could",
+        "Could; can't",
+        "Could; couldn't"
+      ],
+      "answer": "Could; can't",
+      "explanation": "Could I...? 表请求；刀已借给别人，不能借，用 can't。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "常考",
+      "knowledge": "Could 表委婉请求",
+      "prompt": "15. —Dad, ______ I go to the movies with Amy tonight?\n—Sure, but you should be back before 9:30 p.m.",
+      "options": [
+        "might",
+        "should",
+        "could",
+        "must"
+      ],
+      "answer": "could",
+      "explanation": "Could I...? 表示委婉请求许可，答句 Sure 表示同意。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could you please not do sth. 结构；句意",
+      "prompt": "16. Could you ______ the window? I feel a little cold.",
+      "options": [
+        "please not open",
+        "please not to open",
+        "not please to open",
+        "please not close"
+      ],
+      "answer": "please not open",
+      "explanation": "结构为 Could you please not + 动词原形；由“有点冷”可知应“别开窗”，选 please not open。D 项 please not close（别关窗）与“冷”的语境矛盾。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "基础",
+      "knowledge": "Could I...? 请求许可",
+      "prompt": "17. —______ I borrow your dictionary, Steven?\n—Sure. Here you are.",
+      "options": [
+        "Must",
+        "Should",
+        "Could",
+        "Need"
+      ],
+      "answer": "Could",
+      "explanation": "Could I...? 委婉请求，答句 Sure 表示同意。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could 请求的肯定回答用 can",
+      "prompt": "18. —Could I have a look at your picture, Joe?\n—Of course you ______.",
+      "options": [
+        "could",
+        "can",
+        "may",
+        "should"
+      ],
+      "answer": "can",
+      "explanation": "对 Could I...? 的肯定回答用 Of course you can，不用 could。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "常考",
+      "knowledge": "can't 表示不能（客观原因）",
+      "prompt": "19. —Could you help me do the dishes?\n—No, I ______. I cut my finger and I'm trying not to get it wet.",
+      "options": [
+        "couldn't",
+        "mustn't",
+        "needn't",
+        "can't"
+      ],
+      "answer": "can't",
+      "explanation": "因手指受伤而不能帮忙，用 can't。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "基础",
+      "knowledge": "Could I...? 请求许可",
+      "prompt": "20. —Mom, ______ I hang out with my friend, Lily?\n—Sure, but you have to come back before 9 o'clock.",
+      "options": [
+        "would",
+        "should",
+        "must",
+        "could"
+      ],
+      "answer": "could",
+      "explanation": "Could I...? 表示委婉请求，答句 Sure 表示同意。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could 请求；can't 拒绝",
+      "prompt": "21. —______ I stay up late to watch a ball game?\n—No, you ______. You'll have a test tomorrow.",
+      "options": [
+        "Need; mustn't",
+        "Must; needn't",
+        "Can; couldn't",
+        "Could; can't"
+      ],
+      "answer": "Could; can't",
+      "explanation": "Could I...? 委婉请求；明天有考试，不允许熬夜，用 can't。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "常考",
+      "knowledge": "Could you...? 请对方帮忙",
+      "prompt": "22. —______ you pass me the book? I'd like to read it.\n—No problem. Here you are.",
+      "options": [
+        "Need",
+        "Could",
+        "Must",
+        "Should"
+      ],
+      "answer": "Could",
+      "explanation": "Could you...? 表示礼貌地请对方做某事。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could I...? 的否定回答",
+      "prompt": "23. —Could I go to a movie this evening, Mom?\n—______. You should prepare for your math exam.",
+      "options": [
+        "Yes, you could",
+        "No, you can't",
+        "No, you couldn't",
+        "Yes, you can"
+      ],
+      "answer": "No, you can't",
+      "explanation": "由“要准备数学考试”可知拒绝；规范回答为 No, you can't（不用 couldn't）。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "易错",
+      "knowledge": "Could I...? 的否定回答",
+      "prompt": "24. —Could I watch a movie with my classmates tonight?\n—______. You should prepare for your final exam.",
+      "options": [
+        "Yes, you could",
+        "No, you can't",
+        "No, you couldn't",
+        "Yes, you can"
+      ],
+      "answer": "No, you can't",
+      "explanation": "由“要准备期末考试”可知拒绝，用 No, you can't。",
+      "chapter": "e3"
+    },
+    {
+      "type": "choice",
+      "category": "专题三 情态动词 can/could",
+      "source": "常考",
+      "knowledge": "委婉拒绝：Sorry, you can't",
+      "prompt": "25. —Could I use your computer?\n—______ I'm going to use it myself.",
+      "options": [
+        "Sorry, you can't",
+        "Sure, you can",
+        "No, you couldn't",
+        "No problem"
+      ],
+      "answer": "Sorry, you can't",
+      "explanation": "由“我自己要用”可知礼貌拒绝，用 Sorry, you can't。",
+      "chapter": "e3"
+    }
+  ]
+}
