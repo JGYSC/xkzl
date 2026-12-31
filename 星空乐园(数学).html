@@ -14,9 +14,9 @@
   body{
     min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
     background:radial-gradient(circle at 10% 10%,#e0fbfc 0,transparent 40%),radial-gradient(circle at 90% 15%,#fff0f3 0,transparent 45%),#fef6e4;
-    color:var(--ink);display:flex;justify-content:center;padding:10px;
+    color:var(--ink);display:flex;justify-content:center;padding:14px;
   }
-  .app{width:100%;max-width:680px;display:flex;flex-direction:column;gap:10px}
+  .app{width:100%;max-width:1280px;display:flex;flex-direction:column;gap:12px}
   .main-tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
   .main-tab{padding:11px 6px;border-radius:16px;border:3px solid var(--ink);font-size:14px;font-weight:900;cursor:pointer;background:#fff;box-shadow:0 4px 0 var(--ink);transition:.12s;white-space:nowrap}
   .main-tab.active{background:var(--yellow);transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}
@@ -34,13 +34,13 @@
   .stat-val{font-size:16px;line-height:1.1} .stat-lbl{font-size:11px;opacity:.9;font-weight:600}
   .play-zone,.quiz-zone,.wrong-zone{display:none;flex-direction:column;gap:10px}
   .play-zone.active,.quiz-zone.active,.wrong-zone.active{display:flex}
-  .sub-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+  .sub-tabs{display:flex;flex-wrap:wrap;gap:8px;overflow:visible;padding-bottom:2px}
   .sub-tab{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap;box-shadow:0 2px 0 var(--ink)}
   .sub-tab.active{background:var(--mint)}
   .play-card{background:#fff;border:3px solid var(--ink);border-radius:22px;box-shadow:0 8px 0 var(--ink);padding:14px;display:flex;flex-direction:column;gap:12px}
   .play-title{font-size:17px;font-weight:900;color:var(--purple);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
   .play-hint{font-size:13px;color:var(--muted);font-weight:700;line-height:1.55}
-  .number-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .number-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px}
   .number-card{aspect-ratio:1;border:2px solid var(--ink);border-radius:15px;background:#fff7d6;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 0 var(--ink);transition:.15s}
   .number-card:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
   .number-card .num{font-size:28px;font-weight:950;color:var(--red);line-height:1}
@@ -80,7 +80,7 @@
   .audio-mini-btn{background:var(--yellow);color:var(--ink);border:2px solid var(--ink);border-radius:10px;padding:5px 10px;font-size:12px;font-weight:900;cursor:pointer;box-shadow:0 3px 0 var(--ink);white-space:nowrap}
   .prompt-box{background:#fff3b0;border:2.5px solid var(--ink);border-radius:16px;padding:16px;box-shadow:0 4px 0 var(--ink);font-size:25px;font-weight:950;line-height:1.55;text-align:center;word-break:break-word}
   .prompt-box.small{font-size:18px;text-align:left}
-  .options-list{display:grid;grid-template-columns:1fr;gap:9px}
+  .options-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px}
   .opt-btn{display:flex;align-items:center;gap:10px;width:100%;padding:12px 13px;border-radius:15px;border:2.5px solid var(--ink);background:#f8fafc;color:var(--ink);font-size:18px;font-weight:900;cursor:pointer;text-align:left;box-shadow:0 4px 0 var(--ink);transition:.13s}
   .opt-btn.selected{background:#dbeafe;border-color:var(--blue);box-shadow:0 4px 0 var(--blue);transform:translateX(3px)}
   .opt-badge{width:28px;height:28px;border-radius:8px;background:var(--yellow);border:2px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:950;flex-shrink:0}
@@ -184,7 +184,7 @@
   .video-cat-row{display:flex;gap:7px;overflow-x:auto;padding:8px 2px 2px}
   .video-cat-chip{flex:0 0 auto;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:6px 11px;font-size:12px;font-weight:900;cursor:pointer}
   .video-cat-chip.active{background:#fde68a}
-  .video-list{max-height:300px;overflow-y:auto;margin-top:9px;display:grid;gap:8px}
+  .video-list{max-height:360px;overflow-y:auto;margin-top:9px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:9px}
   .video-card{display:flex;gap:10px;align-items:center;border:2px solid #dbeafe;background:#fff;border-radius:13px;padding:8px;cursor:pointer;text-align:left;width:100%}
   .video-card:hover{background:#f0f9ff;border-color:#60a5fa}
   .video-card.playing{background:#fef9c3;border-color:var(--ink)}
@@ -209,7 +209,37 @@
   .wrong-card .w-actions{display:flex;gap:7px;flex-wrap:wrap}
   .wrong-card.mastered{opacity:.62;border-color:#16a34a}
   .wrong-empty{background:#fff;border:2.5px dashed var(--muted);border-radius:16px;padding:20px;text-align:center;color:var(--muted);font-weight:800}
-  @media(max-width:480px){.number-grid{gap:6px}.number-card .num{font-size:23px}.prompt-box{font-size:22px}.big-display{font-size:44px}.main-tab{font-size:12px;padding:10px 4px}}
+  /* 错题本：宽屏自动多列（覆盖 #wrongList 内联 flex） */
+  #wrongList{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px!important}
+
+  /* 巧算方法：动画演示与步骤说明的包裹层（手机纵向，宽屏两列）。
+     #play-methods 的显隐由 JS 用内联 display 控制，因此不能直接把它改成 grid。 */
+  .method-split{display:flex;flex-direction:column;gap:10px}
+  .method-split #methodDemo{margin-top:0}
+  #wrongList .wrong-empty{grid-column:1/-1}
+
+  /* 平板 / 电脑宽屏自适应 */
+  @media(min-width:900px){
+    .scene,.card,.face{min-height:460px}
+    .filter-bar,.video-cat-row{flex-wrap:wrap;overflow:visible}
+    .video-wrap{max-width:820px;margin-left:auto;margin-right:auto}
+    .modal-box,.import-box{max-width:560px}
+    .method-split{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;align-items:start}
+  }
+
+  /* 手机端：保留原紧凑单列 / 横向滚动体验 */
+  @media(max-width:480px){
+    .app{max-width:100%}
+    .number-grid{grid-template-columns:repeat(5,1fr);gap:6px}
+    .number-card .num{font-size:23px}
+    .prompt-box{font-size:22px}
+    .big-display{font-size:44px}
+    .main-tab{font-size:12px;padding:10px 4px}
+    .options-list{grid-template-columns:1fr}
+    .sub-tabs{flex-wrap:nowrap;overflow-x:auto}
+    #wrongList{grid-template-columns:1fr!important}
+    .video-list{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
@@ -294,6 +324,7 @@
         <button class="mode-chip" data-method="ten">凑十法</button>
       </div>
       <div class="big-display" id="methodExpression">9 + 4 = ?</div>
+      <div class="method-split">
       <div class="demo-stage" id="methodDemo">
         <div class="demo-equation" id="demoEquation">先看圆点，再点播放。</div>
         <div class="demo-groups" id="demoGroups"></div>
@@ -307,6 +338,7 @@
         </div>
       </div>
       <div class="method-box" id="methodSteps"></div>
+      </div>
       <div class="input-area">
         <input class="fill-input" id="methodInput" inputmode="numeric" placeholder="输入答案">
         <button class="check-btn" id="methodCheckBtn">🔍 检查答案</button>
