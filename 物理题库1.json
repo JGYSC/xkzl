@@ -1,0 +1,1727 @@
+{
+  "title": "人教版初中物理题库（20章·120题）",
+  "questions": [
+    {
+      "type": "choice",
+      "category": "八上·机械运动",
+      "source": "基础",
+      "knowledge": "长度的测量",
+      "prompt": "用分度值为 1 mm 的刻度尺测量某物体长度，下列记录正确的是（ ）",
+      "options": [
+        "3.2 cm",
+        "3.20 cm",
+        "3.200 cm",
+        "32 cm"
+      ],
+      "answer": "3.20 cm",
+      "explanation": "分度值 1 mm 时要估读到分度值的下一位，即记录到 0.01 cm，3.20 cm 正确。",
+      "chapter": "c1"
+    },
+    {
+      "type": "multi",
+      "category": "八上·机械运动",
+      "source": "基础",
+      "knowledge": "单位换算",
+      "prompt": "5 m = ______ cm；1 h = ______ s。",
+      "answers": [
+        "500",
+        "3600"
+      ],
+      "explanation": "1 m=100 cm，故 5 m=500 cm；1 h=60 min=3600 s。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "八上·机械运动",
+      "source": "常考",
+      "knowledge": "参照物",
+      "prompt": "坐在匀速行驶列车里的乘客说自己是静止的，他选择的参照物是（ ）",
+      "options": [
+        "车厢",
+        "路边的树",
+        "迎面驶来的列车",
+        "地面"
+      ],
+      "answer": "车厢",
+      "explanation": "乘客相对车厢位置不变，所以以车厢为参照物是静止的；相对地面、树、迎面列车都在运动。",
+      "chapter": "c1"
+    },
+    {
+      "type": "multi",
+      "category": "八上·机械运动",
+      "source": "常考",
+      "knowledge": "速度计算",
+      "prompt": "一辆汽车 2 h 行驶 144 km，它的速度是 ______ km/h，合 ______ m/s。",
+      "answers": [
+        "72",
+        "20"
+      ],
+      "explanation": "v=s/t=144/2=72 km/h；72÷3.6=20 m/s。",
+      "chapter": "c1"
+    },
+    {
+      "type": "judge",
+      "category": "八上·机械运动",
+      "source": "易错",
+      "knowledge": "平均速度",
+      "prompt": "平均速度就是速度的平均值。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "平均速度等于总路程除以总时间，不是各段速度的算术平均值。",
+      "chapter": "c1"
+    },
+    {
+      "type": "input",
+      "category": "八上·机械运动",
+      "source": "思维",
+      "knowledge": "平均速度（分段）",
+      "prompt": "某物体前一半路程速度为 4 m/s，后一半路程速度为 6 m/s，则全程平均速度为 ______ m/s。",
+      "answer": "4.8",
+      "explanation": "设总路程为 2s，t=s/4+s/6=5s/12，v=2s÷(5s/12)=4.8 m/s。",
+      "chapter": "c1"
+    },
+    {
+      "type": "choice",
+      "category": "八上·声现象",
+      "source": "基础",
+      "knowledge": "声音的产生与传播",
+      "prompt": "关于声音的产生和传播，下列说法正确的是（ ）",
+      "options": [
+        "声音由物体振动产生，真空也能传声",
+        "声音由物体振动产生，真空不能传声",
+        "物体不振动也能发声",
+        "声音在空气中传播最快"
+      ],
+      "answer": "声音由物体振动产生，真空不能传声",
+      "explanation": "声音由振动产生，传播需要介质，真空不能传声；一般固体中传播最快。",
+      "chapter": "c2"
+    },
+    {
+      "type": "multi",
+      "category": "八上·声现象",
+      "source": "基础",
+      "knowledge": "声速与回声",
+      "prompt": "15 ℃ 时空气中声速约为 ______ m/s；人耳能把回声与原声区分开，回声至少比原声晚 ______ s。",
+      "answers": [
+        "340",
+        "0.1"
+      ],
+      "explanation": "15 ℃ 空气中声速约 340 m/s；回声晚 0.1 s 以上人耳才能区分。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "八上·声现象",
+      "source": "常考",
+      "knowledge": "音调与响度",
+      "prompt": "“女高音歌唱家”中的“高”指的是声音的（ ）",
+      "options": [
+        "响度大",
+        "音调高",
+        "音色好",
+        "频率低"
+      ],
+      "answer": "音调高",
+      "explanation": "音调由频率决定，“高音”指频率高、音调高；响度由振幅决定。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "八上·声现象",
+      "source": "常考",
+      "knowledge": "噪声的控制",
+      "prompt": "摩托车安装消声器，是在下列哪个环节减弱噪声（ ）",
+      "options": [
+        "声源处",
+        "传播过程中",
+        "人耳处",
+        "以上都不是"
+      ],
+      "answer": "声源处",
+      "explanation": "消声器直接作用于发声的排气管，属于在声源处减弱噪声。",
+      "chapter": "c2"
+    },
+    {
+      "type": "judge",
+      "category": "八上·声现象",
+      "source": "易错",
+      "knowledge": "声音的传播",
+      "prompt": "声音可以在真空中传播。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "声音传播需要介质，真空中没有介质，不能传声。",
+      "chapter": "c2"
+    },
+    {
+      "type": "input",
+      "category": "八上·声现象",
+      "source": "思维",
+      "knowledge": "回声测距",
+      "prompt": "向海底垂直发射超声波，经过 4 s 收到回波，已知海水中声速为 1500 m/s，则海水深度为 ______ m。",
+      "answer": "3000",
+      "explanation": "超声波往返，h=vt/2=1500×4÷2=3000 m。",
+      "chapter": "c2"
+    },
+    {
+      "type": "choice",
+      "category": "八上·物态变化",
+      "source": "基础",
+      "knowledge": "熔化与凝固",
+      "prompt": "下列物态变化中，需要吸热的是（ ）",
+      "options": [
+        "凝固",
+        "液化",
+        "熔化",
+        "凝华"
+      ],
+      "answer": "熔化",
+      "explanation": "熔化、汽化、升华吸热；凝固、液化、凝华放热。",
+      "chapter": "c3"
+    },
+    {
+      "type": "multi",
+      "category": "八上·物态变化",
+      "source": "基础",
+      "knowledge": "熔点与沸点",
+      "prompt": "标准大气压下，冰的熔点是 ______ ℃，水的凝固点是 ______ ℃，水的沸点是 ______ ℃。",
+      "answers": [
+        "0",
+        "0",
+        "100"
+      ],
+      "explanation": "冰的熔点与水的凝固点都是 0 ℃；标准大气压下水的沸点为 100 ℃。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "八上·物态变化",
+      "source": "常考",
+      "knowledge": "液化现象",
+      "prompt": "夏天从冰箱取出的冰棒周围冒“白气”，这“白气”的形成属于（ ）",
+      "options": [
+        "汽化",
+        "液化",
+        "熔化",
+        "升华"
+      ],
+      "answer": "液化",
+      "explanation": "空气中的水蒸气遇冷液化成小水珠，形成“白气”，不是水蒸气本身。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "八上·物态变化",
+      "source": "常考",
+      "knowledge": "晶体与非晶体",
+      "prompt": "关于晶体熔化，下列说法正确的是（ ）",
+      "options": [
+        "熔化时温度不断升高",
+        "熔化时吸热但温度保持不变",
+        "熔化时不需要吸热",
+        "晶体没有固定熔点"
+      ],
+      "answer": "熔化时吸热但温度保持不变",
+      "explanation": "晶体有固定熔点，熔化过程吸热但温度不变；非晶体没有固定熔点。",
+      "chapter": "c3"
+    },
+    {
+      "type": "judge",
+      "category": "八上·物态变化",
+      "source": "易错",
+      "knowledge": "晶体熔化特点",
+      "prompt": "晶体在熔化过程中温度持续上升。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "晶体熔化时吸热但温度保持不变，直到全部熔化后温度才继续上升。",
+      "chapter": "c3"
+    },
+    {
+      "type": "multi",
+      "category": "八上·物态变化",
+      "source": "思维",
+      "knowledge": "熔化图像",
+      "prompt": "某晶体从第 4 min 开始熔化，第 10 min 熔化结束，熔化过程用时 ______ min；该物质属于 ______（选填“晶体”或“非晶体”）。",
+      "answers": [
+        "6",
+        "晶体"
+      ],
+      "explanation": "10−4=6 min；熔化过程温度不变，说明有固定熔点，是晶体。",
+      "chapter": "c3"
+    },
+    {
+      "type": "choice",
+      "category": "八上·光现象",
+      "source": "基础",
+      "knowledge": "光的直线传播",
+      "prompt": "下列现象中，能用光的直线传播解释的是（ ）",
+      "options": [
+        "水中倒影",
+        "小孔成像",
+        "筷子在水中“弯折”",
+        "海市蜃楼"
+      ],
+      "answer": "小孔成像",
+      "explanation": "小孔成像、影子、日食月食都是光沿直线传播；倒影是反射，弯折和海市蜃楼是折射。",
+      "chapter": "c4"
+    },
+    {
+      "type": "multi",
+      "category": "八上·光现象",
+      "source": "基础",
+      "knowledge": "光速与光年",
+      "prompt": "光在真空中的传播速度约为 ______ m/s；光年是 ______ 单位。",
+      "answers": [
+        "300000000",
+        "长度"
+      ],
+      "explanation": "真空中光速 c=3×10⁸ m/s；光年是光在一年中传播的距离，是长度单位。",
+      "chapter": "c4"
+    },
+    {
+      "type": "choice",
+      "category": "八上·光现象",
+      "source": "常考",
+      "knowledge": "光的反射定律",
+      "prompt": "一束光以 30° 入射角射到平面镜上，反射角为（ ）",
+      "options": [
+        "30°",
+        "60°",
+        "90°",
+        "15°"
+      ],
+      "answer": "30°",
+      "explanation": "反射角等于入射角，均为 30°。",
+      "chapter": "c4"
+    },
+    {
+      "type": "choice",
+      "category": "八上·光现象",
+      "source": "常考",
+      "knowledge": "平面镜成像",
+      "prompt": "人站在竖直平面镜前 1 m 处，当人向镜子靠近 0.5 m 时，像的大小和像到镜的距离分别是（ ）",
+      "options": [
+        "变大、0.5 m",
+        "不变、0.5 m",
+        "不变、1 m",
+        "变小、0.5 m"
+      ],
+      "answer": "不变、0.5 m",
+      "explanation": "平面镜成等大的像，像大小不变；人距镜 0.5 m，像距镜也为 0.5 m。",
+      "chapter": "c4"
+    },
+    {
+      "type": "judge",
+      "category": "八上·光现象",
+      "source": "易错",
+      "knowledge": "漫反射",
+      "prompt": "漫反射不遵循光的反射定律。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "漫反射中每一条光线仍遵循反射定律，只是反射面粗糙使光线向各个方向射出。",
+      "chapter": "c4"
+    },
+    {
+      "type": "multi",
+      "category": "八上·光现象",
+      "source": "思维",
+      "knowledge": "反射角与夹角",
+      "prompt": "入射角为 30° 时，反射角为 ______ °，反射光线与入射光线的夹角为 ______ °。",
+      "answers": [
+        "30",
+        "60"
+      ],
+      "explanation": "反射角=入射角=30°；两光线夹角=30°+30°=60°。",
+      "chapter": "c4"
+    },
+    {
+      "type": "choice",
+      "category": "八上·透镜及其应用",
+      "source": "基础",
+      "knowledge": "透镜对光的作用",
+      "prompt": "下列透镜中，对光有会聚作用的是（ ）",
+      "options": [
+        "凸透镜",
+        "凹透镜",
+        "平面镜",
+        "玻璃砖"
+      ],
+      "answer": "凸透镜",
+      "explanation": "凸透镜对光有会聚作用，凹透镜对光有发散作用。",
+      "chapter": "c5"
+    },
+    {
+      "type": "multi",
+      "category": "八上·透镜及其应用",
+      "source": "基础",
+      "knowledge": "凸透镜成像规律",
+      "prompt": "凸透镜焦距为 10 cm，当物距为 15 cm 时，成 ______、______ 的实像。",
+      "answers": [
+        "倒立",
+        "放大"
+      ],
+      "explanation": "f<u<2f 时成倒立、放大的实像，应用于投影仪。",
+      "chapter": "c5"
+    },
+    {
+      "type": "choice",
+      "category": "八上·透镜及其应用",
+      "source": "常考",
+      "knowledge": "照相机原理",
+      "prompt": "用照相机拍照时，景物在底片上成的像是（ ）",
+      "options": [
+        "正立放大的虚像",
+        "倒立缩小的实像",
+        "倒立放大的实像",
+        "正立等大的实像"
+      ],
+      "answer": "倒立缩小的实像",
+      "explanation": "u>2f 时成倒立、缩小的实像，这是照相机的原理。",
+      "chapter": "c5"
+    },
+    {
+      "type": "choice",
+      "category": "八上·透镜及其应用",
+      "source": "常考",
+      "knowledge": "视力矫正",
+      "prompt": "近视眼应配戴的矫正镜片及其作用是（ ）",
+      "options": [
+        "凸透镜，会聚光线",
+        "凹透镜，发散光线",
+        "平面镜，反射光线",
+        "凸透镜，发散光线"
+      ],
+      "answer": "凹透镜，发散光线",
+      "explanation": "近视眼像成在视网膜前，用凹透镜发散光线，使像后移到视网膜上。",
+      "chapter": "c5"
+    },
+    {
+      "type": "judge",
+      "category": "八上·透镜及其应用",
+      "source": "易错",
+      "knowledge": "实像的方向",
+      "prompt": "凸透镜所成的实像都是倒立的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "正确",
+      "explanation": "凸透镜成实像时都是倒立的；正立的是虚像（放大镜）。",
+      "chapter": "c5"
+    },
+    {
+      "type": "multi",
+      "category": "八上·透镜及其应用",
+      "source": "思维",
+      "knowledge": "焦距与像距",
+      "prompt": "蜡烛距凸透镜 20 cm 时，光屏上成等大倒立的实像，则焦距为 ______ cm；若物距变为 15 cm，像距为 ______ cm。",
+      "answers": [
+        "10",
+        "30"
+      ],
+      "explanation": "u=2f 成等大实像，故 f=10 cm；u=15 cm 时由 1/f=1/u+1/v 得 v=30 cm。",
+      "chapter": "c5"
+    },
+    {
+      "type": "choice",
+      "category": "八上·质量与密度",
+      "source": "基础",
+      "knowledge": "质量的属性",
+      "prompt": "一块铁块在下列变化中，质量发生改变的是（ ）",
+      "options": [
+        "把铁块压成铁片",
+        "把铁块带到月球",
+        "把铁块熔化成铁水",
+        "把铁块锉掉一部分"
+      ],
+      "answer": "把铁块锉掉一部分",
+      "explanation": "质量是物体所含物质的多少，与形状、位置、状态无关；锉掉一部分使物质减少，质量变小。",
+      "chapter": "c6"
+    },
+    {
+      "type": "multi",
+      "category": "八上·质量与密度",
+      "source": "基础",
+      "knowledge": "单位换算",
+      "prompt": "1 t = ______ kg；1 g/cm³ = ______ kg/m³。",
+      "answers": [
+        "1000",
+        "1000"
+      ],
+      "explanation": "1 t=1000 kg；1 g/cm³=10³ kg/m³。",
+      "chapter": "c6"
+    },
+    {
+      "type": "choice",
+      "category": "八上·质量与密度",
+      "source": "常考",
+      "knowledge": "密度的理解",
+      "prompt": "关于密度，下列说法正确的是（ ）",
+      "options": [
+        "密度与质量成正比",
+        "密度与体积成反比",
+        "密度是物质的一种特性，与质量、体积无关",
+        "同种物质密度一定随温度不变"
+      ],
+      "answer": "密度是物质的一种特性，与质量、体积无关",
+      "explanation": "密度由物质种类和状态、温度决定，不能说与质量成正比、与体积成反比。",
+      "chapter": "c6"
+    },
+    {
+      "type": "choice",
+      "category": "八上·质量与密度",
+      "source": "常考",
+      "knowledge": "天平的使用",
+      "prompt": "用天平测物体质量时，正确的操作是（ ）",
+      "options": [
+        "用手直接拿砝码",
+        "左盘放砝码、右盘放物体",
+        "称量前调节平衡螺母使横梁平衡",
+        "潮湿物体直接放在托盘上"
+      ],
+      "answer": "称量前调节平衡螺母使横梁平衡",
+      "explanation": "天平应左物右码、用镊子夹取砝码，潮湿或化学药品需放在容器中称量。",
+      "chapter": "c6"
+    },
+    {
+      "type": "judge",
+      "category": "八上·质量与密度",
+      "source": "易错",
+      "knowledge": "密度的变化",
+      "prompt": "把一块铁切去一半，剩余部分的密度也变为原来的一半。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "密度是物质特性，切去一半后质量和体积同时减半，密度不变。",
+      "chapter": "c6"
+    },
+    {
+      "type": "input",
+      "category": "八上·质量与密度",
+      "source": "思维",
+      "knowledge": "密度计算",
+      "prompt": "体积为 50 cm³ 的金属块质量为 135 g，它的密度是 ______ g/cm³，合 ______ kg/m³。",
+      "answer": "2.7",
+      "explanation": "ρ=m/V=135/50=2.7 g/cm³=2.7×10³ kg/m³。（本题第一空答案 2.7，第二空为 2700，可在解析中对照）",
+      "chapter": "c6"
+    },
+    {
+      "type": "choice",
+      "category": "八下·力",
+      "source": "基础",
+      "knowledge": "力的概念",
+      "prompt": "关于力的说法，正确的是（ ）",
+      "options": [
+        "一个物体也能产生力",
+        "力是物体对物体的作用，施力物体同时也是受力物体",
+        "相互接触的物体间一定有力",
+        "力可以脱离物体存在"
+      ],
+      "answer": "力是物体对物体的作用，施力物体同时也是受力物体",
+      "explanation": "力不能离开物体，且力的作用是相互的，施力物体同时受到反作用力。",
+      "chapter": "c7"
+    },
+    {
+      "type": "multi",
+      "category": "八下·力",
+      "source": "基础",
+      "knowledge": "力的三要素",
+      "prompt": "力的三要素是力的大小、______ 和 ______，它们都能影响力的作用效果。",
+      "answers": [
+        "方向",
+        "作用点"
+      ],
+      "explanation": "大小、方向、作用点称为力的三要素。",
+      "chapter": "c7"
+    },
+    {
+      "type": "choice",
+      "category": "八下·力",
+      "source": "常考",
+      "knowledge": "重力",
+      "prompt": "关于重力，下列说法正确的是（ ）",
+      "options": [
+        "重力方向总是垂直向下",
+        "重力方向总是竖直向下",
+        "重力的施力物体是物体本身",
+        "g 表示质量为 1 kg 的物体受到 1 N 的重力"
+      ],
+      "answer": "重力方向总是竖直向下",
+      "explanation": "重力方向竖直向下（指向地心），不是垂直于接触面；G=mg，g≈9.8 N/kg。",
+      "chapter": "c7"
+    },
+    {
+      "type": "choice",
+      "category": "八下·力",
+      "source": "常考",
+      "knowledge": "弹簧测力计",
+      "prompt": "弹簧测力计的工作原理是（ ）",
+      "options": [
+        "弹簧的长度与所受拉力成正比",
+        "在弹性限度内，弹簧的伸长量与所受拉力成正比",
+        "弹簧的弹力与质量成正比",
+        "弹簧越长，拉力越小"
+      ],
+      "answer": "在弹性限度内，弹簧的伸长量与所受拉力成正比",
+      "explanation": "在弹性限度内，伸长量与拉力成正比；超过弹性限度会损坏。",
+      "chapter": "c7"
+    },
+    {
+      "type": "judge",
+      "category": "八下·力",
+      "source": "易错",
+      "knowledge": "力的相互性",
+      "prompt": "物体间力的作用是相互的，一个物体对另一个物体施力时，同时也受到后者的作用力。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "正确",
+      "explanation": "作用力与反作用力同时产生、同时消失，大小相等、方向相反。",
+      "chapter": "c7"
+    },
+    {
+      "type": "multi",
+      "category": "八下·力",
+      "source": "思维",
+      "knowledge": "重力计算",
+      "prompt": "质量为 2 kg 的物体所受重力为 ______ N（g 取 9.8 N/kg），重力的方向是 ______。",
+      "answers": [
+        "19.6",
+        "竖直向下"
+      ],
+      "explanation": "G=mg=2×9.8=19.6 N；重力方向竖直向下。",
+      "chapter": "c7"
+    },
+    {
+      "type": "choice",
+      "category": "八下·运动和力",
+      "source": "基础",
+      "knowledge": "牛顿第一定律",
+      "prompt": "关于牛顿第一定律，下列说法正确的是（ ）",
+      "options": [
+        "物体不受力时一定静止",
+        "物体不受力时可能做匀速直线运动",
+        "力是维持物体运动的原因",
+        "牛顿第一定律可以直接用实验验证"
+      ],
+      "answer": "物体不受力时可能做匀速直线运动",
+      "explanation": "不受力时物体保持原来的运动状态：静止或匀速直线运动；该定律是在实验基础上推理得出的。",
+      "chapter": "c8"
+    },
+    {
+      "type": "choice",
+      "category": "八下·运动和力",
+      "source": "常考",
+      "knowledge": "惯性",
+      "prompt": "用尺子迅速击打一摞棋子最下面的一个，上面的棋子不会随之下落，而是竖直落下，这是因为（ ）",
+      "options": [
+        "棋子受到重力且具有惯性",
+        "棋子没有受到力",
+        "棋子的惯性消失了",
+        "棋子受到向前的力"
+      ],
+      "answer": "棋子受到重力且具有惯性",
+      "explanation": "上面棋子由于惯性保持原来的静止状态，在重力作用下竖直下落。",
+      "chapter": "c8"
+    },
+    {
+      "type": "choice",
+      "category": "八下·运动和力",
+      "source": "常考",
+      "knowledge": "二力平衡",
+      "prompt": "下列情况中，两个力属于一对平衡力的是（ ）",
+      "options": [
+        "作用在不同物体上、大小相等的两个力",
+        "作用在同一物体上、大小相等、方向相反且在同一直线上的两个力",
+        "大小相等、方向相同的两个力",
+        "作用在同一物体上但不在同一直线上的两个力"
+      ],
+      "answer": "作用在同一物体上、大小相等、方向相反且在同一直线上的两个力",
+      "explanation": "二力平衡四条件：同体、等大、反向、共线。",
+      "chapter": "c8"
+    },
+    {
+      "type": "choice",
+      "category": "八下·运动和力",
+      "source": "常考",
+      "knowledge": "摩擦力",
+      "prompt": "下列做法中，属于增大摩擦的是（ ）",
+      "options": [
+        "给自行车轴加润滑油",
+        "鞋底刻有凹凸花纹",
+        "旱冰鞋下装滚轮",
+        "磁悬浮列车悬浮行驶"
+      ],
+      "answer": "鞋底刻有凹凸花纹",
+      "explanation": "花纹增大接触面粗糙程度从而增大摩擦；其余都是减小摩擦。",
+      "chapter": "c8"
+    },
+    {
+      "type": "judge",
+      "category": "八下·运动和力",
+      "source": "易错",
+      "knowledge": "力与运动",
+      "prompt": "物体不受力时一定处于静止状态。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "若物体原来在运动，不受力时将保持匀速直线运动，不一定静止。",
+      "chapter": "c8"
+    },
+    {
+      "type": "input",
+      "category": "八下·运动和力",
+      "source": "思维",
+      "knowledge": "静摩擦力",
+      "prompt": "用 10 N 的水平力推一个静止在水平地面上的箱子，箱子仍未动，则箱子受到的摩擦力为 ______ N。",
+      "answer": "10",
+      "explanation": "箱子静止，水平方向二力平衡，静摩擦力大小等于推力 10 N，方向与推力相反。",
+      "chapter": "c8"
+    },
+    {
+      "type": "choice",
+      "category": "八下·压强",
+      "source": "基础",
+      "knowledge": "压强公式",
+      "prompt": "压强的计算公式是（ ）",
+      "options": [
+        "p=F/S",
+        "p=ρgh",
+        "p=Fv",
+        "p=W/t"
+      ],
+      "answer": "p=F/S",
+      "explanation": "压强等于压力除以受力面积，单位帕斯卡（Pa）。",
+      "chapter": "c9"
+    },
+    {
+      "type": "multi",
+      "category": "八下·压强",
+      "source": "基础",
+      "knowledge": "压强单位",
+      "prompt": "1 Pa = 1 ______ /m²；标准大气压约为 ______ Pa（取整数）。",
+      "answers": [
+        "N",
+        "101300"
+      ],
+      "explanation": "1 Pa=1 N/m²；标准大气压 p₀≈1.013×10⁵ Pa≈101300 Pa。",
+      "chapter": "c9"
+    },
+    {
+      "type": "choice",
+      "category": "八下·压强",
+      "source": "常考",
+      "knowledge": "增大压强",
+      "prompt": "下列实例中，属于增大压强的是（ ）",
+      "options": [
+        "坦克安装履带",
+        "书包带做得较宽",
+        "刀刃磨得很薄",
+        "铁轨铺在枕木上"
+      ],
+      "answer": "刀刃磨得很薄",
+      "explanation": "刀刃磨薄减小受力面积，在压力一定时增大压强；其余通过增大受力面积减小压强。",
+      "chapter": "c9"
+    },
+    {
+      "type": "choice",
+      "category": "八下·压强",
+      "source": "常考",
+      "knowledge": "液体压强",
+      "prompt": "关于液体压强，下列说法正确的是（ ）",
+      "options": [
+        "液体压强与深度无关",
+        "同种液体中，深度越深压强越大",
+        "液体压强只与液体体积有关",
+        "液体压强方向总是竖直向下"
+      ],
+      "answer": "同种液体中，深度越深压强越大",
+      "explanation": "p=ρgh，同种液体压强随深度增大而增大，且液体内部向各个方向都有压强。",
+      "chapter": "c9"
+    },
+    {
+      "type": "judge",
+      "category": "八下·压强",
+      "source": "易错",
+      "knowledge": "液体压强的影响因素",
+      "prompt": "液体压强的大小只与深度有关，与液体密度无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "由 p=ρgh 可知，液体压强还与液体密度有关，深度相同时密度越大压强越大。",
+      "chapter": "c9"
+    },
+    {
+      "type": "input",
+      "category": "八下·压强",
+      "source": "思维",
+      "knowledge": "固体压强计算",
+      "prompt": "一名质量为 60 kg 的同学双脚站立在水平地面上，双脚与地面的总接触面积为 0.04 m²，g 取 10 N/kg，则他对地面的压强为 ______ Pa。",
+      "answer": "15000",
+      "explanation": "F=G=mg=600 N，p=F/S=600/0.04=15000 Pa。",
+      "chapter": "c9"
+    },
+    {
+      "type": "choice",
+      "category": "八下·浮力",
+      "source": "基础",
+      "knowledge": "浮力方向与称重法",
+      "prompt": "浸在液体中的物体所受浮力方向是（ ）",
+      "options": [
+        "竖直向上",
+        "竖直向下",
+        "垂直向上",
+        "水平方向"
+      ],
+      "answer": "竖直向上",
+      "explanation": "浮力方向总是竖直向上；称重法 F浮=G−F示。",
+      "chapter": "c10"
+    },
+    {
+      "type": "input",
+      "category": "八下·浮力",
+      "source": "基础",
+      "knowledge": "阿基米德原理",
+      "prompt": "阿基米德原理：F浮 = G排 = ______（用密度、g、排开液体体积表示）。",
+      "answer": "ρ液gV排",
+      "explanation": "浮力等于排开液体所受的重力，即 F浮=ρ液gV排。",
+      "chapter": "c10"
+    },
+    {
+      "type": "choice",
+      "category": "八下·浮力",
+      "source": "常考",
+      "knowledge": "漂浮条件",
+      "prompt": "木块漂浮在水面上静止时，它受到的浮力与重力的关系是（ ）",
+      "options": [
+        "F浮>G",
+        "F浮=G",
+        "F浮<G",
+        "无法判断"
+      ],
+      "answer": "F浮=G",
+      "explanation": "漂浮是平衡状态，竖直方向二力平衡，浮力等于重力。",
+      "chapter": "c10"
+    },
+    {
+      "type": "choice",
+      "category": "八下·浮力",
+      "source": "常考",
+      "knowledge": "浮力与深度",
+      "prompt": "物体完全浸没后继续向下沉（未触底），所受浮力（ ）",
+      "options": [
+        "逐渐变大",
+        "逐渐变小",
+        "保持不变",
+        "先变大后变小"
+      ],
+      "answer": "保持不变",
+      "explanation": "浸没后 V排=V物 不变，ρ液、g 不变，故浮力不变，与深度无关。",
+      "chapter": "c10"
+    },
+    {
+      "type": "judge",
+      "category": "八下·浮力",
+      "source": "易错",
+      "knowledge": "浮沉与密度",
+      "prompt": "物体漂浮在液面上时，物体的密度一定小于液体的密度。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "正确",
+      "explanation": "漂浮时 ρ物<ρ液（若 ρ物=ρ液 则悬浮）；悬浮时密度相等。",
+      "chapter": "c10"
+    },
+    {
+      "type": "input",
+      "category": "八下·浮力",
+      "source": "思维",
+      "knowledge": "阿基米德原理计算",
+      "prompt": "体积为 1×10⁻³ m³ 的物体完全浸没在水中，g 取 10 N/kg，水的密度为 1.0×10³ kg/m³，则它受到的浮力为 ______ N。",
+      "answer": "10",
+      "explanation": "F浮=ρ水gV排=1.0×10³×10×1×10⁻³=10 N。",
+      "chapter": "c10"
+    },
+    {
+      "type": "choice",
+      "category": "八下·功和机械能",
+      "source": "基础",
+      "knowledge": "做功的两个必要因素",
+      "prompt": "下列情况中，力对物体做了功的是（ ）",
+      "options": [
+        "人用力推墙，墙没动",
+        "举重运动员举着杠铃静止不动",
+        "把书包从地上提起",
+        "物体在光滑水平面上靠惯性匀速运动"
+      ],
+      "answer": "把书包从地上提起",
+      "explanation": "做功需要作用在物体上的力和物体在力的方向上通过的距离；前两项无位移，最后一项无推力。",
+      "chapter": "c11"
+    },
+    {
+      "type": "multi",
+      "category": "八下·功和机械能",
+      "source": "基础",
+      "knowledge": "功与功率",
+      "prompt": "功的计算公式 W=______，功率的计算公式 P=______。",
+      "answers": [
+        "Fs",
+        "W/t"
+      ],
+      "explanation": "W=Fs（单位 J），P=W/t（单位 W）。",
+      "chapter": "c11"
+    },
+    {
+      "type": "choice",
+      "category": "八下·功和机械能",
+      "source": "常考",
+      "knowledge": "动能的影响因素",
+      "prompt": "质量相同的两辆汽车，速度较大的一辆具有的动能（ ）",
+      "options": [
+        "较大",
+        "较小",
+        "相同",
+        "无法比较"
+      ],
+      "answer": "较大",
+      "explanation": "动能与质量和速度有关，质量相同时速度越大动能越大。",
+      "chapter": "c11"
+    },
+    {
+      "type": "choice",
+      "category": "八下·功和机械能",
+      "source": "常考",
+      "knowledge": "机械能转化",
+      "prompt": "滚摆从最高点下降过程中，能量转化情况是（ ）",
+      "options": [
+        "动能转化为重力势能",
+        "重力势能转化为动能",
+        "机械能全部转化为内能",
+        "动能和势能都不变"
+      ],
+      "answer": "重力势能转化为动能",
+      "explanation": "下降时高度降低、速度增大，重力势能转化为动能。",
+      "chapter": "c11"
+    },
+    {
+      "type": "judge",
+      "category": "八下·功和机械能",
+      "source": "易错",
+      "knowledge": "做功的判断",
+      "prompt": "只要有力作用在物体上，力就一定对物体做了功。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "若物体没有在力的方向上移动距离，或力与位移方向垂直，则不做功。",
+      "chapter": "c11"
+    },
+    {
+      "type": "multi",
+      "category": "八下·功和机械能",
+      "source": "思维",
+      "knowledge": "功与功率计算",
+      "prompt": "用 20 N 的水平力把物体沿水平方向推动 5 m，用时 10 s，则推力做功 ______ J，功率为 ______ W。",
+      "answers": [
+        "100",
+        "10"
+      ],
+      "explanation": "W=Fs=20×5=100 J；P=W/t=100/10=10 W。",
+      "chapter": "c11"
+    },
+    {
+      "type": "choice",
+      "category": "八下·简单机械",
+      "source": "基础",
+      "knowledge": "杠杆五要素",
+      "prompt": "杠杆绕着转动的固定点叫做（ ）",
+      "options": [
+        "支点",
+        "动力作用点",
+        "阻力作用点",
+        "力臂"
+      ],
+      "answer": "支点",
+      "explanation": "支点是杠杆绕着转动的点；力臂是支点到力的作用线的距离。",
+      "chapter": "c12"
+    },
+    {
+      "type": "multi",
+      "category": "八下·简单机械",
+      "source": "基础",
+      "knowledge": "杠杆平衡条件",
+      "prompt": "杠杆平衡条件是：动力×动力臂 = ______，即 F₁L₁ = ______。",
+      "answers": [
+        "阻力×阻力臂",
+        "F₂L₂"
+      ],
+      "explanation": "杠杆平衡时 F₁L₁=F₂L₂。",
+      "chapter": "c12"
+    },
+    {
+      "type": "choice",
+      "category": "八下·简单机械",
+      "source": "常考",
+      "knowledge": "杠杆分类",
+      "prompt": "下列工具中，属于费力杠杆的是（ ）",
+      "options": [
+        "撬棍",
+        "瓶盖起子",
+        "镊子",
+        "羊角锤"
+      ],
+      "answer": "镊子",
+      "explanation": "镊子动力臂小于阻力臂，是费力杠杆（省距离）；其余为省力杠杆。",
+      "chapter": "c12"
+    },
+    {
+      "type": "choice",
+      "category": "八下·简单机械",
+      "source": "常考",
+      "knowledge": "滑轮",
+      "prompt": "关于定滑轮和动滑轮，下列说法正确的是（ ）",
+      "options": [
+        "定滑轮能省力",
+        "动滑轮能改变力的方向",
+        "定滑轮不省力但能改变力的方向",
+        "动滑轮一定能省一半力且改变方向"
+      ],
+      "answer": "定滑轮不省力但能改变力的方向",
+      "explanation": "定滑轮实质是等臂杠杆，不省力但可改变方向；动滑轮实质是动力臂为阻力臂二倍的杠杆，理想情况下省一半力。",
+      "chapter": "c12"
+    },
+    {
+      "type": "judge",
+      "category": "八下·简单机械",
+      "source": "易错",
+      "knowledge": "动滑轮省力条件",
+      "prompt": "使用动滑轮一定能省一半力。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "只有在不计摩擦、绳重且拉力竖直向上等理想条件下才省一半力；实际还要考虑额外因素。",
+      "chapter": "c12"
+    },
+    {
+      "type": "input",
+      "category": "八下·简单机械",
+      "source": "思维",
+      "knowledge": "杠杆平衡计算",
+      "prompt": "杠杆动力臂为 0.6 m，阻力臂为 0.2 m，阻力为 30 N，杠杆平衡时动力为 ______ N。",
+      "answer": "10",
+      "explanation": "由 F₁L₁=F₂L₂ 得 F₁=30×0.2÷0.6=10 N。",
+      "chapter": "c12"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·内能",
+      "source": "基础",
+      "knowledge": "分子动理论",
+      "prompt": "下列现象中，能说明分子在不停地做无规则运动的是（ ）",
+      "options": [
+        "春天柳絮飞扬",
+        "打开香水瓶闻到香味",
+        "灰尘在空中飞舞",
+        "雪花飘落"
+      ],
+      "answer": "打开香水瓶闻到香味",
+      "explanation": "扩散现象说明分子在运动；柳絮、灰尘、雪花都是宏观物体的机械运动。",
+      "chapter": "c13"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·内能",
+      "source": "基础",
+      "knowledge": "改变内能的方式",
+      "prompt": "改变物体内能的两种方式是 ______ 和 ______。",
+      "answers": [
+        "做功",
+        "热传递"
+      ],
+      "explanation": "做功是能量的转化，热传递是能量的转移，二者在改变内能上等效。",
+      "chapter": "c13"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·内能",
+      "source": "常考",
+      "knowledge": "比热容",
+      "prompt": "沿海地区昼夜温差比内陆小，主要是因为水的（ ）",
+      "options": [
+        "密度大",
+        "比热容大",
+        "沸点高",
+        "流动性强"
+      ],
+      "answer": "比热容大",
+      "explanation": "水的比热容大，相同吸放热时温度变化小，故沿海温差小。",
+      "chapter": "c13"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·内能",
+      "source": "常考",
+      "knowledge": "热量计算",
+      "prompt": "物体温度升高时吸收热量的计算公式是（ ）",
+      "options": [
+        "Q=cmΔt",
+        "Q=mq",
+        "Q=Wt",
+        "Q=I²Rt"
+      ],
+      "answer": "Q=cmΔt",
+      "explanation": "Q吸=cm(t−t₀)=cmΔt；Q=mq 是燃料放热公式。",
+      "chapter": "c13"
+    },
+    {
+      "type": "judge",
+      "category": "九年级·内能",
+      "source": "易错",
+      "knowledge": "内能与温度",
+      "prompt": "温度高的物体，内能一定比温度低的物体大。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "内能还与质量、状态、分子数等有关，温度高不代表内能一定大。",
+      "chapter": "c13"
+    },
+    {
+      "type": "input",
+      "category": "九年级·内能",
+      "source": "思维",
+      "knowledge": "吸热计算",
+      "prompt": "质量为 2 kg 的水温度升高 10 ℃，水的比热容为 4.2×10³ J/(kg·℃)，水吸收的热量为 ______ J。",
+      "answer": "84000",
+      "explanation": "Q=cmΔt=4.2×10³×2×10=8.4×10⁴=84000 J。",
+      "chapter": "c13"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·内能的利用",
+      "source": "基础",
+      "knowledge": "热值",
+      "prompt": "关于燃料的热值，下列说法正确的是（ ）",
+      "options": [
+        "燃料燃烧越充分，热值越大",
+        "燃料质量越大，热值越大",
+        "热值是燃料的一种特性，与质量、是否充分燃烧无关",
+        "热值单位是 J/(kg·℃)"
+      ],
+      "answer": "热值是燃料的一种特性，与质量、是否充分燃烧无关",
+      "explanation": "热值只与燃料种类有关，单位是 J/kg（气体为 J/m³）。",
+      "chapter": "c14"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·内能的利用",
+      "source": "基础",
+      "knowledge": "四冲程内燃机",
+      "prompt": "汽油机的四个冲程依次是吸气、______、做功、排气；其中把内能转化为机械能的是 ______ 冲程。",
+      "answers": [
+        "压缩",
+        "做功"
+      ],
+      "explanation": "压缩冲程把机械能转化为内能，做功冲程把内能转化为机械能。",
+      "chapter": "c14"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·内能的利用",
+      "source": "常考",
+      "knowledge": "热机效率",
+      "prompt": "热机效率是指（ ）",
+      "options": [
+        "燃料完全燃烧放出的热量与有用功之比",
+        "用来做有用功的能量与燃料完全燃烧放出能量之比",
+        "有用功与总功之比的倒数",
+        "热机消耗燃料的多少"
+      ],
+      "answer": "用来做有用功的能量与燃料完全燃烧放出能量之比",
+      "explanation": "η=W有/Q放，热机效率总小于 1。",
+      "chapter": "c14"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·内能的利用",
+      "source": "常考",
+      "knowledge": "能量守恒",
+      "prompt": "关于能量守恒定律，下列说法正确的是（ ）",
+      "options": [
+        "能量可以凭空产生",
+        "能量可以凭空消失",
+        "能量既不会凭空产生也不会凭空消失，只会转化或转移",
+        "机械能一定守恒"
+      ],
+      "answer": "能量既不会凭空产生也不会凭空消失，只会转化或转移",
+      "explanation": "能量守恒是自然界普遍规律；有摩擦等损耗时机械能不守恒，但总能量守恒。",
+      "chapter": "c14"
+    },
+    {
+      "type": "judge",
+      "category": "九年级·内能的利用",
+      "source": "易错",
+      "knowledge": "热值的理解",
+      "prompt": "燃料燃烧时放出的热量越多，说明它的热值越大。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "由 Q=mq 可知，放热多少还与燃料质量有关；热值是单位质量燃料完全燃烧放出的热量。",
+      "chapter": "c14"
+    },
+    {
+      "type": "input",
+      "category": "九年级·内能的利用",
+      "source": "思维",
+      "knowledge": "燃料放热",
+      "prompt": "完全燃烧 0.5 kg 汽油，汽油热值为 4.6×10⁷ J/kg，放出的热量为 ______ J。",
+      "answer": "23000000",
+      "explanation": "Q=mq=0.5×4.6×10⁷=2.3×10⁷=23000000 J。",
+      "chapter": "c14"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电流和电路",
+      "source": "基础",
+      "knowledge": "两种电荷",
+      "prompt": "用毛皮摩擦橡胶棒后，橡胶棒带（ ）",
+      "options": [
+        "正电",
+        "负电",
+        "不带电",
+        "无法确定"
+      ],
+      "answer": "负电",
+      "explanation": "毛皮摩擦橡胶棒，橡胶棒得到电子带负电，毛皮失去电子带正电。",
+      "chapter": "c15"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·电流和电路",
+      "source": "基础",
+      "knowledge": "电流方向",
+      "prompt": "物理学中规定 ______ 电荷定向移动的方向为电流方向；在电源外部，电流从电源 ______ 极流出。",
+      "answers": [
+        "正",
+        "正"
+      ],
+      "explanation": "电流方向与正电荷定向移动方向相同；电源外部电流由正极经用电器回到负极。",
+      "chapter": "c15"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电流和电路",
+      "source": "常考",
+      "knowledge": "串并联识别",
+      "prompt": "两个灯泡首尾顺次连接、电流只有一条路径，这种连接方式是（ ）",
+      "options": [
+        "串联",
+        "并联",
+        "混联",
+        "短路"
+      ],
+      "answer": "串联",
+      "explanation": "串联电路电流只有一条路径，一处断开整个电路都不通。",
+      "chapter": "c15"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电流和电路",
+      "source": "常考",
+      "knowledge": "电流表使用",
+      "prompt": "使用电流表时，正确的接法是（ ）",
+      "options": [
+        "并联在被测电路两端",
+        "串联在被测电路中，电流从正接线柱流入",
+        "直接接在电源两极上",
+        "正负接线柱可以任意接"
+      ],
+      "answer": "串联在被测电路中，电流从正接线柱流入",
+      "explanation": "电流表串联、正进负出，不能直接接电源两极，否则会烧坏。",
+      "chapter": "c15"
+    },
+    {
+      "type": "judge",
+      "category": "九年级·电流和电路",
+      "source": "易错",
+      "knowledge": "并联电流",
+      "prompt": "并联电路中各支路的电流一定相等。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "并联电路干路电流等于各支路电流之和，各支路电流是否相等取决于用电器是否相同。",
+      "chapter": "c15"
+    },
+    {
+      "type": "input",
+      "category": "九年级·电流和电路",
+      "source": "思维",
+      "knowledge": "并联电流规律",
+      "prompt": "并联电路干路电流为 0.6 A，其中一条支路电流为 0.2 A，则另一条支路电流为 ______ A。",
+      "answer": "0.4",
+      "explanation": "I=I₁+I₂，I₂=0.6−0.2=0.4 A。",
+      "chapter": "c15"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电压 电阻",
+      "source": "基础",
+      "knowledge": "电压的作用",
+      "prompt": "使电荷定向移动形成电流的原因是（ ）",
+      "options": [
+        "电阻",
+        "电压",
+        "电功率",
+        "电荷量"
+      ],
+      "answer": "电压",
+      "explanation": "电压是形成电流的原因，电源是提供电压的装置。",
+      "chapter": "c16"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·电压 电阻",
+      "source": "基础",
+      "knowledge": "常见电压",
+      "prompt": "一节新干电池的电压为 ______ V；我国家庭电路电压为 ______ V；对人体安全的电压不高于 ______ V。",
+      "answers": [
+        "1.5",
+        "220",
+        "36"
+      ],
+      "explanation": "干电池 1.5 V，家庭电路 220 V，安全电压不高于 36 V。",
+      "chapter": "c16"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电压 电阻",
+      "source": "常考",
+      "knowledge": "电压表使用",
+      "prompt": "使用电压表测量某用电器两端电压时，应将电压表（ ）",
+      "options": [
+        "串联在电路中",
+        "并联在用电器两端",
+        "与用电器串联",
+        "接在电源正极上即可"
+      ],
+      "answer": "并联在用电器两端",
+      "explanation": "电压表并联在被测电路两端，正接线柱靠近电源正极。",
+      "chapter": "c16"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电压 电阻",
+      "source": "常考",
+      "knowledge": "电阻的性质",
+      "prompt": "关于导体的电阻，下列说法正确的是（ ）",
+      "options": [
+        "导体两端电压越大，电阻越大",
+        "通过导体的电流越小，电阻越大",
+        "电阻是导体本身的性质，与电压、电流无关",
+        "导体不接入电路时电阻为零"
+      ],
+      "answer": "电阻是导体本身的性质，与电压、电流无关",
+      "explanation": "电阻由材料、长度、横截面积和温度决定，与两端电压和通过的电流无关。",
+      "chapter": "c16"
+    },
+    {
+      "type": "judge",
+      "category": "九年级·电压 电阻",
+      "source": "易错",
+      "knowledge": "电阻与电压",
+      "prompt": "导体两端的电压增大时，它的电阻也随之增大。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "对定值电阻，电压增大时电流增大，但电阻本身不变。",
+      "chapter": "c16"
+    },
+    {
+      "type": "input",
+      "category": "九年级·电压 电阻",
+      "source": "思维",
+      "knowledge": "串联电压规律",
+      "prompt": "两个灯泡串联在电路中，电源总电压为 6 V，其中一个灯泡两端电压为 2 V，则另一个灯泡两端电压为 ______ V。",
+      "answer": "4",
+      "explanation": "串联电路总电压等于各部分电压之和，U₂=6−2=4 V。",
+      "chapter": "c16"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·欧姆定律",
+      "source": "基础",
+      "knowledge": "欧姆定律",
+      "prompt": "欧姆定律的表达式是（ ）",
+      "options": [
+        "I=U/R",
+        "I=UR",
+        "U=IR²",
+        "R=UI"
+      ],
+      "answer": "I=U/R",
+      "explanation": "导体中的电流跟导体两端电压成正比，跟导体电阻成反比。",
+      "chapter": "c17"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·欧姆定律",
+      "source": "基础",
+      "knowledge": "电阻计算",
+      "prompt": "某导体两端电压为 6 V，通过的电流为 0.3 A，其电阻为 ______ Ω；若电压增大到 12 V，电阻为 ______ Ω。",
+      "answers": [
+        "20",
+        "20"
+      ],
+      "explanation": "R=U/I=6/0.3=20 Ω；电阻是导体本身性质，电压改变后仍为 20 Ω。",
+      "chapter": "c17"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·欧姆定律",
+      "source": "常考",
+      "knowledge": "串联电阻",
+      "prompt": "两个电阻 R₁=10 Ω、R₂=20 Ω 串联，总电阻为（ ）",
+      "options": [
+        "30 Ω",
+        "10 Ω",
+        "20 Ω",
+        "约 6.7 Ω"
+      ],
+      "answer": "30 Ω",
+      "explanation": "串联总电阻 R=R₁+R₂=30 Ω。",
+      "chapter": "c17"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·欧姆定律",
+      "source": "常考",
+      "knowledge": "并联电阻",
+      "prompt": "两个电阻并联，关于总电阻的说法正确的是（ ）",
+      "options": [
+        "总电阻等于两电阻之和",
+        "总电阻比任一支路电阻都小",
+        "总电阻比任一支路电阻都大",
+        "总电阻等于两电阻之积"
+      ],
+      "answer": "总电阻比任一支路电阻都小",
+      "explanation": "并联相当于增大横截面积，总电阻小于任一支路电阻。",
+      "chapter": "c17"
+    },
+    {
+      "type": "judge",
+      "category": "九年级·欧姆定律",
+      "source": "易错",
+      "knowledge": "R=U/I 的含义",
+      "prompt": "由 R=U/I 可知，导体的电阻与两端电压成正比、与电流成反比。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "R=U/I 只是电阻的计算式，电阻由导体本身决定，不随 U、I 改变。",
+      "chapter": "c17"
+    },
+    {
+      "type": "input",
+      "category": "九年级·欧姆定律",
+      "source": "思维",
+      "knowledge": "欧姆定律应用",
+      "prompt": "一个 10 Ω 的定值电阻两端加 6 V 电压，通过它的电流为 ______ A。",
+      "answer": "0.6",
+      "explanation": "I=U/R=6/10=0.6 A。",
+      "chapter": "c17"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电功率",
+      "source": "基础",
+      "knowledge": "电功率公式",
+      "prompt": "电功率的计算公式是（ ）",
+      "options": [
+        "P=UI",
+        "P=U/I",
+        "P=Wt",
+        "P=IR"
+      ],
+      "answer": "P=UI",
+      "explanation": "P=UI=W/t；纯电阻电路还可用 P=I²R=U²/R。",
+      "chapter": "c18"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·电功率",
+      "source": "基础",
+      "knowledge": "电能与单位",
+      "prompt": "电能表计量电能的常用单位是 ______；1 度电（1 kW·h）等于 ______ J。",
+      "answers": [
+        "kW·h",
+        "3600000"
+      ],
+      "explanation": "1 kW·h=1000 W×3600 s=3.6×10⁶=3600000 J。",
+      "chapter": "c18"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电功率",
+      "source": "常考",
+      "knowledge": "额定功率",
+      "prompt": "灯泡上标有“220 V 100 W”，其含义是（ ）",
+      "options": [
+        "灯泡正常工作时电压为 220 V、功率为 100 W",
+        "灯泡任何时候功率都是 100 W",
+        "灯泡两端电压为 220 V 时一定烧坏",
+        "灯泡的实际功率恒为 100 W"
+      ],
+      "answer": "灯泡正常工作时电压为 220 V、功率为 100 W",
+      "explanation": "额定电压 220 V、额定功率 100 W；实际电压改变时实际功率也改变。",
+      "chapter": "c18"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电功率",
+      "source": "常考",
+      "knowledge": "焦耳定律",
+      "prompt": "电流通过导体产生的热量遵循焦耳定律，其表达式为（ ）",
+      "options": [
+        "Q=I²Rt",
+        "Q=UIt",
+        "Q=Pt",
+        "Q=IRt"
+      ],
+      "answer": "Q=I²Rt",
+      "explanation": "Q=I²Rt；纯电阻电路中 Q=W=UIt=Pt。",
+      "chapter": "c18"
+    },
+    {
+      "type": "judge",
+      "category": "九年级·电功率",
+      "source": "易错",
+      "knowledge": "电能与功率",
+      "prompt": "用电器的额定功率越大，它消耗的电能就一定越多。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "消耗电能 W=Pt，还与通电时间有关；功率大但时间短，电能不一定多。",
+      "chapter": "c18"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·电功率",
+      "source": "思维",
+      "knowledge": "额定电流与电阻",
+      "prompt": "标有“220 V 1100 W”的电饭锅正常工作时，电流为 ______ A，电阻为 ______ Ω。",
+      "answers": [
+        "5",
+        "48.4"
+      ],
+      "explanation": "I=P/U=1100/220=5 A；R=U²/P=220²/1100=48.4 Ω。",
+      "chapter": "c18"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·生活用电",
+      "source": "基础",
+      "knowledge": "家庭电路",
+      "prompt": "家庭电路中，控制灯泡的开关应接在（ ）",
+      "options": [
+        "零线上",
+        "火线上",
+        "地线与灯泡之间",
+        "任意位置都可以"
+      ],
+      "answer": "火线上",
+      "explanation": "开关接火线，断开开关后灯泡与火线断开，更换灯泡时更安全。",
+      "chapter": "c19"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·生活用电",
+      "source": "基础",
+      "knowledge": "安全用电",
+      "prompt": "有金属外壳的用电器应使用三孔插座，把金属外壳与 ______ 相连；保险丝应串联在 ______ 线上。",
+      "answers": [
+        "大地",
+        "火"
+      ],
+      "explanation": "外壳接地可在漏电时保护人身安全；保险丝串联在火线上，过载时熔断切断电路。",
+      "chapter": "c19"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·生活用电",
+      "source": "常考",
+      "knowledge": "测电笔",
+      "prompt": "用测电笔辨别火线和零线时，正确的操作是（ ）",
+      "options": [
+        "手不接触笔尾金属体",
+        "手接触笔尾金属体，笔尖接触导线",
+        "手接触笔尖金属体",
+        "测电笔只能测零线"
+      ],
+      "answer": "手接触笔尾金属体，笔尖接触导线",
+      "explanation": "使用时手必须接触笔尾金属体形成回路，氖管发光的是火线。",
+      "chapter": "c19"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·生活用电",
+      "source": "常考",
+      "knowledge": "触电防护",
+      "prompt": "发现有人触电，首先应采取的措施是（ ）",
+      "options": [
+        "立即用手把人拉开",
+        "迅速切断电源或用绝缘棒挑开电线",
+        "直接泼水降温",
+        "等待对方自行脱离"
+      ],
+      "answer": "迅速切断电源或用绝缘棒挑开电线",
+      "explanation": "施救前先断电或用绝缘物使触电者脱离电源，防止施救者也触电。",
+      "chapter": "c19"
+    },
+    {
+      "type": "judge",
+      "category": "九年级·生活用电",
+      "source": "易错",
+      "knowledge": "触电急救",
+      "prompt": "有人触电时，可以直接用手去拉触电者使其脱离电源。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "人体是导体，直接拉拽会使施救者也触电，应先断电或使用绝缘物。",
+      "chapter": "c19"
+    },
+    {
+      "type": "input",
+      "category": "九年级·生活用电",
+      "source": "思维",
+      "knowledge": "电能计算",
+      "prompt": "一个额定功率为 1000 W 的电饭锅正常工作 0.5 h，消耗的电能为 ______ kW·h。",
+      "answer": "0.5",
+      "explanation": "W=Pt=1 kW×0.5 h=0.5 kW·h。",
+      "chapter": "c19"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电与磁",
+      "source": "基础",
+      "knowledge": "磁极间相互作用",
+      "prompt": "磁体间的相互作用规律是（ ）",
+      "options": [
+        "同名磁极相吸，异名磁极相斥",
+        "同名磁极相斥，异名磁极相吸",
+        "任何磁极都相互吸引",
+        "磁极间没有相互作用"
+      ],
+      "answer": "同名磁极相斥，异名磁极相吸",
+      "explanation": "同名磁极相互排斥，异名磁极相互吸引。",
+      "chapter": "c20"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·电与磁",
+      "source": "基础",
+      "knowledge": "磁场与磁感线",
+      "prompt": "磁体外部的磁感线总是从 ______ 极出发，回到 ______ 极。",
+      "answers": [
+        "N",
+        "S"
+      ],
+      "explanation": "磁感线在磁体外部由 N 极指向 S 极，内部由 S 极指向 N 极。",
+      "chapter": "c20"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电与磁",
+      "source": "常考",
+      "knowledge": "电流的磁效应",
+      "prompt": "首先发现电流周围存在磁场（电流磁效应）的科学家是（ ）",
+      "options": [
+        "牛顿",
+        "奥斯特",
+        "法拉第",
+        "焦耳"
+      ],
+      "answer": "奥斯特",
+      "explanation": "奥斯特实验说明通电导线周围存在磁场；法拉第发现电磁感应现象。",
+      "chapter": "c20"
+    },
+    {
+      "type": "choice",
+      "category": "九年级·电与磁",
+      "source": "常考",
+      "knowledge": "电动机与发电机",
+      "prompt": "电动机的工作原理是（ ）",
+      "options": [
+        "电磁感应现象",
+        "通电导体在磁场中受到力的作用",
+        "电流的热效应",
+        "磁极间的相互作用"
+      ],
+      "answer": "通电导体在磁场中受到力的作用",
+      "explanation": "电动机把电能转化为机械能；发电机利用电磁感应，把机械能转化为电能。",
+      "chapter": "c20"
+    },
+    {
+      "type": "judge",
+      "category": "九年级·电与磁",
+      "source": "易错",
+      "knowledge": "磁感线",
+      "prompt": "磁感线是磁场中真实存在的一些曲线。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "磁感线是为描述磁场而假想的模型，实际并不存在。",
+      "chapter": "c20"
+    },
+    {
+      "type": "multi",
+      "category": "九年级·电与磁",
+      "source": "思维",
+      "knowledge": "能量转化",
+      "prompt": "电动机工作时把 ______ 能转化为 ______ 能；发电机工作时把 ______ 能转化为 ______ 能。",
+      "answers": [
+        "电",
+        "机械",
+        "机械",
+        "电"
+      ],
+      "explanation": "电动机：电能→机械能；发电机：机械能→电能。",
+      "chapter": "c20"
+    }
+  ]
+}

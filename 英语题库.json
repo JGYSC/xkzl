@@ -1,0 +1,5533 @@
+{
+  "title": "怀化八上英语期末考点精练题库（人教版 Unit1-10 · 63考点×6题=378题）",
+  "description": "按怀化八上期末通用考情与人教版Go for it!单元顺序编排；每题含category/knowledge/source/difficulty/prompt/options或answers/explanation/audioText。",
+  "questions": [
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时：规则动词的过去式",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "Last Sunday, my family ____ the science museum.",
+      "options": [
+        "visited",
+        "went",
+        "visits",
+        "visiting"
+      ],
+      "answer": "visited",
+      "explanation": "last Sunday 是过去时间状语，用一般过去时；visit 是规则动词，直接加 -ed。",
+      "audioText": "Last Sunday, my family visited the science museum."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时：规则动词的过去式",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "She ____ the car and got out quickly.",
+      "options": [
+        "stopped",
+        "stoped",
+        "stopping",
+        "stops"
+      ],
+      "answer": "stopped",
+      "explanation": "stop 是重读闭音节、末尾辅元辅结构，要双写末尾辅音字母 p 再加 -ed，即 stopped；stoped 拼写错误。",
+      "audioText": "She stopped the car and got out quickly."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时：规则动词的过去式",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：I ____ (clean) my bedroom yesterday morning.",
+      "answer": "cleaned",
+      "explanation": "yesterday morning 表过去，clean 直接加 -ed。",
+      "audioText": "I cleaned my bedroom yesterday morning."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时：规则动词的过去式",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：Lucy ____ (study) for the math test last night.",
+      "answer": "studied",
+      "explanation": "辅音字母+y 结尾，变 y 为 i 再加 -ed，即 studied，不能写成 studyed。",
+      "audioText": "Lucy studied for the math test last night."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时：规则动词的过去式",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "语篇填空：Last Saturday, we ____ (walk) to the beach and ____ (enjoy) the sunshine.",
+      "answers": [
+        "walked",
+        "enjoyed"
+      ],
+      "explanation": "两个动作都发生在 last Saturday，并列谓语都用过去式；walk、enjoy 均直接加 -ed。",
+      "audioText": "Last Saturday, we walked to the beach and enjoyed the sunshine."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时：规则动词的过去式",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "Last weekend, the students ____ the classroom and then ____ the windows.",
+      "options": [
+        "cleaned; washed",
+        "clean; wash",
+        "cleans; washes",
+        "cleaning; washing"
+      ],
+      "answer": "cleaned; washed",
+      "explanation": "last weekend 表过去，and 连接两个并列的过去动作，时态一致，都用过去式。",
+      "audioText": "Last weekend, the students cleaned the classroom and then washed the windows."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "不规则动词过去式（高频词表）",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "I ____ to Beijing with my parents last summer.",
+      "options": [
+        "went",
+        "go",
+        "goes",
+        "going"
+      ],
+      "answer": "went",
+      "explanation": "go 的不规则过去式是 went；last summer 提示一般过去时。",
+      "audioText": "I went to Beijing with my parents last summer."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "不规则动词过去式（高频词表）",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "He ____ a lot of photos in the park yesterday.",
+      "options": [
+        "took",
+        "taked",
+        "takes",
+        "taken"
+      ],
+      "answer": "took",
+      "explanation": "take 的过去式是不规则变化 took，不是 taked；taken 是过去分词，不能单独作谓语。",
+      "audioText": "He took a lot of photos in the park yesterday."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "不规则动词过去式（高频词表）",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：We ____ (see) a wonderful film last night.",
+      "answer": "saw",
+      "explanation": "see 的过去式是 saw，属不规则变化。",
+      "audioText": "We saw a wonderful film last night."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "不规则动词过去式（高频词表）",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：She ____ (buy) a nice gift for her mother yesterday.",
+      "answer": "bought",
+      "explanation": "buy 的过去式是 bought，不是 buyed。",
+      "audioText": "She bought a nice gift for her mother yesterday."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "不规则动词过去式（高频词表）",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "语篇填空：Yesterday morning I ____ (get) up early and ____ (have) breakfast at home.",
+      "answers": [
+        "got",
+        "had"
+      ],
+      "explanation": "get 的过去式是 got，have 的过去式是 had；两个动作都发生在昨天早晨。",
+      "audioText": "Yesterday morning I got up early and had breakfast at home."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "不规则动词过去式（高频词表）",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "The boys ____ to my house and ____ me a nice book.",
+      "options": [
+        "came; gave",
+        "come; give",
+        "comes; gives",
+        "came; give"
+      ],
+      "answer": "came; gave",
+      "explanation": "come 的过去式 came，give 的过去式 gave；并列谓语时态一致，都用过去式。",
+      "audioText": "The boys came to my house and gave me a nice book."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时的否定句与疑问句",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "I ____ go to the party because I was ill.",
+      "options": [
+        "didn't",
+        "don't",
+        "doesn't",
+        "wasn't"
+      ],
+      "answer": "didn't",
+      "explanation": "一般过去时实义动词的否定用 didn't + 动词原形；go 是实义动词，不能用 wasn't。",
+      "audioText": "I didn't go to the party because I was ill."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时的否定句与疑问句",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "____ you ____ the new movie last night?",
+      "options": [
+        "Did; see",
+        "Do; see",
+        "Did; saw",
+        "Were; see"
+      ],
+      "answer": "Did; see",
+      "explanation": "一般过去时疑问句借助 Did，其后谓语动词用原形 see；不能再用过去式 saw。",
+      "audioText": "Did you see the new movie last night?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时的否定句与疑问句",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：He didn't ____ (watch) TV last night.",
+      "answer": "watch",
+      "explanation": "didn't 后必须接动词原形，所以用 watch。",
+      "audioText": "He didn't watch TV last night."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时的否定句与疑问句",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：她昨天没有完成作业。She ____ ____ her homework yesterday.",
+      "answers": [
+        "didn't",
+        "finish"
+      ],
+      "explanation": "一般过去时否定句结构为 didn't + 动词原形；finish 用原形。",
+      "audioText": "She didn't finish her homework yesterday."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时的否定句与疑问句",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—Did you visit your grandparents last weekend? —____. I stayed at home.",
+      "options": [
+        "No, I didn't",
+        "Yes, I did",
+        "Yes, I do",
+        "No, I don't"
+      ],
+      "answer": "No, I didn't",
+      "explanation": "Did 引导的一般疑问句，否定回答用 No, I didn't；由后句 stayed at home 可知是否定回答。",
+      "audioText": "No, I didn't. I stayed at home."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "一般过去时的否定句与疑问句",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "句型转换：Tom bought a new bike yesterday.（改为一般疑问句）____ Tom ____ a new bike yesterday?",
+      "answers": [
+        "Did",
+        "buy"
+      ],
+      "explanation": "一般过去时变疑问句借助 Did，动词 bought 还原为 buy；句首 Did 大写。",
+      "audioText": "Did Tom buy a new bike yesterday?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "复合不定代词（something/anything/nothing/everyone 等）",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "There is ____ in today's newspaper.",
+      "options": [
+        "something new",
+        "new something",
+        "anything new",
+        "new anything"
+      ],
+      "answer": "something new",
+      "explanation": "肯定句用 something；形容词修饰复合不定代词要后置，即 something new。",
+      "audioText": "There is something new in today's newspaper."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "复合不定代词（something/anything/nothing/everyone 等）",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "The question is too difficult. ____ can answer it.",
+      "options": [
+        "Nobody",
+        "Anybody",
+        "Somebody",
+        "Everybody"
+      ],
+      "answer": "Nobody",
+      "explanation": "题目太难，所以没有人能回答；nobody 表示没有人。",
+      "audioText": "The question is too difficult. Nobody can answer it."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "复合不定代词（something/anything/nothing/everyone 等）",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：我到处都找不到我的钢笔。I can't find my pen ____.",
+      "answer": "anywhere",
+      "explanation": "否定句中表示“任何地方”用 anywhere，不用 somewhere。",
+      "audioText": "I can't find my pen anywhere."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "复合不定代词（something/anything/nothing/everyone 等）",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：你想喝点什么吗？Would you like ____ to drink?",
+      "answer": "something",
+      "explanation": "Would you like... 表示礼貌的请求或建议，即使是疑问句也用 something，不用 anything。",
+      "audioText": "Would you like something to drink?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "复合不定代词（something/anything/nothing/everyone 等）",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—Is there ____ in the classroom? —No, ____ is in it.",
+      "options": [
+        "anyone; nobody",
+        "someone; nobody",
+        "anyone; everybody",
+        "nobody; anyone"
+      ],
+      "answer": "anyone; nobody",
+      "explanation": "疑问句用 anyone；由 No 可知教室里没有人，用 nobody。",
+      "audioText": "Is there anyone in the classroom? No, nobody is in it."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "复合不定代词（something/anything/nothing/everyone 等）",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我的电脑出了点问题，它不能用了。There is ____ ____ with my computer. It doesn't work.",
+      "answers": [
+        "something",
+        "wrong"
+      ],
+      "explanation": "肯定句用 something；形容词 wrong 后置，构成 something wrong（有毛病）。",
+      "audioText": "There is something wrong with my computer. It doesn't work."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "假期话题短语与重点句型",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "We went to the beach and ____ there.",
+      "options": [
+        "had fun",
+        "have fun",
+        "enjoyed fun",
+        "had funny"
+      ],
+      "answer": "had fun",
+      "explanation": "have fun 玩得开心，过去式为 had fun；fun 是名词，不能用 funny（形容词）。",
+      "audioText": "We went to the beach and had fun there."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "假期话题短语与重点句型",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "—____ was your vacation? —It was great.",
+      "options": [
+        "How",
+        "What",
+        "Where",
+        "When"
+      ],
+      "answer": "How",
+      "explanation": "询问“假期怎么样”用 How was...?；What 用于询问事物，不用于询问感受。",
+      "audioText": "How was your vacation? It was great."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "假期话题短语与重点句型",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：我们在长城上拍了很多照片。We ____ ____ on the Great Wall.",
+      "answers": [
+        "took",
+        "photos"
+      ],
+      "explanation": "take photos 拍照，过去式 took photos；注意 photo 的复数是 photos。",
+      "audioText": "We took photos on the Great Wall."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "假期话题短语与重点句型",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：你给朋友买了什么特别的东西吗？Did you buy ____ ____ for your friend?",
+      "answers": [
+        "anything",
+        "special"
+      ],
+      "explanation": "疑问句用 anything；形容词 special 后置，即 anything special。",
+      "audioText": "Did you buy anything special for your friend?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "假期话题短语与重点句型",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—How was your trip? —____",
+      "options": [
+        "It was wonderful",
+        "I went to Beijing",
+        "By train",
+        "Last week"
+      ],
+      "answer": "It was wonderful",
+      "explanation": "How was...? 询问感受，应回答评价；其余选项回答地点、交通方式或时间。",
+      "audioText": "It was wonderful."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "假期话题短语与重点句型",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：Last summer, I ____ (go) to Sanya. I ____ (swim) in the sea and ____ (eat) delicious seafood.",
+      "answers": [
+        "went",
+        "swam",
+        "ate"
+      ],
+      "explanation": "go、swim、eat 的过去式分别是 went、swam、ate，均为不规则变化。",
+      "audioText": "Last summer, I went to Sanya. I swam in the sea and ate delicious seafood."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "反身代词（myself/yourself/himself 等）",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "The little girl can dress ____ now.",
+      "options": [
+        "herself",
+        "himself",
+        "itself",
+        "themselves"
+      ],
+      "answer": "herself",
+      "explanation": "主语 the little girl 是女性，反身代词用 herself；dress oneself 自己穿衣服。",
+      "audioText": "The little girl can dress herself now."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "反身代词（myself/yourself/himself 等）",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "We enjoyed ____ at the party last night.",
+      "options": [
+        "ourselves",
+        "us",
+        "themselves",
+        "herself"
+      ],
+      "answer": "ourselves",
+      "explanation": "enjoy oneself 玩得开心，固定搭配；主语是 we，反身代词用 ourselves。",
+      "audioText": "We enjoyed ourselves at the party last night."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "反身代词（myself/yourself/himself 等）",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：他自学弹吉他。He taught ____ to play the guitar.",
+      "answer": "himself",
+      "explanation": "teach oneself 自学；主语 he 对应 himself。",
+      "audioText": "He taught himself to play the guitar."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "反身代词（myself/yourself/himself 等）",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：孩子们自己制作了这个飞机模型。The children made the model plane ____.",
+      "answer": "themselves",
+      "explanation": "主语 the children 是复数，反身代词用 themselves；by oneself 独自。",
+      "audioText": "The children made the model plane themselves."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "反身代词（myself/yourself/himself 等）",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—Who cleaned the room? —I did it ____.",
+      "options": [
+        "myself",
+        "me",
+        "himself",
+        "mine"
+      ],
+      "answer": "myself",
+      "explanation": "表示“我亲自”用反身代词 myself；me 是宾格，my 是形容词性物主代词，mine 是名词性物主代词。",
+      "audioText": "I did it myself."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "反身代词（myself/yourself/himself 等）",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "She bought a gift for herself.",
+        "She bought a gift for her.",
+        "She bought a gift for hers.",
+        "She bought a gift for she."
+      ],
+      "answer": "She bought a gift for herself.",
+      "explanation": "表示“给她自己买礼物”用 for herself；介词 for 后接反身代词，her 是宾格但不表示“她自己”。",
+      "audioText": "She bought a gift for herself."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "感叹句 What / How",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "____ exciting news it is!",
+      "options": [
+        "What",
+        "What an",
+        "How",
+        "How an"
+      ],
+      "answer": "What",
+      "explanation": "news 是不可数名词，用 What + 形容词 + 不可数名词 + 主谓，不加 an。",
+      "audioText": "What exciting news it is!"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "感叹句 What / How",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "____ interesting the story is!",
+      "options": [
+        "How",
+        "What",
+        "What an",
+        "How an"
+      ],
+      "answer": "How",
+      "explanation": "How 修饰形容词或副词，结构为 How + 形容词 + 主谓；interesting 是形容词，用 How。",
+      "audioText": "How interesting the story is!"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "感叹句 What / How",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "完成句子：它们是多么漂亮的花啊！____ beautiful flowers they are!",
+      "answer": "What",
+      "explanation": "flowers 是可数名词复数，用 What + 形容词 + 名词复数 + 主谓。",
+      "audioText": "What beautiful flowers they are!"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "感叹句 What / How",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "完成句子：他跑得多么快啊！____ fast he runs!",
+      "answer": "How",
+      "explanation": "fast 是副词，用 How + 副词 + 主谓。",
+      "audioText": "How fast he runs!"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "感叹句 What / How",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "—We will have a school trip tomorrow! —____",
+      "options": [
+        "What a great idea",
+        "How great idea",
+        "What great idea",
+        "How a great idea"
+      ],
+      "answer": "What a great idea",
+      "explanation": "idea 是可数名词单数，用 What a/an + 形容词 + 可数名词单数；great 以辅音音素开头用 a。",
+      "audioText": "What a great idea!"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 假期去了哪里？ Where did you go on vacation?",
+      "knowledge": "感叹句 What / How",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "句型转换：The film is very interesting.（改为感叹句）____ ____ the film is!",
+      "answers": [
+        "How",
+        "interesting"
+      ],
+      "explanation": "对形容词 interesting 感叹用 How；结构 How + 形容词 + 主语 + 谓语。",
+      "audioText": "How interesting the film is!"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "频度副词及句中位置",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "My father ____ gets up early to make breakfast.",
+      "options": [
+        "always",
+        "is always",
+        "always is",
+        "be always"
+      ],
+      "answer": "always",
+      "explanation": "频度副词放在实义动词 gets 之前；主语 father 后已有实义动词，不再加 be 动词。",
+      "audioText": "My father always gets up early to make breakfast."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "频度副词及句中位置",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "He ____ late for class, so his teacher is angry.",
+      "options": [
+        "is always",
+        "always is",
+        "are always",
+        "always are"
+      ],
+      "answer": "is always",
+      "explanation": "频度副词放在 be 动词之后，即 be always；主语 he 用 is。",
+      "audioText": "He is always late for class, so his teacher is angry."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "频度副词及句中位置",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：She ____ (usual) goes shopping with her mother on weekends.",
+      "answer": "usually",
+      "explanation": "修饰动词 goes 用副词 usually；usual 是形容词，副词形式为 usually。",
+      "audioText": "She usually goes shopping with her mother on weekends."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "频度副词及句中位置",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：他几乎从不打篮球。He ____ ____ plays basketball.",
+      "answers": [
+        "hardly",
+        "ever"
+      ],
+      "explanation": "hardly ever 是固定短语，意为几乎从不，放在实义动词前。",
+      "audioText": "He hardly ever plays basketball."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "频度副词及句中位置",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "My sister ____ goes to the movies because she doesn't like it.",
+      "options": [
+        "never",
+        "often",
+        "usually",
+        "always"
+      ],
+      "answer": "never",
+      "explanation": "由后句“她不喜欢”可知她从不看电影；never 表示从不。",
+      "audioText": "My sister never goes to the movies because she doesn't like it."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "频度副词及句中位置",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：Tom is a good student. He ____ gets up early and ____ stays up late.",
+      "answers": [
+        "always",
+        "never"
+      ],
+      "explanation": "好学生总是早起、从不熬夜；always 与 never 均放在实义动词前。",
+      "audioText": "Tom is a good student. He always gets up early and never stays up late."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how often 提问频率及答语",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "—____ do you watch TV? —Every day.",
+      "options": [
+        "How often",
+        "How long",
+        "How soon",
+        "How far"
+      ],
+      "answer": "How often",
+      "explanation": "答语 Every day 表频率，用 How often 提问多久一次。",
+      "audioText": "How often do you watch TV? Every day."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how often 提问频率及答语",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "—How often do you go shopping? —____",
+      "options": [
+        "Twice a month",
+        "For two hours",
+        "In a week",
+        "At eight o'clock"
+      ],
+      "answer": "Twice a month",
+      "explanation": "How often 问频率，答语用 once/twice/three times a week 等；For two hours 答时长，In a week 答将来时间。",
+      "audioText": "How often do you go shopping? Twice a month."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how often 提问频率及答语",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：—你多久踢一次足球？—一周三次。—____ ____ do you play soccer? —Three times a week.",
+      "answers": [
+        "How",
+        "often"
+      ],
+      "explanation": "提问频率用 How often，注意 often 拼写。",
+      "audioText": "How often do you play soccer? Three times a week."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how often 提问频率及答语",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：我每周去图书馆两次。I go to the library ____ a week.",
+      "answer": "twice",
+      "explanation": "两次用 twice，不能写成 two times；twice a week 一周两次。",
+      "audioText": "I go to the library twice a week."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how often 提问频率及答语",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—How often does your father exercise? —____",
+      "options": [
+        "He exercises every day",
+        "He is tall and strong",
+        "He likes running",
+        "For half an hour"
+      ],
+      "answer": "He exercises every day",
+      "explanation": "How often 问频率，应回答 every day 等频率短语；For half an hour 回答时长。",
+      "audioText": "How often does your father exercise? He exercises every day."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how often 提问频率及答语",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：—你多久喝一次牛奶？—一天两次。—____ ____ do you drink milk? —____ a day.",
+      "answers": [
+        "How",
+        "often",
+        "Twice"
+      ],
+      "explanation": "How often 问频率；twice a day 一天两次，句首大写。",
+      "audioText": "How often do you drink milk? Twice a day."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "一般现在时第三人称单数",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "My mother ____ breakfast for us every morning.",
+      "options": [
+        "cooks",
+        "cooking",
+        "cooked",
+        "cooker"
+      ],
+      "answer": "cooks",
+      "explanation": "every morning 表习惯，用一般现在时；主语 my mother 是三单，动词加 -s。",
+      "audioText": "My mother cooks breakfast for us every morning."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "一般现在时第三人称单数",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "She ____ like coffee, but she likes tea.",
+      "options": [
+        "doesn't",
+        "don't",
+        "doesn't likes",
+        "not like"
+      ],
+      "answer": "doesn't",
+      "explanation": "三单否定用 doesn't + 动词原形；doesn't 后 like 用原形，不能加 -s。",
+      "audioText": "She doesn't like coffee, but she likes tea."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "一般现在时第三人称单数",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：He ____ (watch) TV after dinner every day.",
+      "answer": "watches",
+      "explanation": "watch 以 ch 结尾，三单加 -es，即 watches。",
+      "audioText": "He watches TV after dinner every day."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "一般现在时第三人称单数",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：My father ____ (go) to work at seven every morning.",
+      "answer": "goes",
+      "explanation": "go 以 o 结尾，三单加 -es，即 goes。",
+      "audioText": "My father goes to work at seven every morning."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "一般现在时第三人称单数",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "句型转换：He plays basketball every day.（改为否定句）He ____ ____ basketball every day.",
+      "answers": [
+        "doesn't",
+        "play"
+      ],
+      "explanation": "三单否定借助 doesn't，后面动词还原为 play。",
+      "audioText": "He doesn't play basketball every day."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "一般现在时第三人称单数",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The boy often watches TV.",
+        "The boy often watch TV.",
+        "The boy often watching TV.",
+        "The boy often watched TV."
+      ],
+      "answer": "The boy often watches TV.",
+      "explanation": "主语 the boy 是三单，一般现在时动词用 watches；频度副词 often 不改变动词形式。",
+      "audioText": "The boy often watches TV."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "健康话题短语与句型",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "Eating more vegetables is good ____ your health.",
+      "options": [
+        "for",
+        "at",
+        "with",
+        "to"
+      ],
+      "answer": "for",
+      "explanation": "be good for 对……有益，固定搭配；be good at 擅长，注意区分。",
+      "audioText": "Eating more vegetables is good for your health."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "健康话题短语与句型",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "You should ____ more water and ____ enough sleep every day.",
+      "options": [
+        "drink; get",
+        "drinks; gets",
+        "drinking; getting",
+        "drank; got"
+      ],
+      "answer": "drink; get",
+      "explanation": "should 后接动词原形，and 连接并列的两个原形动词。",
+      "audioText": "You should drink more water and get enough sleep every day."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "健康话题短语与句型",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：保持健康很重要。It's important to ____ ____.",
+      "answers": [
+        "keep",
+        "healthy"
+      ],
+      "explanation": "keep healthy 保持健康；to 后用动词原形 keep，healthy 是形容词作表语。",
+      "audioText": "It's important to keep healthy."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "健康话题短语与句型",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：不要吃太多垃圾食品，它对你的健康有害。Don't eat too much junk food. It's bad ____ your health.",
+      "answer": "for",
+      "explanation": "be bad for 对……有害，固定介词 for。",
+      "audioText": "It's bad for your health."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "健康话题短语与句型",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—I have a bad cold. —You should ____.",
+      "options": [
+        "drink more hot water",
+        "eat more candy",
+        "stay up late",
+        "do heavy exercise"
+      ],
+      "answer": "drink more hot water",
+      "explanation": "感冒时应多喝热水、休息；其余选项都是不利于康复的做法。",
+      "audioText": "You should drink more hot water."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "健康话题短语与句型",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：To keep healthy, I ____ (eat) fruit every day and ____ (sleep) eight hours at night.",
+      "answers": [
+        "eat",
+        "sleep"
+      ],
+      "explanation": "主语是 I，一般现在时用动词原形 eat、sleep；every day 表习惯。",
+      "audioText": "To keep healthy, I eat fruit every day and sleep eight hours at night."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "次数表达与 every 短语",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "We have a music class ____ week.",
+      "options": [
+        "every",
+        "each",
+        "all",
+        "some"
+      ],
+      "answer": "every",
+      "explanation": "every week 每周，固定表达；every 后接单数名词。",
+      "audioText": "We have a music class every week."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "次数表达与 every 短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "I visit my grandparents ____ a month.",
+      "options": [
+        "once",
+        "one time",
+        "once time",
+        "one times"
+      ],
+      "answer": "once",
+      "explanation": "一次用 once，两次用 twice，三次及以上用基数词+times；不说 one time。",
+      "audioText": "I visit my grandparents once a month."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "次数表达与 every 短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：他一个月看两次电影。He goes to the cinema ____ a month.",
+      "answer": "twice",
+      "explanation": "twice 表示两次；twice a month 一月两次。",
+      "audioText": "He goes to the cinema twice a month."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "次数表达与 every 短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：学生们每周上三次体育课。The students have PE classes ____ ____ a week.",
+      "answers": [
+        "three",
+        "times"
+      ],
+      "explanation": "三次用 three times；time 表示次数时用复数 times。",
+      "audioText": "The students have PE classes three times a week."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "次数表达与 every 短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—How many times do you eat fruit every day? —____",
+      "options": [
+        "Three times",
+        "Three o'clock",
+        "At three",
+        "For three hours"
+      ],
+      "answer": "Three times",
+      "explanation": "How many times 问次数，回答用 three times；Three 只表示数量，不表次数。",
+      "audioText": "Three times."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "次数表达与 every 短语",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我一周打四次篮球。I play basketball ____ ____ a week.",
+      "answers": [
+        "four",
+        "times"
+      ],
+      "explanation": "四次用 four times；注意 time 表次数时复数。",
+      "audioText": "I play basketball four times a week."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how long / how soon / how far 辨析（拓展）",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "—____ will you stay in Beijing? —For a week.",
+      "options": [
+        "How long",
+        "How soon",
+        "How far",
+        "How often"
+      ],
+      "answer": "How long",
+      "explanation": "答语 For a week 是一段时间，用 How long 提问多久。",
+      "audioText": "How long will you stay in Beijing? For a week."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how long / how soon / how far 辨析（拓展）",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "—____ will the train arrive? —In ten minutes.",
+      "options": [
+        "How soon",
+        "How long",
+        "How far",
+        "How often"
+      ],
+      "answer": "How soon",
+      "explanation": "In + 时间段表示“多久以后”，用 How soon 提问；How long 问持续时长。",
+      "audioText": "How soon will the train arrive? In ten minutes."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how long / how soon / how far 辨析（拓展）",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "完成句子：—你家离学校多远？—大约两公里。—____ ____ is it from your home to school? —About two kilometers.",
+      "answers": [
+        "How",
+        "far"
+      ],
+      "explanation": "问距离用 How far。",
+      "audioText": "How far is it from your home to school? About two kilometers."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how long / how soon / how far 辨析（拓展）",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "完成句子：到那里要花多长时间？大约半小时。—____ ____ does it take to get there? —About half an hour.",
+      "answers": [
+        "How",
+        "long"
+      ],
+      "explanation": "问花费多长时间用 How long；It takes sb. some time 句型。",
+      "audioText": "How long does it take to get there? About half an hour."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how long / how soon / how far 辨析（拓展）",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "—____ is the park from here? —It's about three kilometers.",
+      "options": [
+        "How far",
+        "How long",
+        "How soon",
+        "How often"
+      ],
+      "answer": "How far",
+      "explanation": "答语是距离，用 How far 提问。",
+      "audioText": "How far is the park from here? It's about three kilometers."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 你多久锻炼一次？ How often do you exercise?",
+      "knowledge": "how long / how soon / how far 辨析（拓展）",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "—____ will you come back? —In two days.",
+      "options": [
+        "How soon",
+        "How long",
+        "How far",
+        "How many"
+      ],
+      "answer": "How soon",
+      "explanation": "In two days 表示两天后，用 How soon 提问“多久以后”。",
+      "audioText": "How soon will you come back? In two days."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级的规则变化",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "Tom is ____ than his brother.",
+      "options": [
+        "taller",
+        "short",
+        "tallest",
+        "more tall"
+      ],
+      "answer": "taller",
+      "explanation": "than 是比较级标志；tall 直接加 -er 构成 taller。",
+      "audioText": "Tom is taller than his brother."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级的规则变化",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "This box is ____ than that one.",
+      "options": [
+        "heavier",
+        "more heavy",
+        "heavyer",
+        "heavy"
+      ],
+      "answer": "heavier",
+      "explanation": "辅音字母+y 结尾，变 y 为 i 再加 -er，即 heavier；不能写成 heavyer。",
+      "audioText": "This box is heavier than that one."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级的规则变化",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：My bag is ____ (big) than yours.",
+      "answer": "bigger",
+      "explanation": "big 是重读闭音节，双写末尾辅音字母 g 再加 -er，即 bigger。",
+      "audioText": "My bag is bigger than yours."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级的规则变化",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：The weather is ____ (warm) today than yesterday.",
+      "answer": "warmer",
+      "explanation": "warm 直接加 -er；than 提示用比较级。",
+      "audioText": "The weather is warmer today than yesterday."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级的规则变化",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "语篇填空：Lily is ____ (outgoing) than Lucy, and she is ____ (hard-working) than me.",
+      "answers": [
+        "more outgoing",
+        "more hard-working"
+      ],
+      "explanation": "outgoing、hard-working 都是多音节词，比较级在前面加 more。",
+      "audioText": "Lily is more outgoing than Lucy, and she is more hard-working than me."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级的规则变化",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "Which word is the correct comparative form of happy?",
+      "options": [
+        "happier",
+        "happyer",
+        "more happy",
+        "happiest"
+      ],
+      "answer": "happier",
+      "explanation": "happy 以辅音+y 结尾，变 y 为 i 加 -er，即 happier；happiest 是最高级。",
+      "audioText": "The comparative form of happy is happier."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "不规则比较级",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "This book is ____ than that one.",
+      "options": [
+        "better",
+        "gooder",
+        "more good",
+        "best"
+      ],
+      "answer": "better",
+      "explanation": "good 的比较级是不规则变化 better；best 是最高级。",
+      "audioText": "This book is better than that one."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "不规则比较级",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "The ____ you work, the ____ grades you will get.",
+      "options": [
+        "harder; better",
+        "hard; good",
+        "harder; good",
+        "hard; better"
+      ],
+      "answer": "harder; better",
+      "explanation": "the + 比较级，the + 比较级，表示“越……就越……”；hard 的比较级 harder，good 的比较级 better。",
+      "audioText": "The harder you work, the better grades you will get."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "不规则比较级",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：My English is ____ (good) than before.",
+      "answer": "better",
+      "explanation": "good 的比较级为 better；than 提示比较级。",
+      "audioText": "My English is better than before."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "不规则比较级",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：There is ____ (little) water in this bottle than in that one.",
+      "answer": "less",
+      "explanation": "little 的比较级是 less，修饰不可数名词 water。",
+      "audioText": "There is less water in this bottle than in that one."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "不规则比较级",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "语篇填空：I have ____ (many) books than you, but my free time is ____ (little) than yours.",
+      "answers": [
+        "more",
+        "less"
+      ],
+      "explanation": "many 的比较级 more 修饰可数名词复数；little 的比较级 less 修饰不可数名词 time。",
+      "audioText": "I have more books than you, but my free time is less than yours."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "不规则比较级",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "The movie is ____ than the one we saw last week.",
+      "options": [
+        "worse",
+        "worser",
+        "more bad",
+        "worst"
+      ],
+      "answer": "worse",
+      "explanation": "bad 的比较级是不规则变化 worse；worst 是最高级，不能与 than 连用。",
+      "audioText": "The movie is worse than the one we saw last week."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级句型与修饰词",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "This question is ____ more difficult than that one.",
+      "options": [
+        "much",
+        "very",
+        "quite",
+        "so"
+      ],
+      "answer": "much",
+      "explanation": "much、a lot、even、far 等可修饰比较级；very、quite、so 不能直接修饰比较级。",
+      "audioText": "This question is much more difficult than that one."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级句型与修饰词",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "Tom runs ____ than Jack.",
+      "options": [
+        "faster",
+        "more fast",
+        "fastest",
+        "very faster"
+      ],
+      "answer": "faster",
+      "explanation": "fast 是单音节副词，比较级为 faster；very 不能修饰比较级。",
+      "audioText": "Tom runs faster than Jack."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级句型与修饰词",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：This bag is even ____ (heavy) than that one.",
+      "answer": "heavier",
+      "explanation": "even 可修饰比较级；heavy 变 y 为 i 加 -er。",
+      "audioText": "This bag is even heavier than that one."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级句型与修饰词",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：Our school is ____ (beautiful) than before.",
+      "answer": "more beautiful",
+      "explanation": "beautiful 是多音节形容词，比较级用 more beautiful。",
+      "audioText": "Our school is more beautiful than before."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级句型与修饰词",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—Which is ____, the sun or the moon? —The sun.",
+      "options": [
+        "bigger",
+        "biggest",
+        "more big",
+        "small"
+      ],
+      "answer": "bigger",
+      "explanation": "两者比较用比较级；big 双写 g 加 -er。",
+      "audioText": "Which is bigger, the sun or the moon? The sun."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较级句型与修饰词",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我哥哥比我高得多。My brother is ____ ____ than me.",
+      "answers": [
+        "much",
+        "taller"
+      ],
+      "explanation": "much 修饰比较级 taller，表示“……得多”。",
+      "audioText": "My brother is much taller than me."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "as...as 同级比较",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "Lily is as ____ as Lucy.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "answer": "tall",
+      "explanation": "as...as 中间用形容词或副词原级。",
+      "audioText": "Lily is as tall as Lucy."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "as...as 同级比较",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "Tom doesn't run as ____ as Jack.",
+      "options": [
+        "fast",
+        "faster",
+        "fastest",
+        "more fast"
+      ],
+      "answer": "fast",
+      "explanation": "not as/so...as 中间用原级；fast 本身是副词原级。",
+      "audioText": "Tom doesn't run as fast as Jack."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "as...as 同级比较",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：This book is as ____ (interesting) as that one.",
+      "answer": "interesting",
+      "explanation": "as...as 之间用原级 interesting。",
+      "audioText": "This book is as interesting as that one."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "as...as 同级比较",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：She is not as ____ (outgoing) as her sister.",
+      "answer": "outgoing",
+      "explanation": "not as...as 中间用原级 outgoing。",
+      "audioText": "She is not as outgoing as her sister."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "as...as 同级比较",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "同义句转换：Lucy isn't as careful as Lily. = Lucy is ____ ____ than Lily.",
+      "answers": [
+        "less",
+        "careful"
+      ],
+      "explanation": "not as careful as 相当于 less careful than（不如……细心）；careful 是多音节词，用 less。",
+      "audioText": "Lucy is less careful than Lily."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "as...as 同级比较",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "He is as tall as me.",
+        "He is as taller as me.",
+        "He is so taller as me.",
+        "He is as tallest as me."
+      ],
+      "answer": "He is as tall as me.",
+      "explanation": "as...as 中间必须用原级；比较级、最高级都不能用于该结构。",
+      "audioText": "He is as tall as me."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "人物描写与比较类短语",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "My friend is good ____ sports.",
+      "options": [
+        "at",
+        "for",
+        "with",
+        "to"
+      ],
+      "answer": "at",
+      "explanation": "be good at 擅长……，固定搭配；be good for 对……有益。",
+      "audioText": "My friend is good at sports."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "人物描写与比较类短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "She is ____ than me. She always makes me laugh.",
+      "options": [
+        "funnier",
+        "more funny",
+        "funniest",
+        "happy"
+      ],
+      "answer": "funnier",
+      "explanation": "than 用比较级；funny 变 y 为 i 加 -er，即 funnier。",
+      "audioText": "She is funnier than me. She always makes me laugh."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "人物描写与比较类短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：我们俩都擅长画画。Both of us are ____ ____ drawing.",
+      "answers": [
+        "good",
+        "at"
+      ],
+      "explanation": "be good at doing sth. 擅长做某事。",
+      "audioText": "Both of us are good at drawing."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "人物描写与比较类短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：我最好的朋友和我不一样。My best friend is ____ ____ me.",
+      "answers": [
+        "different",
+        "from"
+      ],
+      "explanation": "be different from 与……不同，固定短语。",
+      "audioText": "My best friend is different from me."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "人物描写与比较类短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—What's your friend like? —____",
+      "options": [
+        "She is outgoing and kind",
+        "She likes music",
+        "She is fourteen",
+        "She is tall and thin"
+      ],
+      "answer": "She is outgoing and kind",
+      "explanation": "What's sb. like? 询问性格品质，应回答 outgoing、kind 等形容词；D 回答外貌，用于 What does sb. look like?",
+      "audioText": "She is outgoing and kind."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "人物描写与比较类短语",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：My best friend is ____ (friendly) than me, and she is good ____ playing the piano.",
+      "answers": [
+        "friendlier",
+        "at"
+      ],
+      "explanation": "friendly 的比较级 friendlier；be good at doing 擅长做某事。",
+      "audioText": "My best friend is friendlier than me, and she is good at playing the piano."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较对象一致与比较级特殊句型",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "My hair is longer than ____.",
+      "options": [
+        "yours",
+        "yourself",
+        "him",
+        "their"
+      ],
+      "answer": "yours",
+      "explanation": "比较对象要一致，my hair 对应 your hair，用名词性物主代词 yours。",
+      "audioText": "My hair is longer than yours."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较对象一致与比较级特殊句型",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "The weather in Hunan is hotter than ____ in Beijing.",
+      "options": [
+        "that",
+        "it",
+        "one",
+        "this"
+      ],
+      "answer": "that",
+      "explanation": "比较对象是不可数名词 weather，用 that 替代以避免重复；it 指代同一事物，one 指代可数名词单数。",
+      "audioText": "The weather in Hunan is hotter than that in Beijing."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较对象一致与比较级特殊句型",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "完成句子：这里的书比桌子上的那些更有趣。The books here are more interesting than ____ on the desk.",
+      "answer": "those",
+      "explanation": "指代前面的复数名词 books，用 those。",
+      "audioText": "The books here are more interesting than those on the desk."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较对象一致与比较级特殊句型",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "完成句子：我的包比你的重。My bag is heavier than ____.",
+      "answer": "yours",
+      "explanation": "yours 相当于 your bag，比较对象一致。",
+      "audioText": "My bag is heavier than yours."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较对象一致与比较级特殊句型",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "—My English is better than ____. —You are right.",
+      "options": [
+        "yours",
+        "yourself",
+        "him",
+        "their"
+      ],
+      "answer": "yours",
+      "explanation": "比较的是英语水平，yours 相当于 your English；不能用人称代词 you。",
+      "audioText": "My English is better than yours."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "比较对象一致与比较级特殊句型",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The population of China is larger than that of Japan.",
+        "The population of China is larger than Japan.",
+        "China has larger population than Japan.",
+        "The population of China is more than Japan."
+      ],
+      "answer": "The population of China is larger than that of Japan.",
+      "explanation": "人口比较要用 that of Japan 指代日本的人口，不能直接与国家比较；population 用 large/small 修饰。",
+      "audioText": "The population of China is larger than that of Japan."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "朋友对比类写作",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "写作句子：我最好的朋友比我更外向。My best friend is ____ than me.",
+      "options": [
+        "more outgoing",
+        "most outgoing",
+        "much outgoing",
+        "quiet"
+      ],
+      "answer": "more outgoing",
+      "explanation": "outgoing 是多音节形容词，比较级为 more outgoing；than 提示比较级。",
+      "audioText": "My best friend is more outgoing than me."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "朋友对比类写作",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "We are different ____ we are good friends.",
+      "options": [
+        "but",
+        "and",
+        "so",
+        "because"
+      ],
+      "answer": "but",
+      "explanation": "前后为转折关系：我们不同，但我们是好朋友，用 but。",
+      "audioText": "We are different but we are good friends."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "朋友对比类写作",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：我们俩都喜欢读书。Both of us enjoy ____ (read) books.",
+      "answer": "reading",
+      "explanation": "enjoy doing sth. 喜欢做某事，read 用动名词 reading。",
+      "audioText": "Both of us enjoy reading books."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "朋友对比类写作",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：她擅长唱歌，而我擅长跳舞。She is good at ____ (sing), but I am good at dancing.",
+      "answer": "singing",
+      "explanation": "be good at doing sth.，介词 at 后用动名词 singing。",
+      "audioText": "She is good at singing, but I am good at dancing."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "朋友对比类写作",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "写作开头：I have a good friend. ____ name is Mary.",
+      "options": [
+        "Her",
+        "She",
+        "Hers",
+        "She's"
+      ],
+      "answer": "Her",
+      "explanation": "修饰名词 name 用形容词性物主代词 Her；She's 是 She is 的缩写，不能修饰名词。",
+      "audioText": "Her name is Mary."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 我比我妹妹更外向。 I'm more outgoing than my sister.",
+      "knowledge": "朋友对比类写作",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我们都喜欢运动，但她网球打得比我好。We both like sports, ____ she plays tennis ____ (good) than me.",
+      "answers": [
+        "but",
+        "better"
+      ],
+      "explanation": "but 表转折；than 提示 well/good 的比较级 better，修饰动词 plays 用副词 well 的比较级 better。",
+      "audioText": "We both like sports, but she plays tennis better than me."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级的构成",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "It's ____ movie I have ever seen.",
+      "options": [
+        "the most exciting",
+        "more exciting",
+        "more interesting",
+        "interesting"
+      ],
+      "answer": "the most exciting",
+      "explanation": "I have ever seen 表示范围，用最高级；exciting 是多音节词，最高级为 the most exciting。",
+      "audioText": "It's the most exciting movie I have ever seen."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级的构成",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "He is ____ boy in our class.",
+      "options": [
+        "the tallest",
+        "taller",
+        "the taller",
+        "more taller"
+      ],
+      "answer": "the tallest",
+      "explanation": "in our class 表范围，用最高级；形容词最高级前通常加 the。",
+      "audioText": "He is the tallest boy in our class."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级的构成",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：This is the ____ (good) book in the library.",
+      "answer": "best",
+      "explanation": "good 的最高级是不规则变化 best；in the library 表范围。",
+      "audioText": "This is the best book in the library."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级的构成",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：The ____ (bad) thing is that we missed the last bus.",
+      "answer": "worst",
+      "explanation": "bad 的最高级是 worst，不是 badest。",
+      "audioText": "The worst thing is that we missed the last bus."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级的构成",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：这是我看过的最有趣的电影之一。This is one of ____ ____ ____ movies I have seen.",
+      "answers": [
+        "the",
+        "most",
+        "interesting"
+      ],
+      "explanation": "one of the + 最高级 + 名词复数，表示最……之一；interesting 用 most 构成最高级。",
+      "audioText": "This is one of the most interesting movies I have seen."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级的构成",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "The ____ girl in the family is my sister.",
+      "options": [
+        "happiest",
+        "happyest",
+        "more happy",
+        "most happy"
+      ],
+      "answer": "happiest",
+      "explanation": "happy 变 y 为 i 加 -est 构成 happiest；most happy 形式错误。",
+      "audioText": "The happiest girl in the family is my sister."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级核心句型",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "The cinema is ____ to my home.",
+      "options": [
+        "the closest",
+        "closer",
+        "more closer",
+        "far"
+      ],
+      "answer": "the closest",
+      "explanation": "表示“离……最近”用 the closest to；最高级前加 the。",
+      "audioText": "The cinema is the closest to my home."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级核心句型",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "Which is ____, English, math or Chinese?",
+      "options": [
+        "the most difficult",
+        "more difficult",
+        "more interesting",
+        "interesting"
+      ],
+      "answer": "the most difficult",
+      "explanation": "三者比较用最高级；difficult 是多音节词，用 the most difficult。",
+      "audioText": "Which is the most difficult, English, math or Chinese?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级核心句型",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：她是我们学校最受欢迎的歌手。She is ____ ____ ____ singer in our school.",
+      "answers": [
+        "the",
+        "most",
+        "popular"
+      ],
+      "explanation": "popular 的最高级为 the most popular；in our school 表范围。",
+      "audioText": "She is the most popular singer in our school."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级核心句型",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：The store has the ____ (friendly) service in town.",
+      "answer": "friendliest",
+      "explanation": "friendly 变 y 为 i 加 -est 构成 friendliest；in town 表范围。",
+      "audioText": "The store has the friendliest service in town."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级核心句型",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—What do you think of the restaurant? —It has ____ food in town.",
+      "options": [
+        "the best",
+        "better",
+        "good",
+        "well"
+      ],
+      "answer": "the best",
+      "explanation": "in town 表范围，用最高级 the best。",
+      "audioText": "It has the best food in town."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级核心句型",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：他是三个男孩中最高的。He is ____ ____ of the three boys.",
+      "answers": [
+        "the",
+        "tallest"
+      ],
+      "explanation": "of the three boys 表三者范围，用最高级 the tallest。",
+      "audioText": "He is the tallest of the three boys."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "比较级与最高级的同义转换",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "Tom is taller than any other student in his class. = Tom is ____ in his class.",
+      "options": [
+        "the tallest",
+        "taller",
+        "the taller",
+        "more taller"
+      ],
+      "answer": "the tallest",
+      "explanation": "比较级 + any other + 单数名词可表达最高级含义，同义为 the tallest。",
+      "audioText": "Tom is the tallest in his class."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "比较级与最高级的同义转换",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "This book is more interesting than any other book. = It is ____ book.",
+      "options": [
+        "the most interesting",
+        "the more interesting",
+        "more exciting",
+        "exciting"
+      ],
+      "answer": "the most interesting",
+      "explanation": "比较级 + any other 转换为最高级；interesting 多音节，用 the most interesting。",
+      "audioText": "It is the most interesting book."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "比较级与最高级的同义转换",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：李明是我们班最高的。= 李明比班上其他任何学生都高。Li Ming is taller than ____ ____ student in our class.",
+      "answers": [
+        "any",
+        "other"
+      ],
+      "explanation": "any other + 单数名词，表示“其他任何一个”，用于同一范围内的比较。",
+      "audioText": "Li Ming is taller than any other student in our class."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "比较级与最高级的同义转换",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：她是队里最好的歌手。= 她唱得比队里其他任何歌手都好。She sings ____ than ____ ____ singer in the team.",
+      "answers": [
+        "better",
+        "any",
+        "other"
+      ],
+      "explanation": "well 的比较级 better；any other singer 表示其他任何歌手。",
+      "audioText": "She sings better than any other singer in the team."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "比较级与最高级的同义转换",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "Mike is the most careful of all the students. = Mike is more careful than ____ student.",
+      "options": [
+        "any other",
+        "another",
+        "the other",
+        "some other"
+      ],
+      "answer": "any other",
+      "explanation": "同一范围比较用 any other + 单数名词；other 后通常接复数名词。",
+      "audioText": "Mike is more careful than any other student."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "比较级与最高级的同义转换",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：这个房间是酒店里最大的。= 这个房间比酒店里其他任何房间都大。This room is bigger than ____ ____ room in the hotel.",
+      "answers": [
+        "any",
+        "other"
+      ],
+      "explanation": "any other room 表示其他任何房间，与最高级 the biggest 同义。",
+      "audioText": "This room is bigger than any other room in the hotel."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "场所评价类词汇与短语",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "The supermarket has the ____ prices in town.",
+      "options": [
+        "lowest",
+        "lower",
+        "more low",
+        "cheap"
+      ],
+      "answer": "lowest",
+      "explanation": "in town 表范围，用最高级 lowest；价格高低用 low/high 修饰。",
+      "audioText": "The supermarket has the lowest prices in town."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "场所评价类词汇与短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "The restaurant has ____ service, so I don't like it.",
+      "options": [
+        "the worst",
+        "worse",
+        "bad",
+        "the bad"
+      ],
+      "answer": "the worst",
+      "explanation": "由后句“不喜欢”可知服务最差；最高级前加 the。",
+      "audioText": "The restaurant has the worst service, so I don't like it."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "场所评价类词汇与短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：这家剧院离我家很近。The theater is ____ ____ my home.",
+      "answers": [
+        "close",
+        "to"
+      ],
+      "explanation": "be close to 离……近，固定短语。",
+      "audioText": "The theater is close to my home."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "场所评价类词汇与短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：You can buy clothes the ____ (cheap) there.",
+      "answer": "cheapest",
+      "explanation": "the cheapest 最便宜地，修饰动词 buy；cheap 的最高级。",
+      "audioText": "You can buy clothes the cheapest there."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "场所评价类词汇与短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—Why do you like this cinema? —Because it has ____ seats.",
+      "options": [
+        "the most comfortable",
+        "more comfortable",
+        "more expensive",
+        "expensive"
+      ],
+      "answer": "the most comfortable",
+      "explanation": "在一定范围内比较用最高级；comfortable 多音节，the most comfortable。",
+      "audioText": "Because it has the most comfortable seats."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "场所评价类词汇与短语",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：镇上最好的餐馆有最美味的食物和最友好的服务。The best restaurant in town has the ____ (good) food and the ____ (friendly) service.",
+      "answers": [
+        "best",
+        "friendliest"
+      ],
+      "explanation": "good 的最高级 best；friendly 的最高级 friendliest。",
+      "audioText": "The best restaurant in town has the best food and the friendliest service."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级前的序数词修饰",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "The Yellow River is the second ____ river in China.",
+      "options": [
+        "longest",
+        "longer",
+        "the longest",
+        "wide"
+      ],
+      "answer": "longest",
+      "explanation": "the + 序数词 + 最高级，表示第几最……；second 后仍用最高级 longest。",
+      "audioText": "The Yellow River is the second longest river in China."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级前的序数词修饰",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：This is the third ____ (large) city in the country.",
+      "answer": "largest",
+      "explanation": "the third largest 第三大；large 的最高级 largest。",
+      "audioText": "This is the third largest city in the country."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级前的序数词修饰",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：He is the second ____ (tall) boy in our class.",
+      "answer": "tallest",
+      "explanation": "序数词 second 修饰最高级 tallest，意为第二高。",
+      "audioText": "He is the second tallest boy in our class."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级前的序数词修饰",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：It is the ____ (three) biggest park in the city.",
+      "answer": "third",
+      "explanation": "表示“第三大”用序数词 third 修饰 biggest；注意不是 three。",
+      "audioText": "It is the third biggest park in the city."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级前的序数词修饰",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "The Yangtze River is the ____ longest river in China.",
+      "options": [
+        "second",
+        "two",
+        "twice",
+        "secondly"
+      ],
+      "answer": "second",
+      "explanation": "the second longest 第二长，用序数词 second；twice 是两次，secondly 是副词。",
+      "audioText": "The Yangtze River is the second longest river in China."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "最高级前的序数词修饰",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "It's the second longest river.",
+        "It's the second longer river.",
+        "It's the two longest river.",
+        "It's second longest river."
+      ],
+      "answer": "It's the second longest river.",
+      "explanation": "结构为 the + 序数词 + 最高级 + 名词；序数词前要有 the，最高级用 longest。",
+      "audioText": "It's the second longest river."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "推荐类写作",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "写作句子：我认为城镇电影院最好，因为它有最舒适的座位。I think Town Cinema is the best because it has ____ seats.",
+      "options": [
+        "the most comfortable",
+        "more comfortable",
+        "more expensive",
+        "expensive"
+      ],
+      "answer": "the most comfortable",
+      "explanation": "最高级前加 the；comfortable 多音节用 most。",
+      "audioText": "It has the most comfortable seats."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "推荐类写作",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "写作句子：你可以在那里最快地买到票。You can buy tickets ____ there.",
+      "options": [
+        "the most quickly",
+        "quicker",
+        "more slowly",
+        "slowly"
+      ],
+      "answer": "the most quickly",
+      "explanation": "修饰动词 buy 用副词 quickly；最高级为 (the) most quickly。",
+      "audioText": "You can buy tickets the most quickly there."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "推荐类写作",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：它有镇上最大的屏幕。It has the ____ (big) screens in town.",
+      "answer": "biggest",
+      "explanation": "big 双写 g 加 -est；in town 表范围用最高级。",
+      "audioText": "It has the biggest screens in town."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "推荐类写作",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：那里的服务最友好。The service there is ____ ____.",
+      "answers": [
+        "the",
+        "friendliest"
+      ],
+      "explanation": "friendly 的最高级 friendliest，前面加 the。",
+      "audioText": "The service there is the friendliest."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "推荐类写作",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—Could you tell me which cinema is the best? —____",
+      "options": [
+        "You can go to Town Cinema",
+        "I like watching movies",
+        "It opens at nine",
+        "The ticket is thirty yuan"
+      ],
+      "answer": "You can go to Town Cinema",
+      "explanation": "对方询问推荐，应给出具体去处；其余选项回答喜好、时间或价格。",
+      "audioText": "You can go to Town Cinema."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最好的电影院是哪家？ What's the best movie theater?",
+      "knowledge": "推荐类写作",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我推荐这家餐馆，因为它有最好的食物和最便宜的价格。I recommend this restaurant because it has the ____ (good) food and the ____ (cheap) prices.",
+      "answers": [
+        "best",
+        "cheapest"
+      ],
+      "explanation": "good 的最高级 best；cheap 的最高级 cheapest，均与 the 连用。",
+      "audioText": "It has the best food and the cheapest prices."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾语",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "I hope ____ the game show tonight.",
+      "options": [
+        "to watch",
+        "watching",
+        "watched",
+        "to look"
+      ],
+      "answer": "to watch",
+      "explanation": "hope to do sth. 希望做某事，hope 后接动词不定式。",
+      "audioText": "I hope to watch the game show tonight."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾语",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "She wants ____ a talk show after dinner.",
+      "options": [
+        "to see",
+        "seeing",
+        "saw",
+        "to look"
+      ],
+      "answer": "to see",
+      "explanation": "want to do sth. 想要做某事；want 后接不定式。",
+      "audioText": "She wants to see a talk show after dinner."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾语",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：We plan ____ (watch) a movie this weekend.",
+      "answer": "to watch",
+      "explanation": "plan to do sth. 计划做某事。",
+      "audioText": "We plan to watch a movie this weekend."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾语",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：He decided ____ (join) the English club.",
+      "answer": "to join",
+      "explanation": "decide to do sth. 决定做某事。",
+      "audioText": "He decided to join the English club."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾语",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—Would you like ____ with me? —Yes, I'd love to.",
+      "options": [
+        "to go",
+        "going",
+        "went",
+        "goes"
+      ],
+      "answer": "to go",
+      "explanation": "would like to do sth. 想要做某事。",
+      "audioText": "Would you like to go with me?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾语",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：我想当一名记者，所以我希望努力学习。I want ____ (be) a reporter, so I hope ____ (work) hard.",
+      "answers": [
+        "to be",
+        "to work"
+      ],
+      "explanation": "want to be 想成为；hope to do 希望做，均接不定式。",
+      "audioText": "I want to be a reporter, so I hope to work hard."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "询问与表达喜好的句型",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "—Do you like game shows? —____",
+      "options": [
+        "Yes, I do",
+        "Yes, I am",
+        "No, I don't like",
+        "Yes, I like"
+      ],
+      "answer": "Yes, I do",
+      "explanation": "Do you...? 的简略肯定回答为 Yes, I do；D 缺少宾语且不用于简略回答。",
+      "audioText": "Yes, I do."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "询问与表达喜好的句型",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "I don't mind ____ talk shows.",
+      "options": [
+        "watching",
+        "to watch",
+        "watched",
+        "watches"
+      ],
+      "answer": "watching",
+      "explanation": "mind doing sth. 介意做某事，mind 后接动名词。",
+      "audioText": "I don't mind watching talk shows."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "询问与表达喜好的句型",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：I can't stand ____ (sit) here for so long.",
+      "answer": "sitting",
+      "explanation": "can't stand doing sth. 无法忍受做某事，后接动名词。",
+      "audioText": "I can't stand sitting here for so long."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "询问与表达喜好的句型",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：My brother enjoys ____ (read) books about science.",
+      "answer": "reading",
+      "explanation": "enjoy doing sth. 喜欢做某事，enjoy 后接动名词。",
+      "audioText": "My brother enjoys reading books about science."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "询问与表达喜好的句型",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—What do you think of the soap opera? —____",
+      "options": [
+        "I love it",
+        "It's a soap opera",
+        "I watch it every day",
+        "It's on TV"
+      ],
+      "answer": "I love it",
+      "explanation": "What do you think of...? 询问看法，应回答喜欢或评价；B 回答事物类别。",
+      "audioText": "I love it."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "询问与表达喜好的句型",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：我喜欢喜剧，因为它们让我发笑。I like ____ (comedy) because they make me ____ (laugh).",
+      "answers": [
+        "comedies",
+        "laugh"
+      ],
+      "explanation": "comedy 复数为 comedies；make sb. do sth. 使某人做某事，用动词原形。",
+      "audioText": "I like comedies because they make me laugh."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "节目与评价类短语",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "The talk show is very ____. I learn a lot from it.",
+      "options": [
+        "educational",
+        "educated",
+        "educate",
+        "educator"
+      ],
+      "answer": "educational",
+      "explanation": "be 动词后用形容词 educational（有教育意义的）作表语。",
+      "audioText": "The talk show is very educational."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "节目与评价类短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：The game show is very ____ (relax).",
+      "answer": "relaxing",
+      "explanation": "修饰事物（节目）用 -ing 形容词 relaxing（令人放松的）。",
+      "audioText": "The game show is very relaxing."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "节目与评价类短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：The movie is very ____ (enjoy).",
+      "answer": "enjoyable",
+      "explanation": "enjoy 的形容词形式 enjoyable（令人愉快的），作表语。",
+      "audioText": "The movie is very enjoyable."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "节目与评价类短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：I can't stand the ____ (bore) program.",
+      "answer": "boring",
+      "explanation": "修饰事物 program 用 boring（无聊的）；bored 用于人感到无聊。",
+      "audioText": "I can't stand the boring program."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "节目与评价类短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—How do you like the sports show? —____",
+      "options": [
+        "It's exciting",
+        "I like sports",
+        "It's on Friday",
+        "I watch it every week"
+      ],
+      "answer": "It's exciting",
+      "explanation": "How do you like...? 询问评价，应回答 exciting 等形容词；B 只说明喜好对象。",
+      "audioText": "It's exciting."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "节目与评价类短语",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：这是一部有趣的电影，我对它很感兴趣。This is an ____ (interest) movie, and I am ____ (interest) in it.",
+      "answers": [
+        "interesting",
+        "interested"
+      ],
+      "explanation": "interesting 修饰事物；be interested in 对……感兴趣，修饰人。",
+      "audioText": "This is an interesting movie, and I am interested in it."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾补与目的状语",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "My teacher asked me ____ a report.",
+      "options": [
+        "to write",
+        "writing",
+        "wrote",
+        "writes"
+      ],
+      "answer": "to write",
+      "explanation": "ask sb. to do sth. 要求某人做某事，不定式作宾语补足语。",
+      "audioText": "My teacher asked me to write a report."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾补与目的状语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：He came here ____ (see) his friend.",
+      "answer": "to see",
+      "explanation": "不定式 to see 作目的状语，表示来这里的目的。",
+      "audioText": "He came here to see his friend."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾补与目的状语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：The funny story made us ____ (laugh).",
+      "answer": "laugh",
+      "explanation": "make sb. do sth. 使某人做某事，宾补用不带 to 的动词原形。",
+      "audioText": "The funny story made us laugh."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾补与目的状语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：Please tell him ____ (not be) late.",
+      "answer": "not to be",
+      "explanation": "tell sb. not to do sth. 告诉某人不要做某事，否定式为 not to + 动词原形。",
+      "audioText": "Please tell him not to be late."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾补与目的状语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "We go to the park ____ basketball after school.",
+      "options": [
+        "to play",
+        "playing",
+        "played",
+        "plays"
+      ],
+      "answer": "to play",
+      "explanation": "不定式作目的状语，表示去公园的目的是打篮球。",
+      "audioText": "We go to the park to play basketball after school."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "动词不定式作宾补与目的状语",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：父母想让我努力学习，我早起读英语。My parents want me ____ (study) hard, and I get up early ____ (read) English.",
+      "answers": [
+        "to study",
+        "to read"
+      ],
+      "explanation": "want sb. to do 用不定式作宾补；to read 作目的状语。",
+      "audioText": "My parents want me to study hard, and I get up early to read English."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "形容词后缀 -ful / -less 构词",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "The movie is very ____. I like it very much.",
+      "options": [
+        "wonderful",
+        "wonderfully",
+        "wondered",
+        "wondering"
+      ],
+      "answer": "wonderful",
+      "explanation": "wonder 加 -ful 构成形容词 wonderful（精彩的），作表语。",
+      "audioText": "The movie is very wonderful."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "形容词后缀 -ful / -less 构词",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "It is ____ to watch such a boring show.",
+      "options": [
+        "meaningless",
+        "meaningful",
+        "careless",
+        "useless"
+      ],
+      "answer": "meaningless",
+      "explanation": "boring 提示“没有意义”；meaning 加 -less 构成 meaningless（无意义的）。",
+      "audioText": "It is meaningless to watch such a boring show."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "形容词后缀 -ful / -less 构词",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：This is a ____ (help) book for English learners.",
+      "answer": "helpful",
+      "explanation": "help 加 -ful 构成 helpful（有帮助的），修饰名词 book。",
+      "audioText": "This is a helpful book for English learners."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "形容词后缀 -ful / -less 构词",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：It is ____ (hope) to finish the work in only one day.",
+      "answer": "hopeless",
+      "explanation": "一天内完成希望渺茫；hope 加 -less 构成 hopeless（无望的）。",
+      "audioText": "It is hopeless to finish the work in only one day."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "形容词后缀 -ful / -less 构词",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "The ____ girl always helps others.",
+      "options": [
+        "helpful",
+        "helpless",
+        "helped",
+        "helper"
+      ],
+      "answer": "helpful",
+      "explanation": "修饰名词 girl 用形容词 helpful（乐于助人的）；helpless 意为无助的。",
+      "audioText": "The helpful girl always helps others."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "形容词后缀 -ful / -less 构词",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：这部电影很精彩，但它没完没了，太长了。The film is ____ (wonder), but it is ____ (end) — it goes on too long.",
+      "answers": [
+        "wonderful",
+        "endless"
+      ],
+      "explanation": "wonderful 精彩的；end 加 -less 构成 endless（无尽的、没完没了的）。",
+      "audioText": "The film is wonderful, but it is endless — it goes on too long."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "影评/节目评价写作",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "写作句子：我认为这部电影很棒，因为它有一个圆满的结局。I think the movie is ____ because it has a happy ending.",
+      "options": [
+        "great",
+        "terrible",
+        "boring",
+        "meaningless"
+      ],
+      "answer": "great",
+      "explanation": "happy ending 提示正面评价，用 great；其余为负面词。",
+      "audioText": "I think the movie is great because it has a happy ending."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "影评/节目评价写作",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "写作句子：演员们在这部电影中演得很好。The actors ____ very well in the film.",
+      "options": [
+        "acted",
+        "acts",
+        "acting",
+        "actor"
+      ],
+      "answer": "acted",
+      "explanation": "电影已上映，叙述过去的事情用一般过去时 acted。",
+      "audioText": "The actors acted very well in the film."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "影评/节目评价写作",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：我建议你看这部电影。I ____ you to watch it.",
+      "answer": "advise",
+      "explanation": "advise sb. to do sth. 建议某人做某事；主语 I 用动词原形。",
+      "audioText": "I advise you to watch it."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "影评/节目评价写作",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：这是我看过的最好的电影之一。It is one of the ____ (good) movies I have seen.",
+      "answer": "best",
+      "explanation": "one of the + 最高级 + 名词复数；good 的最高级 best。",
+      "audioText": "It is one of the best movies I have seen."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "影评/节目评价写作",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—What's your opinion of the movie? —____",
+      "options": [
+        "It's really fantastic",
+        "It lasts two hours",
+        "I saw it yesterday",
+        "The ticket is fifty yuan"
+      ],
+      "answer": "It's really fantastic",
+      "explanation": "询问观点，应给出评价 fantastic；其余回答时长、时间或价格。",
+      "audioText": "It's really fantastic."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 你想看游戏节目吗？ Do you want to watch a game show?",
+      "knowledge": "影评/节目评价写作",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：这部电影很有教育意义，我从中学到了很多。The movie is ____ (education) and I learn a lot ____ it.",
+      "answers": [
+        "educational",
+        "from"
+      ],
+      "explanation": "educational 作表语；learn a lot from... 从……中学到很多，固定搭配。",
+      "audioText": "The movie is educational and I learn a lot from it."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 结构",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "I ____ visit my grandparents tomorrow.",
+      "options": [
+        "am going to",
+        "is going to",
+        "be going to",
+        "will going"
+      ],
+      "answer": "am going to",
+      "explanation": "be going to + 动词原形表示计划、打算；主语 I 用 am。",
+      "audioText": "I am going to visit my grandparents tomorrow."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 结构",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "There ____ a sports meeting next week.",
+      "options": [
+        "is going to be",
+        "is going to have",
+        "will have",
+        "are going to be"
+      ],
+      "answer": "is going to be",
+      "explanation": "there be 句型的将来时为 there is/are going to be，不能与 have 混用；a sports meeting 为单数，用 is。",
+      "audioText": "There is going to be a sports meeting next week."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 结构",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：We ____ (have) a party this weekend.",
+      "answer": "are going to have",
+      "explanation": "this weekend 表将来，主语 we 用 are going to + 动词原形。",
+      "audioText": "We are going to have a party this weekend."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 结构",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：Look at the dark clouds! It ____ (rain).",
+      "answer": "is going to rain",
+      "explanation": "根据眼前迹象预测即将发生的事，用 be going to；it 为单数，用 is。",
+      "audioText": "Look at the dark clouds! It is going to rain."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 结构",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：他们打算学弹吉他。They ____ ____ ____ learn to play the guitar.",
+      "answers": [
+        "are",
+        "going",
+        "to"
+      ],
+      "explanation": "主语 they 用 are going to + 动词原形。",
+      "audioText": "They are going to learn to play the guitar."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 结构",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "Look! The car is moving fast and it ____ hit the tree.",
+      "options": [
+        "is going to",
+        "will",
+        "hits",
+        "hit"
+      ],
+      "answer": "is going to",
+      "explanation": "根据眼前迹象判断即将发生，用 be going to；will 多表示临时决定或客观将来。",
+      "audioText": "Look! The car is going to hit the tree."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 与 will 的区别",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "The box is too heavy. I ____ help you carry it.",
+      "options": [
+        "will",
+        "am going to",
+        "am going",
+        "was going to"
+      ],
+      "answer": "will",
+      "explanation": "说话时当场做出的决定用 will；be going to 表示事先计划好的打算。",
+      "audioText": "The box is too heavy. I will help you carry it."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 与 will 的区别",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "I think people ____ live on the moon in the future.",
+      "options": [
+        "will",
+        "are going to",
+        "are",
+        "were"
+      ],
+      "answer": "will",
+      "explanation": "表示对遥远未来的客观预测，常用 will；be going to 多表示近期计划或有迹象的预测。",
+      "audioText": "I think people will live on the moon in the future."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 与 will 的区别",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：We ____ (have) a test next Monday. We have prepared for it.",
+      "answer": "are going to have",
+      "explanation": "已经做好准备的计划用 be going to；主语 we 用 are。",
+      "audioText": "We are going to have a test next Monday."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 与 will 的区别",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：Don't worry. I ____ (help) you with the work.",
+      "answer": "will help",
+      "explanation": "说话时临时决定帮忙，用 will + 动词原形。",
+      "audioText": "Don't worry. I will help you with the work."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 与 will 的区别",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—Why are you so busy? —I ____ write a report for the meeting.",
+      "options": [
+        "am going to",
+        "will",
+        "is",
+        "was"
+      ],
+      "answer": "am going to",
+      "explanation": "为会议写报告是事先安排好的计划，用 be going to。",
+      "audioText": "I am going to write a report for the meeting."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "be going to 与 will 的区别",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我打算今年夏天学游泳，而且我认为我会成为一名好游泳者。I ____ ____ ____ learn to swim this summer, and I think I ____ be a good swimmer.",
+      "answers": [
+        "am",
+        "going",
+        "to",
+        "will"
+      ],
+      "explanation": "已有的计划用 am going to；对未来的预测用 will。",
+      "audioText": "I am going to learn to swim this summer, and I think I will be a good swimmer."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业与计划类词汇短语",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "My brother wants ____ a scientist.",
+      "options": [
+        "to be",
+        "being",
+        "is",
+        "are"
+      ],
+      "answer": "to be",
+      "explanation": "want to be + 职业，表示想成为……；want 后接动词不定式。",
+      "audioText": "My brother wants to be a scientist."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业与计划类词汇短语",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "What do you want ____ when you grow up?",
+      "options": [
+        "to be",
+        "being",
+        "to do",
+        "are"
+      ],
+      "answer": "to be",
+      "explanation": "询问长大后想成为什么，用 want to be；to do 后需接具体动作。",
+      "audioText": "What do you want to be when you grow up?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业与计划类词汇短语",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：她长大后想当一名医生。She wants to be a ____ when she grows up.",
+      "answer": "doctor",
+      "explanation": "doctor 医生；职业名词前通常加 a/an。",
+      "audioText": "She wants to be a doctor when she grows up."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业与计划类词汇短语",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：他打算成为一名工程师。He is going to be an ____.",
+      "answer": "engineer",
+      "explanation": "engineer 工程师，以元音音素开头，前面用 an。",
+      "audioText": "He is going to be an engineer."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业与计划类词汇短语",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—What do you want to be? —____",
+      "options": [
+        "I want to be a pilot",
+        "I want to be tall",
+        "I like planes",
+        "I am a student"
+      ],
+      "answer": "I want to be a pilot",
+      "explanation": "问句询问职业理想，应回答想成为的职业；tall 是外貌，不是职业。",
+      "audioText": "I want to be a pilot."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业与计划类词汇短语",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：我的理想职业是当一名记者，我打算写文章。My dream job is to be a ____, and I am going to ____ articles.",
+      "answers": [
+        "reporter",
+        "write"
+      ],
+      "explanation": "reporter 记者；be going to 后接动词原形 write。",
+      "audioText": "My dream job is to be a reporter, and I am going to write articles."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "动词不定式表目的与职业表达",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "She studies hard ____ a doctor.",
+      "options": [
+        "to become",
+        "becoming",
+        "became",
+        "becomes"
+      ],
+      "answer": "to become",
+      "explanation": "不定式 to become 作目的状语，表示努力学习的目的是成为医生。",
+      "audioText": "She studies hard to become a doctor."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "动词不定式表目的与职业表达",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：He went to Beijing ____ (find) a good job.",
+      "answer": "to find",
+      "explanation": "不定式作目的状语，说明去北京的目的。",
+      "audioText": "He went to Beijing to find a good job."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "动词不定式表目的与职业表达",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：I want to be a teacher ____ (help) children learn.",
+      "answer": "to help",
+      "explanation": "to help 作目的状语，表示当老师的目的是帮助孩子学习。",
+      "audioText": "I want to be a teacher to help children learn."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "动词不定式表目的与职业表达",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：She gets up early ____ (catch) the first bus.",
+      "answer": "to catch",
+      "explanation": "不定式作目的状语，早起是为了赶首班车。",
+      "audioText": "She gets up early to catch the first bus."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "动词不定式表目的与职业表达",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "My dream is ____ a pilot.",
+      "options": [
+        "to be",
+        "being",
+        "been",
+        "are"
+      ],
+      "answer": "to be",
+      "explanation": "主语 dream 后用不定式 to be 作表语，表示梦想的内容。",
+      "audioText": "My dream is to be a pilot."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "动词不定式表目的与职业表达",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：他努力工作以实现梦想，并且想成为一名工程师。He works hard ____ (make) his dream come true, and he wants ____ (be) an engineer.",
+      "answers": [
+        "to make",
+        "to be"
+      ],
+      "explanation": "to make 作目的状语；want to be 想成为，接不定式。",
+      "audioText": "He works hard to make his dream come true, and he wants to be an engineer."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业名词构词 -er / -or / -ist",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "My father is a ____. He drives a bus.",
+      "options": [
+        "driver",
+        "driving",
+        "drove",
+        "drivers"
+      ],
+      "answer": "driver",
+      "explanation": "drive 加 -er 构成职业名词 driver（司机）。",
+      "audioText": "My father is a driver. He drives a bus."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业名词构词 -er / -or / -ist",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：Yuan Longping was a great ____ (science).",
+      "answer": "scientist",
+      "explanation": "science 加 -ist 构成 scientist（科学家）。",
+      "audioText": "Yuan Longping was a great scientist."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业名词构词 -er / -or / -ist",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：The ____ (act) in the movie are very famous.",
+      "answer": "actors",
+      "explanation": "act 加 -or 构成 actor；由 are 可知用复数 actors。",
+      "audioText": "The actors in the movie are very famous."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业名词构词 -er / -or / -ist",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：A ____ (visit) comes to our school every week.",
+      "answer": "visitor",
+      "explanation": "visit 加 -or 构成 visitor（参观者、访客）。",
+      "audioText": "A visitor comes to our school every week."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业名词构词 -er / -or / -ist",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "My sister wants to be a ____ because she likes music.",
+      "options": [
+        "singer",
+        "singing",
+        "sang",
+        "singers"
+      ],
+      "answer": "singer",
+      "explanation": "sing 加 -er 构成 singer（歌手）。",
+      "audioText": "My sister wants to be a singer because she likes music."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "职业名词构词 -er / -or / -ist",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：这位作家是一位著名的艺术家。The ____ (write) is a famous ____ (art).",
+      "answers": [
+        "writer",
+        "artist"
+      ],
+      "explanation": "write 去 e 加 -er 构成 writer；art 加 -ist 构成 artist。",
+      "audioText": "The writer is a famous artist."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "新年决心/计划类写作",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "写作句子：我的新年决心是多读书。My New Year's resolution is ____ more books.",
+      "options": [
+        "to read",
+        "reading",
+        "reads",
+        "to reading"
+      ],
+      "answer": "to read",
+      "explanation": "resolution 后用不定式 to read 作表语，说明决心内容。",
+      "audioText": "My New Year's resolution is to read more books."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "新年决心/计划类写作",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "写作句子：我打算保持健康的生活方式。I am going to ____ a healthy lifestyle.",
+      "options": [
+        "keep",
+        "make",
+        "do",
+        "get"
+      ],
+      "answer": "keep",
+      "explanation": "keep a healthy lifestyle 保持健康的生活方式，固定搭配。",
+      "audioText": "I am going to keep a healthy lifestyle."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "新年决心/计划类写作",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：下学期我打算取得好成绩。I am going to ____ good grades next term.",
+      "answer": "get",
+      "explanation": "get good grades 取得好成绩；be going to 后接动词原形。",
+      "audioText": "I am going to get good grades next term."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "新年决心/计划类写作",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：我打算培养一个新爱好。I am going to ____ a new hobby.",
+      "answer": "take up",
+      "explanation": "take up a hobby 开始从事、培养一个爱好；be going to 后接动词原形，两词均需写出。",
+      "audioText": "I am going to take up a new hobby."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "新年决心/计划类写作",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—What's your New Year's resolution? —____",
+      "options": [
+        "I'm going to exercise more",
+        "I went to the park yesterday",
+        "I like sports",
+        "I am a student"
+      ],
+      "answer": "I'm going to exercise more",
+      "explanation": "问句询问新年决心，应用 be going to 回答计划；B 为过去时，C、D 不回答决心。",
+      "audioText": "I'm going to exercise more."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 我打算学习计算机科学。 I'm going to study computer science.",
+      "knowledge": "新年决心/计划类写作",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：首先我打算多吃蔬菜，然后我打算开始一个新爱好。First, I am going to ____ more vegetables. Then I am going to ____ a new hobby.",
+      "answers": [
+        "eat",
+        "take up"
+      ],
+      "explanation": "eat more vegetables 多吃蔬菜；take up a new hobby 培养新爱好；be going to 后均用动词原形。",
+      "audioText": "First, I am going to eat more vegetables. Then I am going to take up a new hobby."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "will 一般将来时",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "People ____ robots in their homes in the future.",
+      "options": [
+        "will have",
+        "are having",
+        "had",
+        "has"
+      ],
+      "answer": "will have",
+      "explanation": "in the future 表将来，用 will + 动词原形。",
+      "audioText": "People will have robots in their homes in the future."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "will 一般将来时",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "There ____ a meeting tomorrow.",
+      "options": [
+        "will be",
+        "will have",
+        "is going to have",
+        "are"
+      ],
+      "answer": "will be",
+      "explanation": "there be 句型的将来时为 there will be，不能与 have 混用。",
+      "audioText": "There will be a meeting tomorrow."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "will 一般将来时",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：I ____ (be) a scientist when I grow up.",
+      "answer": "will be",
+      "explanation": "when I grow up 表将来，用 will be。",
+      "audioText": "I will be a scientist when I grow up."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "will 一般将来时",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：They ____ (not go) to the park if it rains.",
+      "answer": "won't go",
+      "explanation": "will 的否定式为 won't + 动词原形；if 条件句用一般现在时表将来。",
+      "audioText": "They won't go to the park if it rains."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "will 一般将来时",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—____ you please open the window? —Sure.",
+      "options": [
+        "Will",
+        "Do",
+        "Are",
+        "Did"
+      ],
+      "answer": "Will",
+      "explanation": "Will you please...? 是礼貌请求，意为“请你……好吗”。",
+      "audioText": "Will you please open the window?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "will 一般将来时",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：我认为机器人会帮助人们，人们会活得更久。I think robots ____ (help) people, and people ____ (live) longer.",
+      "answers": [
+        "will help",
+        "will live"
+      ],
+      "explanation": "两处均为对未来的预测，用 will + 动词原形。",
+      "audioText": "I think robots will help people, and people will live longer."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "more / fewer / less 辨析",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "There will be ____ trees and ____ pollution in the future.",
+      "options": [
+        "more; less",
+        "fewer; more",
+        "less; fewer",
+        "more; fewer"
+      ],
+      "answer": "more; less",
+      "explanation": "trees 可数复数用 more；pollution 不可数用 less。",
+      "audioText": "There will be more trees and less pollution in the future."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "more / fewer / less 辨析",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "If we use fewer cars, there will be ____ pollution.",
+      "options": [
+        "less",
+        "fewer",
+        "more",
+        "little"
+      ],
+      "answer": "less",
+      "explanation": "pollution 是不可数名词，用 less 修饰；fewer 修饰可数名词复数。",
+      "audioText": "If we use fewer cars, there will be less pollution."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "more / fewer / less 辨析",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：There will be ____ (few) cars in the future.",
+      "answer": "fewer",
+      "explanation": "cars 是可数名词复数，比较级用 fewer。",
+      "audioText": "There will be fewer cars in the future."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "more / fewer / less 辨析",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：I have ____ (little) free time than before.",
+      "answer": "less",
+      "explanation": "time 不可数，than 提示比较级 less。",
+      "audioText": "I have less free time than before."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "more / fewer / less 辨析",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "We need ____ people to finish the easy work.",
+      "options": [
+        "fewer",
+        "less",
+        "more",
+        "much"
+      ],
+      "answer": "fewer",
+      "explanation": "people 是可数名词复数，且工作简单需要更少的人，用 fewer。",
+      "audioText": "We need fewer people to finish the easy work."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "more / fewer / less 辨析",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：将来会有更多高楼，而绿地会更少。In the future, there will be ____ (many) tall buildings and ____ (little) green space.",
+      "answers": [
+        "more",
+        "less"
+      ],
+      "explanation": "buildings 可数复数用 more；green space 不可数用 less。",
+      "audioText": "In the future, there will be more tall buildings and less green space."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "there be 句型的将来时",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "There ____ a sports meeting next Friday.",
+      "options": [
+        "will be",
+        "will have",
+        "is going to have",
+        "are going to be"
+      ],
+      "answer": "will be",
+      "explanation": "there be 将来时为 there will be 或 there is/are going to be；不能说 there will have。",
+      "audioText": "There will be a sports meeting next Friday."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "there be 句型的将来时",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "There ____ some books on the desk tomorrow.",
+      "options": [
+        "will be",
+        "will have",
+        "is",
+        "has"
+      ],
+      "answer": "will be",
+      "explanation": "tomorrow 表将来，用 there will be；books 为复数，be 动词用原形。",
+      "audioText": "There will be some books on the desk tomorrow."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "there be 句型的将来时",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：There ____ (be) more people in our city in ten years.",
+      "answer": "will be",
+      "explanation": "in ten years 表将来，用 will be。",
+      "audioText": "There will be more people in our city in ten years."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "there be 句型的将来时",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：There won't ____ (be) any schools here in 100 years.",
+      "answer": "be",
+      "explanation": "won't 后接动词原形 be；there won't be 是 there will not be 的否定形式。",
+      "audioText": "There won't be any schools here in 100 years."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "there be 句型的将来时",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "There ____ a football match this evening.",
+      "options": [
+        "is going to be",
+        "are going to have",
+        "will have",
+        "is going to have"
+      ],
+      "answer": "is going to be",
+      "explanation": "there be 句型不与 have 连用；a football match 为单数，用 is going to be。",
+      "audioText": "There is going to be a football match this evening."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "there be 句型的将来时",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：明年我们镇上将会有一座新图书馆。There ____ ____ ____ ____ a new library in our town next year.",
+      "answers": [
+        "is",
+        "going",
+        "to",
+        "be"
+      ],
+      "explanation": "a new library 为单数，用 there is going to be。",
+      "audioText": "There is going to be a new library in our town next year."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来话题短语",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "We should ____ the environment around us.",
+      "options": [
+        "protect",
+        "pollute",
+        "break",
+        "forget"
+      ],
+      "answer": "protect",
+      "explanation": "protect the environment 保护环境；pollute 污染，与句意相反。",
+      "audioText": "We should protect the environment around us."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来话题短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "Robots can ____ people with housework.",
+      "options": [
+        "help",
+        "helps",
+        "helping",
+        "helped"
+      ],
+      "answer": "help",
+      "explanation": "情态动词 can 后接动词原形；help sb. with sth. 帮助某人做某事。",
+      "audioText": "Robots can help people with housework."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来话题短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：People will ____ (live) on other planets one day.",
+      "answer": "live",
+      "explanation": "will 后接动词原形 live。",
+      "audioText": "People will live on other planets one day."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来话题短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：We must ____ (save) water in our daily life.",
+      "answer": "save",
+      "explanation": "must 后接动词原形；save water 节约用水。",
+      "audioText": "We must save water in our daily life."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来话题短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "In the future, cities will be more ____.",
+      "options": [
+        "crowded",
+        "crowds",
+        "crowding",
+        "crowdedly"
+      ],
+      "answer": "crowded",
+      "explanation": "be 动词后用形容词 crowded（拥挤的）；more crowded 是比较级。",
+      "audioText": "In the future, cities will be more crowded."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来话题短语",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我们应该减少污染并保护地球。We should ____ ____ pollution and ____ the earth.",
+      "answers": [
+        "cut",
+        "down",
+        "protect"
+      ],
+      "explanation": "cut down pollution 减少污染；protect the earth 保护地球；should 后均用动词原形。",
+      "audioText": "We should cut down pollution and protect the earth."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "in + 时间段与 after + 时间段",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "He will come back ____ three days.",
+      "options": [
+        "in",
+        "after",
+        "for",
+        "since"
+      ],
+      "answer": "in",
+      "explanation": "一般将来时中，in + 时间段表示“多久之后”；after 多用于过去时。",
+      "audioText": "He will come back in three days."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "in + 时间段与 after + 时间段",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "The train arrived ____ two hours.",
+      "options": [
+        "after",
+        "in",
+        "for",
+        "since"
+      ],
+      "answer": "after",
+      "explanation": "arrived 是一般过去时，after + 时间段表示“在……之后”；in + 时间段用于将来时。",
+      "audioText": "The train arrived after two hours."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "in + 时间段与 after + 时间段",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：I will finish the work ____ two hours.",
+      "answer": "in",
+      "explanation": "一般将来时用 in + 时间段，表示两小时后（之内）完成。",
+      "audioText": "I will finish the work in two hours."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "in + 时间段与 after + 时间段",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：He left here ____ three days.",
+      "answer": "after",
+      "explanation": "left 为过去式，用 after + 时间段表示三天后离开。",
+      "audioText": "He left here after three days."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "in + 时间段与 after + 时间段",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "—How soon will he be back? —____",
+      "options": [
+        "In a week",
+        "For a week",
+        "After a week",
+        "Since a week"
+      ],
+      "answer": "In a week",
+      "explanation": "How soon 提问“多久以后”，答语用 in + 时间段；for 表持续，since 接时间点。",
+      "audioText": "In a week."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "in + 时间段与 after + 时间段",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我爸爸两天后回来，但他上周是三天后回来的。My father will be back ____ two days, but he came back ____ three days last week.",
+      "answers": [
+        "in",
+        "after"
+      ],
+      "explanation": "将来时用 in；过去时用 after。",
+      "audioText": "My father will be back in two days, but he came back after three days last week."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来畅想类写作",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "写作句子：我认为将来会有更多机器人。I think there will be more robots ____ the future.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "answer": "in",
+      "explanation": "in the future 在将来，固定短语。",
+      "audioText": "I think there will be more robots in the future."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来畅想类写作",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "写作句子：人们将会有比现在更少的空闲时间。People will have ____ free time than now.",
+      "options": [
+        "less",
+        "fewer",
+        "little",
+        "few"
+      ],
+      "answer": "less",
+      "explanation": "free time 不可数，than 提示比较级 less；fewer 修饰可数名词复数。",
+      "audioText": "People will have less free time than now."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来畅想类写作",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：我希望城市比现在更干净。I hope cities will be ____ (clean) than before.",
+      "answer": "cleaner",
+      "explanation": "than 提示比较级 cleaner。",
+      "audioText": "I hope cities will be cleaner than before."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来畅想类写作",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：机器人会帮助人们做家务。Robots will help people ____ (do) housework.",
+      "answer": "do",
+      "explanation": "help sb. (to) do sth.，to 可省略，故填动词原形 do。",
+      "audioText": "Robots will help people do housework."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来畅想类写作",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—What will our life be like in the future? —____",
+      "options": [
+        "It will be better",
+        "It was great",
+        "I like it",
+        "It is a book"
+      ],
+      "answer": "It will be better",
+      "explanation": "问句用一般将来时，答语也要用将来时描述未来；B 是过去时。",
+      "audioText": "It will be better."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 人们会有机器人吗？ Will people have robots?",
+      "knowledge": "未来畅想类写作",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我相信人们会活得更长，并且会有更多的树。I believe people ____ (live) longer and there ____ (be) more trees.",
+      "answers": [
+        "will live",
+        "will be"
+      ],
+      "explanation": "两处均为将来的预测，用 will + 动词原形。",
+      "audioText": "I believe people will live longer and there will be more trees."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "____ the milk into the cup, please.",
+      "options": [
+        "Pour",
+        "Pouring",
+        "To pour",
+        "Poured"
+      ],
+      "answer": "Pour",
+      "explanation": "祈使句以动词原形开头；please 不改变句式。",
+      "audioText": "Pour the milk into the cup, please."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "____ late for school.",
+      "options": [
+        "Don't be",
+        "Not be",
+        "Doesn't be",
+        "Isn't be"
+      ],
+      "answer": "Don't be",
+      "explanation": "be 动词的否定祈使句为 Don't be + 形容词；不能漏掉 be。",
+      "audioText": "Don't be late for school."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：____ (peel) the bananas first.",
+      "answer": "Peel",
+      "explanation": "祈使句用动词原形，句首首字母大写。",
+      "audioText": "Peel the bananas first."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：____ (not add) too much salt.",
+      "answer": "Don't add",
+      "explanation": "否定祈使句结构为 Don't + 动词原形。",
+      "audioText": "Don't add too much salt."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "Let's ____ a banana milk shake.",
+      "options": [
+        "make",
+        "making",
+        "to make",
+        "made"
+      ],
+      "answer": "make",
+      "explanation": "Let's + 动词原形，表示“让我们做某事”。",
+      "audioText": "Let's make a banana milk shake."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：把苹果切碎，然后放进搅拌机。____ (cut) up the apples and ____ (put) them in the blender.",
+      "answers": [
+        "Cut",
+        "put"
+      ],
+      "explanation": "两个并列的祈使句都用动词原形，句首大写。",
+      "audioText": "Cut up the apples and put them in the blender."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "可数名词、不可数名词与量词",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "We need two ____ of yogurt.",
+      "options": [
+        "cups",
+        "a cup",
+        "cup's",
+        "cupful"
+      ],
+      "answer": "cups",
+      "explanation": "two 后量词 cup 用复数 cups；yogurt 不可数，借助量词表示数量。",
+      "audioText": "We need two cups of yogurt."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "可数名词、不可数名词与量词",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "There is some ____ in the bowl.",
+      "options": [
+        "honey",
+        "honeys",
+        "honeyes",
+        "a honey"
+      ],
+      "answer": "honey",
+      "explanation": "honey 蜂蜜是不可数名词，没有复数形式，也不加 a。",
+      "audioText": "There is some honey in the bowl."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "可数名词、不可数名词与量词",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：How many ____ (tomato) do we need?",
+      "answer": "tomatoes",
+      "explanation": "tomato 以 o 结尾且表示有生命的事物，复数加 -es。",
+      "audioText": "How many tomatoes do we need?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "可数名词、不可数名词与量词",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：Please add three ____ (spoon) of sugar.",
+      "answer": "spoons",
+      "explanation": "three 后 spoon 用复数 spoons；sugar 不可数。",
+      "audioText": "Please add three spoons of sugar."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "可数名词、不可数名词与量词",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "I need ____ bread for breakfast.",
+      "options": [
+        "a piece of",
+        "an",
+        "many",
+        "one"
+      ],
+      "answer": "a piece of",
+      "explanation": "bread 不可数，不能直接用 a/an/many；用 a piece of 表示一片。",
+      "audioText": "I need a piece of bread for breakfast."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "可数名词、不可数名词与量词",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "语篇填空：我们需要两个土豆和一些奶酪。We need two ____ (potato) and some ____ (cheese).",
+      "answers": [
+        "potatoes",
+        "cheese"
+      ],
+      "explanation": "potato 复数为 potatoes；cheese 奶酪不可数，无复数。",
+      "audioText": "We need two potatoes and some cheese."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "how many 与 how much",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "____ yogurt do we need?",
+      "options": [
+        "How much",
+        "How many",
+        "How long",
+        "How often"
+      ],
+      "answer": "How much",
+      "explanation": "yogurt 不可数，用 How much 提问数量；How many 后接可数名词复数。",
+      "audioText": "How much yogurt do we need?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "how many 与 how much",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "____ bananas do you want?",
+      "options": [
+        "How many",
+        "How much",
+        "How old",
+        "How far"
+      ],
+      "answer": "How many",
+      "explanation": "bananas 是可数名词复数，用 How many。",
+      "audioText": "How many bananas do you want?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "how many 与 how much",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：How ____ (many) cups of tea do you want?",
+      "answer": "many",
+      "explanation": "cups 可数复数，用 how many；how many 后接复数名词。",
+      "audioText": "How many cups of tea do you want?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "how many 与 how much",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：How ____ (much) rice is there in the bag?",
+      "answer": "much",
+      "explanation": "rice 不可数，用 how much 提问数量。",
+      "audioText": "How much rice is there in the bag?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "how many 与 how much",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—____ is the milk? —Five yuan.",
+      "options": [
+        "How much",
+        "How many",
+        "How old",
+        "How long"
+      ],
+      "answer": "How much",
+      "explanation": "询问价格用 How much；how many 问可数数量。",
+      "audioText": "How much is the milk? Five yuan."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "how many 与 how much",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我们需要多少个苹果和多少牛奶？How ____ (many) apples and how ____ (much) milk do we need?",
+      "answers": [
+        "many",
+        "much"
+      ],
+      "explanation": "apples 可数复数用 many；milk 不可数用 much。",
+      "audioText": "How many apples and how much milk do we need?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "制作步骤连接词与动词短语",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "____, peel the bananas. ____, cut them up.",
+      "options": [
+        "First; Next",
+        "First; Last",
+        "Then; First",
+        "Next; First"
+      ],
+      "answer": "First; Next",
+      "explanation": "表示步骤顺序用 First（首先）、Next（接着）、Then（然后）、Finally（最后）。",
+      "audioText": "First, peel the bananas. Next, cut them up."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "制作步骤连接词与动词短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "____, put the milk into the blender.",
+      "options": [
+        "Next",
+        "Finally",
+        "First of all",
+        "At last"
+      ],
+      "answer": "Next",
+      "explanation": "承接上文步骤用 Next（接下来）；Finally 用于最后一步。",
+      "audioText": "Next, put the milk into the blender."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "制作步骤连接词与动词短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：____ (one), cut up the bananas.",
+      "answer": "First",
+      "explanation": "表示第一步用序数词 First，句首大写。",
+      "audioText": "First, cut up the bananas."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "制作步骤连接词与动词短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：____ (final), enjoy the milk shake.",
+      "answer": "Finally",
+      "explanation": "修饰整个句子用副词 Finally（最后），不是形容词 final。",
+      "audioText": "Finally, enjoy the milk shake."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "制作步骤连接词与动词短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "You can ____ the blender after mixing.",
+      "options": [
+        "turn off",
+        "turn on",
+        "turn up",
+        "turn down"
+      ],
+      "answer": "turn off",
+      "explanation": "搅拌结束后应关闭搅拌机；turn off 关闭，turn on 打开。",
+      "audioText": "You can turn off the blender after mixing."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "制作步骤连接词与动词短语",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：首先剥橙子，然后把它们切碎。First, ____ (peel) the oranges. Then, ____ (cut) them up.",
+      "answers": [
+        "peel",
+        "cut"
+      ],
+      "explanation": "祈使句用动词原形；peel 剥皮，cut up 切碎。",
+      "audioText": "First, peel the oranges. Then, cut them up."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句的反意疑问句",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "Open the door, ____?",
+      "options": [
+        "will you",
+        "don't you",
+        "do you",
+        "shall we"
+      ],
+      "answer": "will you",
+      "explanation": "肯定祈使句的反意疑问通常用 will you（也可用 won't you）；Let's 结构用 shall we。",
+      "audioText": "Open the door, will you?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句的反意疑问句",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "Don't be late, ____?",
+      "options": [
+        "will you",
+        "won't you",
+        "do you",
+        "don't you"
+      ],
+      "answer": "will you",
+      "explanation": "否定祈使句的反意疑问用 will you，不用 won't you。",
+      "audioText": "Don't be late, will you?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句的反意疑问句",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "完成句子：我们去公园吧，好吗？Let's go to the park, ____ ____?",
+      "answers": [
+        "shall",
+        "we"
+      ],
+      "explanation": "Let's 开头的祈使句，反意疑问用 shall we。",
+      "audioText": "Let's go to the park, shall we?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句的反意疑问句",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "完成句子：让我们回家吧，好吗？Let us go home, ____ ____?",
+      "answers": [
+        "will",
+        "you"
+      ],
+      "explanation": "Let us 不包括对方，反意疑问用 will you；Let's 才用 shall we。",
+      "audioText": "Let us go home, will you?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句的反意疑问句",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "Please help me, ____?",
+      "options": [
+        "will you",
+        "shall we",
+        "don't you",
+        "do you"
+      ],
+      "answer": "will you",
+      "explanation": "带 please 的肯定祈使句，反意疑问用 will you。",
+      "audioText": "Please help me, will you?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "祈使句的反意疑问句",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "完成句子：别忘了关窗户，好吗？____ ____ (not forget) to close the window, ____ ____?",
+      "answers": [
+        "Don't",
+        "forget",
+        "will",
+        "you"
+      ],
+      "explanation": "否定祈使句 Don't forget...；反意疑问用 will you。",
+      "audioText": "Don't forget to close the window, will you?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "食谱/过程说明写作",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "写作句子：做三明治时，先把面包放好。To make a sandwich, first ____ the bread.",
+      "options": [
+        "put",
+        "puts",
+        "putting",
+        "to put"
+      ],
+      "answer": "put",
+      "explanation": "祈使句用动词原形 put。",
+      "audioText": "To make a sandwich, first put the bread."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "食谱/过程说明写作",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "写作句子：接下来在面包上抹一些黄油。Next, ____ some butter on the bread.",
+      "options": [
+        "add",
+        "adds",
+        "adding",
+        "added"
+      ],
+      "answer": "add",
+      "explanation": "步骤说明用祈使句，动词原形 add。",
+      "audioText": "Next, add some butter on the bread."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "食谱/过程说明写作",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：最后，在上面再放一片面包。____, put another piece of bread on top.",
+      "answer": "Finally",
+      "explanation": "表示最后一步用副词 Finally，句首大写。",
+      "audioText": "Finally, put another piece of bread on top."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "食谱/过程说明写作",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：你需要两片面包。You need two ____ (piece) of bread.",
+      "answer": "pieces",
+      "explanation": "two 后 piece 用复数 pieces。",
+      "audioText": "You need two pieces of bread."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "食谱/过程说明写作",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—How do you make tomato and egg soup? —____",
+      "options": [
+        "First, cut the tomatoes and cook them",
+        "I like soup very much",
+        "It tastes delicious",
+        "I made it yesterday"
+      ],
+      "answer": "First, cut the tomatoes and cook them",
+      "explanation": "问句询问制作步骤，应使用 First/Next 等顺序词说明过程。",
+      "audioText": "First, cut the tomatoes and cook them."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 你怎样做香蕉奶昔？ How do you make a banana milk shake?",
+      "knowledge": "食谱/过程说明写作",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：首先洗西红柿，然后把它们切成块。First, ____ (wash) the tomatoes. Then, ____ (cut) them into pieces.",
+      "answers": [
+        "wash",
+        "cut"
+      ],
+      "explanation": "步骤祈使句用动词原形；cut...into pieces 把……切成块。",
+      "audioText": "First, wash the tomatoes. Then, cut them into pieces."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "can 表邀请与请求及应答",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "—Can you come to my party? —____",
+      "options": [
+        "Sure, I'd love to",
+        "Yes, I do",
+        "No, I don't",
+        "I'm fine"
+      ],
+      "answer": "Sure, I'd love to",
+      "explanation": "接受邀请常用 Sure, I'd love to / Yes, I'd like to；不能用 Yes, I do 回答 can 问句。",
+      "audioText": "Sure, I'd love to."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "can 表邀请与请求及应答",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "Can you ____ to my house this evening?",
+      "options": [
+        "come",
+        "comes",
+        "coming",
+        "came"
+      ],
+      "answer": "come",
+      "explanation": "情态动词 can 后接动词原形。",
+      "audioText": "Can you come to my house this evening?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "can 表邀请与请求及应答",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：抱歉，我不能来。我得准备考试。I'm sorry, I can't. I ____ to study for a test.",
+      "answer": "have",
+      "explanation": "have to 不得不；主语 I 用原形 have。",
+      "audioText": "I'm sorry, I can't. I have to study for a test."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "can 表邀请与请求及应答",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：Can you ____ (go) to the concert with me?",
+      "answer": "go",
+      "explanation": "can 后接动词原形 go。",
+      "audioText": "Can you go to the concert with me?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "can 表邀请与请求及应答",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—Can you help me with my English? —____",
+      "options": [
+        "Sure, I'd love to",
+        "Yes, I can't",
+        "No, I don't",
+        "Thanks a lot"
+      ],
+      "answer": "Sure, I'd love to",
+      "explanation": "答应请求用 Sure / Certainly / I'd love to；B 前后矛盾。",
+      "audioText": "Sure, I'd love to."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "can 表邀请与请求及应答",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我很想去，但是我不能。我得照顾我妹妹。I'd love to, ____ I can't. I ____ have to look after my sister.",
+      "answers": [
+        "but",
+        "have"
+      ],
+      "explanation": "but 表转折；have to 表示客观上不得不。",
+      "audioText": "I'd love to, but I can't. I have to look after my sister."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "其他邀请与建议句型",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "Would you like ____ to the movies with me?",
+      "options": [
+        "to go",
+        "going",
+        "went",
+        "goes"
+      ],
+      "answer": "to go",
+      "explanation": "would like to do sth. 想要做某事，接不定式。",
+      "audioText": "Would you like to go to the movies with me?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "其他邀请与建议句型",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "Let's ____ to the park this weekend.",
+      "options": [
+        "go",
+        "to go",
+        "going",
+        "goes"
+      ],
+      "answer": "go",
+      "explanation": "Let's + 动词原形，表示提建议。",
+      "audioText": "Let's go to the park this weekend."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "其他邀请与建议句型",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：Why not ____ (ask) your teacher for help?",
+      "answer": "ask",
+      "explanation": "Why not + 动词原形？表示“为什么不……呢”，用来提建议。",
+      "audioText": "Why not ask your teacher for help?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "其他邀请与建议句型",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：How about ____ (play) basketball after school?",
+      "answer": "playing",
+      "explanation": "How about / What about + doing sth.，about 是介词，后接动名词。",
+      "audioText": "How about playing basketball after school?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "其他邀请与建议句型",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—Shall we go shopping this afternoon? —____",
+      "options": [
+        "Good idea",
+        "I'm fine",
+        "You're welcome",
+        "It's my pleasure"
+      ],
+      "answer": "Good idea",
+      "explanation": "对建议表示赞同用 Good idea / Sounds great；其余答语用于感谢或问候。",
+      "audioText": "Good idea."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "其他邀请与建议句型",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：去野餐怎么样？为什么不邀请我们的朋友呢？What about ____ (have) a picnic? Why not ____ (invite) our friends?",
+      "answers": [
+        "having",
+        "invite"
+      ],
+      "explanation": "What about 后接动名词 having；Why not 后接动词原形 invite。",
+      "audioText": "What about having a picnic? Why not invite our friends?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "时间表达与介词 on/at/in",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "We have a party ____ Saturday evening.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "answer": "on",
+      "explanation": "具体某一天的早、中、晚用 on；Saturday evening 是具体某天的晚上。",
+      "audioText": "We have a party on Saturday evening."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "时间表达与介词 on/at/in",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "My birthday is ____ May 5th.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": "on",
+      "explanation": "具体日期前用 on；月份前才用 in。",
+      "audioText": "My birthday is on May 5th."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "时间表达与介词 on/at/in",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：聚会在晚上七点开始。The party starts ____ 7:00 p.m.",
+      "answer": "at",
+      "explanation": "具体时刻前用 at。",
+      "audioText": "The party starts at 7:00 p.m."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "时间表达与介词 on/at/in",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：我们将在 6 月 1 日上午见面。We will meet ____ the morning of June 1st.",
+      "answer": "on",
+      "explanation": "具体某一天的上午用 on，不用 in。",
+      "audioText": "We will meet on the morning of June 1st."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "时间表达与介词 on/at/in",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "I usually get up ____ six ____ the morning.",
+      "options": [
+        "at; in",
+        "in; at",
+        "at; on",
+        "on; in"
+      ],
+      "answer": "at; in",
+      "explanation": "时刻用 at；泛指上午用 in the morning。",
+      "audioText": "I usually get up at six in the morning."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "时间表达与介词 on/at/in",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：聚会在星期天，六点半开始。The party is ____ Sunday, and it begins ____ half past six.",
+      "answers": [
+        "on",
+        "at"
+      ],
+      "explanation": "星期前用 on；具体时刻用 at。",
+      "audioText": "The party is on Sunday, and it begins at half past six."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请与安排类短语",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "Please ____ me if you can come.",
+      "options": [
+        "reply to",
+        "answer to",
+        "listen to",
+        "replies"
+      ],
+      "answer": "reply to",
+      "explanation": "reply to sb. 回复某人；reply 后接宾语时要加 to。",
+      "audioText": "Please reply to me if you can come."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请与安排类短语",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "I'm looking forward to ____ you.",
+      "options": [
+        "seeing",
+        "saw",
+        "seen",
+        "sees"
+      ],
+      "answer": "seeing",
+      "explanation": "look forward to 中的 to 是介词，后接动名词 seeing。",
+      "audioText": "I'm looking forward to seeing you."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请与安排类短语",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：Can you ____ (hang) out with me tomorrow?",
+      "answer": "hang",
+      "explanation": "can 后接动词原形；hang out 闲逛、聚会。",
+      "audioText": "Can you hang out with me tomorrow?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请与安排类短语",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：I have to ____ (prepare) for the exam.",
+      "answer": "prepare",
+      "explanation": "have to 后接动词原形；prepare for 为……做准备。",
+      "audioText": "I have to prepare for the exam."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请与安排类短语",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "I'd like to ____ you to my birthday party.",
+      "options": [
+        "invite",
+        "invitation",
+        "inviting",
+        "invited"
+      ],
+      "answer": "invite",
+      "explanation": "would like to 后接动词原形；invite sb. to sth. 邀请某人参加。",
+      "audioText": "I'd like to invite you to my birthday party."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请与安排类短语",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我期待收到你的来信，请尽快回复我。I'm looking forward to ____ (hear) from you, and please ____ (reply) to me soon.",
+      "answers": [
+        "hearing",
+        "reply"
+      ],
+      "explanation": "look forward to doing 用 hearing；please 后用动词原形 reply。",
+      "audioText": "I'm looking forward to hearing from you, and please reply to me soon."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "have to 与 must 辨析",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "You ____ wear a helmet when you ride a bike.",
+      "options": [
+        "must",
+        "have to",
+        "can",
+        "may"
+      ],
+      "answer": "must",
+      "explanation": "must 表示说话人认为必须、强调规则或主观要求；have to 侧重客观需要。",
+      "audioText": "You must wear a helmet when you ride a bike."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "have to 与 must 辨析",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "He ____ stay at home because he is ill.",
+      "options": [
+        "has to",
+        "must",
+        "have to",
+        "had to"
+      ],
+      "answer": "has to",
+      "explanation": "生病是客观情况，用 have to；主语 he 为第三人称单数，用 has to。",
+      "audioText": "He has to stay at home because he is ill."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "have to 与 must 辨析",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：She ____ (have) to look after her little brother.",
+      "answer": "has",
+      "explanation": "主语 she 为第三人称单数，have to 变为 has to。",
+      "audioText": "She has to look after her little brother."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "have to 与 must 辨析",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：You ____ (not have) to come early tomorrow.",
+      "answer": "don't have",
+      "explanation": "have to 的否定式借助助动词 don't；don't have to 表示不必。",
+      "audioText": "You don't have to come early tomorrow."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "have to 与 must 辨析",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "—Must I finish it now? —No, you ____.",
+      "options": [
+        "needn't",
+        "mustn't",
+        "can't",
+        "don't"
+      ],
+      "answer": "needn't",
+      "explanation": "Must 开头的一般疑问句，否定回答用 needn't 或 don't have to（不必）；mustn't 表示禁止。",
+      "audioText": "No, you needn't."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "have to 与 must 辨析",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我们不得不穿校服，而且我们不准迟到。We ____ (have) to wear uniforms, and we ____ (must) not be late.",
+      "answers": [
+        "have",
+        "must"
+      ],
+      "explanation": "have to 表客观需要；must not 表禁止，意为不准。",
+      "audioText": "We have to wear uniforms, and we must not be late."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请邮件/回信写作",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "写作句子：亲爱的朋友，我想邀请你参加我的聚会。Dear friend, I'd like to ____ you to my party.",
+      "options": [
+        "invite",
+        "invitation",
+        "inviting",
+        "invited"
+      ],
+      "answer": "invite",
+      "explanation": "would like to 后接动词原形 invite。",
+      "audioText": "I'd like to invite you to my party."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请邮件/回信写作",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "写作句子：聚会将在晚上六点半开始。The party will ____ at 6:30 p.m.",
+      "options": [
+        "start",
+        "starts",
+        "started",
+        "starting"
+      ],
+      "answer": "start",
+      "explanation": "will 后接动词原形 start。",
+      "audioText": "The party will start at 6:30 p.m."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请邮件/回信写作",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "完成句子：请在周五前回复我。Please ____ to me by Friday.",
+      "answer": "reply",
+      "explanation": "please 后接动词原形；reply to sb. 回复某人。",
+      "audioText": "Please reply to me by Friday."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请邮件/回信写作",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：我期待见到你。I look forward to ____ (see) you.",
+      "answer": "seeing",
+      "explanation": "look forward to 中 to 是介词，后接动名词 seeing。",
+      "audioText": "I look forward to seeing you."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请邮件/回信写作",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—Can you come to my party? —I'm afraid not. I have to ____.",
+      "options": [
+        "study for a test",
+        "come to the party",
+        "enjoy the music",
+        "bring a gift"
+      ],
+      "answer": "study for a test",
+      "explanation": "拒绝邀请要给出合理理由；study for a test 备考是常见理由。",
+      "audioText": "I'm afraid not. I have to study for a test."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 9 你能来我的聚会吗？ Can you come to my party?",
+      "knowledge": "邀请邮件/回信写作",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我希望你能来，请尽快回复我。I hope you can ____ (come), and please ____ (reply) to me soon.",
+      "answers": [
+        "come",
+        "reply"
+      ],
+      "explanation": "can 后用动词原形 come；please 后用动词原形 reply。",
+      "audioText": "I hope you can come, and please reply to me soon."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "if 引导的条件状语从句（主将从现）",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "If it ____ tomorrow, we won't go hiking.",
+      "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "rainy"
+      ],
+      "answer": "rains",
+      "explanation": "主句一般将来时，if 从句用一般现在时表将来；it 为第三人称单数，用 rains。",
+      "audioText": "If it rains tomorrow, we won't go hiking."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "if 引导的条件状语从句（主将从现）",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "If you ____ to the party, you will have a good time.",
+      "options": [
+        "go",
+        "will go",
+        "went",
+        "goes"
+      ],
+      "answer": "go",
+      "explanation": "主将从现：主句 will have，if 从句用一般现在时 go。",
+      "audioText": "If you go to the party, you will have a good time."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "if 引导的条件状语从句（主将从现）",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：If he ____ (come), I will call you.",
+      "answer": "comes",
+      "explanation": "从句主语 he 为第三人称单数，一般现在时用 comes。",
+      "audioText": "If he comes, I will call you."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "if 引导的条件状语从句（主将从现）",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：If you don't hurry, you ____ (be) late.",
+      "answer": "will be",
+      "explanation": "主句用一般将来时 will be；if 从句用一般现在时。",
+      "audioText": "If you don't hurry, you will be late."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "if 引导的条件状语从句（主将从现）",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "We will stay at home if it ____.",
+      "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "rainy"
+      ],
+      "answer": "rains",
+      "explanation": "if 从句用一般现在时；it 是第三人称单数。",
+      "audioText": "We will stay at home if it rains."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "if 引导的条件状语从句（主将从现）",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：如果你努力学习，你就会通过考试。If you ____ (work) hard, you ____ (pass) the exam.",
+      "answers": [
+        "work",
+        "will pass"
+      ],
+      "explanation": "主将从现：if 从句 work 用一般现在时，主句 will pass 用一般将来时。",
+      "audioText": "If you work hard, you will pass the exam."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "should / shouldn't 提建议",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "You ____ drink more water when you have a cold.",
+      "options": [
+        "should",
+        "shouldn't",
+        "needn't",
+        "can't"
+      ],
+      "answer": "should",
+      "explanation": "should 表示“应该”，用于提出建议。",
+      "audioText": "You should drink more water when you have a cold."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "should / shouldn't 提建议",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "You ____ eat too much junk food.",
+      "options": [
+        "shouldn't",
+        "must",
+        "need",
+        "could"
+      ],
+      "answer": "shouldn't",
+      "explanation": "建议不要做某事用 shouldn't + 动词原形。",
+      "audioText": "You shouldn't eat too much junk food."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "should / shouldn't 提建议",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：You should ____ (see) a doctor.",
+      "answer": "see",
+      "explanation": "should 后接动词原形。",
+      "audioText": "You should see a doctor."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "should / shouldn't 提建议",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：You shouldn't ____ (stay) up late.",
+      "answer": "stay",
+      "explanation": "shouldn't 后接动词原形；stay up late 熬夜。",
+      "audioText": "You shouldn't stay up late."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "should / shouldn't 提建议",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "—I have a sore throat. —You ____ drink hot tea with honey.",
+      "options": [
+        "should",
+        "shouldn't",
+        "can't",
+        "may not"
+      ],
+      "answer": "should",
+      "explanation": "给出合理建议用 should；喉咙痛应喝蜂蜜热茶。",
+      "audioText": "You should drink hot tea with honey."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "should / shouldn't 提建议",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：你应该吃点药，而且不应该吃辛辣食物。You should ____ (take) some medicine, and you shouldn't ____ (eat) spicy food.",
+      "answers": [
+        "take",
+        "eat"
+      ],
+      "explanation": "should 与 shouldn't 后都接动词原形。",
+      "audioText": "You should take some medicine, and you shouldn't eat spicy food."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "祈使句 + and / or 句型",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "Work hard, ____ you will pass the exam.",
+      "options": [
+        "and",
+        "or",
+        "but",
+        "so"
+      ],
+      "answer": "and",
+      "explanation": "“祈使句 + and + 陈述句”表示顺承，意为“这样就会……”。",
+      "audioText": "Work hard, and you will pass the exam."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "祈使句 + and / or 句型",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "Hurry up, ____ you will be late.",
+      "options": [
+        "or",
+        "and",
+        "but",
+        "so"
+      ],
+      "answer": "or",
+      "explanation": "“祈使句 + or + 陈述句”表示“否则”，相当于 if you don't...。",
+      "audioText": "Hurry up, or you will be late."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "祈使句 + and / or 句型",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：吃药，你就会感觉好一些。Take the medicine, ____ you will feel better.",
+      "answer": "and",
+      "explanation": "顺承关系用 and。",
+      "audioText": "Take the medicine, and you will feel better."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "祈使句 + and / or 句型",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "完成句子：不要在走廊里奔跑，否则你可能会摔倒。Don't run in the hallway, ____ you may fall.",
+      "answer": "or",
+      "explanation": "表示“否则”用 or；本句为否定祈使句。",
+      "audioText": "Don't run in the hallway, or you may fall."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "祈使句 + and / or 句型",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "____, and you will find the library.",
+      "options": [
+        "Turn left",
+        "To turn left",
+        "Turning left",
+        "Turned left"
+      ],
+      "answer": "Turn left",
+      "explanation": "祈使句用动词原形开头；and 连接结果。",
+      "audioText": "Turn left, and you will find the library."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "祈使句 + and / or 句型",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：早点起床，否则你会错过公交车。____ (get) up early, ____ you will miss the bus.",
+      "answers": [
+        "Get",
+        "or"
+      ],
+      "explanation": "祈使句用动词原形 Get；“否则”用 or。",
+      "audioText": "Get up early, or you will miss the bus."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "unless 与 if...not 转换",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "You will be late unless you ____ early.",
+      "options": [
+        "get up",
+        "will get up",
+        "got up",
+        "gets up"
+      ],
+      "answer": "get up",
+      "explanation": "unless 引导条件状语从句，从句用一般现在时表将来。",
+      "audioText": "You will be late unless you get up early."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "unless 与 if...not 转换",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "Unless it rains, we ____ go out for a walk.",
+      "options": [
+        "will",
+        "won't",
+        "don't",
+        "didn't"
+      ],
+      "answer": "will",
+      "explanation": "unless 相当于 if...not；“除非下雨，否则我们会出去”，主句用一般将来时。",
+      "audioText": "Unless it rains, we will go out for a walk."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "unless 与 if...not 转换",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "完成句子：如果你不努力学习，你就不会成功。= You won't succeed ____ you work hard.",
+      "answer": "unless",
+      "explanation": "unless = if...not，意为“除非、如果不”。",
+      "audioText": "You won't succeed unless you work hard."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "unless 与 if...not 转换",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：Unless you hurry, you ____ (miss) the train.",
+      "answer": "will miss",
+      "explanation": "主句用一般将来时；unless 从句用一般现在时。",
+      "audioText": "Unless you hurry, you will miss the train."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "unless 与 if...not 转换",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "I won't go to the party unless I ____ invited.",
+      "options": [
+        "am",
+        "will be",
+        "was",
+        "be"
+      ],
+      "answer": "am",
+      "explanation": "unless 从句用一般现在时；I 后用 am，且为被动语态。",
+      "audioText": "I won't go to the party unless I am invited."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "unless 与 if...not 转换",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：如果你不快点，你就会迟到。= You will be late ____ you hurry.",
+      "explanation": "unless = if...not；句意为“除非你快点，否则会迟到”，空格只填 unless。",
+      "audioText": "If you don't hurry, you will be late. You will be late unless you hurry.",
+      "answer": "unless"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "问题与建议类短语",
+      "source": "中频",
+      "difficulty": "基础",
+      "prompt": "Why don't you ____ a rest?",
+      "options": [
+        "take",
+        "to take",
+        "taking",
+        "took"
+      ],
+      "answer": "take",
+      "explanation": "Why don't you + 动词原形？表示建议。",
+      "audioText": "Why don't you take a rest?"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "问题与建议类短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "How about ____ to the doctor?",
+      "options": [
+        "going",
+        "to go",
+        "went",
+        "goes"
+      ],
+      "answer": "going",
+      "explanation": "How about + doing sth.，about 为介词。",
+      "audioText": "How about going to the doctor?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "问题与建议类短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：You'd better ____ (not go) out at night.",
+      "answer": "not go",
+      "explanation": "had better (not) do sth. 最好（不要）做某事，后接动词原形。",
+      "audioText": "You'd better not go out at night."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "问题与建议类短语",
+      "source": "中频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：You should ____ (talk) to your parents about it.",
+      "answer": "talk",
+      "explanation": "should 后接动词原形。",
+      "audioText": "You should talk to your parents about it."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "问题与建议类短语",
+      "source": "中频",
+      "difficulty": "常考",
+      "prompt": "I have too much homework. What should I do? —____",
+      "options": [
+        "You should make a study plan",
+        "You should stay up all night",
+        "You should give up",
+        "You should watch TV all day"
+      ],
+      "answer": "You should make a study plan",
+      "explanation": "针对作业多，合理建议是制定学习计划；其余做法不合理。",
+      "audioText": "You should make a study plan."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "问题与建议类短语",
+      "source": "中频",
+      "difficulty": "思维",
+      "prompt": "完成句子：为什么不给朋友写封信呢？你最好和他谈谈。Why not ____ (write) a letter to your friend? You'd better ____ (talk) with him.",
+      "answers": [
+        "write",
+        "talk"
+      ],
+      "explanation": "Why not 后接动词原形；had better 后也接动词原形。",
+      "audioText": "Why not write a letter to your friend? You'd better talk with him."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "宾语从句初步感知（衔接八下）",
+      "source": "低频",
+      "difficulty": "基础",
+      "prompt": "I think ____ he will come tomorrow.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "who"
+      ],
+      "answer": "that",
+      "explanation": "that 引导陈述意义的宾语从句，在口语中可省略；从句不缺成分。",
+      "audioText": "I think that he will come tomorrow."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "宾语从句初步感知（衔接八下）",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "Can you tell me ____?",
+      "options": [
+        "where the station is",
+        "where is the station",
+        "where the station was",
+        "where was the station"
+      ],
+      "answer": "where the station is",
+      "explanation": "宾语从句用陈述语序；主句为一般现在时，从句按实际情况用一般现在时。",
+      "audioText": "Can you tell me where the station is?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "宾语从句初步感知（衔接八下）",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "完成句子：我不知道他明天是否会来。I don't know ____ he will come tomorrow.",
+      "answer": "if",
+      "explanation": "if/whether 引导一般疑问句变来的宾语从句，意为“是否”；此处填 if。",
+      "audioText": "I don't know if he will come tomorrow."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "宾语从句初步感知（衔接八下）",
+      "source": "低频",
+      "difficulty": "易错",
+      "prompt": "用所给词的适当形式填空：He said that he ____ (be) busy then.",
+      "answer": "was",
+      "explanation": "主句 said 为过去时，从句时态相应后退；then 表示过去，用 was。",
+      "audioText": "He said that he was busy then."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "宾语从句初步感知（衔接八下）",
+      "source": "低频",
+      "difficulty": "常考",
+      "prompt": "Do you know ____?",
+      "options": [
+        "what he likes",
+        "what does he like",
+        "what did he like",
+        "what he liking"
+      ],
+      "answer": "what he likes",
+      "explanation": "宾语从句用陈述语序；主语 he 为第三人称单数，谓语用 likes。",
+      "audioText": "Do you know what he likes?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "宾语从句初步感知（衔接八下）",
+      "source": "低频",
+      "difficulty": "思维",
+      "prompt": "完成句子：我认为你应该早点睡觉。I think ____ you should ____ (go) to bed early.",
+      "answers": [
+        "that",
+        "go"
+      ],
+      "explanation": "that 引导宾语从句；should 后接动词原形 go。",
+      "audioText": "I think that you should go to bed early."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "建议信/问题解决写作",
+      "source": "高频",
+      "difficulty": "基础",
+      "prompt": "写作句子：听说你学英语有困难，我很难过。I'm sorry to hear that you have trouble ____ your English.",
+      "options": [
+        "with",
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": "with",
+      "explanation": "have trouble with sth. 在某方面有困难；have trouble (in) doing sth. 做某事有困难。",
+      "audioText": "I'm sorry to hear that you have trouble with your English."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "建议信/问题解决写作",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "写作句子：你为什么不每天早上读英语呢？Why don't you ____ English every morning?",
+      "options": [
+        "read",
+        "reading",
+        "to read",
+        "reads"
+      ],
+      "answer": "read",
+      "explanation": "Why don't you + 动词原形。",
+      "audioText": "Why don't you read English every morning?"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "建议信/问题解决写作",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "用所给词的适当形式填空：You should ____ (practice) speaking more.",
+      "answer": "practice",
+      "explanation": "should 后接动词原形；practice doing sth. 练习做某事。",
+      "audioText": "You should practice speaking more."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "建议信/问题解决写作",
+      "source": "高频",
+      "difficulty": "易错",
+      "prompt": "完成句子：制定学习计划是个好主意。It's a good idea ____ (make) a study plan.",
+      "answer": "to make",
+      "explanation": "It's a good idea to do sth. 做某事是个好主意，用不定式。",
+      "audioText": "It's a good idea to make a study plan."
+    },
+    {
+      "type": "choice",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "建议信/问题解决写作",
+      "source": "高频",
+      "difficulty": "常考",
+      "prompt": "If you ____ more, you will improve your English.",
+      "options": [
+        "practice",
+        "will practice",
+        "practiced",
+        "practicing"
+      ],
+      "answer": "practice",
+      "explanation": "if 条件从句用一般现在时表将来，主句用一般将来时。",
+      "audioText": "If you practice more, you will improve your English."
+    },
+    {
+      "type": "fill",
+      "category": "Unit 10 如果你去参加聚会，你会玩得很开心！ If you go to the party, you'll have a great time!",
+      "knowledge": "建议信/问题解决写作",
+      "source": "高频",
+      "difficulty": "思维",
+      "prompt": "完成句子：希望我的建议能帮到你，你不应该太担心。I hope my advice can ____ (help) you. You should ____ (not worry) too much.",
+      "answers": [
+        "help",
+        "not worry"
+      ],
+      "explanation": "can 后接动词原形 help；should not 后接动词原形 worry。",
+      "audioText": "I hope my advice can help you. You should not worry too much."
+    }
+  ]
+}

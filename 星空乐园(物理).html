@@ -1,0 +1,2986 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>星空乐园(物理) · 人教版八年级上册 · 知识点/现象/实验/公式/应用 + 闯关</title>
+<style>
+  :root {
+    --ink:#1e293b; --muted:#64748b; --green:#10b981; --mint:#14b8a6;
+    --yellow:#ffbe0b; --purple:#2563eb; --blue:#0ea5e9; --red:#ff6b6b;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
+  body {
+    min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:radial-gradient(circle at 10% 10%,#e0fbfc 0%,transparent 40%),
+               radial-gradient(circle at 90% 20%,#fff0f3 0%,transparent 45%),#fef6e4;
+    color:var(--ink); display:flex; justify-content:center; padding:14px;
+  }
+  .app { width:100%; max-width:1280px; display:flex; flex-direction:column; gap:12px; }
+
+  .main-tabs { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .main-tab {
+    position:relative; padding:11px 8px; border-radius:16px; border:3px solid var(--ink);
+    font-size:16px; font-weight:900; cursor:pointer; background:#fff;
+    box-shadow:0 4px 0 var(--ink); transition:0.12s;
+  }
+  .main-tab.active { background:var(--yellow); transform:translateY(2px); box-shadow:0 2px 0 var(--ink); }
+  .tab-badge {
+    position:absolute; top:-9px; right:-6px; min-width:19px; height:19px; padding:0 5px;
+    border-radius:999px; background:var(--red); color:#fff; font-size:11px; font-weight:900;
+    display:flex; align-items:center; justify-content:center; border:2px solid var(--ink);
+    box-shadow:0 2px 0 rgba(0,0,0,0.25);
+  }
+
+  .lib-bar {
+    display:flex; flex-wrap:wrap; gap:6px; background:rgba(255,255,255,0.95);
+    border:2px solid var(--ink); border-radius:14px; padding:7px; box-shadow:0 3px 0 var(--ink);
+  }
+  .lib-btn {
+    flex:1; min-width:76px; border:2px solid var(--ink); background:#fff; border-radius:10px;
+    padding:7px 4px; font-size:12px; font-weight:800; cursor:pointer; color:var(--ink);
+    box-shadow:0 2px 0 var(--ink); transition:0.1s; white-space:nowrap;
+  }
+  .lib-btn:active { transform:translateY(2px); box-shadow:none; }
+  .lib-btn.primary { background:var(--yellow); }
+  .lib-btn.blue { background:#dbeafe; }
+  .lib-btn.voice-on { background:#bbf7d0; }
+  .lib-name { width:100%; font-size:12px; font-weight:800; color:var(--purple); text-align:center; }
+
+  .top-bar { display:grid; grid-template-columns:1fr 1.2fr 1fr; gap:8px; }
+  .stat-card {
+    border-radius:16px; padding:9px 6px; text-align:center; font-weight:800; color:#fff;
+    box-shadow:0 5px 0 rgba(0,0,0,0.12);
+  }
+  .stat-progress { background:var(--blue); }
+  .stat-score { background:var(--purple); }
+  .stat-combo { background:var(--red); }
+  .stat-val { font-size:16px; line-height:1.1; }
+  .stat-lbl { font-size:11px; opacity:0.9; font-weight:600; }
+
+  .play-zone { display:none; flex-direction:column; gap:10px; }
+  .play-zone.active { display:flex; }
+  .quiz-zone { display:none; flex-direction:column; gap:10px; }
+  .quiz-zone.active { display:flex; }
+  .wrong-zone { display:none; flex-direction:column; gap:10px; }
+  .wrong-zone.active { display:flex; }
+  #wrongList { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:10px; }
+  .wrong-card {
+    background:#fff; border:2.5px solid var(--ink); border-radius:16px; padding:12px;
+    box-shadow:0 4px 0 var(--ink); display:flex; flex-direction:column; gap:8px;
+  }
+  .wrong-card.mastered { opacity:.66; border-color:var(--green); }
+  .wrong-card .w-meta { font-size:12px; color:var(--muted); font-weight:800; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .wrong-card .w-prompt { font-size:15px; font-weight:900; line-height:1.55; }
+  .wrong-card .w-ans { font-size:13px; font-weight:800; color:#334155; line-height:1.6; word-break:break-word; }
+  .wrong-card .w-ans b.bad { color:#dc2626; }
+  .wrong-card .w-ans b.ok { color:#16a34a; }
+  .wrong-card .w-formula { font-size:12.5px; font-weight:800; color:#1d4ed8; background:#eff6ff; border:1.5px dashed #60a5fa; border-radius:10px; padding:6px 9px; line-height:1.6; }
+  .wrong-card .w-tip { font-size:12.5px; font-weight:800; color:#92400e; background:#fffbeb; border:1.5px dashed #f59e0b; border-radius:10px; padding:6px 9px; line-height:1.6; }
+  .wrong-card .w-actions { display:flex; gap:7px; flex-wrap:wrap; }
+  .wrong-card .w-btn { border:2px solid var(--ink); background:#fff; border-radius:10px; padding:6px 11px; font-size:12.5px; font-weight:900; cursor:pointer; box-shadow:0 2px 0 var(--ink); }
+  .wrong-card .w-btn:active { transform:translateY(2px); box-shadow:none; }
+  .wrong-card .w-btn.red { background:#fee2e2; }
+  .wrong-card .w-btn.green { background:#d1fae5; }
+  .wrong-card .w-btn.blue { background:#dbeafe; }
+  .wrong-empty { grid-column:1/-1; background:#fff; border:2.5px dashed var(--muted); border-radius:16px; padding:24px 16px; text-align:center; color:var(--muted); font-weight:800; line-height:1.7; }
+  @media (max-width:560px){ #wrongList { grid-template-columns:1fr; } }
+  @media (max-width:480px){
+    .main-tab { font-size:12.5px; padding:9px 3px; border-radius:13px; }
+    .tab-badge { top:-7px; right:-4px; min-width:17px; height:17px; font-size:10px; }
+  }
+
+  .sub-tabs { display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; }
+  .sub-tab {
+    border:2px solid var(--ink); background:#fff; border-radius:999px; padding:6px 12px;
+    font-size:13px; font-weight:800; cursor:pointer; white-space:nowrap;
+    box-shadow:0 2px 0 var(--ink);
+  }
+  .sub-tab.active { background:var(--mint); }
+
+  .play-card {
+    background:#fff; border:3px solid var(--ink); border-radius:22px;
+    box-shadow:0 8px 0 var(--ink); padding:14px; display:flex; flex-direction:column; gap:10px;
+  }
+  .play-title { font-size:16px; font-weight:900; color:var(--purple); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:6px; }
+  .play-hint { font-size:12px; color:var(--muted); font-weight:700; line-height:1.45; }
+
+  .letters-grid { display:grid; grid-template-columns:repeat(6,1fr); gap:6px; }
+  .letter-card {
+    aspect-ratio:1; border:2px solid var(--ink); border-radius:12px; background:#fff7d6;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    font-weight:900; cursor:pointer; box-shadow:0 3px 0 var(--ink); transition:all 0.18s;
+  }
+  .letter-card:active { transform:translateY(2px); box-shadow:0 1px 0 var(--ink); }
+  .letter-card .big { font-size:20px; color:var(--red); transition:0.18s; }
+  .letter-card .small { font-size:10px; color:var(--muted); }
+  .letter-card.playing {
+    background:linear-gradient(135deg,#bbf7d0,#86efac);
+    transform:scale(1.08) translateY(-2px);
+    box-shadow:0 6px 0 var(--green), 0 0 14px rgba(16,185,129,0.45);
+    border-color:var(--green);
+  }
+  .letter-card.playing .big { color:#065f46; font-size:24px; }
+
+  .match-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .match-col { display:flex; flex-direction:column; gap:7px; }
+  .match-btn {
+    padding:10px 8px; border:2px solid var(--ink); border-radius:12px; font-weight:800;
+    font-size:15px; cursor:pointer; background:#fff; box-shadow:0 3px 0 var(--ink);
+    text-align:center; transition:0.1s;
+  }
+  .match-btn:active { transform:translateY(2px); box-shadow:none; }
+  .match-btn.selected { background:#dbeafe; border-color:var(--blue); }
+  .match-btn.matched { background:#bbf7d0; opacity:0.55; pointer-events:none; }
+  .match-btn.wrong { background:#fecaca; animation:shake 0.3s; }
+  @keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-4px)} 75%{transform:translateX(4px)} }
+
+  /* 视频与直播源列表 */
+  .video-wrap {
+    width:100%; aspect-ratio:16/9; background:#0f172a; border:2.5px solid var(--ink);
+    border-radius:14px; overflow:hidden; box-shadow:0 4px 0 var(--ink); position:relative;
+  }
+  .video-wrap video, .video-wrap iframe {
+    width:100%; height:100%; object-fit:contain; background:#000; display:block; border:none;
+  }
+  .video-placeholder {
+    position:absolute; inset:0; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; color:#94a3b8; font-size:13px; font-weight:700;
+    gap:6px; text-align:center; padding:12px; pointer-events:none;
+  }
+  .song-input-row { display:flex; gap:6px; }
+  .song-url-input {
+    flex:1; border:2px solid var(--ink); border-radius:10px; padding:8px 10px;
+    font-size:13px; font-weight:700; outline:none;
+  }
+  .song-url-input:focus { border-color:var(--blue); }
+  .song-ctrl-row { display:flex; gap:6px; flex-wrap:wrap; }
+  .song-box {
+    background:#f0fdf4; border:2px dashed var(--green); border-radius:14px;
+    padding:10px; max-height:210px; overflow-y:auto;
+  }
+  .song-line {
+    padding:8px 10px; border-radius:10px; margin-bottom:5px; cursor:pointer;
+    border:1.5px solid #d1fae5; background:#fff; font-size:14px; font-weight:800; transition:0.15s;
+    display:flex; justify-content:space-between; align-items:center;
+  }
+  .song-line:hover { background:#dcfce7; }
+  .song-line.playing { background:#fef08a; border-color:var(--ink); }
+  .song-line small { font-size:11px; color:var(--muted); font-weight:600; }
+
+  .spell-pool { display:flex; flex-wrap:wrap; gap:7px; justify-content:center; margin-top:6px; }
+  .tile {
+    width:42px; height:44px; border:2px solid var(--ink); border-radius:10px; background:var(--yellow);
+    font-size:20px; font-weight:900; display:flex; align-items:center; justify-content:center;
+    cursor:pointer; box-shadow:0 3px 0 var(--ink);
+  }
+  .tile:active { transform:translateY(2px); box-shadow:none; }
+  .tile.used { opacity:0.22; pointer-events:none; }
+  .spell-answer {
+    min-height:50px; border:2px dashed var(--purple); border-radius:12px;
+    display:flex; gap:6px; flex-wrap:wrap; padding:7px; justify-content:center; align-items:center;
+  }
+  .spell-slot {
+    width:34px; height:38px; border-bottom:2.5px solid var(--purple);
+    display:flex; align-items:center; justify-content:center; font-size:20px; font-weight:900;
+    color:var(--purple); cursor:pointer; border-radius:6px; transition:0.1s;
+  }
+  .spell-slot.filled { background:#ede9fe; border-bottom-color:var(--green); color:var(--green); }
+
+  .filter-bar { display:flex; gap:5px; overflow-x:auto; padding-bottom:2px; }
+  .f-btn {
+    border:1.5px solid var(--ink); background:#fff; border-radius:999px; padding:5px 10px;
+    font-size:12px; font-weight:800; cursor:pointer; white-space:nowrap;
+  }
+  .f-btn.active { background:var(--purple); color:#fff; }
+
+  .progress-wrap {
+    width:100%; height:11px; background:#fff; border-radius:999px; overflow:hidden;
+    border:2px solid var(--ink); box-shadow:0 2px 0 var(--ink);
+  }
+  .progress-fill {
+    height:100%; width:0%;
+    background:repeating-linear-gradient(45deg,var(--yellow),var(--yellow) 10px,#ff9f1c 10px,#ff9f1c 20px);
+    transition:width 0.35s;
+  }
+
+  .scene { width:100%; min-height:560px; perspective:1400px; }
+  .card {
+    width:100%; min-height:560px; position:relative; transform-style:preserve-3d;
+    transition:transform 0.65s cubic-bezier(0.34,1.45,0.64,1);
+  }
+  .card.flipped { transform:rotateY(180deg); }
+  .face {
+    position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+    border-radius:24px; padding:15px; display:flex; flex-direction:column; gap:10px; overflow-y:auto;
+  }
+  .front { background:#fff; border:3px solid var(--ink); box-shadow:0 9px 0 var(--ink); }
+  .back {
+    background:linear-gradient(160deg,#fff0f3 0%,#e0fbfc 100%);
+    border:3px solid var(--ink); box-shadow:0 9px 0 var(--ink);
+    transform:rotateY(180deg); justify-content:space-between;
+  }
+
+  .q-header {
+    display:flex; justify-content:space-between; align-items:center; gap:8px;
+    background:#e0f2fe; border:2px solid var(--ink); border-radius:14px; padding:8px 10px;
+    font-size:13px; font-weight:800; color:var(--ink);
+  }
+  .q-type-badge {
+    background:var(--green); color:#fff; padding:3px 9px; border-radius:999px;
+    border:1.5px solid var(--ink); font-size:12px; white-space:nowrap;
+  }
+  .audio-mini-btn {
+    background:var(--yellow); color:var(--ink); border:2px solid var(--ink);
+    border-radius:10px; padding:5px 10px; font-size:12px; font-weight:900; cursor:pointer;
+    box-shadow:0 3px 0 var(--ink); white-space:nowrap;
+  }
+  .prompt-box {
+    background:#fff3b0; border:2.5px solid var(--ink); border-radius:16px;
+    padding:14px; box-shadow:0 4px 0 var(--ink); font-size:17px; font-weight:800; line-height:1.65;
+  }
+  .blank-line {
+    display:inline-block; min-width:80px; border-bottom:2.5px dashed var(--purple);
+    text-align:center; color:var(--purple); font-weight:900; padding:0 5px;
+  }
+  .first-letter-tip {
+    display:inline-block; color:var(--red); font-weight:900; font-size:20px;
+    margin-right:2px; border-bottom:2.5px solid var(--red);
+  }
+  .word-bank {
+    display:flex; flex-wrap:wrap; gap:6px; background:#f1f5f9; border:2px dashed var(--ink);
+    border-radius:12px; padding:8px; font-size:14px; font-weight:800; color:var(--blue);
+  }
+  .word-bank span { background:#fff; border:1.5px solid var(--blue); padding:3px 9px; border-radius:8px; }
+
+  .options-list { display:grid; grid-template-columns:1fr; gap:9px; }
+  .opt-btn {
+    display:flex; align-items:center; gap:10px; width:100%; padding:11px 13px;
+    border-radius:15px; border:2.5px solid var(--ink); background:#f8fafc;
+    color:var(--ink); font-size:16px; font-weight:800; cursor:pointer; text-align:left;
+    box-shadow:0 4px 0 var(--ink); transition:all 0.13s;
+  }
+  .opt-btn.selected { background:#dbeafe; border-color:var(--blue); box-shadow:0 4px 0 var(--blue); transform:translateX(3px); }
+  .opt-badge {
+    width:26px; height:26px; border-radius:8px; background:var(--yellow);
+    border:2px solid var(--ink); display:inline-flex; align-items:center; justify-content:center;
+    font-size:13px; font-weight:900; flex-shrink:0;
+  }
+  .opt-btn.selected .opt-badge { background:var(--blue); color:#fff; }
+
+  .input-area { display:flex; flex-direction:column; gap:8px; }
+  .fill-input {
+    width:100%; padding:13px 14px; border-radius:14px; border:2.5px solid var(--ink);
+    font-size:18px; font-weight:800; outline:none; background:#fff; color:var(--purple);
+  }
+  .multi-inputs { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .multi-inputs .fill-input { flex:1; min-width:88px; text-align:center; }
+  .hint-tip { font-size:13px; color:var(--muted); font-weight:700; line-height:1.45; }
+
+  .check-btn {
+    width:100%; padding:14px; border-radius:16px; border:3px solid var(--ink);
+    background:var(--mint); color:var(--ink); font-size:17px; font-weight:900;
+    cursor:pointer; box-shadow:0 5px 0 var(--ink); margin-top:auto;
+  }
+  .check-btn:disabled { opacity:0.45; cursor:not-allowed; }
+  .check-btn:not(:disabled):active { transform:translateY(4px); box-shadow:0 2px 0 var(--ink); }
+
+  .result-banner {
+    border-radius:16px; padding:13px; border:2.5px solid var(--ink);
+    box-shadow:0 4px 0 var(--ink); text-align:center; font-weight:900;
+  }
+  .result-banner.ok { background:#6ee7b7; color:#064e3b; }
+  .result-banner.no { background:#fda4af; color:#881337; }
+  .result-title { font-size:20px; }
+  .result-sub { font-size:13px; margin-top:4px; }
+
+  .analysis-card {
+    background:#fff; border:2.5px solid var(--ink); border-radius:16px;
+    padding:13px; box-shadow:0 4px 0 var(--ink); display:flex; flex-direction:column; gap:9px;
+  }
+  .ans-line {
+    font-size:16px; font-weight:800; color:var(--purple); background:#f3e8ff;
+    padding:8px 11px; border-radius:10px; border:1.5px solid var(--purple);
+  }
+  .full-sentence { font-size:16px; font-weight:700; line-height:1.5; }
+  .full-cn { font-size:13px; color:var(--muted); margin-top:3px; }
+  .explain-box {
+    background:#fffbeb; border-left:5px solid var(--yellow); padding:9px 11px;
+    border-radius:10px; font-size:14px; line-height:1.5; color:#334155;
+  }
+
+  .back-actions { display:flex; gap:9px; margin-top:auto; }
+  .action-btn {
+    flex:1; padding:12px; border-radius:14px; border:2.5px solid var(--ink);
+    font-size:15px; font-weight:900; cursor:pointer; box-shadow:0 4px 0 var(--ink);
+  }
+  .btn-replay { background:#fde68a; }
+  .btn-next { background:var(--blue); color:#fff; }
+
+  .praise-bubble {
+    position:fixed; top:18%; left:50%; transform:translateX(-50%) scale(0.7);
+    background:linear-gradient(135deg,#ffbe0b,#ff6b6b); color:#fff;
+    padding:12px 24px; border-radius:999px; border:3px solid var(--ink);
+    box-shadow:0 6px 0 var(--ink); font-size:22px; font-weight:900;
+    opacity:0; pointer-events:none; z-index:150; transition:0.25s; white-space:nowrap;
+  }
+  .praise-bubble.show { opacity:1; transform:translateX(-50%) scale(1); }
+
+  .particle {
+    position:fixed; width:11px; height:11px; border-radius:50%;
+    pointer-events:none; z-index:160; animation:pop 0.7s ease-out forwards;
+  }
+  @keyframes pop {
+    0% { transform:translate(0,0) scale(1); opacity:1; }
+    100% { transform:translate(var(--dx), var(--dy)) scale(0); opacity:0; }
+  }
+
+  .modal, .import-modal {
+    position:fixed; inset:0; background:rgba(15,23,42,0.68); backdrop-filter:blur(4px);
+    display:none; align-items:center; justify-content:center; padding:15px; z-index:100;
+  }
+  .modal.show, .import-modal.show { display:flex; }
+  .modal-box, .import-box {
+    width:100%; max-width:420px; background:#fff; border:3px solid var(--ink);
+    box-shadow:0 12px 0 var(--ink); border-radius:22px; padding:20px;
+    text-align:center; display:flex; flex-direction:column; gap:11px;
+  }
+  .grade-badge {
+    width:68px; height:68px; margin:0 auto; border-radius:50%; background:var(--yellow);
+    border:3px solid var(--ink); box-shadow:0 4px 0 var(--ink);
+    display:flex; align-items:center; justify-content:center; font-size:32px; font-weight:900;
+  }
+  .score-pill {
+    background:var(--yellow); border:2px solid var(--ink); border-radius:14px;
+    padding:10px; font-size:18px; font-weight:900;
+  }
+  .review-list {
+    text-align:left; font-size:13px; max-height:130px; overflow-y:auto;
+    background:#f8fafc; border-radius:12px; padding:10px; line-height:1.5;
+    border:1.5px solid #cbd5e1;
+  }
+  .import-input {
+    width:100%; border:2px solid var(--ink); border-radius:12px; padding:10px;
+    font-size:14px; font-weight:600;
+  }
+  .import-row { display:flex; gap:8px; }
+  .import-btn {
+    flex:1; border:2px solid var(--ink); border-radius:12px; padding:10px;
+    font-size:14px; font-weight:800; cursor:pointer; box-shadow:0 3px 0 var(--ink); background:#fff;
+  }
+  .import-btn.primary { background:var(--yellow); }
+  .import-btn.green { background:#86efac; }
+
+  /* ============ 宽屏（平板横屏 / 电脑）自适应 ============ */
+  @media (min-width:900px) {
+    /* 子标签、题库分类：宽屏自动换行，不再横向滚动 */
+    .sub-tabs, .filter-bar { flex-wrap:wrap; overflow:visible; padding-bottom:0; }
+
+    /* 26 字母：宽屏自动多列，并限制最大宽度居中，避免卡片被拉得过大 */
+    .letters-grid {
+      grid-template-columns:repeat(auto-fill,minmax(72px,1fr));
+      max-width:880px; margin:0 auto;
+    }
+
+    /* 中英配对两栏：限制宽度居中，避免两列被拉得过宽 */
+    .match-grid { max-width:880px; margin:0 auto; }
+
+    /* 选择题选项：宽屏两列（英语选项多为完整句子，两列更易读） */
+    .options-list { grid-template-columns:repeat(2,1fr); }
+
+    /* 翻牌题卡：宽屏降低最小高度；题卡限宽居中，避免题面横跨整屏 */
+    .scene { max-width:980px; margin:0 auto; min-height:500px; }
+    .card, .face { min-height:500px; }
+
+    /* 视频播放器：限制宽度居中，保持 16:9 */
+    .video-wrap { max-width:880px; margin:0 auto; }
+    .song-box { max-height:300px; }
+
+    /* 弹窗加宽 */
+    .modal-box, .import-box { max-width:560px; }
+  }
+
+  /* ============ 小屏（手机）保持原布局 ============ */
+  @media (max-width:480px) {
+    .app { max-width:100%; }
+    .letters-grid { grid-template-columns:repeat(6,1fr); gap:6px; }
+    .options-list { grid-template-columns:1fr; }
+    .sub-tabs, .filter-bar { flex-wrap:nowrap; overflow-x:auto; padding-bottom:2px; }
+    .scene, .card, .face { min-height:560px; }
+  }
+
+  /* ============ 物理乐园板块 ============ */
+  .phy-toolbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px; }
+  .phy-toolbar .spacer { flex:1; }
+  .phy-search { flex:1 1 200px; min-width:160px; padding:9px 12px; border:2px solid var(--ink); border-radius:12px; font-size:14px; background:#fff; }
+  .phy-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; }
+  .phy-grid.two { grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); }
+  .phy-card { background:#fff; border:2.5px solid var(--ink); border-radius:18px; padding:14px 15px; box-shadow:0 4px 0 var(--ink); display:flex; flex-direction:column; gap:9px; }
+  .phy-card h3 { font-size:16px; font-weight:900; color:var(--ink); display:flex; align-items:center; gap:7px; line-height:1.35; }
+  .phy-card .phy-tag { font-size:11px; font-weight:800; padding:2px 8px; border-radius:999px; border:1.5px solid var(--ink); background:#e0f2fe; color:#0369a1; white-space:nowrap; }
+  .phy-card .phy-tag.chapter { background:#eef2ff; color:#4338ca; }
+  .phy-card p { font-size:13.5px; line-height:1.7; color:#334155; }
+  .phy-summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .phy-summary::-webkit-details-marker { display:none; }
+  .phy-summary h3 { flex:1; min-width:0; margin:0; }
+  .phy-points { margin:0; padding-left:18px; display:flex; flex-direction:column; gap:5px; }
+  .phy-points li { font-size:13.5px; line-height:1.65; color:#334155; }
+  .phy-points li b { color:var(--purple); }
+  .know-count { font-size:11.5px; font-weight:800; color:#64748b; background:#f1f5f9; border:1.5px solid #cbd5e1; border-radius:999px; padding:2px 9px; white-space:nowrap; }
+  .know-read { flex:none; padding:3px 10px; font-size:12px; border-radius:999px; }
+  .know-arrow { flex:none; color:#64748b; font-size:14px; transition:transform .2s ease; line-height:1; }
+  details[open] .know-arrow { transform:rotate(90deg); }
+  details.phy-card[open] { gap:10px; }
+  .phy-points li { cursor:pointer; border-radius:8px; padding:2px 6px; margin:0 -6px; }
+  .phy-points li:active { background:#eef2ff; }
+  @media (max-width:560px) {
+    .phy-summary h3 { flex-basis:100%; }
+    .know-count { order:3; }
+    .know-read { order:4; }
+    .know-arrow { order:5; margin-left:auto; }
+  }
+  .phy-formula { background:linear-gradient(135deg,#eff6ff,#e0f2fe); border:2px dashed #60a5fa; border-radius:12px; padding:10px 12px; text-align:center; font-size:18px; font-weight:900; color:#1d4ed8; letter-spacing:.5px; cursor:pointer; transition:.15s; }
+  .phy-formula:hover { transform:translateY(-1px); }
+  .phy-formula small { display:block; font-size:12px; font-weight:700; color:#475569; margin-top:4px; letter-spacing:0; }
+  .phy-unit { font-size:12.5px; color:#64748b; }
+  .phy-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .phy-mini-btn { border:2px solid var(--ink); background:#fff; border-radius:10px; padding:5px 11px; font-size:12.5px; font-weight:800; cursor:pointer; box-shadow:0 2px 0 var(--ink); }
+  .phy-mini-btn:active { transform:translateY(2px); box-shadow:0 0 0 var(--ink); }
+  .phy-mini-btn.blue { background:#dbeafe; }
+  .phy-mini-btn.green { background:#d1fae5; }
+  .phy-mini-btn.amber { background:#fef3c7; }
+  .phenomenon-q { font-weight:900; color:#0f172a; }
+  .phenomenon-a { background:#f0fdf4; border-left:4px solid var(--green); border-radius:0 10px 10px 0; padding:8px 11px; font-size:13.5px; line-height:1.7; color:#166534; }
+  .exp-meta { display:flex; flex-wrap:wrap; gap:6px; }
+  .exp-meta span { font-size:11.5px; font-weight:800; padding:2px 8px; border-radius:999px; background:#f1f5f9; border:1.5px solid #cbd5e1; color:#475569; }
+  .exp-steps { margin:0; padding-left:18px; display:flex; flex-direction:column; gap:4px; }
+  .exp-steps li { font-size:13px; line-height:1.6; color:#334155; }
+  .exp-conclusion { background:#fff7ed; border-left:4px solid #f97316; border-radius:0 10px 10px 0; padding:8px 11px; font-size:13.5px; line-height:1.7; color:#9a3412; }
+  .exp-frame-wrap { border:2.5px solid var(--ink); border-radius:18px; overflow:hidden; box-shadow:0 4px 0 var(--ink); background:#fff; }
+  .exp-frame-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:10px 12px; background:#e0f2fe; border-bottom:2.5px solid var(--ink); }
+  .exp-frame-bar .t { font-weight:900; font-size:14px; color:#075985; flex:1; min-width:140px; }
+  .exp-frame-holder { position:relative; }
+  .exp-frame { width:100%; height:62vh; min-height:340px; border:0; display:block; background:#fff; }
+  .exp-loading { position:absolute; inset:0; z-index:3; display:flex; flex-direction:column; gap:10px; align-items:center; justify-content:center; background:#f8fafc; color:#475569; font-size:14px; line-height:1.8; text-align:center; padding:24px; }
+  .exp-loading.hide { display:none; }
+  .exp-loading .spin { font-size:30px; animation:physpin 1.1s linear infinite; }
+  @keyframes physpin { to { transform:rotate(360deg); } }
+  .exp-note { font-size:12.5px; color:#64748b; line-height:1.6; }
+  .level-bar { display:flex; flex-wrap:wrap; gap:7px; margin-top:8px; }
+  .level-bar .f-btn { padding:6px 13px; font-size:13px; }
+  .lv-badge { display:inline-block; font-size:11px; font-weight:900; padding:2px 8px; border-radius:999px; border:1.5px solid var(--ink); }
+  .kind-badge { display:inline-block; font-size:11px; font-weight:900; padding:2px 8px; border-radius:999px; border:1.5px solid var(--ink); background:#fef3c7; color:#92400e; margin-right:5px; white-space:nowrap; }
+  .kind-badge.kind-calc { background:#dbeafe; color:#1d4ed8; }
+  .kind-badge.kind-exp { background:#dcfce7; color:#166534; }
+  .lv-基础 { background:#d1fae5; color:#065f46; }
+  .lv-常考 { background:#dbeafe; color:#1e40af; }
+  .lv-易错 { background:#fef3c7; color:#92400e; }
+  .lv-思维 { background:#ede9fe; color:#5b21b6; }
+  .phy-empty { grid-column:1/-1; text-align:center; color:#94a3b8; padding:30px 10px; font-size:14px; }
+  @media (min-width:900px) {
+    .phy-grid { grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); }
+    .phy-grid.two { grid-template-columns:repeat(auto-fill,minmax(400px,1fr)); }
+    .exp-frame { height:72vh; max-height:680px; }
+  }
+  @media (max-width:480px) {
+    .phy-grid, .phy-grid.two { grid-template-columns:1fr; }
+    .exp-frame { height:58vh; min-height:300px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <div class="main-tabs">
+    <button class="main-tab active" id="tabPlay">🔬 物理知识乐园</button>
+    <button class="main-tab" id="tabQuiz">📝 题库闯关</button>
+    <button class="main-tab" id="tabWrong">📕 错题本<span class="tab-badge" id="wrongTabBadge" style="display:none">0</span></button>
+  </div>
+
+  <!-- ================= 基础乐园 ================= -->
+  <div class="play-zone active" id="playZone">
+    <div class="top-bar">
+      <div class="stat-card stat-progress"><div class="stat-val" id="starVal">⭐ 0</div><div class="stat-lbl">学习星星</div></div>
+      <div class="stat-card stat-score"><div class="stat-val" id="playScoreVal">0 分</div><div class="stat-lbl">乐园得分</div></div>
+      <div class="stat-card stat-combo"><div class="stat-val" id="voiceStatus">🔊 开</div><div class="stat-lbl">语音鼓励</div></div>
+    </div>
+
+    <div class="sub-tabs">
+      <button class="sub-tab active" data-play="knowledge">📚 知识精讲</button>
+      <button class="sub-tab" data-play="phenomena">🌍 物理现象</button>
+      <button class="sub-tab" data-play="experiments">🧪 物理实验</button>
+      <button class="sub-tab" data-play="formulas">📐 公式定理</button>
+      <button class="sub-tab" data-play="apps">🛠️ 生活应用</button>
+    </div>
+
+    <!-- ===== 物理板块（数据由 JS 渲染） ===== -->
+    <div class="play-card" id="play-knowledge">
+      <div class="play-title"><span>📚 八年级上册 · 知识精讲</span>
+        <button class="lib-btn primary" style="flex:none;padding:6px 12px" id="knowSpeakAll">🔊 朗读本章</button>
+      </div>
+      <div class="play-hint">点击章节标题可展开/收起，点要点或章节右侧“🔊 朗读”可听读；搜索关键词会自动展开命中章节。</div>
+      <div class="phy-toolbar">
+        <input class="phy-search" id="knowSearch" placeholder="🔍 搜索知识点，如：速度、音调、折射、密度…">
+        <div class="spacer"></div>
+        <button class="phy-mini-btn blue" id="knowExpandAll">全部展开</button>
+        <button class="phy-mini-btn amber" id="knowCollapseAll">全部收起</button>
+      </div>
+      <div class="phy-grid" id="knowledgeGrid"></div>
+    </div>
+
+    <div class="play-card" id="play-phenomena" style="display:none">
+      <div class="play-title"><span>🌍 生活中的物理现象</span></div>
+      <div class="play-hint">先想一想“为什么”，再点开查看物理解释；点击卡片可朗读。</div>
+      <div class="phy-grid" id="phenomenaGrid"></div>
+    </div>
+
+    <div class="play-card" id="play-experiments" style="display:none">
+      <div class="play-title"><span>🧪 物理实验 · 人教版八上电子课本</span></div>
+      <div class="play-hint">下方内嵌人教版八年级上册物理电子课本（含演示实验、学生实验与探究活动），可直接在页面内翻阅；也可在新窗口打开。</div>
+      <div class="exp-frame-wrap">
+        <div class="exp-frame-bar">
+          <span class="t">📖 人教版物理八年级上册 · 电子课本</span>
+          <button class="phy-mini-btn blue" id="expOpenNew">↗ 新窗口打开</button>
+          <button class="phy-mini-btn green" id="expReload">🔄 重新加载</button>
+        </div>
+        <div class="exp-frame-holder">
+          <iframe class="exp-frame" id="expFrame" title="人教版八年级上册物理电子课本"
+            src="https://livebook.derekfuture.club/physics/pep/grade-8-vol-1"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            allow="fullscreen; clipboard-write"></iframe>
+          <div class="exp-loading" id="expLoading">
+            <span class="spin">📖</span>
+            <span id="expLoadingText">正在加载人教版八年级上册电子课本…<br>若长时间空白或被网站拦截，请点右上角「新窗口打开」。</span>
+          </div>
+        </div>
+      </div>
+      <div class="play-title" style="margin-top:16px"><span>🧫 本册重点实验目录</span></div>
+      <div class="play-hint">以下为八年级上册常考实验的目的、器材、步骤与结论，可作为实验题复习提纲。</div>
+      <div class="phy-grid two" id="experimentsGrid"></div>
+      <p class="exp-note" style="margin-top:10px">说明：若内嵌课本因网站安全策略无法显示，可点击“新窗口打开”访问；实验目录为离线整理的复习要点。</p>
+    </div>
+
+    <div class="play-card" id="play-formulas" style="display:none">
+      <div class="play-title"><span>📐 公式与定理速查</span></div>
+      <div class="play-hint">点击公式卡片可朗读；注意各物理量的单位与适用条件。</div>
+      <div class="phy-grid" id="formulaGrid"></div>
+    </div>
+
+    <div class="play-card" id="play-apps" style="display:none">
+      <div class="play-title"><span>🛠️ 物理知识在生活中的应用</span></div>
+      <div class="play-hint">从现象到技术，看看课本知识如何解决实际问题。</div>
+      <div class="phy-grid" id="appsGrid"></div>
+    </div>
+
+    <!-- 1. 字母认读（旧版保留隐藏，避免脚本引用报错） -->
+    <div class="play-card" id="play-letters" style="display:none">
+      <div class="play-title">
+        <span>🔤 26 个英文字母与自然拼读</span>
+        <button class="lib-btn primary" style="flex:none;padding:6px 12px" id="abcSongBtn">🎵 唱ABC歌</button>
+      </div>
+      <div class="play-hint" id="abcHint">点击任意字母卡听字母名 + 代表单词发音；点右上角听真实字母歌并动态高亮字母</div>
+      <div class="letters-grid" id="lettersGrid"></div>
+    </div>
+
+    <!-- 2. 数字配对 -->
+    <div class="play-card" id="play-numbers" style="display:none">
+      <div class="play-title">🔢 中文数字 ↔ 英文单词配对 <button class="lib-btn blue" style="flex:none;padding:5px 10px" id="newMatchBtn">🔄 换一组</button></div>
+      <div class="play-hint">先点左边中文数字，再点右边英文单词（或直接点英文听发音），配对成功得分！</div>
+      <div class="match-grid">
+        <div class="match-col" id="matchLeft"></div>
+        <div class="match-col" id="matchRight"></div>
+      </div>
+    </div>
+
+    <!-- 3. 英文儿歌视频 -->
+    <div class="play-card" id="play-songs" style="display:none">
+      <div class="play-title">🎬 儿歌视频 · B站BV / 兔小贝直链 / TXT直播源</div>
+      <div class="play-hint">
+        支持粘贴 <b>B站 BV号/视频链接</b> 直接内嵌播放；也支持 <b>兔小贝/影视仓 .mp4/.m3u8 直链</b>、外部托管 TXT/M3U/JSON 儿歌列表与本地视频。
+      </div>
+      <div class="song-input-row">
+        <input class="song-url-input" id="songUrlInput" placeholder="粘贴 B站BV号/视频链接、兔小贝MP4直链、托管TXT/M3U/JSON">
+        <button class="lib-btn primary" id="playUrlBtn" style="flex:none;padding:8px 12px">▶️ 播放/导入</button>
+      </div>
+      <div class="song-ctrl-row">
+        <button class="lib-btn blue" id="loadBuiltinBtn" style="flex:1">📚 内置基础儿歌</button>
+        <button class="lib-btn blue" id="pickSongFileBtn" style="flex:1">📁 本地视频</button>
+        <input type="file" id="songFileInput" accept="video/*,audio/*" style="display:none">
+        <button class="lib-btn" id="addToListBtn" style="flex:1">➕ 加入列表</button>
+        <button class="lib-btn" id="nextSongBtn" style="flex:0.8">⏭️ 下一首</button>
+      </div>
+      <div class="video-wrap" id="videoWrap">
+        <div class="video-placeholder" id="videoPlaceholder">
+          🎬 支持 B站 BV 号 / 兔小贝直链 / 托管 TXT-M3U-JSON 儿歌列表
+        </div>
+      </div>
+      <div id="songStatus" style="font-size:12px;color:var(--purple);font-weight:800">当前未播放</div>
+      <div class="song-box" id="songBox"></div>
+    </div>
+
+    <!-- 4. 拼词小游戏 -->
+    <div class="play-card" id="play-spellgame" style="display:none">
+      <div class="play-title">🧩 听音/看中文拼单词 <button class="lib-btn blue" style="flex:none;padding:5px 10px" id="newSpellGameBtn">🔄 下一词</button></div>
+      <div class="play-hint" id="spellGameHint">点击下方字母拼单词；点已填字母可撤回修改</div>
+      <div class="spell-answer" id="spellGameAnswer"></div>
+      <div class="spell-pool" id="spellGamePool"></div>
+      <div style="display:flex;gap:8px">
+        <button class="lib-btn blue" id="spellUndoBtn" style="flex:1">⌫ 退格撤回</button>
+        <button class="lib-btn" id="spellResetBtn" style="flex:1">🧹 清空重拼</button>
+        <button class="check-btn" id="spellGameAudioBtn" style="flex:1.2;padding:10px;margin:0">🔊 听发音</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 多题型闯关区 ================= -->
+  <div class="quiz-zone" id="quizZone">
+    <div class="lib-bar">
+      <button class="lib-btn primary" id="openImportBtn">📂 导入题库</button>
+      <button class="lib-btn blue" id="downloadTplBtn">📥 模板</button>
+      <button class="lib-btn voice-on" id="voiceToggleBtn">🔊 语音：开</button>
+      <button class="lib-btn" id="testPraiseBtn">🎵 试听表扬</button>
+      <button class="lib-btn" id="shuffleBtn">🔀 随机</button>
+      <div class="lib-name" id="libName">当前题库加载中...</div>
+    </div>
+    <div class="filter-bar" id="filterBar"></div>
+    <div class="level-bar" id="typeBar"></div>
+    <div class="level-bar" id="levelBar"></div>
+    <div class="top-bar">
+      <div class="stat-card stat-progress"><div class="stat-val" id="progVal">1/1</div><div class="stat-lbl">题目进度</div></div>
+      <div class="stat-card stat-score"><div class="stat-val" id="scoreVal">0 分</div><div class="stat-lbl">累计得分</div></div>
+      <div class="stat-card stat-combo"><div class="stat-val" id="comboVal">🔥 0</div><div class="stat-lbl">连击奖励</div></div>
+    </div>
+    <div class="progress-wrap"><div class="progress-fill" id="progFill"></div></div>
+    <div class="scene">
+      <div class="card" id="card">
+        <div class="face front">
+          <div class="q-header">
+            <span class="q-type-badge" id="qTypeBadge">题型</span>
+            <span id="qSource" style="font-size:12px;color:#475569">课时同步</span>
+            <button class="audio-mini-btn" id="playAudioBtn">🔊 读题</button>
+          </div>
+          <div class="prompt-box" id="promptBox"></div>
+          <div id="wordBankBox"></div>
+          <div id="answerArea"></div>
+          <button class="check-btn" id="checkBtn" disabled>🔍 检查答案</button>
+        </div>
+        <div class="face back">
+          <div class="result-banner ok" id="resultBanner">
+            <div class="result-title" id="resultTitle"></div>
+            <div class="result-sub" id="resultSub"></div>
+          </div>
+          <div class="analysis-card">
+            <div class="ans-line" id="ansLine"></div>
+            <div>
+              <div class="full-sentence" id="fullEn"></div>
+              <div class="full-cn" id="fullCn"></div>
+            </div>
+            <div class="explain-box" id="explainBox"></div>
+          </div>
+          <div class="back-actions">
+            <button class="action-btn btn-replay" id="replayBackBtn">🔊 听解析</button>
+            <button class="action-btn btn-next" id="nextBtn">下一题 ➡️</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 错题本 ================= -->
+  <div class="wrong-zone" id="wrongZone">
+    <div class="lib-bar">
+      <button class="lib-btn primary" id="wrongReviewBtn">🔁 重做错题</button>
+      <button class="lib-btn blue" id="wrongExportBtn">📤 导出错题</button>
+      <button class="lib-btn" id="wrongClearBtn">🧹 清空错题</button>
+      <div class="lib-name" id="wrongCountLabel">错题本：共 0 题</div>
+    </div>
+    <div class="filter-bar" id="wrongFilterBar"></div>
+    <div id="wrongList"></div>
+  </div>
+</div>
+
+<div class="praise-bubble" id="praiseBubble">非常棒！</div>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <div style="font-size:20px;font-weight:900;color:var(--purple)">🏆 练习完成！</div>
+    <div class="grade-badge" id="gradeBadge">S</div>
+    <div style="font-size:14px;font-weight:800;color:var(--purple)" id="gradeComment"></div>
+    <div class="score-pill" id="finalScore"></div>
+    <div style="font-size:14px;font-weight:700;color:#475569" id="finalAcc"></div>
+    <div class="review-list" id="reviewList"></div>
+    <button class="check-btn" id="restartBtn">🔄 再来一局</button>
+  </div>
+</div>
+
+<div class="import-modal" id="importModal">
+  <div class="import-box">
+    <div style="font-size:18px;font-weight:900;color:var(--purple);text-align:center">📂 导入多题型题库</div>
+    <div class="import-hint">支持 JSON，包含 questions 数组。</div>
+    <div class="import-row">
+      <button class="import-btn primary" id="pickLocalBtn">📱 选择本地文件</button>
+      <input type="file" id="fileInput" accept=".json" style="display:none">
+    </div>
+    <input class="import-input" id="urlInput" placeholder="或粘贴题库链接 URL (JSON)">
+    <div class="import-row">
+      <button class="import-btn green" id="loadUrlBtn">🔗 链接导入</button>
+      <button class="import-btn primary" id="loadDefaultBtn">⚡ 载入默认题库</button>
+      <button class="import-btn" id="resetUrlBtn">↺ 恢复默认地址</button>
+      <button class="import-btn" id="closeImportBtn">关闭</button>
+    </div>
+    <div class="import-hint" style="text-align:left;line-height:1.7">默认远程地址与数学/英语工具同一仓库（GitHub 代理前缀），可在源码常量 <b>DEFAULT_QUESTION_URL</b> 中自行修改；地址会保存在本机，下次自动填入。支持单个题库 JSON，也支持含多个题库链接的清单（urls / links / list 或字符串数组）。</div>
+    <div class="import-hint" id="importStatus" style="color:var(--purple);font-weight:800;text-align:center"></div>
+  </div>
+</div>
+
+<script>
+/* ================= 基础数据 ================= */
+const alphabet = [
+  ["A","Apple","苹果"],["B","Banana","香蕉"],["C","Cat","猫"],["D","Dog","狗"],
+  ["E","Egg","鸡蛋"],["F","Fish","鱼"],["G","Goat","山羊"],["H","Hat","帽子"],
+  ["I","Ice","冰"],["J","Juice","果汁"],["K","Kite","风筝"],["L","Lion","狮子"],
+  ["M","Monkey","猴子"],["N","Nose","鼻子"],["O","Orange","橙子"],["P","Pig","猪"],
+  ["Q","Queen","女王"],["R","Rabbit","兔子"],["S","Sun","太阳"],["T","Tiger","老虎"],
+  ["U","Umbrella","雨伞"],["V","Van","货车"],["W","Water","水"],["X","Box","盒子(含x)"],
+  ["Y","Yellow","黄色"],["Z","Zebra","斑马"]
+];
+
+const numberPairs = [
+  [1,"one"],[2,"two"],[3,"three"],[4,"four"],[5,"five"],
+  [6,"six"],[7,"seven"],[8,"eight"],[9,"nine"],[10,"ten"],
+  [11,"eleven"],[12,"twelve"],[13,"thirteen"],[14,"fourteen"],[15,"fifteen"],
+  [16,"sixteen"],[17,"seventeen"],[18,"eighteen"],[19,"nineteen"],[20,"twenty"]
+];
+
+/* 用户提供的真实字母儿歌 MP3 链接 */
+const ABC_SONG_MP3 = "https://mpimg.cn/view.php/89e38dbc4979e39c98ef40c3309bd21e.mp3";
+
+const BUILTIN_SONG_TXT = `
+# 格式：儿歌名称,视频直链或B站BV号
+ABC Song（字母歌）,https://www.bilibili.com/video/BV13r9iYFExR
+Twinkle Twinkle little star Song（一闪一闪亮晶晶）,https://resource-cdn.tuxiaobei.com/video/lovSz4uFJ3njvQBf1GDf4Vn5gLTC.mp4
+更多资源请关注公众号[星空资料]，私信"英语儿歌" ,https://resource-cdn.tuxiaobei.com/video/lnc4KYX82p5mmUahZyJAtJex_8AP.mp4
+
+`;
+
+let songList = [];
+let currentSongIdx = 0;
+
+const defaultLib = {
+  title: "人教版八年级上册物理·章节分层题库（基础/常考/易错/思维）",
+  questions: [
+    /* ========== 第一章 机械运动 ========== */
+    { type:"choice", category:"机械运动", level:"基础", source:"第1章 长度与时间",
+      prompt:"下列物体的长度最接近 15 cm 的是（ ）",
+      options:["A. 物理课本的长度","B. 一支新铅笔的长度","C. 一张课桌的高度","D. 一枚一元硬币的直径"],
+      answer:"B. 一支新铅笔的长度",
+      explanation:"物理课本长约 26 cm，课桌高约 80 cm，一元硬币直径约 2.5 cm；新铅笔长约 18 cm，最接近 15 cm。",
+      tip:"记住常见长度：指甲宽约 1 cm，手掌宽约 10 cm，课桌高约 0.8 m。" },
+    { type:"choice", category:"机械运动", level:"基础", source:"第1章 参照物",
+      prompt:"坐在匀速行驶列车里的乘客说自己是静止的，他选择的参照物是（ ）",
+      options:["A. 车厢","B. 路边的树木","C. 迎面驶来的列车","D. 地面"],
+      answer:"A. 车厢",
+      explanation:"乘客相对车厢的位置没有改变，所以以车厢为参照物是静止的；相对树木、地面等位置在改变。",
+      tip:"判断运动还是静止，要看研究对象相对参照物的位置是否变化。" },
+    { type:"choice", category:"机械运动", level:"常考", source:"第1章 速度计算",
+      prompt:"一个物体在 2 s 内通过的路程是 10 m，它的速度是（ ）",
+      options:["A. 5 m/s","B. 10 m/s","C. 20 m/s","D. 0.2 m/s"],
+      answer:"A. 5 m/s",
+      explanation:"由 v=s/t=10 m÷2 s=5 m/s。",
+      formula:"v = s / t",
+      tip:"速度单位：m/s；1 m/s = 3.6 km/h。" },
+    { type:"choice", category:"机械运动", level:"易错", source:"第1章 平均速度",
+      prompt:"某同学走一段路，前一半路程速度为 4 m/s，后一半路程速度为 6 m/s，则全程的平均速度是（ ）",
+      options:["A. 5 m/s","B. 4.8 m/s","C. 4.5 m/s","D. 6 m/s"],
+      answer:"B. 4.8 m/s",
+      explanation:"平均速度等于总路程除以总时间。设每半程为 s：v=2s÷(s/4+s/6)=2÷(5/12)=4.8 m/s，而不是两个速度的平均值 5 m/s。",
+      formula:"v̄ = s总 / t总",
+      tip:"平均速度不是速度的算术平均值，必须用总路程除以总时间。" },
+    { type:"fill", category:"机械运动", level:"常考", source:"第1章 单位换算",
+      prompt:"单位换算：72 km/h = ________ m/s；10 m/s = ________ km/h。",
+      answers:["20","36"],
+      explanation:"1 m/s=3.6 km/h，所以 72÷3.6=20 m/s；10×3.6=36 km/h。",
+      formula:"1 m/s = 3.6 km/h",
+      tip:"km/h 换 m/s 除以 3.6；m/s 换 km/h 乘 3.6。" },
+    { type:"fill", category:"机械运动", level:"思维", source:"第1章 火车过桥",
+      prompt:"一列长 200 m 的火车以 20 m/s 的速度匀速通过一座长 1000 m 的大桥，从车头进入大桥到车尾离开大桥所需时间为 ________ s。",
+      answer:"60",
+      explanation:"火车完全通过大桥行驶的路程是桥长加车身长：s=1000+200=1200 m，t=s/v=1200÷20=60 s。",
+      formula:"t = (L桥 + L车) / v",
+      tip:"“完全通过”的路程要加上车长；“车头到达车尾离开”同样要加车身长。" },
+
+    /* ========== 第二章 声现象 ========== */
+    { type:"choice", category:"声现象", level:"基础", source:"第2章 声音的产生",
+      prompt:"关于声音的产生，下列说法正确的是（ ）",
+      options:["A. 一切发声的物体都在振动","B. 物体不振动也能发声","C. 振动停止后声音立即消失","D. 声音是由物体运动产生的"],
+      answer:"A. 一切发声的物体都在振动",
+      explanation:"声音由物体振动产生，振动停止，发声停止；但已发出的声音仍会继续传播。",
+      tip:"发声体在振动，振动停止只是不再发声，不等于声音立刻消失。" },
+    { type:"choice", category:"声现象", level:"基础", source:"第2章 声音的传播",
+      prompt:"宇航员在月球上即使相距很近，也要靠无线电交谈，这是因为（ ）",
+      options:["A. 月球上噪声太大","B. 真空不能传声","C. 月球上温度太低","D. 声音在月球上传播太快"],
+      answer:"B. 真空不能传声",
+      explanation:"声音的传播需要介质，真空不能传声；电磁波可以在真空中传播，所以用无线电交流。",
+      tip:"固体、液体、气体都能传声，一般情况下固体传声最快。" },
+    { type:"choice", category:"声现象", level:"常考", source:"第2章 声音的特性",
+      prompt:"“闻其声而知其人”，主要是依据声音的（ ）",
+      options:["A. 音调","B. 响度","C. 音色","D. 频率"],
+      answer:"C. 音色",
+      explanation:"不同发声体的材料、结构不同，发出声音的音色不同，因此可辨别不同的人。",
+      formula:"音调由频率决定；响度由振幅决定；音色由材料和结构决定。",
+      tip:"音调看高低（频率），响度看大小（振幅），音色看“是谁”。" },
+    { type:"choice", category:"声现象", level:"易错", source:"第2章 响度与音调",
+      prompt:"“震耳欲聋”“高声大叫”中的“高”，描述的是声音的（ ）",
+      options:["A. 音调高","B. 响度大","C. 音色好","D. 频率高"],
+      answer:"B. 响度大",
+      explanation:"“震耳欲聋”“高声大叫”指声音的强弱、大小，即响度大；音调高是指声音尖细。",
+      tip:"生活中的“高”有时指响度（高声喧哗），有时指音调（高音调），要结合语境判断。" },
+    { type:"fill", category:"声现象", level:"常考", source:"第2章 回声测距",
+      prompt:"声音在 15 ℃空气中的传播速度约为 ________ m/s。利用回声测距离时，若从发声到听到回声用时 t，则距离 s=________（用 v、t 表示）。",
+      answers:["340","vt/2"],
+      explanation:"15 ℃空气中声速约 340 m/s；回声走的是往返路程，所以单程距离 s=vt/2。",
+      formula:"s = vt / 2",
+      tip:"回声测距一定要除以 2，因为 t 是声音往返的总时间。" },
+    { type:"fill", category:"声现象", level:"思维", source:"第2章 超声波测海深",
+      prompt:"用超声波探测海底，从海面发出到接收到回波共用 4 s，超声波在海水中速度为 1500 m/s，则海水深度为 ________ m。",
+      answer:"3000",
+      explanation:"s=vt/2=1500×4÷2=3000 m。",
+      formula:"s = vt / 2",
+      tip:"注意 4 s 是往返时间，不能直接用 1500×4。" },
+
+    /* ========== 第三章 物态变化 ========== */
+    { type:"choice", category:"物态变化", level:"基础", source:"第3章 温度与温度计",
+      prompt:"常用液体温度计是根据液体的什么性质制成的（ ）",
+      options:["A. 热胀冷缩","B. 热缩冷胀","C. 密度变化","D. 导电性"],
+      answer:"A. 热胀冷缩",
+      explanation:"常用温度计利用液体热胀冷缩的性质，温度升高时液柱上升。",
+      tip:"体温计的量程为 35～42 ℃，分度值 0.1 ℃，且有缩口可离开人体读数。" },
+    { type:"choice", category:"物态变化", level:"基础", source:"第3章 物态变化辨识",
+      prompt:"下列物态变化中，属于凝华的是（ ）",
+      options:["A. 春天冰雪消融","B. 夏天晾在室外的湿衣服变干","C. 秋天草叶上形成露珠","D. 冬天玻璃窗上出现冰花"],
+      answer:"D. 冬天玻璃窗上出现冰花",
+      explanation:"冰花是水蒸气直接由气态变为固态，属于凝华，放热；A 熔化，B 汽化，C 液化。",
+      tip:"凝华是“气→固”，如霜、雾凇、冰花；升华是“固→气”，如干冰变小、樟脑丸消失。" },
+    { type:"choice", category:"物态变化", level:"常考", source:"第3章 晶体熔化",
+      prompt:"关于晶体熔化，下列说法正确的是（ ）",
+      options:["A. 熔化过程中温度不断升高","B. 熔化时吸热但温度保持不变","C. 晶体没有固定的熔点","D. 熔化不需要吸热"],
+      answer:"B. 熔化时吸热但温度保持不变",
+      explanation:"晶体有固定熔点，熔化过程中持续吸热但温度不变；非晶体熔化时温度不断上升。",
+      tip:"图像上晶体熔化有一段水平线段，对应熔点。" },
+    { type:"choice", category:"物态变化", level:"易错", source:"第3章 “白气”",
+      prompt:"夏天打开冰棒包装纸，冰棒周围冒“白气”，这“白气”是（ ）",
+      options:["A. 水蒸气","B. 小水珠","C. 小冰晶","D. 二氧化碳"],
+      answer:"B. 小水珠",
+      explanation:"水蒸气无色透明看不见；“白气”是空气中的水蒸气遇冷液化形成的小水珠。",
+      tip:"凡是看到的“白气”“白雾”，都是液态小水滴，不是水蒸气。" },
+    { type:"fill", category:"物态变化", level:"常考", source:"第3章 吸放热",
+      prompt:"在物态变化中，吸热的有熔化、________和升华；放热的有凝固、液化和________。",
+      answers:["汽化","凝华"],
+      explanation:"吸热：熔化、汽化、升华；放热：凝固、液化、凝华。可记“熔汽升吸热，凝液凝放热”。",
+      tip:"判断吸放热：由固态到液态、气态的过程吸热；反向放热。" },
+    { type:"fill", category:"物态变化", level:"思维", source:"第3章 水的沸腾",
+      prompt:"水沸腾时继续吸热，温度________；液体的沸点随液面上方气压减小而________（选填“升高”或“降低”）。",
+      answers:["保持不变","降低"],
+      explanation:"沸腾的特点是吸热但温度不变；气压越低，沸点越低，所以高原上水的沸点低于 100 ℃。",
+      tip:"沸点与气压有关：气压增大，沸点升高；高压锅就是利用这一原理。" },
+
+    /* ========== 第四章 光现象 ========== */
+    { type:"choice", category:"光现象", level:"基础", source:"第4章 光的直线传播",
+      prompt:"下列现象中，能用光的直线传播解释的是（ ）",
+      options:["A. 水中倒影","B. 小孔成像","C. 筷子在水中“弯折”","D. 海市蜃楼"],
+      answer:"B. 小孔成像",
+      explanation:"小孔成像、影子、日食月食都说明光在同种均匀介质中沿直线传播；A 是反射，C、D 是折射。",
+      tip:"小孔成的是倒立的实像，像的形状与孔的形状无关。" },
+    { type:"choice", category:"光现象", level:"常考", source:"第4章 光速与光年",
+      prompt:"关于光，下列说法正确的是（ ）",
+      options:["A. 光在任何介质中速度都是 3×10⁸ m/s","B. 光年是时间单位","C. 光在真空中的传播速度约为 3×10⁸ m/s","D. 光不能在真空中传播"],
+      answer:"C. 光在真空中的传播速度约为 3×10⁸ m/s",
+      explanation:"光在真空中速度最大，约 3×10⁸ m/s，在其他介质中更慢；光年是长度单位。",
+      tip:"光年是光在一年中传播的距离，是长度单位，不是时间单位。" },
+    { type:"choice", category:"光现象", level:"易错", source:"第4章 反射定律",
+      prompt:"一束光与平面镜成 30° 角射到镜面上，则反射角为（ ）",
+      options:["A. 30°","B. 60°","C. 90°","D. 120°"],
+      answer:"B. 60°",
+      explanation:"入射角是入射光线与法线的夹角，等于 90°−30°=60°；反射角等于入射角，也是 60°。",
+      formula:"反射角 = 入射角",
+      tip:"入射角、反射角都是与法线的夹角，不是与镜面的夹角。" },
+    { type:"choice", category:"光现象", level:"常考", source:"第4章 平面镜成像",
+      prompt:"关于平面镜成像，下列说法正确的是（ ）",
+      options:["A. 成的是实像","B. 像比物体小","C. 像与物体关于镜面对称","D. 物体离镜子越远，像越小"],
+      answer:"C. 像与物体关于镜面对称",
+      explanation:"平面镜成正立、等大的虚像，像与物到镜面距离相等、连线垂直镜面；像的大小始终与物体相等。",
+      tip:"人远离平面镜时感觉像变小，是视觉视角变化，实际像大小不变。" },
+    { type:"fill", category:"光现象", level:"常考", source:"第4章 反射角计算",
+      prompt:"入射光线与镜面的夹角为 30°，则入射角为 ________°，反射光线与入射光线的夹角为 ________°。",
+      answers:["60","120"],
+      explanation:"入射角=90°−30°=60°，反射角也为 60°，入射光线与反射光线夹角为 60°+60°=120°。",
+      formula:"反射角 = 入射角",
+      tip:"两线夹角等于入射角的 2 倍。" },
+    { type:"choice", category:"光现象", level:"思维", source:"第4章 光的折射",
+      prompt:"站在岸边看池水，感觉池水比实际更浅，这是由于（ ）",
+      options:["A. 光的反射","B. 光的折射","C. 光的直线传播","D. 光的色散"],
+      answer:"B. 光的折射",
+      explanation:"池底反射的光从水斜射入空气时发生折射，人眼逆着折射光看去，看到的是变浅的虚像。",
+      tip:"水中物体看起来变浅、筷子弯折、海市蜃楼都属于光的折射。" },
+
+    /* ========== 第五章 透镜及其应用 ========== */
+    { type:"choice", category:"透镜及其应用", level:"基础", source:"第5章 透镜对光的作用",
+      prompt:"下列透镜中，对光有会聚作用的是（ ）",
+      options:["A. 凸透镜","B. 凹透镜","C. 平面镜","D. 凸面镜"],
+      answer:"A. 凸透镜",
+      explanation:"凸透镜对光有会聚作用，凹透镜对光有发散作用；平面镜不改变光的会聚或发散性质。",
+      tip:"凸透镜中间厚边缘薄，凹透镜中间薄边缘厚。" },
+    { type:"choice", category:"透镜及其应用", level:"常考", source:"第5章 成像规律",
+      prompt:"物体放在凸透镜前 25 cm 处，透镜焦距为 10 cm，所成的像是（ ）",
+      options:["A. 倒立、缩小的实像","B. 倒立、放大的实像","C. 正立、放大的虚像","D. 正立、缩小的实像"],
+      answer:"A. 倒立、缩小的实像",
+      explanation:"u=25 cm>2f=20 cm，成倒立、缩小的实像，这是照相机的原理。",
+      formula:"u>2f：倒立、缩小、实像（照相机）",
+      tip:"一倍焦距分虚实，二倍焦距分大小。" },
+    { type:"choice", category:"透镜及其应用", level:"易错", source:"第5章 实像与虚像",
+      prompt:"关于凸透镜成像，下列说法正确的是（ ）",
+      options:["A. 实像一定是正立的","B. 虚像能呈现在光屏上","C. 实像能呈现在光屏上，虚像不能","D. 虚像一定是缩小的"],
+      answer:"C. 实像能呈现在光屏上，虚像不能",
+      explanation:"实像由实际光线会聚而成，可用光屏承接；虚像不能用光屏承接，凸透镜成的虚像是正立放大的。",
+      tip:"成实像时，物近像远像变大；成虚像时规律不同。" },
+    { type:"fill", category:"透镜及其应用", level:"常考", source:"第5章 投影仪",
+      prompt:"凸透镜焦距为 10 cm，把物体放在距透镜 15 cm 处，成倒立、________（选填“放大”或“缩小”）的________（选填“实”或“虚”）像，这是________的原理。",
+      answers:["放大","实","投影仪"],
+      explanation:"f<u<2f（10<15<20），成倒立、放大的实像，应用于投影仪（幻灯机）。",
+      formula:"f<u<2f：倒立、放大、实像（投影仪）",
+      tip:"u<f 时成正立、放大的虚像，应用是放大镜。" },
+    { type:"choice", category:"透镜及其应用", level:"常考", source:"第5章 眼睛与眼镜",
+      prompt:"近视眼需要配戴的矫正镜片是（ ）",
+      options:["A. 凸透镜","B. 凹透镜","C. 平面镜","D. 凹面镜"],
+      answer:"B. 凹透镜",
+      explanation:"近视眼的像成在视网膜前方，凹透镜对光有发散作用，使像后移到视网膜上；远视眼用凸透镜矫正。",
+      tip:"近凹远凸：近视戴凹透镜，远视戴凸透镜。" },
+    { type:"fill", category:"透镜及其应用", level:"思维", source:"第5章 成像调节",
+      prompt:"用照相机拍照时，要使像变大，应让照相机________（选填“靠近”或“远离”）被拍物体，同时将镜头向________（选填“前伸”或“后缩”）。",
+      answers:["靠近","前伸"],
+      explanation:"成实像时“物近像远像变大”：减小物距（靠近物体），同时增大像距（镜头前伸）。",
+      tip:"照相机调像：物近、像远、像变大；镜头前伸是增大像距。" },
+
+    /* ========== 第六章 质量与密度 ========== */
+    { type:"choice", category:"质量与密度", level:"基础", source:"第6章 质量",
+      prompt:"关于质量，下列说法正确的是（ ）",
+      options:["A. 一块冰熔化成水，质量变小","B. 把铁块压成铁片，质量不变","C. 宇航员到月球后质量变小","D. 质量随物体位置改变而改变"],
+      answer:"B. 把铁块压成铁片，质量不变",
+      explanation:"质量是物体所含物质的多少，不随形状、状态、位置和温度改变。",
+      tip:"质量是物体本身的属性；重力才会随位置（如月球）变化。" },
+    { type:"choice", category:"质量与密度", level:"常考", source:"第6章 天平使用",
+      prompt:"用天平测物体质量时，下列操作正确的是（ ）",
+      options:["A. 用手直接拿砝码","B. 左盘放砝码、右盘放物体","C. 称量过程中调节平衡螺母","D. 物体放左盘，砝码放右盘，用镊子夹取砝码"],
+      answer:"D. 物体放左盘，砝码放右盘，用镊子夹取砝码",
+      explanation:"天平应“左物右码”，砝码用镊子夹取防止锈蚀；称量过程中不能再调平衡螺母，应移动游码。",
+      tip:"称量前调平衡螺母使横梁平衡；称量中只能加减砝码、移动游码。" },
+    { type:"choice", category:"质量与密度", level:"易错", source:"第6章 密度概念",
+      prompt:"关于密度，下列说法正确的是（ ）",
+      options:["A. 物质的密度与质量成正比","B. 物质的密度与体积成反比","C. 同种物质的密度一般相同，与质量、体积无关","D. 一块铁切掉一半，密度减半"],
+      answer:"C. 同种物质的密度一般相同，与质量、体积无关",
+      explanation:"密度是物质的一种特性，同种物质密度一般相同；质量和体积同时减半，比值不变。",
+      formula:"ρ = m / V",
+      tip:"密度由物质种类和状态决定，不能说密度与质量成正比、与体积成反比。" },
+    { type:"fill", category:"质量与密度", level:"常考", source:"第6章 单位换算",
+      prompt:"水的密度是 1.0×10³ kg/m³，合 ________ g/cm³；1 g/cm³ = ________ kg/m³。",
+      answers:["1","1000"],
+      explanation:"1 g/cm³=1000 kg/m³，所以 1.0×10³ kg/m³=1 g/cm³。",
+      formula:"1 g/cm³ = 1×10³ kg/m³",
+      tip:"密度单位换算：g/cm³ 换 kg/m³ 乘 10³。" },
+    { type:"fill", category:"质量与密度", level:"常考", source:"第6章 密度计算",
+      prompt:"体积为 2 m³ 的水，质量是 ________ kg（ρ水=1.0×10³ kg/m³）。",
+      answer:"2000",
+      explanation:"m=ρV=1.0×10³×2=2000 kg。",
+      formula:"m = ρV",
+      tip:"计算时注意单位统一，体积用 m³、密度用 kg/m³，质量即为 kg。" },
+    { type:"choice", category:"质量与密度", level:"思维", source:"第6章 测密度",
+      prompt:"用天平和量筒测一小块矿石的密度，正确的操作顺序是（ ）",
+      options:["A. 先用量筒测体积，再用天平测质量","B. 先用天平测质量，再用量筒排水法测体积","C. 先测体积再测质量，结果更准确","D. 顺序不影响结果"],
+      answer:"B. 先用天平测质量，再用量筒排水法测体积",
+      explanation:"若先测体积，矿石沾水后再测质量会偏大，导致密度偏大；应先测质量，再用排水法测体积。",
+      formula:"ρ = m / V",
+      tip:"测固体密度一般“先质量后体积”，避免沾水使质量测量偏大。" },
+
+    /* ===== 计算题 · 第一章 机械运动 ===== */
+    { type:"fill", kind:"计算题", category:"机械运动", level:"常考", source:"第1章 计算题·火车过隧道",
+      prompt:"一列长 150 m 的火车以 72 km/h 的速度匀速通过一座长 450 m 的隧道。火车完全通过隧道行驶的路程是 ________ m，速度合 ________ m/s，所需时间为 ________ s。",
+      answers:["600","20","30"],
+      explanation:"72 km/h = 72÷3.6 = 20 m/s；“完全通过”的路程等于车长加隧道长：s=150+450=600 m；t=s/v=600÷20=30 s。",
+      formula:"s = L车 + L隧；v = s/t；1 m/s = 3.6 km/h",
+      tip:"“完全通过/完全过桥”的路程要加上车身长；单位不统一时先换算。" },
+    { type:"fill", kind:"计算题", category:"机械运动", level:"思维", source:"第1章 计算题·前一半时间",
+      prompt:"某同学沿直线运动，前一半时间速度为 4 m/s，后一半时间速度为 6 m/s，则全程的平均速度为 ________ m/s。",
+      answers:["5"],
+      explanation:"设总时间为 2t，则总路程 s=4t+6t=10t，平均速度 v̄=s总/t总=10t÷2t=5 m/s。",
+      formula:"v̄ = s总 / t总",
+      tip:"“前一半时间”均分时间，结果是两速度的平均；若为“前一半路程”，则要用总路程除以总时间，结果不同。" },
+    { type:"fill", kind:"实验探究", category:"机械运动", level:"常考", source:"第1章 实验探究·测平均速度",
+      prompt:"在“测量物体运动的平均速度”实验中：（1）需要的测量工具是 ________ 和秒表；（2）斜面应保持较 ________（选填“大”或“小”）的坡度，使小车运动较慢、便于测量时间；（3）小车下滑时，下半段的平均速度比上半段 ________（选填“大”或“小”）。",
+      answers:["刻度尺","小","大"],
+      explanation:"用刻度尺测路程、秒表测时间，由 v=s/t 求平均速度；坡度小则速度变化慢、时间长，计时误差小；小车加速下滑，下半段速度更大。",
+      formula:"v = s / t",
+      tip:"金属片用于准确定位和计时；若小车过了起点才开始计时，测得时间偏小，平均速度偏大。" },
+
+    /* ===== 计算题 / 实验 · 第二章 声现象 ===== */
+    { type:"fill", kind:"计算题", category:"声现象", level:"思维", source:"第2章 计算题·汽车鸣笛回声",
+      prompt:"一辆汽车以 20 m/s 的速度匀速驶向山崖，在距山崖某处鸣笛，经过 2 s 听到回声（声速取 340 m/s）。鸣笛后 2 s 内声音传播的路程是 ________ m；鸣笛时汽车距山崖 ________ m；听到回声时汽车距山崖 ________ m。",
+      answers:["680","360","320"],
+      explanation:"声音路程 s声=340×2=680 m；2 s 内汽车前进 20×2=40 m。设鸣笛时距山崖 s，则声音往返路程为 2s−40=680，解得 s=360 m；听到回声时车又前进 40 m，距山崖 360−40=320 m。",
+      formula:"s声 = v声t；2s = v声t + v车t",
+      tip:"汽车在运动，回声路程不是简单的 2s，要减去汽车前进的距离。" },
+    { type:"fill", kind:"计算题", category:"声现象", level:"基础", source:"第2章 计算题·回声测距",
+      prompt:"人站在山崖前喊话，经过 0.4 s 听到回声，声速取 340 m/s，则人到山崖的距离是 ________ m。",
+      answers:["68"],
+      explanation:"回声走的是往返路程，s=vt/2=340×0.4÷2=68 m。",
+      formula:"s = vt / 2",
+      tip:"回声测距的时间是往返总时间，务必除以 2。" },
+    { type:"fill", kind:"实验探究", category:"声现象", level:"常考", source:"第2章 实验探究·真空不能传声",
+      prompt:"把正在响铃的闹钟放在玻璃罩内，逐渐抽出罩内空气，听到的铃声逐渐变 ________；由此推理：________ 不能传声。该实验采用的研究方法是 ________ 法。",
+      answers:["小","真空","科学推理"],
+      explanation:"空气越稀薄，传声越弱；由于无法真正抽成绝对真空，在实验现象基础上推理得出真空不能传声，这种方法叫科学推理（理想实验）法。",
+      formula:"声音的传播需要介质",
+      tip:"真空不能传声，但光和电磁波可以在真空中传播。" },
+    { type:"fill", kind:"实验探究", category:"声现象", level:"易错", source:"第2章 实验探究·音调与频率",
+      prompt:"用钢尺探究音调与频率的关系：改变钢尺伸出桌面的长度，用同样大小的力拨动。钢尺伸出越长，振动越 ________（选填“快”或“慢”），频率越 ________，音调越 ________。",
+      answers:["慢","低","低"],
+      explanation:"伸出越长，钢尺质量越大、振动越慢，频率越低，音调越低；用同样大小的力是为了控制响度相同。",
+      formula:"音调由频率决定；频率越高，音调越高",
+      tip:"拨动力度影响响度，探究音调时要控制力度相同（控制变量法）。" },
+
+    /* ===== 计算题 / 实验 · 第三章 物态变化 ===== */
+    { type:"fill", kind:"计算题", category:"物态变化", level:"思维", source:"第3章 计算题·不准的温度计",
+      prompt:"一支刻度均匀但读数不准的温度计，在标准大气压下测冰水混合物示数为 4 ℃，测沸水示数为 94 ℃。若用它测某液体，示数为 31 ℃，则液体的实际温度是 ________ ℃。",
+      answers:["30"],
+      explanation:"该温度计 94−4=90 格对应实际 100 ℃，每格代表 100/90 ℃；示数 31 ℃ 比 4 ℃ 多 27 格，实际温度=27×100/90=30 ℃。",
+      formula:"t实 = (t示 − 4) × 100 / (94 − 4)",
+      tip:"先求每一小格代表的实际温度，再数示数与起点相差的格数。" },
+    { type:"fill", kind:"实验探究", category:"物态变化", level:"常考", source:"第3章 实验探究·水的沸腾",
+      prompt:"在“探究水沸腾时温度变化的特点”实验中：（1）水沸腾时，水中气泡上升过程中逐渐变 ________（选填“大”或“小”）；（2）水沸腾时继续吸热，温度 ________；（3）若测得沸点为 98 ℃，说明当时气压 ________（选填“高于”“等于”或“低于”）标准大气压。",
+      answers:["大","保持不变","低于"],
+      explanation:"沸腾时整杯水温度相同，气泡上升时水压减小、不断有水汽化进入气泡，气泡变大；沸腾吸热但温度不变；气压越低沸点越低，98 ℃<100 ℃，说明气压低于标准大气压。",
+      formula:"沸腾特点：吸热、温度不变；气压越低，沸点越低",
+      tip:"缩短加热时间可减少水的质量、提高初温或给烧杯加盖；沸腾前气泡上升时变小。" },
+    { type:"fill", kind:"实验探究", category:"物态变化", level:"常考", source:"第3章 实验探究·晶体熔化",
+      prompt:"在“探究海波熔化特点”实验中，采用水浴法加热的好处是使海波 ________；海波熔化过程中吸热但温度 ________，此时海波处于 ________ 状态。",
+      answers:["受热均匀","保持不变","固液共存"],
+      explanation:"水浴法使被加热物质受热均匀、温度变化较慢，便于记录；晶体熔化时吸热但温度保持不变；熔化过程中既有未熔化的固态海波，又有熔化形成的液态海波，为固液共存态。",
+      formula:"晶体熔化：吸热、温度不变（有固定熔点）",
+      tip:"晶体熔化图像有一段水平线段，对应熔点；非晶体没有固定熔点。" },
+
+    /* ===== 计算题 / 实验 · 第四章 光现象 ===== */
+    { type:"fill", kind:"计算题", category:"光现象", level:"思维", source:"第4章 计算题·光速与地月距离",
+      prompt:"光在真空中的传播速度约为 3×10⁸ m/s。若从地球发出的激光到达月球并返回地球共约 2.56 s，则地月之间的距离约为 ________ m（可用科学计数法表示）。",
+      answers:["3.84×10^8"],
+      explanation:"激光走的是往返路程，s=vt/2=3×10⁸×2.56÷2=3.84×10⁸ m。",
+      formula:"s = vt / 2",
+      tip:"往返时间要除以 2；答案写 3.84×10^8、3.84e8 或 384000000 均可。" },
+    { type:"fill", kind:"实验探究", category:"光现象", level:"常考", source:"第4章 实验探究·平面镜成像",
+      prompt:"在“探究平面镜成像特点”实验中：（1）用玻璃板代替平面镜，是为了便于确定像的 ________；（2）选用两支完全相同的蜡烛，是为了比较像与物的 ________ 关系；（3）移去后面的蜡烛，在其位置放一张光屏，光屏上 ________（选填“能”或“不能”）承接到像，说明平面镜成的是 ________ 像。",
+      answers:["位置","大小","不能","虚"],
+      explanation:"玻璃板透明，能看到镜后，便于确定像的位置；两支相同蜡烛便于比较像与物的大小；虚像不能在光屏上呈现。",
+      formula:"像与物大小相等、像距等于物距、连线与镜面垂直（关于镜面对称）",
+      tip:"实验应在较暗环境进行；玻璃板要与桌面垂直，否则像与物无法重合。" },
+
+    /* ===== 计算题 / 实验 · 第五章 透镜及其应用 ===== */
+    { type:"fill", kind:"计算题", category:"透镜及其应用", level:"常考", source:"第5章 计算题·凸透镜成像规律",
+      prompt:"凸透镜焦距为 10 cm。（1）当物体距透镜 15 cm 时，成倒立、放大的 ________ 像，这一原理应用于 ________；（2）当物体距透镜 25 cm 时，成倒立、缩小的实像，像距在 ________ cm 到 20 cm 之间。",
+      answers:["实","投影仪","10"],
+      explanation:"f=10 cm，u=15 cm 满足 f<u<2f，成倒立放大的实像，应用于投影仪；u=25 cm>2f，成倒立缩小实像，此时 f<v<2f，即 10 cm<v<20 cm，应用于照相机。",
+      formula:"f<u<2f：倒立放大实像；u>2f：倒立缩小实像",
+      tip:"一倍焦距分虚实，二倍焦距分大小；成实像时物近像远像变大。" },
+    { type:"fill", kind:"计算题", category:"透镜及其应用", level:"思维", source:"第5章 计算题·由成像求焦距范围",
+      prompt:"物体距凸透镜 12 cm 时成倒立放大的实像，距透镜 8 cm 时成正立放大的虚像，则该凸透镜焦距 f 的范围是 ________ cm < f < ________ cm。",
+      answers:["8","12"],
+      explanation:"u=12 cm 成放大实像，故 f<12<2f，得 6<f<12；u=8 cm 成虚像，故 8<f；综合得 8<f<12。",
+      formula:"成放大实像：f<u<2f；成虚像：u<f",
+      tip:"把两个条件分别转化为关于 f 的不等式，再取公共范围。" },
+    { type:"fill", kind:"实验探究", category:"透镜及其应用", level:"易错", source:"第5章 实验探究·凸透镜成像",
+      prompt:"在“探究凸透镜成像规律”实验中：（1）应使烛焰、凸透镜、光屏的中心大致在 ________，使像成在光屏中央；（2）蜡烛燃烧变短后，像会向 ________（选填“上”或“下”）移动；（3）用不透明纸遮住透镜的一半，光屏上的像 ________（选填“完整”或“不完整”），只是亮度变暗。",
+      answers:["同一高度","上","完整"],
+      explanation:"三心同高才能使像落在光屏中央；蜡烛变短，像向上移动，可将光屏上移或蜡烛上移；遮住一半透镜，另一半仍能折射成像，像依然完整，只是透过的光减少、亮度变暗。",
+      formula:"u>f 成实像，u<f 成虚像",
+      tip:"光屏上找不到像，可能是三心不等高、物距小于焦距成虚像，或像距太大超出光具座。" },
+
+    /* ===== 计算题 / 实验 · 第六章 质量与密度 ===== */
+    { type:"fill", kind:"计算题", category:"质量与密度", level:"思维", source:"第6章 计算题·空心问题",
+      prompt:"一个体积为 50 cm³、质量为 178 g 的铜球（铜的密度为 8.9 g/cm³）。铜球中铜的体积为 ________ cm³，由此判断该球是 ________（选填“空心”或“实心”）的，空心部分体积为 ________ cm³；若在空心部分注满水，球的总质量为 ________ g。",
+      answers:["20","空心","30","208"],
+      explanation:"铜的体积 V铜=m/ρ=178÷8.9=20 cm³，小于球的总体积 50 cm³，故为空心；空心体积 V空=50−20=30 cm³；注满水的质量 m水=1×30=30 g，总质量=178+30=208 g。",
+      formula:"ρ=m/V；V=m/ρ；m=ρV",
+      tip:"判断空心可比较体积、质量或密度；注满液体后总质量等于原质量加液体质量。" },
+    { type:"fill", kind:"计算题", category:"质量与密度", level:"常考", source:"第6章 计算题·等容积求液体密度",
+      prompt:"一个空瓶质量为 20 g，装满水后总质量为 70 g，装满某种液体后总质量为 60 g。则瓶子的容积为 ________ cm³，该液体的密度为 ________ g/cm³（水的密度取 1 g/cm³）。",
+      answers:["50","0.8"],
+      explanation:"水的质量=70−20=50 g，瓶子容积 V=m水/ρ水=50 cm³；液体质量=60−20=40 g，ρ液=40÷50=0.8 g/cm³。",
+      formula:"V容 = m水/ρ水；ρ液 = m液/V容",
+      tip:"同一瓶子装满不同液体时，液体体积都等于瓶子容积。" },
+    { type:"fill", kind:"实验探究", category:"质量与密度", level:"常考", source:"第6章 实验探究·测固体密度",
+      prompt:"用天平和量筒测一小块矿石的密度：（1）调节天平平衡时指针偏左，应将平衡螺母向 ________ 调；（2）应先测矿石的 ________，再用量筒和水测体积，否则矿石沾水会使测得的密度偏 ________；（3）若矿石质量为 52 g、体积为 20 cm³，则密度为 ________ g/cm³。",
+      answers:["右","质量","大","2.6"],
+      explanation:"指针偏左说明左侧偏重，平衡螺母向右调；先测质量可避免矿石沾水后质量偏大；ρ=m/V=52÷20=2.6 g/cm³。",
+      formula:"ρ = m / V",
+      tip:"量筒读数时视线与凹液面最低处相平；1 g/cm³=1×10³ kg/m³。" },
+    { type:"fill", kind:"实验探究", category:"质量与密度", level:"易错", source:"第6章 实验探究·测液体密度",
+      prompt:"测量盐水密度时：（1）先用天平测出烧杯和盐水的总质量 m₁，再将一部分盐水倒入量筒读出体积 V，最后测出烧杯和剩余盐水的质量 m₂，则倒入量筒中盐水的质量为 ________；（2）盐水密度表达式为 ρ=________（用 m₁、m₂、V 表示）；（3）若先测空烧杯质量、再测烧杯和盐水总质量，然后将盐水全部倒入量筒，由于烧杯壁残留盐水，测得的密度会偏 ________。",
+      answers:["m1-m2","(m1-m2)/V","大"],
+      explanation:"倒出盐水的质量为 m₁−m₂，密度 ρ=(m₁−m₂)/V；若全部倒入，烧杯壁残留使量筒中测得的体积偏小，而质量按全部计算，密度偏大。",
+      formula:"ρ = (m₁ − m₂) / V",
+      tip:"“剩余法”让质量与体积对应同一份倒出的液体，可减小烧杯残留带来的误差。" }
+  ]
+};
+
+let voiceEnabled = true;
+let stars = 0, playScore = 0;
+const $ = id => document.getElementById(id);
+
+const enAudio = new Audio(); enAudio.preload = "auto";
+const cnAudio = new Audio(); cnAudio.preload = "auto";
+const abcAudio = new Audio(); abcAudio.preload = "auto";
+let cachedVoices = [];
+
+function refreshVoices() {
+  if (!("speechSynthesis" in window)) return;
+  try { cachedVoices = speechSynthesis.getVoices() || []; } catch {}
+}
+refreshVoices();
+if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = refreshVoices;
+
+function unlockAllAudio() {
+  try {
+    const silent = "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA";
+    enAudio.src = silent; enAudio.play().catch(()=>{});
+    cnAudio.src = silent; cnAudio.play().catch(()=>{});
+    abcAudio.src = silent; abcAudio.play().catch(()=>{});
+  } catch {}
+}
+
+const praiseSources = {
+  "非常棒！": ["https://dict.youdao.com/dictvoice?audio=非常棒&le=zh","https://fanyi.baidu.com/gettts?lan=zh&text=非常棒&spd=5&source=web"],
+  "太厉害了！": ["https://dict.youdao.com/dictvoice?audio=太厉害了&le=zh","https://fanyi.baidu.com/gettts?lan=zh&text=太厉害了&spd=5&source=web"],
+  "答对啦！": ["https://dict.youdao.com/dictvoice?audio=答对啦&le=zh","https://fanyi.baidu.com/gettts?lan=zh&text=答对啦&spd=5&source=web"],
+  "真聪明！": ["https://dict.youdao.com/dictvoice?audio=真聪明&le=zh","https://fanyi.baidu.com/gettts?lan=zh&text=真聪明&spd=5&source=web"],
+  "完美！": ["https://dict.youdao.com/dictvoice?audio=完美&le=zh","https://fanyi.baidu.com/gettts?lan=zh&text=完美&spd=5&source=web"],
+  "继续加油！": ["https://dict.youdao.com/dictvoice?audio=继续加油&le=zh","https://fanyi.baidu.com/gettts?lan=zh&text=继续加油&spd=5&source=web"],
+  "没关系，看看解析哦": ["https://dict.youdao.com/dictvoice?audio=没关系，看看解析哦&le=zh","https://fanyi.baidu.com/gettts?lan=zh&text=没关系，看看解析哦&spd=5&source=web"],
+  "太棒了，练习完成！": ["https://dict.youdao.com/dictvoice?audio=太棒了，练习完成&le=zh","https://fanyi.baidu.com/gettts?lan=zh&text=太棒了，练习完成&spd=5&source=web"]
+};
+
+function playPraiseSound(text) {
+  if (!voiceEnabled || !text) return;
+  try { cnAudio.pause(); cnAudio.currentTime = 0; } catch {}
+  const list = praiseSources[text] || [`https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&le=zh`];
+  let i = 0;
+  const tryNext = () => {
+    if (i >= list.length) return fallbackTTS(text);
+    const url = list[i++];
+    try {
+      cnAudio.src = url;
+      cnAudio.onerror = () => tryNext();
+      const p = cnAudio.play();
+      if (p && p.catch) p.catch(() => tryNext());
+    } catch { tryNext(); }
+  };
+  tryNext();
+}
+
+function fallbackTTS(text) {
+  if (!("speechSynthesis" in window)) return melodyPraise();
+  try {
+    refreshVoices(); speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    const zh = cachedVoices.find(v => v.lang && v.lang.includes("zh"));
+    if (zh) { u.voice = zh; u.lang = zh.lang; } else u.lang = "zh-CN";
+    u.rate = 1.05; u.pitch = 1.2;
+    u.onerror = () => melodyPraise();
+    speechSynthesis.speak(u);
+  } catch { melodyPraise(); }
+}
+
+function melodyPraise() {
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const notes = [523.25, 659.25, 783.99, 1046.5];
+    notes.forEach((f, idx) => {
+      const osc = ctx.createOscillator(), gain = ctx.createGain();
+      if (!osc || !gain) return;
+      osc.type = "triangle"; osc.frequency.value = f;
+      const t = ctx.currentTime + idx * 0.11;
+      gain.gain.setValueAtTime(0.001, t);
+      gain.gain.exponentialRampToValueAtTime(0.12, t + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+      osc.connect(gain); gain.connect(ctx.destination);
+      osc.start(t); osc.stop(t + 0.24);
+    });
+  } catch {}
+}
+
+function speakText(text, btn) {
+  if (!text) return;
+  // 含中文时一律走中文朗读引擎，避免英文发音源把中文读成乱码或无声
+  if (/[\u4e00-\u9fa5]/.test(text)) { speakZh(text, btn); return; }
+  const orig = btn ? (btn.dataset.orig || btn.textContent) : "";
+  if (btn) { btn.dataset.orig = orig; btn.textContent = "🔊 播放中..."; }
+  let done = false;
+  const finish = () => { if (!done) { done = true; if (btn) btn.textContent = btn.dataset.orig || "🔊 听发音"; } };
+
+  try { enAudio.pause(); enAudio.currentTime = 0; } catch {}
+  const sources = [
+    `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=1`,
+    `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=2`,
+    `https://fanyi.baidu.com/gettts?lan=uk&text=${encodeURIComponent(text)}&spd=3&source=web`
+  ];
+  let si = 0;
+  const tryAudio = () => {
+    if (done || si >= sources.length) return;
+    const url = sources[si++];
+    try {
+      enAudio.src = url;
+      enAudio.onended = finish;
+      enAudio.onerror = () => tryAudio();
+      const p = enAudio.play();
+      if (p && p.catch) p.catch(() => tryAudio());
+    } catch { tryAudio(); }
+  };
+  tryAudio();
+
+  let ttsStarted = false;
+  if ("speechSynthesis" in window) {
+    try {
+      refreshVoices();
+      const u = new SpeechSynthesisUtterance(text);
+      const gb = cachedVoices.find(v => v.lang && v.lang.startsWith("en-GB"));
+      const en = cachedVoices.find(v => v.lang && v.lang.startsWith("en"));
+      if (gb) { u.voice = gb; u.lang = "en-GB"; }
+      else if (en) { u.voice = en; u.lang = en.lang; }
+      else u.lang = "en-GB";
+      u.rate = 0.9; u.onstart = () => ttsStarted = true; u.onend = finish;
+      setTimeout(() => {
+        if (!done && !ttsStarted && enAudio.paused) {
+          try { speechSynthesis.speak(u); } catch {}
+        }
+      }, 800);
+    } catch {}
+  }
+  setTimeout(finish, 7000);
+}
+
+/* ================= 中文朗读引擎（知识精讲/现象/应用/公式） ================= */
+let zhAudio = null, zhToken = 0, zhActiveBtn = null, zhWatchdog = null;
+function zhClean(t) {
+  return String(t || "")
+    .replace(/×|✕/g, "乘").replace(/÷/g, "除以").replace(/=/g, "等于").replace(/≈/g, "约等于")
+    .replace(/≤/g, "小于等于").replace(/≥/g, "大于等于").replace(/≠/g, "不等于")
+    .replace(/²/g, "的平方").replace(/³/g, "的立方").replace(/⁴/g, "的四次方")
+    .replace(/₀/g, "零").replace(/₁/g, "一").replace(/₂/g, "二").replace(/₃/g, "三").replace(/₄/g, "四")
+    .replace(/₅/g, "五").replace(/₆/g, "六").replace(/₇/g, "七").replace(/₈/g, "八").replace(/₉/g, "九")
+    .replace(/ρ/g, "密度").replace(/μ/g, "微").replace(/℃/g, "摄氏度").replace(/°/g, "度")
+    .replace(/[（(]/g, "，").replace(/[）)]/g, "。")
+    .replace(/\s+/g, " ").trim();
+}
+function zhSplit(t) {
+  const m = String(t).match(/[^。！？；;]+[。！？；;]?/g);
+  if (!m) return [String(t)];
+  const out = [];
+  m.forEach(seg => {
+    seg = seg.trim(); if (!seg) return;
+    if (seg.length <= 120) { out.push(seg); return; }
+    const parts = seg.split(/[，,、]/);
+    let buf = "";
+    parts.forEach(p => { if ((buf + p).length > 120) { if (buf) out.push(buf); buf = p; } else buf += p; });
+    if (buf) out.push(buf);
+  });
+  return out;
+}
+function zhSetBtn(btn, on) {
+  if (!btn) return;
+  if (on) { btn.dataset._txt = btn.innerHTML; btn.innerHTML = "⏸ 停止"; btn.classList.add("speaking"); }
+  else { if (btn.dataset._txt) btn.innerHTML = btn.dataset._txt; btn.classList.remove("speaking"); }
+}
+function stopZh() {
+  zhToken++;
+  if (zhWatchdog) { clearTimeout(zhWatchdog); zhWatchdog = null; }
+  try { if ("speechSynthesis" in window) speechSynthesis.cancel(); } catch (e) {}
+  if (zhAudio) { try { zhAudio.pause(); zhAudio.currentTime = 0; } catch (e) {} }
+  if (zhActiveBtn) { zhSetBtn(zhActiveBtn, false); zhActiveBtn = null; }
+}
+function zhPickVoice() {
+  if (!("speechSynthesis" in window)) return null;
+  const vs = speechSynthesis.getVoices();
+  return vs.find(v => /zh[-_]CN/i.test(v.lang) && /xiaoxiao|ting|mei|yaoyao|female|hui/i.test(v.name))
+      || vs.find(v => /^zh/i.test(v.lang)) || null;
+}
+function zhTTSQueue(rest, token, done) {
+  if (!("speechSynthesis" in window)) { done(); return; }
+  try { speechSynthesis.cancel(); } catch (e) {}
+  let i = 0;
+  const next = () => {
+    if (token !== zhToken) return;
+    if (i >= rest.length) { done(); return; }
+    const u = new SpeechSynthesisUtterance(rest[i++]);
+    const v = zhPickVoice();
+    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "zh-CN";
+    u.rate = 0.98; u.pitch = 1;
+    u.onend = next; u.onerror = () => { i++; next(); };
+    speechSynthesis.speak(u);
+  };
+  next();
+}
+function speakZh(text, btn) {
+  if (!text) return;
+  if (btn && btn === zhActiveBtn) { stopZh(); return; }
+  stopZh();
+  const token = ++zhToken;
+  zhActiveBtn = btn || null;
+  zhSetBtn(btn, true);
+  const chunks = zhSplit(zhClean(text));
+  const done = () => { if (token === zhToken) { zhSetBtn(btn, false); zhActiveBtn = null; } };
+  if (!zhAudio) { zhAudio = new Audio(); zhAudio.preload = "auto"; }
+  let idx = 0;
+  const playChunk = () => {
+    if (token !== zhToken) return;
+    if (idx >= chunks.length) { done(); return; }
+    const seg = chunks[idx];
+    const enc = encodeURIComponent(seg);
+    const sources = [
+      `https://dict.youdao.com/dictvoice?audio=${enc}&le=zh`,
+      `https://fanyi.baidu.com/gettts?lan=zh&text=${enc}&spd=4&source=web`
+    ];
+    let si = 0, settled = false;
+    const nextSource = () => {
+      if (token !== zhToken) return;
+      if (si >= sources.length) { zhTTSQueue(chunks.slice(idx), token, done); return; }
+      const url = sources[si++];
+      const finish = () => { if (settled) return; settled = true; clearTimeout(zhWatchdog); idx++; playChunk(); };
+      zhWatchdog = setTimeout(() => { if (settled) return; settled = true; nextSource(); }, 8000);
+      zhAudio.onended = finish;
+      zhAudio.onerror = () => { if (settled) return; settled = true; clearTimeout(zhWatchdog); nextSource(); };
+      zhAudio.src = url;
+      const p = zhAudio.play();
+      if (p && p.catch) p.catch(() => { if (settled) return; settled = true; clearTimeout(zhWatchdog); nextSource(); });
+    };
+    nextSource();
+  };
+  playChunk();
+}
+
+function sfx(freq = 660, type = "sine", dur = 0.09) {
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = ctx.createOscillator(), gain = ctx.createGain();
+    if (!osc || !gain) return;
+    osc.type = type; osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.08, ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+    osc.connect(gain); osc.connect(ctx.destination);
+    osc.start(); osc.stop(ctx.currentTime + dur);
+  } catch {}
+}
+
+function burstParticles(x, y) {
+  const colors = ["#ff6b6b","#4ecdc4","#ffbe0b","#8338ec","#3a86ff"];
+  for (let i = 0; i < 18; i++) {
+    const p = document.createElement("div");
+    p.className = "particle";
+    p.style.background = colors[i % colors.length];
+    p.style.left = x + "px"; p.style.top = y + "px";
+    const ang = Math.random() * Math.PI * 2, dist = 50 + Math.random() * 70;
+    p.style.setProperty("--dx", Math.cos(ang) * dist + "px");
+    p.style.setProperty("--dy", Math.sin(ang) * dist + "px");
+    document.body.appendChild(p);
+    setTimeout(() => p.remove(), 720);
+  }
+}
+
+function showPraiseBubble(text) {
+  const b = $("praiseBubble");
+  b.textContent = text;
+  b.classList.add("show");
+  clearTimeout(b._timer);
+  b._timer = setTimeout(() => b.classList.remove("show"), 1200);
+}
+
+const praiseList = ["非常棒！", "太厉害了！", "答对啦！", "真聪明！", "完美！", "继续加油！"];
+function triggerPraise(isRight) {
+  if (isRight) {
+    const msg = praiseList[Math.floor(Math.random() * praiseList.length)];
+    showPraiseBubble(msg);
+    playPraiseSound(msg);
+  } else {
+    showPraiseBubble("没关系，再试试～");
+    playPraiseSound("没关系，看看解析哦");
+  }
+}
+
+function addStar(n = 1) { stars += n; $("starVal").textContent = `⭐ ${stars}`; }
+function addPlayScore(n = 10) { playScore += n; $("playScoreVal").textContent = `${playScore} 分`; }
+
+/* ================= 分区切换 ================= */
+function switchMainTab(name) {
+  const map = [
+    ["Play", "tabPlay", "playZone"],
+    ["Quiz", "tabQuiz", "quizZone"],
+    ["Wrong", "tabWrong", "wrongZone"]
+  ];
+  map.forEach(([key, tabId, zoneId]) => {
+    $(tabId).classList.toggle("active", key === name);
+    $(zoneId).classList.toggle("active", key === name);
+  });
+  if (name === "Wrong") renderWrongBook();
+}
+$("tabPlay").onclick = () => switchMainTab("Play");
+$("tabQuiz").onclick = () => switchMainTab("Quiz");
+$("tabWrong").onclick = () => switchMainTab("Wrong");
+
+document.querySelectorAll(".sub-tab").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".sub-tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    const type = btn.dataset.play;
+    document.querySelectorAll(".play-card").forEach(card => {
+      card.style.display = (card.id === "play-" + type) ? "flex" : "none";
+    });
+    if (type === "numbers") initNumberMatch();
+    if (type === "songs") renderSongList();
+    if (type === "spellgame") newSpellGame();
+    if (type === "knowledge") renderKnowledge();
+    if (type === "phenomena") renderPhenomena();
+    if (type === "experiments") renderExperiments();
+    if (type === "formulas") renderFormulas();
+    if (type === "apps") renderApps();
+  };
+});
+
+/* ================= 1. 字母认读 + 真实ABC儿歌动态字母 ================= */
+let abcHighlightTimer = null;
+let abcHighlightIdx = 0;
+let abcStepDuration = 1000;
+
+function renderLetters() {
+  const grid = $("lettersGrid"); grid.innerHTML = "";
+  alphabet.forEach(([L, word], idx) => {
+    const card = document.createElement("div");
+    card.className = "letter-card";
+    card.dataset.idx = idx;
+    card.innerHTML = `<div class="big">${L}${L.toLowerCase()}</div><div class="small">${word}</div>`;
+    card.onclick = () => {
+      unlockAllAudio();
+      card.classList.add("playing");
+      setTimeout(() => card.classList.remove("playing"), 700);
+      speakText(`${L}, ${word}`);
+      addStar(1); sfx(660, "triangle", 0.05);
+    };
+    grid.appendChild(card);
+  });
+}
+
+function clearAbcHighlight() {
+  if (abcHighlightTimer) { clearInterval(abcHighlightTimer); abcHighlightTimer = null; }
+  document.querySelectorAll(".letter-card").forEach(c => c.classList.remove("playing"));
+}
+
+let abcSyncRaf = null;
+
+function clearAbcHighlight() {
+  if (abcSyncRaf) { cancelAnimationFrame(abcSyncRaf); abcSyncRaf = null; }
+  if (abcHighlightTimer) { clearInterval(abcHighlightTimer); abcHighlightTimer = null; }
+  document.querySelectorAll(".letter-card").forEach(c => c.classList.remove("playing"));
+}
+
+function startAbcHighlight(totalDurationSec) {
+  clearAbcHighlight();
+  const cards = [...document.querySelectorAll(".letter-card")];
+  if (!cards.length) return;
+
+  // 根据秒表实测调整：
+  const INTRO_SEC = 0.58;   // 点击播放到开始唱 A 约 0.20秒
+  const BODY_SEC = 10.56;   // 从 A 唱到 Z 结束约 14.50 秒
+
+  let lastIdx = -1;
+  const sync = () => {
+    const t = abcAudio.currentTime;
+    cards.forEach(c => c.classList.remove("playing"));
+
+    if (t >= INTRO_SEC) {
+      const rel = (t - INTRO_SEC) % BODY_SEC;
+      const idx = Math.min(25, Math.floor((rel / BODY_SEC) * 26));
+      if (idx >= 0 && idx < cards.length) {
+        cards[idx].classList.add("playing");
+        if (idx !== lastIdx) {
+          cards[idx].scrollIntoView({ behavior: "smooth", block: "nearest" });
+          lastIdx = idx;
+        }
+      }
+    }
+
+    if (!abcAudio.paused && !abcAudio.ended) {
+      abcSyncRaf = requestAnimationFrame(sync);
+    }
+  };
+  abcSyncRaf = requestAnimationFrame(sync);
+}
+
+$("abcSongBtn").onclick = () => {
+  unlockAllAudio();
+  clearAbcHighlight();
+  try { enAudio.pause(); enAudio.currentTime = 0; } catch {}
+  if ("speechSynthesis" in window) { try { speechSynthesis.cancel(); } catch {} }
+
+  $("abcHint").textContent = "🎵播放歌曲时的字母动态只是展示歌曲动态效果⚠️ 正在播放真实 ABC 字母歌，字母卡片将随歌曲动态高亮...";
+  abcAudio.src = ABC_SONG_MP3;
+
+  let started = false;
+  abcAudio.onloadedmetadata = () => {
+    if (!started) {
+      started = true;
+      startAbcHighlight(abcAudio.duration);
+    }
+  };
+
+  abcAudio.onended = () => {
+    clearAbcHighlight();
+    addStar(3);
+    
+    $("abcHint").textContent = "播放歌曲时的字母动态只是展示歌曲动态效果⚠️👉点击任意字母卡听字母名 + 代表单词发音；点右上角可再听真实字母歌";
+  };
+
+  abcAudio.onerror = () => {
+    clearAbcHighlight();
+    $("abcHint").textContent = "⚠️ 在线字母歌加载失败，已切换为慢速逐字母示范";
+    // 兜底：慢速逐字母朗读（每 1 秒一个）
+    let idx = 0;
+    const cards = [...document.querySelectorAll(".letter-card")];
+    abcHighlightTimer = setInterval(() => {
+      cards.forEach(c => c.classList.remove("playing"));
+      if (idx >= cards.length) {
+        clearAbcHighlight();
+        $("abcHint").textContent = "播放歌曲时的字母动态只是展示歌曲动态效果⚠️👉点击任意字母卡听字母名 + 代表单词发音；点右上角可再听真实字母歌";
+        return;
+      }
+      cards[idx].classList.add("playing");
+      speakText(cards[idx].querySelector(".big").textContent[0]);
+      idx++;
+    }, 1000);
+  };
+
+  const p = abcAudio.play();
+  if (p && p.catch) {
+    p.catch(() => {
+      $("abcHint").textContent = "👉 请再点一次「🎵 唱ABC歌」开始播放（浏览器拦截了自动播放）";
+    });
+  }
+
+  // 0.9 秒后若还未触发 metadata，也先启动动态高亮（默认1秒/字母）
+  setTimeout(() => {
+    if (!started && !abcAudio.paused) {
+      started = true;
+      startAbcHighlight(abcAudio.duration || 0);
+    }
+  }, 900);
+};
+
+/* ================= 2. 数字配对 ================= */
+let matchSelected = null, matchPairs = [];
+function initNumberMatch() {
+  matchSelected = null;
+  const pool = [...numberPairs].sort(() => Math.random() - 0.5).slice(0, 6);
+  matchPairs = pool.map(([num, en]) => ({ num, en, matched: false }));
+  const left = $("matchLeft"), right = $("matchRight");
+  left.innerHTML = ""; right.innerHTML = "";
+  const shuffledEn = [...matchPairs].sort(() => Math.random() - 0.5);
+
+  matchPairs.forEach(p => {
+    const b = document.createElement("button");
+    b.className = "match-btn"; b.textContent = `${p.num}（中文数字）`; b.dataset.en = p.en;
+    b.onclick = () => {
+      unlockAllAudio(); sfx(520, "triangle", 0.05);
+      document.querySelectorAll("#matchLeft .match-btn").forEach(x => x.classList.remove("selected"));
+      b.classList.add("selected"); matchSelected = p;
+    };
+    left.appendChild(b);
+  });
+
+  shuffledEn.forEach(p => {
+    const b = document.createElement("button");
+    b.className = "match-btn"; b.textContent = p.en; b.dataset.en = p.en;
+    b.onclick = () => {
+      unlockAllAudio(); speakText(p.en);
+      if (!matchSelected) { showPraiseBubble("先点左边数字哦"); return; }
+      if (matchSelected.en === p.en) {
+        b.classList.add("matched");
+        document.querySelectorAll("#matchLeft .match-btn").forEach(x => {
+          if (x.dataset.en === p.en) x.classList.add("matched");
+        });
+        matchSelected = null; addStar(2); addPlayScore(10);
+        sfx(880, "sine", 0.1); triggerPraise(true);
+        if ([...document.querySelectorAll("#matchRight .match-btn")].every(x => x.classList.contains("matched"))) {
+          setTimeout(() => showPraiseBubble("全部配对成功！🎉"), 500);
+        }
+      } else {
+        b.classList.add("wrong"); sfx(200, "sawtooth", 0.14);
+        showPraiseBubble("再想一想～");
+        setTimeout(() => b.classList.remove("wrong"), 350);
+      }
+    };
+    right.appendChild(b);
+  });
+}
+$("newMatchBtn").onclick = initNumberMatch;
+
+/* ================= 3. 儿歌视频（B站BV/直链/TXT列表完整保留） ================= */
+const videoWrap = $("videoWrap");
+const videoPlaceholder = $("videoPlaceholder");
+
+function extractBiliInfo(input) {
+  if (!input) return null;
+  const m = input.match(/BV[0-9A-Za-z]{10}/);
+  if (!m) return null;
+  const pMatch = input.match(/[?&](?:p|page)=(\d+)/i);
+  return { bvid: m[0], page: pMatch ? pMatch[1] : "1" };
+}
+
+function parseSongSource(text, filename = "") {
+  const trimmed = text.trim();
+  if (!trimmed) return [];
+  if (filename.endsWith(".json") || trimmed.startsWith("{") || trimmed.startsWith("[")) {
+    try {
+      const data = JSON.parse(trimmed);
+      const arr = Array.isArray(data) ? data : (data.songs || data.list || []);
+      return arr.map(item => ({
+        title: item.title || item.name || "未命名儿歌",
+        url: item.url || item.videoUrl || item.bvid || item.src || ""
+      })).filter(x => x.url);
+    } catch {}
+  }
+  if (trimmed.includes("#EXTINF")) {
+    const lines = trimmed.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+    const list = [];
+    for (let i = 0; i < lines.length; i++) {
+      if (lines[i].startsWith("#EXTINF")) {
+        const title = lines[i].split(",").slice(1).join(",").trim() || "未命名";
+        const next = lines[i + 1];
+        if (next && !next.startsWith("#")) { list.push({ title, url: next }); i++; }
+      }
+    }
+    return list;
+  }
+  return trimmed.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(line => {
+    const idx = line.indexOf(",");
+    if (idx === -1) return null;
+    return { title: line.slice(0, idx).trim(), url: line.slice(idx + 1).trim() };
+  }).filter(Boolean);
+}
+
+function renderSongList() {
+  const box = $("songBox"); box.innerHTML = "";
+  if (!songList.length) {
+    box.innerHTML = `<div style="font-size:12px;color:var(--muted);padding:6px">暂无儿歌，请点「📚 内置基础儿歌」或导入外部源</div>`;
+    return;
+  }
+  songList.forEach((song, i) => {
+    const div = document.createElement("div");
+    div.className = "song-line" + (i === currentSongIdx ? " playing" : "");
+    const tag = extractBiliInfo(song.url) ? "B站" : "直链";
+    div.innerHTML = `<span>🎬 ${esc(song.title)}</span><small>${tag} · ${i + 1}/${songList.length}</small>`;
+    div.onclick = () => {
+      currentSongIdx = i;
+      renderSongList();
+      playSongItem(song);
+    };
+    box.appendChild(div);
+  });
+}
+
+function clearVideoArea() {
+  try {
+    const v = videoWrap.querySelector("video");
+    if (v) { v.pause(); v.removeAttribute("src"); v.load(); }
+  } catch {}
+  videoWrap.querySelectorAll("iframe").forEach(f => f.remove());
+  videoWrap.querySelectorAll("video").forEach(v => v.remove());
+}
+
+function playSongItem(song) {
+  unlockAllAudio();
+  stopPlayback();
+  const url = song.url || "";
+  const bili = extractBiliInfo(url) || extractBiliInfo(song.title || "");
+  if (bili) playBilibili(bili.bvid, bili.page, song.title);
+  else playDirectVideo(url, song.title);
+}
+
+function playBilibili(bvid, page = "1", title = "") {
+  clearVideoArea();
+  videoPlaceholder.style.display = "none";
+  const iframe = document.createElement("iframe");
+  iframe.src = `https://player.bilibili.com/player.html?bvid=${bvid}&page=${page}&autoplay=0&high_quality=1`;
+  iframe.setAttribute("scrolling", "no");
+  iframe.setAttribute("frameborder", "0");
+  iframe.setAttribute("allowfullscreen", "true");
+  iframe.style.cssText = "width:100%;height:100%;border:none;background:#000";
+  videoWrap.appendChild(iframe);
+  $("songStatus").textContent = `📺 B站内嵌播放：${title || bvid}（P${page}）`;
+}
+
+function playDirectVideo(url, title = "") {
+  clearVideoArea();
+  videoPlaceholder.style.display = "none";
+  const video = document.createElement("video");
+  video.controls = true;
+  video.playsInline = true;
+  video.setAttribute("webkit-playsinline", "true");
+  video.preload = "metadata";
+  video.src = url;
+  video.onloadedmetadata = () => {
+    $("songStatus").textContent = `✅ 已加载：${title || "视频"}，点击播放`;
+  };
+  video.onplay = () => { $("songStatus").textContent = `🎬 正在播放：${title || "儿歌视频"}`; };
+  video.onended = () => {
+    $("songStatus").textContent = `✅ 播放完成：${title || ""}`;
+    addStar(3); showPraiseBubble("看完啦！真棒🎉");
+  };
+  video.onerror = () => {
+    $("songStatus").textContent = "⚠️ 视频无法播放：请检查是否为 .mp4/.m3u8 直链";
+    videoPlaceholder.style.display = "flex";
+    videoPlaceholder.textContent = "⚠️ 直链加载失败，可换 B站BV号 或本地视频";
+  };
+  videoWrap.appendChild(video);
+  const p = video.play();
+  if (p && p.catch) p.catch(() => {
+    $("songStatus").textContent = `👉 已载入 ${title}，请点击视频上的播放按钮`;
+  });
+}
+
+function stopPlayback() {
+  clearVideoArea();
+  try { enAudio.pause(); enAudio.currentTime = 0; } catch {}
+  if ("speechSynthesis" in window) { try { speechSynthesis.cancel(); } catch {} }
+}
+
+function loadBuiltinSongs() {
+  songList = parseSongSource(BUILTIN_SONG_TXT, "builtin.txt");
+  currentSongIdx = 0;
+  renderSongList();
+  $("songStatus").textContent = `✅ 已加载 ${songList.length} 首内置基础儿歌`;
+  if (songList.length) playSongItem(songList[0]);
+}
+
+$("loadBuiltinBtn").onclick = loadBuiltinSongs;
+
+$("playUrlBtn").onclick = async () => {
+  const input = $("songUrlInput").value.trim();
+  if (!input) { showPraiseBubble("请先粘贴 B站BV号、直链或托管链接"); return; }
+
+  const bili = extractBiliInfo(input);
+  if (bili) {
+    const item = { title: "B站儿歌 " + bili.bvid + " P" + bili.page, url: input };
+    songList.push(item);
+    currentSongIdx = songList.length - 1;
+    renderSongList();
+    playBilibili(bili.bvid, bili.page, item.title);
+    return;
+  }
+
+  if (/\.(mp4|webm|m3u8|mp3|m4a)(\?.*)?$/i.test(input)) {
+    const item = { title: "外部直链 " + (songList.length + 1), url: input };
+    songList.push(item);
+    currentSongIdx = songList.length - 1;
+    renderSongList();
+    playDirectVideo(input, item.title);
+    return;
+  }
+
+  $("songStatus").textContent = "⏳ 正在拉取外部托管儿歌列表...";
+  try {
+    const res = await fetch(input);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const text = await res.text();
+    const parsed = parseSongSource(text, input);
+    if (!parsed.length) throw new Error("未解析出有效儿歌");
+    songList = parsed;
+    currentSongIdx = 0;
+    renderSongList();
+    $("songStatus").textContent = `✅ 外部儿歌列表导入成功，共 ${songList.length} 首`;
+    showPraiseBubble(`成功导入 ${songList.length} 首！`);
+    playSongItem(songList[0]);
+  } catch (err) {
+    $("songStatus").textContent = "❌ 加载失败：" + err.message;
+  }
+};
+
+$("addToListBtn").onclick = () => {
+  const input = $("songUrlInput").value.trim();
+  if (!input) return;
+  const bili = extractBiliInfo(input);
+  if (bili) {
+    songList.push({ title: "B站儿歌 " + bili.bvid + " P" + bili.page, url: input });
+  } else if (/^https?:\/\//i.test(input)) {
+    songList.push({ title: "自定义儿歌 " + (songList.length + 1), url: input });
+  } else {
+    showPraiseBubble("请输入有效链接或BV号"); return;
+  }
+  renderSongList();
+  $("songStatus").textContent = `已加入列表，共 ${songList.length} 首`;
+};
+
+$("pickSongFileBtn").onclick = () => $("songFileInput").click();
+$("songFileInput").onchange = (e) => {
+  const file = e.target.files[0]; if (!file) return;
+  const url = URL.createObjectURL(file);
+  const item = { title: file.name.replace(/\.[^.]+$/, ""), url };
+  songList.push(item);
+  currentSongIdx = songList.length - 1;
+  renderSongList();
+  playDirectVideo(url, item.title);
+};
+
+$("nextSongBtn").onclick = () => {
+  if (!songList.length) return;
+  currentSongIdx = (currentSongIdx + 1) % songList.length;
+  renderSongList();
+  playSongItem(songList[currentSongIdx]);
+};
+
+/* ================= 4. 拼词小游戏（保留撤回） ================= */
+let sgTarget = null, sgInput = [], sgPool = [];
+const sgWords = [
+  ["apple","苹果"],["banana","香蕉"],["cat","猫"],["dog","狗"],["fish","鱼"],
+  ["book","书"],["desk","书桌"],["pen","钢笔"],["milk","牛奶"],["cake","蛋糕"],
+  ["bird","小鸟"],["tree","树"],["rain","雨"],["star","星星"],["moon","月亮"]
+];
+
+function newSpellGame() {
+  const [word, cn] = sgWords[Math.floor(Math.random() * sgWords.length)];
+  sgTarget = { word, cn };
+  sgInput = [];
+  sgPool = word.toLowerCase().split("").map((ch, idx) => ({ ch, id: idx, used: false }));
+  for (let i = sgPool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [sgPool[i], sgPool[j]] = [sgPool[j], sgPool[i]];
+  }
+  $("spellGameHint").textContent = `中文：${cn} · 点击字母拼出单词（共 ${word.length} 个字母）；点已填字母可撤回`;
+  renderSpellGame();
+  speakText(word);
+}
+
+function renderSpellGame() {
+  const ansBox = $("spellGameAnswer"); ansBox.innerHTML = "";
+  for (let i = 0; i < sgTarget.word.length; i++) {
+    const slot = document.createElement("div");
+    slot.className = "spell-slot" + (sgInput[i] ? " filled" : "");
+    slot.textContent = sgInput[i] || "";
+    slot.onclick = () => {
+      if (i < sgInput.length) {
+        const removedChar = sgInput[i];
+        sgInput = sgInput.slice(0, i);
+        const reused = sgPool.find(item => item.used && item.ch === removedChar);
+        if (reused) reused.used = false;
+        sfx(420, "triangle", 0.05);
+        renderSpellGame();
+      }
+    };
+    ansBox.appendChild(slot);
+  }
+
+  const pool = $("spellGamePool"); pool.innerHTML = "";
+  sgPool.forEach(item => {
+    const tile = document.createElement("button");
+    tile.className = "tile" + (item.used ? " used" : "");
+    tile.textContent = item.ch;
+    tile.onclick = () => {
+      unlockAllAudio();
+      if (item.used) return;
+      item.used = true;
+      sgInput.push(item.ch);
+      sfx(600, "triangle", 0.05);
+      renderSpellGame();
+      if (sgInput.length === sgTarget.word.length) {
+        if (sgInput.join("") === sgTarget.word.toLowerCase()) {
+          addStar(3); addPlayScore(15);
+          sfx(880, "sine", 0.12);
+          triggerPraise(true);
+          setTimeout(newSpellGame, 950);
+        } else {
+          sfx(200, "sawtooth", 0.15);
+          triggerPraise(false);
+          setTimeout(() => {
+            sgInput = [];
+            sgPool.forEach(i => i.used = false);
+            renderSpellGame();
+          }, 900);
+        }
+      }
+    };
+    pool.appendChild(tile);
+  });
+}
+
+$("spellUndoBtn").onclick = () => {
+  if (!sgInput.length) return;
+  const last = sgInput.pop();
+  const reused = sgPool.find(item => item.used && item.ch === last);
+  if (reused) reused.used = false;
+  sfx(420, "triangle", 0.05);
+  renderSpellGame();
+};
+$("spellResetBtn").onclick = () => {
+  sgInput = [];
+  sgPool.forEach(i => i.used = false);
+  renderSpellGame();
+};
+$("newSpellGameBtn").onclick = newSpellGame;
+$("spellGameAudioBtn").onclick = () => { unlockAllAudio(); if (sgTarget) speakText(sgTarget.word); };
+
+/* ================= 多题型闯关区（完整保留） ================= */
+let currentLib = JSON.parse(JSON.stringify(defaultLib));
+let allQuestions = currentLib.questions.slice();
+let quizData = allQuestions.slice();
+let currentCategory = "ALL";
+let currentLevel = "ALL";
+let currentType = "ALL";
+function questionType(q) {
+  if (q.kind) return q.kind;
+  return (q.options && q.options.length) ? "选择题" : "填空题";
+}
+let idx = 0, score = 0, combo = 0, wrongLog = [];
+let userAnswer = null, answeredCurrent = false;
+
+function loadLib(lib) {
+  if (!lib || !Array.isArray(lib.questions) || !lib.questions.length) {
+    alert("题库格式不正确：需要包含 questions 数组"); return;
+  }
+  currentLib = lib; allQuestions = lib.questions.slice(); currentCategory = "ALL"; currentLevel = "ALL"; currentType = "ALL";
+  buildFilterBar();
+  $("libName").textContent = `当前题库：${lib.title || "自定义题库"}（共${allQuestions.length}题）`;
+  filterAndStart();
+}
+
+function makeFilterBtn(bar, label, active, onClick) {
+  const btn = document.createElement("button");
+  btn.className = "f-btn" + (active ? " active" : "");
+  btn.textContent = label;
+  btn.onclick = onClick;
+  bar.appendChild(btn);
+  return btn;
+}
+
+function buildFilterBar() {
+  const cats = ["ALL", ...new Set(allQuestions.map(q => q.category || "综合"))];
+  const bar = $("filterBar"); bar.innerHTML = "";
+  cats.forEach(cat => {
+    makeFilterBtn(bar, cat === "ALL" ? "全部章节" : cat, cat === currentCategory, () => {
+      currentCategory = cat;
+      bar.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
+      filterAndStart();
+    });
+  });
+
+  const levels = ["ALL", "基础", "常考", "易错", "思维"];
+  const lbar = $("levelBar");
+  if (lbar) {
+    lbar.innerHTML = "";
+    levels.forEach(lv => {
+      makeFilterBtn(lbar, lv === "ALL" ? "全部难度" : lv, lv === currentLevel, () => {
+        currentLevel = lv;
+        lbar.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
+        filterAndStart();
+      });
+    });
+  }
+
+  const types = ["ALL", "选择题", "填空题", "计算题", "实验探究"];
+  const tbar = $("typeBar");
+  if (tbar) {
+    tbar.innerHTML = "";
+    types.forEach(tp => {
+      makeFilterBtn(tbar, tp === "ALL" ? "全部题型" : tp, tp === currentType, () => {
+        currentType = tp;
+        tbar.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
+        filterAndStart();
+      });
+    });
+  }
+}
+
+function filterAndStart(shuffle = false) {
+  quizData = allQuestions.filter(q => {
+    const okCat = currentCategory === "ALL" || (q.category || "综合") === currentCategory;
+    const okLv = currentLevel === "ALL" || (q.level || "") === currentLevel;
+    const okTp = currentType === "ALL" || questionType(q) === currentType;
+    return okCat && okLv && okTp;
+  });
+  if (!quizData.length) {
+    quizData = allQuestions.slice();
+  }
+  if (shuffle) {
+    for (let i = quizData.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [quizData[i], quizData[j]] = [quizData[j], quizData[i]];
+    }
+  }
+  idx = 0; score = 0; combo = 0; wrongLog = [];
+  renderQuestion();
+}
+
+function formatPrompt(q) {
+  let html = esc(q.prompt || "").replace(/\n/g, "<br>");
+  // 先在纯文本上高亮斜杠片段，且不跨越任何 HTML 标签，避免与下方插入的空位标签互相破坏
+  html = html.replace(/(\/[^\/\s<>]+\/)/g, '<span style="color:#3a86ff;font-weight:900">$1</span>');
+  html = html.replace(/([a-zA-Z])_+/g, (m, letter) =>
+    `<span class="first-letter-tip">${letter}</span><span class="blank-line">____</span>`);
+  html = html.replace(/_{2,}/g, '<span class="blank-line">____</span>');
+  return html;
+}
+
+function renderQuestion() {
+  answeredCurrent = false; userAnswer = null;
+  const q = quizData[idx];
+  $("card").classList.remove("flipped");
+
+  $("progVal").textContent = `${idx + 1}/${quizData.length}`;
+  $("scoreVal").textContent = `${score} 分`;
+  $("comboVal").textContent = `🔥 ${combo}`;
+  $("progFill").style.width = `${(idx / quizData.length) * 100}%`;
+
+  $("qTypeBadge").textContent = q.category || "综合";
+  const lv = q.level || "";
+  const kind = questionType(q);
+  const kindTag = (kind === "计算题" || kind === "实验探究")
+    ? `<span class="kind-badge ${kind === "计算题" ? "kind-calc" : "kind-exp"}">${esc(kind)}</span> ` : "";
+  $("qSource").innerHTML = (lv ? `<span class="lv-badge lv-${esc(lv)}">${esc(lv)}</span> ` : "") + kindTag + esc(q.source || "");
+  $("promptBox").innerHTML = formatPrompt(q);
+
+  const bankBox = $("wordBankBox");
+  if (q.wordBank && q.wordBank.length) {
+    bankBox.innerHTML = `<div class="word-bank"><span>📦 备选词框：</span>${q.wordBank.map(w => `<span>${esc(w)}</span>`).join("")}</div>`;
+  } else bankBox.innerHTML = "";
+
+  const area = $("answerArea"); area.innerHTML = ""; $("checkBtn").disabled = true;
+
+  if (q.options && q.options.length) {
+    area.className = "options-list";
+    const letters = ["A","B","C","D","E","F"];
+    q.options.forEach((opt, i) => {
+      const btn = document.createElement("button");
+      btn.className = "opt-btn";
+      btn.innerHTML = `<span class="opt-badge">${letters[i]}</span><span>${esc(opt.replace(/^[A-F]\.\s*/, ""))}</span>`;
+      btn.onclick = () => {
+        if (answeredCurrent) return;
+        document.querySelectorAll(".opt-btn").forEach(b => b.classList.remove("selected"));
+        btn.classList.add("selected");
+        userAnswer = opt;
+        $("checkBtn").disabled = false;
+        sfx(520, "triangle", 0.05);
+      };
+      area.appendChild(btn);
+    });
+  } else if (Array.isArray(q.answers) && q.answers.length > 1) {
+    area.className = "input-area";
+    const wrap = document.createElement("div"); wrap.className = "multi-inputs";
+    q.answers.forEach((_, i) => {
+      const inp = document.createElement("input");
+      inp.className = "fill-input"; inp.placeholder = `第 ${i + 1} 空`; inp.dataset.slot = i;
+      inp.oninput = checkMultiReady; wrap.appendChild(inp);
+    });
+    area.appendChild(wrap);
+    const tip = document.createElement("div"); tip.className = "hint-tip";
+    tip.textContent = `提示：本题共 ${q.answers.length} 个空，输入完成后点击下方检查（数值可不带单位）。`;
+    area.appendChild(tip);
+  } else {
+    area.className = "input-area";
+    const inp = document.createElement("input");
+    inp.className = "fill-input"; inp.id = "singleInput";
+    inp.placeholder = "在此输入答案（数值、单位或文字）...";
+    inp.autocapitalize = "off"; inp.autocorrect = "off"; inp.spellcheck = false;
+    inp.oninput = () => { userAnswer = inp.value.trim(); $("checkBtn").disabled = !userAnswer; };
+    inp.onkeydown = (e) => { if (e.key === "Enter" && userAnswer) $("checkBtn").click(); };
+    area.appendChild(inp);
+    const tip = document.createElement("div"); tip.className = "hint-tip";
+    tip.textContent = `💡 提示：数值题可只填数字，单位可省略；输入后点下方检查。`;
+    area.appendChild(tip);
+  }
+
+  $("playAudioBtn").onclick = () => { unlockAllAudio(); speakText(q.audioText || cleanPromptForSpeech(q), $("playAudioBtn")); };
+}
+
+function checkMultiReady() {
+  const inputs = [...document.querySelectorAll("#answerArea .fill-input")];
+  const vals = inputs.map(i => i.value.trim());
+  userAnswer = vals;
+  $("checkBtn").disabled = vals.some(v => !v);
+}
+
+$("checkBtn").onclick = (e) => {
+  if (answeredCurrent) return;
+  const q = quizData[idx];
+  let isRight = false;
+  const subMap = {"₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9"};
+  const supMap = {"⁰":"0","¹":"1","²":"2","³":"3","⁴":"4","⁵":"5","⁶":"6","⁷":"7","⁸":"8","⁹":"9"};
+  const norm = s => String(s ?? "").toLowerCase()
+    .replace(/[’']/g, "'").replace(/\s+/g, "").replace(/[（）()]/g, "")
+    .replace(/[₀₁₂₃₄₅₆₇₈₉]/g, c => subMap[c])
+    .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, c => "^" + supMap[c])
+    .replace(/米每秒/g, "m/s").replace(/千米每小时/g, "km/h")
+    .replace(/立方米/g, "m³").replace(/立方厘米/g, "cm³")
+    .replace(/千克/g, "kg").replace(/克/g, "g")
+    .replace(/摄氏度/g, "℃");
+  const SCI_RE = /-?\d+(?:\.\d+)?\s*[×x*]\s*10\s*\^?\s*-?\d+/;
+  const numOf = s => {
+    const str = String(s).replace(/,/g, "");
+    const sci = str.match(SCI_RE);
+    if (sci) {
+      const m = sci[0].match(/(-?\d+(?:\.\d+)?).*?(-?\d+)$/);
+      if (m) return parseFloat(m[1]) * Math.pow(10, parseInt(m[2], 10));
+    }
+    const e = str.match(/-?\d+(?:\.\d+)?[eE]-?\d+/);
+    if (e) return parseFloat(e[0]);
+    const m = str.match(/-?\d+(?:\.\d+)?/);
+    return m ? parseFloat(m[0]) : null;
+  };
+  // 标准答案是否为“数字+单位”（而非含变量/运算符的公式或文字）
+  const isNumericAnswer = x => {
+    let t = norm(x).replace(SCI_RE, "#").replace(/-?\d+(?:\.\d+)?/g, "#");
+    if (/[+\-*^]/.test(t)) return false; // 仍含加减乘方运算符，视为公式/表达式
+    return /^[#a-z°℃³²/\.%]*$/.test(t);
+  };
+  // 文字答案：全等，或学生答案完整包含标准答案（可多写修饰语，如“同一高度处”）；
+  // 不允许只写片段（如只写“保持”代替“保持不变”），单字答案必须精确。
+  const textOk = (u, a) => {
+    if (u === a) return true;
+    if (a.length >= 2 && u.length >= a.length && u.includes(a)) return true;
+    return false;
+  };
+  const matchFill = (u, a) => {
+    const arr = Array.isArray(a) ? a : [a];
+    return arr.some(x => {
+      const nu = norm(u), nx = norm(x);
+      if (nu === nx) return true;
+      if (isNumericAnswer(x)) {
+        const du = numOf(nu), dx = numOf(nx);
+        if (du !== null && dx !== null && du === dx) return true;
+      } else {
+        if (textOk(nu, nx)) return true;
+      }
+      return false;
+    });
+  };
+  const matchChoice = (u, a) => {
+    const arr = Array.isArray(a) ? a : [a];
+    return arr.some(x => {
+      const nu = norm(u), nx = norm(x);
+      if (nu === nx) return true;
+      const lu = nu.match(/^([a-f])/), lx = nx.match(/^([a-f])/);
+      if (lu && lx && lu[1] === lx[1]) return true;
+      const tu = nu.replace(/^[a-f]\./, ""), tx = nx.replace(/^[a-f]\./, "");
+      if (tu && tx && (tu === tx || tx.includes(tu) || tu.includes(tx))) return true;
+      return false;
+    });
+  };
+
+  if (q.options && q.options.length) {
+    isRight = matchChoice(userAnswer, q.answer);
+  } else if (Array.isArray(q.answers)) {
+    const inputs = [...document.querySelectorAll("#answerArea .fill-input")];
+    const vals = inputs.map(i => i.value);
+    isRight = q.answers.every((ans, i) => matchFill(vals[i], ans));
+  } else {
+    isRight = matchFill(userAnswer, q.answer);
+  }
+
+  answeredCurrent = true;
+
+  if (isRight) {
+    combo++;
+    const gained = 10 + Math.min(combo - 1, 3) * 2;
+    score += gained;
+    triggerPraise(true);
+    setTimeout(() => sfx(880, "sine", 0.1), 260);
+    setTimeout(() => burstParticles(e.clientX || window.innerWidth/2, e.clientY || 260), 120);
+    $("resultBanner").className = "result-banner ok";
+    $("resultTitle").textContent = `🎉 回答正确！+${gained} 分`;
+    $("resultSub").textContent = combo >= 2 ? `🔥 ${combo} 连击！太棒了！` : "回答非常准确！";
+    if (q._wrongId) markMastered(q._wrongId);
+  } else {
+    combo = 0;
+    triggerPraise(false);
+    setTimeout(() => sfx(200, "sawtooth", 0.15), 220);
+    wrongLog.push(`第${idx + 1}题（${q.category || ""}）：正确答案 ${Array.isArray(q.answers) ? q.answers.join(" / ") : q.answer}`);
+    $("resultBanner").className = "result-banner no";
+    const shownAns = Array.isArray(q.answers) ? q.answers.join(" / ") : (q.answer || "");
+    const shownUser = Array.isArray(userAnswer) ? userAnswer.join(" / ") : (userAnswer || "未填");
+    $("resultTitle").textContent = `😢 答错啦！你的答案：${shownUser}`;
+    $("resultSub").textContent = `正确答案：${shownAns}`;
+    const currentUser = Array.isArray(q.answers)
+      ? [...document.querySelectorAll("#answerArea .fill-input")].map(i => i.value)
+      : userAnswer;
+    addWrongItem({
+      id: q._wrongId || undefined,
+      source: q.source || "题库",
+      category: q.category || "综合",
+      level: q.level || "",
+      kind: questionType(q),
+      q: q,
+      userAnswer: Array.isArray(currentUser) ? currentUser.join(" / ") : (currentUser || "")
+    });
+  }
+
+  const correctAnsStr = Array.isArray(q.answers) ? q.answers.join(" / ")
+    : (Array.isArray(q.answer) ? q.answer.join(" / ") : (q.answer || ""));
+  $("ansLine").textContent = `✅ 正确答案：${correctAnsStr}`;
+  $("fullEn").innerHTML = q.formula
+    ? `<b>📐 公式 / 过程：</b>${esc(q.formula)}`
+    : (q.fullSentence ? `<b>📐 过程：</b>${esc(q.fullSentence)}` : "");
+  $("fullCn").innerHTML = q.tip
+    ? `<b>⚠️ 易错 / 单位：</b>${esc(q.tip)}`
+    : (q.cnTip ? `<b>⚠️ 提示：</b>${esc(q.cnTip)}` : "");
+  $("explainBox").innerHTML = `<b>💡 解析：</b>${esc(q.explanation || "")}`;
+
+  $("scoreVal").textContent = `${score} 分`;
+  $("comboVal").textContent = `🔥 ${combo}`;
+  $("progFill").style.width = `${((idx + 1) / quizData.length) * 100}%`;
+  setTimeout(() => $("card").classList.add("flipped"), 180);
+};
+
+$("replayBackBtn").onclick = () => {
+  const q = quizData[idx]; unlockAllAudio();
+  speakText(q.explanation || q.formula || q.audioText || q.answer, $("replayBackBtn"));
+};
+
+$("nextBtn").onclick = () => {
+  sfx(660, "triangle", 0.06);
+  try { cnAudio.pause(); } catch {}
+  if ("speechSynthesis" in window) { try { speechSynthesis.cancel(); } catch {} }
+  if (idx < quizData.length - 1) { idx++; renderQuestion(); }
+  else finishQuiz();
+};
+
+function finishQuiz() {
+  const acc = Math.round(((quizData.length - wrongLog.length) / quizData.length) * 100);
+  let grade = "C", comment = "继续加油，多听多练！";
+  if (acc === 100) { grade = "S"; comment = "满分通关！太厉害了！"; }
+  else if (acc >= 85) { grade = "A"; comment = "非常棒，离满分只差一点点！"; }
+  else if (acc >= 70) { grade = "B"; comment = "表现不错，错题再听一遍就稳啦！"; }
+  $("gradeBadge").textContent = grade;
+  $("gradeComment").textContent = comment;
+  $("finalScore").textContent = `总分：${score} 分`;
+  $("finalAcc").textContent = `正确率：${acc}% · 错题数：${wrongLog.length}`;
+  $("reviewList").innerHTML = wrongLog.length
+    ? "📝 错题回顾：<br>" + wrongLog.map(esc).join("<br>")
+    : "🌟 全对通关！你的物理概念与计算都非常牢固！";
+  $("modal").classList.add("show");
+  playPraiseSound("太棒了，练习完成！");
+}
+
+$("restartBtn").onclick = () => { $("modal").classList.remove("show"); filterAndStart(); };
+$("shuffleBtn").onclick = () => filterAndStart(true);
+
+$("voiceToggleBtn").onclick = () => {
+  voiceEnabled = !voiceEnabled;
+  $("voiceToggleBtn").textContent = voiceEnabled ? "🔊 语音：开" : "🔇 语音：关";
+  $("voiceToggleBtn").className = "lib-btn " + (voiceEnabled ? "voice-on" : "");
+  $("voiceStatus").textContent = voiceEnabled ? "🔊 开" : "🔇 关";
+  if (!voiceEnabled) {
+    try { cnAudio.pause(); } catch {}
+    if ("speechSynthesis" in window) { try { speechSynthesis.cancel(); } catch {} }
+  }
+};
+
+$("testPraiseBtn").onclick = () => {
+  unlockAllAudio(); showPraiseBubble("非常棒！"); playPraiseSound("非常棒！");
+};
+
+/* ===== 远程题库默认地址（可自行修改；与数学/英语工具同一仓库与代理前缀） ===== */
+const DEFAULT_QUESTION_URL = "https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/xkzl/main/星空乐园(物理).json";
+const QUESTION_URL_KEY = "phy_question_url_v1";
+function getSavedQuestionUrl() { try { return localStorage.getItem(QUESTION_URL_KEY) || ""; } catch (e) { return ""; } }
+function saveQuestionUrl(u) { try { localStorage.setItem(QUESTION_URL_KEY, u); } catch (e) {} }
+
+$("openImportBtn").onclick = () => {
+  $("importStatus").textContent = "";
+  const ui = $("urlInput");
+  if (ui && !ui.value.trim()) ui.value = getSavedQuestionUrl() || DEFAULT_QUESTION_URL;
+  $("importModal").classList.add("show");
+};
+$("closeImportBtn").onclick = () => $("importModal").classList.remove("show");
+$("pickLocalBtn").onclick = () => $("fileInput").click();
+
+$("fileInput").onchange = (e) => {
+  const file = e.target.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const lib = parseImportText(reader.result, file.name);
+      loadLib(lib);
+      $("importStatus").textContent = `✅ 已成功导入：${file.name}`;
+      setTimeout(() => $("importModal").classList.remove("show"), 600);
+    } catch (err) { $("importStatus").textContent = `❌ 导入失败：${err.message}`; }
+  };
+  reader.readAsText(file, "UTF-8");
+};
+
+// 把清单中的相对子链接基于父链接解析为绝对地址
+function resolveUrl(u, base) {
+  try { return new URL(u, base || location.href).href; }
+  catch (e) { return u; }
+}
+// 拉取并解析远程题库；支持单个题库 JSON，也支持多链接清单（字符串数组或 urls/links/list/files/sources）
+async function fetchQuestionLib(url, depth = 0, base) {
+  if (depth > 3) throw new Error("题库链接嵌套过深");
+  url = resolveUrl(url, base);
+  const res = await fetch(url);
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  const text = await res.text();
+  return resolveLibText(text, url, depth);
+}
+async function resolveLibText(text, url, depth = 0) {
+  const trimmed = text.trim();
+  let data;
+  try { data = JSON.parse(trimmed); }
+  catch (e) { return parseImportText(text, url); }
+  if (Array.isArray(data)) {
+    if (data.length && data.every(x => typeof x === "string")) return mergeUrlList(data, url, depth, url);
+    return { title: url, questions: data };
+  }
+  if (data && typeof data === "object") {
+    if (Array.isArray(data.questions)) return data;
+    for (const k of ["urls", "links", "list", "files", "sources"]) {
+      if (Array.isArray(data[k])) {
+        const urls = data[k].map(x => typeof x === "string" ? x : (x && (x.url || x.href || x.link || x.src))).filter(Boolean);
+        if (urls.length) return mergeUrlList(urls, data.title || url, depth, url);
+      }
+    }
+  }
+  return parseImportText(text, url);
+}
+async function mergeUrlList(urls, title, depth, base) {
+  const libs = await Promise.all(urls.map(u =>
+    fetchQuestionLib(u, depth + 1, base).catch(e => { throw new Error("子链接加载失败：" + u + "（" + e.message + "）"); })
+  ));
+  const questions = [];
+  libs.forEach(l => { if (l && Array.isArray(l.questions)) questions.push(...l.questions); });
+  if (!questions.length) throw new Error("清单中没有可用题目");
+  return { title: title || "远程合并题库", questions };
+}
+async function doLoadUrl(url) {
+  $("importStatus").textContent = "⏳ 正在拉取链接题库...";
+  try {
+    const lib = await fetchQuestionLib(url);
+    saveQuestionUrl(url);
+    loadLib(lib);
+    $("importStatus").textContent = `✅ 链接题库导入成功（共 ${lib.questions.length} 题）！`;
+    setTimeout(() => $("importModal").classList.remove("show"), 600);
+  } catch (err) { $("importStatus").textContent = `❌ 加载失败：${err.message}`; }
+}
+
+$("loadUrlBtn").onclick = () => {
+  const url = $("urlInput").value.trim();
+  if (!url) { $("importStatus").textContent = "请先填写题库链接"; return; }
+  doLoadUrl(url);
+};
+$("loadDefaultBtn").onclick = () => {
+  $("urlInput").value = DEFAULT_QUESTION_URL;
+  doLoadUrl(DEFAULT_QUESTION_URL);
+};
+$("resetUrlBtn").onclick = () => {
+  $("urlInput").value = DEFAULT_QUESTION_URL;
+  saveQuestionUrl(DEFAULT_QUESTION_URL);
+  $("importStatus").textContent = "已恢复内置默认地址，点击“链接导入”或“载入默认题库”。";
+};
+
+function parseImportText(text, filename = "") {
+  const trimmed = text.trim();
+  if (filename.toLowerCase().endsWith(".json") || trimmed.startsWith("{") || trimmed.startsWith("[")) {
+    const data = JSON.parse(trimmed);
+    if (Array.isArray(data)) return { title: filename, questions: data };
+    if (data.questions) return data;
+    throw new Error("JSON 缺少 questions 数组");
+  }
+  throw new Error("请使用 JSON 格式导入题库");
+}
+
+$("downloadTplBtn").onclick = () => {
+  const tpl = { title: "多题型模板", questions: defaultLib.questions };
+  const blob = new Blob([JSON.stringify(tpl, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "multitype_exam_template.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+};
+
+/* ================= 物理乐园数据 ================= */
+const KNOWLEDGE = [
+  { ch:"第一章", icon:"📏", title:"机械运动：长度、时间与速度", points:[
+    "长度的国际单位是米（m），常用单位有 km、dm、cm、mm、μm、nm；1 km=10³ m，1 m=100 cm=1000 mm。",
+    "刻度尺读数要估读到分度值的下一位；多次测量求平均值可以减小误差。",
+    "时间的国际单位是秒（s），1 h=60 min=3600 s。",
+    "物体位置随时间的变化叫机械运动；判断运动或静止必须先选定参照物。",
+    "速度公式 v=s/t，表示物体运动的快慢；1 m/s=3.6 km/h。",
+    "平均速度等于总路程除以总时间，不是两个速度的平均值。"
+  ]},
+  { ch:"第二章", icon:"🔊", title:"声现象：产生、传播与特性", points:[
+    "声音由物体振动产生，振动停止、发声停止；声音的传播需要介质，真空不能传声。",
+    "15 ℃空气中声速约为 340 m/s；一般固体中传声最快，气体中最慢。",
+    "音调由频率决定（频率越高音调越高），响度由振幅决定，音色由发声体的材料和结构决定。",
+    "人耳听觉范围约 20～20000 Hz；高于 20000 Hz 是超声波，低于 20 Hz 是次声波。",
+    "回声测距：声音往返，距离 s=vt/2。",
+    "减弱噪声的三条途径：在声源处、在传播过程中、在人耳处。"
+  ]},
+  { ch:"第三章", icon:"🌡️", title:"物态变化：温度与六种变化", points:[
+    "温度表示物体的冷热程度；常用液体温度计利用液体热胀冷缩的性质。",
+    "体温计量程 35～42 ℃，分度值 0.1 ℃，玻璃泡上方有缩口，可离开人体读数。",
+    "熔化吸热、凝固放热；晶体有固定熔点，熔化时吸热但温度不变，非晶体没有固定熔点。",
+    "汽化吸热（蒸发和沸腾），液化放热；液化的两种方法是降低温度和压缩体积。",
+    "升华吸热（如干冰变小、樟脑丸消失），凝华放热（如霜、冰花、雾凇）。",
+    "液体沸腾时吸热但温度不变；沸点随气压增大而升高。"
+  ]},
+  { ch:"第四章", icon:"💡", title:"光现象：直线传播、反射与折射", points:[
+    "光在同种均匀介质中沿直线传播；小孔成像、影子、日食月食、激光准直都是例证。",
+    "光在真空中的速度约为 3×10⁸ m/s；光年是长度单位，不是时间单位。",
+    "光的反射定律：反射光线、入射光线和法线在同一平面内，反射光线与入射光线分居法线两侧，反射角等于入射角；光路可逆。",
+    "平面镜成正立、等大的虚像，像与物关于镜面对称，像距等于物距。",
+    "光从一种介质斜射入另一种介质时传播方向发生偏折，叫光的折射；池水变浅、筷子弯折、海市蜃楼都是折射现象。"
+  ]},
+  { ch:"第五章", icon:"🔍", title:"透镜及其应用：凸透镜成像", points:[
+    "凸透镜对光有会聚作用，凹透镜对光有发散作用；平行光经凸透镜会聚于焦点。",
+    "u>2f：成倒立、缩小的实像，应用是照相机。",
+    "f<u<2f：成倒立、放大的实像，应用是投影仪（幻灯机）。",
+    "u<f：成正立、放大的虚像，应用是放大镜。",
+    "一倍焦距分虚实，二倍焦距分大小；成实像时“物近像远像变大”。",
+    "近视眼像成在视网膜前，用凹透镜矫正；远视眼像成在视网膜后，用凸透镜矫正。"
+  ]},
+  { ch:"第六章", icon:"⚖️", title:"质量与密度", points:[
+    "质量是物体所含物质的多少，是物体的属性，不随形状、状态、位置和温度改变；单位有 kg、g、t。",
+    "天平使用：左物右码，用镊子夹取砝码；称量前调平衡螺母，称量过程中只能加减砝码、移动游码。",
+    "密度公式 ρ=m/V，密度是物质的一种特性，与物体的质量、体积无关。",
+    "密度单位：kg/m³ 与 g/cm³；1 g/cm³=1×10³ kg/m³。",
+    "水的密度是 1.0×10³ kg/m³（即 1 g/cm³）。",
+    "测固体密度一般先测质量、再用排水法测体积，避免沾水使质量偏大。"
+  ]}
+];
+
+const PHENOMENA = [
+  { q:"在山谷里喊话，为什么会听到回声？", a:"声音遇到山崖等障碍物被反射回来，形成回声。人耳能区分原声与回声的时间间隔约为 0.1 s 以上。" },
+  { q:"宇航员在月球上为什么要靠无线电交谈？", a:"月球表面几乎是真空，声音不能在真空中传播；而电磁波可以在真空中传播，所以要用无线电。" },
+  { q:"插入水中的筷子看起来为什么“弯折”了？", a:"水中筷子反射的光从水斜射入空气时发生折射，人眼逆着折射光看去，看到的是变浅、上翘的虚像。" },
+  { q:"池水看起来为什么比实际更浅？", a:"池底的光在水面发生折射，折射角大于入射角，人眼看到的是池底升高的虚像，所以感觉水变浅。" },
+  { q:"树荫下的圆形光斑是什么？", a:"是太阳通过树叶缝隙形成的小孔成像，属于光的直线传播，光斑是太阳倒立的实像。" },
+  { q:"冬天玻璃窗上的冰花、草叶上的霜是怎样形成的？", a:"室内（或空气中）的水蒸气遇冷直接由气态变成固态，是凝华现象，凝华放热。" },
+  { q:"夏天冰棒周围的“白气”是水蒸气吗？", a:"不是。水蒸气无色透明看不见；“白气”是空气中的水蒸气遇冷液化形成的小水珠。" },
+  { q:"冬天自来水管为什么有时会冻裂？", a:"水结冰时质量不变、密度变小、体积膨胀，产生的力把水管撑裂。" },
+  { q:"雨后天空为什么会出现彩虹？", a:"太阳光进入空中的小水滴时发生折射、反射和色散，分解成七种色光，形成彩虹。" },
+  { q:"近视的同学为什么要戴凹透镜眼镜？", a:"近视眼的像成在视网膜前方，凹透镜对光有发散作用，使像向后移到视网膜上。" }
+];
+
+const EXPERIMENTS = [
+  { name:"用刻度尺测量长度", purpose:"练习正确使用刻度尺，会估读并减小误差。",
+    equipment:["刻度尺","被测物体"],
+    steps:["刻度尺放正、刻度线紧贴被测物体","视线与尺面垂直","读数估读到分度值的下一位","多次测量取平均值"],
+    conclusion:"测量结果=准确值+估读值+单位；多次测量求平均值可减小误差。" },
+  { name:"测量物体运动的平均速度", purpose:"学会用停表和刻度尺测平均速度。",
+    equipment:["斜面","小车","刻度尺","停表","金属片"],
+    steps:["使斜面保持较小坡度，便于计时","测出小车通过的路程 s","测出所用时间 t","用 v=s/t 计算平均速度"],
+    conclusion:"小车沿斜面下滑速度越来越大；上半段、下半段和全程的平均速度一般不同。" },
+  { name:"声音的产生与传播", purpose:"认识声音由振动产生、传播需要介质。",
+    equipment:["音叉","乒乓球","真空罩","抽气机"],
+    steps:["敲击音叉，观察乒乓球被弹开","将发声的闹钟放入真空罩并抽气","听声音随空气减少而变小"],
+    conclusion:"声音由物体振动产生；声音的传播需要介质，真空不能传声。" },
+  { name:"探究固体熔化时温度的变化规律", purpose:"比较晶体与非晶体熔化的特点。",
+    equipment:["铁架台","酒精灯","烧杯","试管","温度计","海波/石蜡"],
+    steps:["采用水浴法均匀加热","每隔相同时间记录温度和状态","绘制温度—时间图像"],
+    conclusion:"晶体熔化时吸热但温度不变，有固定熔点；非晶体熔化时温度持续上升。" },
+  { name:"探究水沸腾时温度变化的特点", purpose:"观察水沸腾前后的现象与温度规律。",
+    equipment:["铁架台","酒精灯","烧杯","温度计","硬纸板","停表"],
+    steps:["组装器材并加热","观察气泡变化，记录温度","沸腾后继续加热并观察温度"],
+    conclusion:"水沸腾时吸热但温度保持不变；沸点与气压有关，气压越低沸点越低。" },
+  { name:"探究光的反射规律", purpose:"验证反射角与入射角的关系及三线共面。",
+    equipment:["平面镜","可折转硬纸板","激光笔","量角器"],
+    steps:["让光沿纸板射向镜面","改变入射角，记录反射角","将纸板另一半向后折，观察是否还有反射光"],
+    conclusion:"反射光线、入射光线和法线共面；反射光线与入射光线分居法线两侧；反射角等于入射角。" },
+  { name:"探究平面镜成像的特点", purpose:"研究像与物的大小、位置关系及像的虚实。",
+    equipment:["玻璃板","两支相同蜡烛","刻度尺","光屏"],
+    steps:["用玻璃板代替平面镜，便于确定像的位置","移动未点燃蜡烛与像重合","测量物距和像距","用光屏承接像"],
+    conclusion:"平面镜成正立、等大的虚像；像与物到镜面距离相等、连线垂直镜面；虚像不能用光屏承接。" },
+  { name:"探究凸透镜成像的规律", purpose:"归纳不同物距下的成像特点。",
+    equipment:["光具座","凸透镜","蜡烛","光屏","刻度尺"],
+    steps:["调节烛焰、凸透镜、光屏中心大致在同一高度","改变物距，移动光屏找清晰像","记录物距、像距和像的性质"],
+    conclusion:"u>2f 成倒立缩小实像；f<u<2f 成倒立放大实像；u<f 成正立放大虚像。" },
+  { name:"测量固体和液体的密度", purpose:"练习用天平测质量、量筒测体积并计算密度。",
+    equipment:["天平","量筒","烧杯","待测固体/液体","水","细线"],
+    steps:["用天平测出质量 m","固体用排水法测体积 V（先测质量后测体积）","液体用天平测总质量与剩余质量求质量","由 ρ=m/V 计算密度"],
+    conclusion:"密度等于质量与体积之比；先测质量可避免固体沾水导致质量偏大。" }
+];
+
+const FORMULAS = [
+  { f:"v = s / t", u:"速度 = 路程 ÷ 时间；单位 m/s、km/h", speak:"速度等于路程除以时间" },
+  { f:"s = vt", u:"路程 = 速度 × 时间", speak:"路程等于速度乘时间" },
+  { f:"t = s / v", u:"时间 = 路程 ÷ 速度", speak:"时间等于路程除以速度" },
+  { f:"s = vt / 2", u:"回声测距：单程距离（t 为往返时间）", speak:"回声测距，距离等于速度乘时间再除以二" },
+  { f:"1 m/s = 3.6 km/h", u:"速度单位换算", speak:"一米每秒等于三点六千米每小时" },
+  { f:"c ≈ 3×10⁸ m/s", u:"光在真空中的传播速度", speak:"光在真空中的速度约为每秒三乘十的八次方米" },
+  { f:"ρ = m / V", u:"密度 = 质量 ÷ 体积；单位 kg/m³、g/cm³", speak:"密度等于质量除以体积" },
+  { f:"m = ρV", u:"质量 = 密度 × 体积", speak:"质量等于密度乘体积" },
+  { f:"V = m / ρ", u:"体积 = 质量 ÷ 密度", speak:"体积等于质量除以密度" },
+  { f:"1 g/cm³ = 10³ kg/m³", u:"密度单位换算", speak:"一克每立方厘米等于一千千克每立方米" },
+  { f:"ρ水 = 1.0×10³ kg/m³", u:"水的密度，即 1 g/cm³", speak:"水的密度是一点零乘十的三次方千克每立方米" },
+  { f:"反射角 = 入射角", u:"光的反射定律；两角均相对法线", speak:"反射角等于入射角" }
+];
+
+const APPS = [
+  { icon:"🚗", title:"倒车雷达与声呐", desc:"利用超声波遇到障碍物反射的回声测量距离，原理是 s=vt/2。" },
+  { icon:"🩺", title:"听诊器", desc:"通过橡胶管减少声音分散，使传入人耳的响度更大，便于听到心肺声音。" },
+  { icon:"🌡️", title:"体温计", desc:"利用水银热胀冷缩；缩口使水银柱不能自动退回，可离开人体读数。" },
+  { icon:"🍲", title:"高压锅", desc:"增大气压提高水的沸点，使食物在更高温度下更快煮熟。" },
+  { icon:"🧊", title:"干冰人工降雨与冷藏", desc:"干冰升华吸热，使周围温度降低，水蒸气液化或凝华形成雨、雾。" },
+  { icon:"📏", title:"激光准直与影子", desc:"利用光在同种均匀介质中沿直线传播，使掘进、排队、射击瞄准更直。" },
+  { icon:"🪞", title:"平面镜与潜望镜", desc:"平面镜成等大虚像用于穿衣镜；潜望镜利用两块平面镜改变光路。" },
+  { icon:"📷", title:"照相机、投影仪与放大镜", desc:"分别利用 u>2f、f<u<2f、u<f 时凸透镜的成像规律。" },
+  { icon:"🥽", title:"近视镜与远视镜", desc:"近视用凹透镜发散光线，远视用凸透镜会聚光线，使像落在视网膜上。" },
+  { icon:"🧪", title:"密度鉴别与选材", desc:"不同物质密度一般不同，可鉴别物质；盐水选种、航空器材选用低密度高强度材料。" }
+];
+
+/* ================= 物理板块渲染 ================= */
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+function cleanPromptForSpeech(q) {
+  let t = q.audioText || q.prompt || "";
+  t = t.replace(/<br\s*\/?>/gi, "\n");
+  t = t.replace(/\n\s*[A-Fa-f][\.、][^\n]*/g, "");
+  t = t.replace(/_{2,}/g, "").replace(/[（）()]/g, "");
+  t = t.replace(/<[^>]+>/g, "");
+  return t.replace(/\s+/g, " ").trim();
+}
+
+const KNOW_OPEN_KEY = "phy_know_open_v1";
+let knowOpenMem = null; // 内存兜底：localStorage 不可用时仍能记住本次会话的展开状态
+function knowKey(k) { return k.ch + "|" + k.title; }
+function knowFirstVisit() {
+  if (knowOpenMem !== null) return false;
+  try { return !localStorage.getItem(KNOW_OPEN_KEY); } catch (e) { return true; }
+}
+function getKnowOpenSet() {
+  if (knowOpenMem) return new Set(knowOpenMem);
+  let arr = [];
+  try { arr = JSON.parse(localStorage.getItem(KNOW_OPEN_KEY) || "[]"); } catch (e) { arr = []; }
+  knowOpenMem = Array.isArray(arr) ? arr : [];
+  return new Set(knowOpenMem);
+}
+function saveKnowOpenSet(s) {
+  knowOpenMem = [...s];
+  try { localStorage.setItem(KNOW_OPEN_KEY, JSON.stringify(knowOpenMem)); } catch (e) {}
+}
+function renderKnowledge() {
+  const grid = $("knowledgeGrid");
+  if (!grid) return;
+  const kw = ($("knowSearch") && $("knowSearch").value || "").trim().toLowerCase();
+  const list = KNOWLEDGE.filter(k =>
+    !kw || (k.title + k.ch + k.points.join("")).toLowerCase().includes(kw));
+  if (!list.length) {
+    grid.innerHTML = '<div class="phy-empty">没有找到相关知识点，换个关键词试试～</div>';
+    return;
+  }
+  const firstVisit = knowFirstVisit();
+  const openSet = getKnowOpenSet();
+  if (firstVisit && KNOWLEDGE[0]) { openSet.add(knowKey(KNOWLEDGE[0])); saveKnowOpenSet(openSet); }
+  grid.innerHTML = list.map(k => {
+    const oi = KNOWLEDGE.indexOf(k);
+    const key = knowKey(k);
+    const forced = !!kw; // 搜索时自动展开命中章节
+    const isOpen = forced || openSet.has(key) || (firstVisit && oi === 0);
+    return `
+    <details class="phy-card" data-key="${esc(key)}" ${isOpen ? "open" : ""}>
+      <summary class="phy-summary">
+        <h3>${k.icon} ${esc(k.title)}</h3>
+        <span class="phy-tag chapter">${esc(k.ch)}</span>
+        <span class="know-count">${k.points.length} 个要点</span>
+        <button type="button" class="phy-mini-btn blue know-read" data-read="${oi}" title="朗读本章">🔊 朗读</button>
+        <span class="know-arrow">▸</span>
+      </summary>
+      <ul class="phy-points">${k.points.map(p => `<li>${esc(p)}</li>`).join("")}</ul>
+    </details>`;
+  }).join("");
+}
+
+function renderPhenomena() {
+  const g = $("phenomenaGrid");
+  if (!g) return;
+  g.innerHTML = PHENOMENA.map((p, i) => `
+    <div class="phy-card" data-i="${i}" style="cursor:pointer">
+      <h3>🌍 ${esc(p.q)}</h3>
+      <div class="phenomenon-a">${esc(p.a)}</div>
+      <div class="phy-row"><button class="phy-mini-btn blue" type="button">🔊 朗读</button></div>
+    </div>`).join("");
+}
+
+function renderExperiments() {
+  const g = $("experimentsGrid");
+  if (!g) return;
+  g.innerHTML = EXPERIMENTS.map(e => `
+    <div class="phy-card">
+      <h3>🧪 ${esc(e.name)}</h3>
+      <div class="exp-meta"><span>目的：${esc(e.purpose)}</span></div>
+      <div style="font-size:13px;line-height:1.6"><b>器材：</b>${esc(e.equipment.join("、"))}</div>
+      <ol class="exp-steps">${e.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+      <div class="exp-conclusion">✅ ${esc(e.conclusion)}</div>
+    </div>`).join("");
+}
+
+function renderFormulas() {
+  const g = $("formulaGrid");
+  if (!g) return;
+  g.innerHTML = FORMULAS.map((f, i) => `
+    <div class="phy-card">
+      <div class="phy-formula" data-f="${i}">${esc(f.f)}<small>${esc(f.u)}</small></div>
+      <div class="phy-row"><button class="phy-mini-btn blue" type="button" data-fspeak="${i}">🔊 朗读公式</button></div>
+    </div>`).join("");
+}
+
+function renderApps() {
+  const g = $("appsGrid");
+  if (!g) return;
+  g.innerHTML = APPS.map((a, i) => `
+    <div class="phy-card" data-i="${i}" style="cursor:pointer">
+      <h3>${a.icon} ${esc(a.title)}</h3>
+      <p>${esc(a.desc)}</p>
+      <div class="phy-row"><button class="phy-mini-btn green" type="button">🔊 朗读</button></div>
+    </div>`).join("");
+}
+
+function bindPhysicsEvents() {
+  const search = $("knowSearch");
+  if (search) search.addEventListener("input", renderKnowledge);
+  const expand = $("knowExpandAll");
+  if (expand) expand.onclick = () => {
+    const set = getKnowOpenSet();
+    document.querySelectorAll("#knowledgeGrid details").forEach(d => { d.open = true; set.add(d.dataset.key); });
+    saveKnowOpenSet(set);
+  };
+  const collapse = $("knowCollapseAll");
+  if (collapse) collapse.onclick = () => {
+    document.querySelectorAll("#knowledgeGrid details").forEach(d => { d.open = false; });
+    saveKnowOpenSet(new Set());
+  };
+
+  // 折叠状态记忆（搜索临时展开不写入）；用捕获阶段，兼容 toggle 不冒泡的浏览器
+  const kg = $("knowledgeGrid");
+  if (kg) kg.addEventListener("toggle", e => {
+    const d = e.target.closest("details");
+    if (!d) return;
+    if ((search && search.value || "").trim()) return;
+    const set = getKnowOpenSet();
+    if (d.open) set.add(d.dataset.key); else set.delete(d.dataset.key);
+    saveKnowOpenSet(set);
+  }, true);
+  if (kg) kg.addEventListener("click", e => {
+    const rb = e.target.closest("[data-read]");
+    if (rb) {
+      e.preventDefault(); e.stopPropagation();
+      const k = KNOWLEDGE[Number(rb.dataset.read)];
+      if (k) { unlockAllAudio(); speakZh(k.title + "。" + k.points.join("。"), rb); }
+      return;
+    }
+    const li = e.target.closest("li");
+    if (li) { unlockAllAudio(); speakZh(li.innerText, null); }
+  });
+
+  // 顶部“朗读本章”：朗读当前展开章节；未展开则朗读第一章；搜索时朗读命中结果
+  const speakAll = $("knowSpeakAll");
+  if (speakAll) speakAll.onclick = () => {
+    const kw = (search && search.value || "").trim().toLowerCase();
+    let idxs = [];
+    if (kw) {
+      idxs = KNOWLEDGE.map((k, i) =>
+        ((k.title + k.ch + k.points.join("")).toLowerCase().includes(kw) ? i : -1)).filter(i => i >= 0);
+    } else {
+      const openKeys = [...document.querySelectorAll("#knowledgeGrid details[open]")].map(d => d.dataset.key);
+      if (openKeys.length) {
+        idxs = KNOWLEDGE.map((k, i) => openKeys.includes(knowKey(k)) ? i : -1).filter(i => i >= 0);
+      } else idxs = [0];
+    }
+    if (!idxs.length) { alert("没有可朗读的内容"); return; }
+    const text = idxs.map(i => { const k = KNOWLEDGE[i]; return k.title + "。" + k.points.join("。"); }).join("。");
+    unlockAllAudio();
+    speakZh(text, speakAll);
+  };
+
+  const pg = $("phenomenaGrid");
+  if (pg) pg.addEventListener("click", e => {
+    const card = e.target.closest(".phy-card");
+    if (!card) return;
+    const p = PHENOMENA[Number(card.dataset.i)];
+    if (p) { unlockAllAudio(); speakZh(p.q + "。" + p.a, null); }
+  });
+
+  const fg = $("formulaGrid");
+  if (fg) fg.addEventListener("click", e => {
+    const btn = e.target.closest("[data-fspeak]");
+    const box = e.target.closest(".phy-formula");
+    const idx = btn ? Number(btn.dataset.fspeak) : (box ? Number(box.dataset.f) : -1);
+    if (idx >= 0 && FORMULAS[idx]) { unlockAllAudio(); speakZh(FORMULAS[idx].speak, btn); }
+  });
+
+  const ag = $("appsGrid");
+  if (ag) ag.addEventListener("click", e => {
+    const card = e.target.closest(".phy-card");
+    if (!card) return;
+    const a = APPS[Number(card.dataset.i)];
+    if (a) { unlockAllAudio(); speakZh(a.title + "。" + a.desc, null); }
+  });
+
+  const EXP_URL = "https://livebook.derekfuture.club/physics/pep/grade-8-vol-1";
+  const openNew = $("expOpenNew");
+  if (openNew) openNew.onclick = () => window.open(EXP_URL, "_blank", "noopener");
+  const frame = $("expFrame");
+  const loading = $("expLoading");
+  const loadingText = $("expLoadingText");
+  const hideLoading = () => { if (loading) loading.classList.add("hide"); };
+  if (frame) {
+    frame.addEventListener("load", hideLoading);
+    // 兜底：若 load 事件因缓存/跨域未触发，4 秒后也收起遮罩，避免一直转圈
+    setTimeout(hideLoading, 4000);
+    // 8 秒仍未加载完成时，给出更明确的兜底提示
+    setTimeout(() => {
+      if (loading && !loading.classList.contains("hide") && loadingText) {
+        loadingText.innerHTML = "课本加载较慢或可能被网站安全策略拦截。<br>可点右上角「新窗口打开」直接访问，或点「重新加载」重试。";
+      }
+    }, 8000);
+  }
+  const reload = $("expReload");
+  if (reload) reload.onclick = () => {
+    if (frame) {
+      if (loading) loading.classList.remove("hide");
+      if (loadingText) loadingText.innerHTML = "正在重新加载电子课本…<br>若长时间空白，请点右上角「新窗口打开」。";
+      frame.src = EXP_URL + "?t=" + Date.now();
+    }
+  };
+}
+
+/* ================= 错题本（本地持久化） ================= */
+const WRONG_KEY = "phy_wrong_book_v1";
+let wrongItems = [];
+let wrongFilter = "ALL";
+
+function loadWrongBook() {
+  try {
+    const raw = localStorage.getItem(WRONG_KEY);
+    if (!raw) { wrongItems = []; return; }
+    const data = JSON.parse(raw);
+    wrongItems = Array.isArray(data.items) ? data.items : [];
+  } catch (err) {
+    console.warn("错题本读取失败，已重置：", err);
+    wrongItems = [];
+  }
+}
+function saveWrongBook() {
+  try {
+    localStorage.setItem(WRONG_KEY, JSON.stringify({ version: 1, app: "phy-wrongbook", items: wrongItems }));
+  } catch (err) {
+    console.warn("错题本保存失败：", err);
+  }
+}
+function wrongHash(obj) {
+  const key = [obj.source || "", obj.prompt || obj.question || "",
+    JSON.stringify(obj.answer ?? ""), JSON.stringify(obj.answers || [])].join("|");
+  let h = 0;
+  for (let i = 0; i < key.length; i++) h = (h * 31 + key.charCodeAt(i)) >>> 0;
+  return "w_" + h.toString(36);
+}
+function normalizeWrongQ(q) {
+  const snap = JSON.parse(JSON.stringify(q || {}));
+  delete snap._wrongId;
+  if (!snap.prompt && snap.question) snap.prompt = snap.question;
+  if (!snap.question && snap.prompt) snap.question = snap.prompt;
+  return snap;
+}
+function addWrongItem(meta) {
+  if (!meta || !meta.q) return;
+  const q = meta.q;
+  const prompt = q.prompt || q.question || "";
+  if (!prompt) return;
+  const id = meta.id || wrongHash({ source: meta.source, prompt, answer: q.answer, answers: q.answers });
+  const now = Date.now();
+  const snap = normalizeWrongQ(q);
+  const exist = wrongItems.find(x => x.id === id);
+  if (exist) {
+    exist.wrongCount = (exist.wrongCount || 1) + 1;
+    exist.lastWrongAt = now;
+    exist.userAnswer = meta.userAnswer != null ? meta.userAnswer : exist.userAnswer;
+    exist.mastered = false;
+    exist.q = snap;
+    exist.source = meta.source || exist.source;
+    exist.category = meta.category || exist.category;
+    exist.level = meta.level || exist.level;
+    exist.kind = meta.kind || exist.kind;
+  } else {
+    wrongItems.unshift({
+      id,
+      source: meta.source || "题库",
+      category: meta.category || "综合",
+      level: meta.level || "",
+      kind: meta.kind || "",
+      q: snap,
+      userAnswer: meta.userAnswer || "",
+      wrongCount: 1,
+      lastWrongAt: now,
+      mastered: false
+    });
+  }
+  saveWrongBook();
+  renderWrongBook();
+}
+function markMastered(id) {
+  const it = wrongItems.find(x => x.id === id);
+  if (!it) return;
+  it.mastered = true;
+  saveWrongBook();
+  renderWrongBook();
+}
+function removeWrongItem(id) {
+  wrongItems = wrongItems.filter(x => x.id !== id);
+  saveWrongBook();
+  renderWrongBook();
+}
+function clearWrongBook() {
+  if (!wrongItems.length) { alert("错题本已经是空的啦。"); return; }
+  if (!window.confirm(`确定清空全部 ${wrongItems.length} 道错题吗？此操作不可恢复。`)) return;
+  wrongItems = [];
+  wrongFilter = "ALL";
+  saveWrongBook();
+  renderWrongBook();
+}
+function wrongTimeText(ts) {
+  if (!ts) return "";
+  const d = new Date(ts);
+  const p = n => String(n).padStart(2, "0");
+  return `${d.getMonth() + 1}/${d.getDate()} ${p(d.getHours())}:${p(d.getMinutes())}`;
+}
+function updateWrongBadge() {
+  const b = $("wrongTabBadge");
+  if (!b) return;
+  const n = wrongItems.length;
+  b.textContent = n > 99 ? "99+" : String(n);
+  b.style.display = n ? "flex" : "none";
+}
+function renderWrongFilters() {
+  const bar = $("wrongFilterBar");
+  if (!bar) return;
+  const cats = ["ALL", ...new Set(wrongItems.map(x => x.category || "综合"))];
+  if (wrongFilter !== "ALL" && !cats.includes(wrongFilter)) wrongFilter = "ALL";
+  bar.innerHTML = "";
+  cats.forEach(c => {
+    const b = document.createElement("button");
+    b.className = "f-btn" + (wrongFilter === c ? " active" : "");
+    b.textContent = c === "ALL" ? "全部章节" : c;
+    b.onclick = () => { wrongFilter = c; renderWrongBook(); };
+    bar.appendChild(b);
+  });
+}
+function renderWrongBook() {
+  renderWrongFilters();
+  const list = $("wrongList");
+  if (!list) return;
+  const total = wrongItems.length;
+  const pending = wrongItems.filter(x => !x.mastered).length;
+  $("wrongCountLabel").textContent = `错题本：共 ${total} 题 · 待掌握 ${pending} 题`;
+  updateWrongBadge();
+  const arr = wrongItems.filter(x => wrongFilter === "ALL" || (x.category || "综合") === wrongFilter);
+  if (!arr.length) {
+    list.innerHTML = `<div class="wrong-empty">${total ? "当前章节下没有错题。" : "还没有错题～<br>答题答错后会自动收集到这里，可随时重做。"}</div>`;
+    return;
+  }
+  list.innerHTML = "";
+  arr.forEach(item => {
+    const q = item.q || {};
+    const card = document.createElement("div");
+    card.className = "wrong-card" + (item.mastered ? " mastered" : "");
+    const correct = Array.isArray(q.answers)
+      ? q.answers.join(" / ")
+      : (Array.isArray(q.answer) ? q.answer.join(" / ") : (q.answer ?? ""));
+    const meta = [
+      item.category || "综合",
+      item.level ? `难度·${item.level}` : "",
+      item.kind || "",
+      `答错 ${item.wrongCount || 1} 次`,
+      wrongTimeText(item.lastWrongAt)
+    ].filter(Boolean).join(" · ");
+    card.innerHTML = `
+      <div class="w-meta">
+        <span>${esc(meta)}</span>
+        ${item.mastered ? '<span style="color:#16a34a;font-weight:900">✓ 已掌握</span>' : ""}
+      </div>
+      <div class="w-prompt">${formatPrompt(q)}</div>
+      <div class="w-ans">你的答案：<b class="bad">${esc(item.userAnswer || "未填写")}</b>　正确答案：<b class="ok">${esc(correct)}</b></div>
+      ${q.formula ? `<div class="w-formula">📐 ${esc(q.formula)}</div>` : ""}
+      ${q.tip ? `<div class="w-tip">⚠️ ${esc(q.tip)}</div>` : ""}
+      ${q.explanation ? `<div class="explain-box">💡 ${esc(q.explanation)}</div>` : ""}
+      <div class="w-actions">
+        <button class="w-btn blue" data-act="redo">🔁 重做</button>
+        <button class="w-btn green" data-act="master">✔️ 标记掌握</button>
+        <button class="w-btn red" data-act="remove">🗑 移除</button>
+      </div>`;
+    card.querySelector('[data-act="redo"]').onclick = () => redoWrongItem(item);
+    card.querySelector('[data-act="master"]').onclick = () => markMastered(item.id);
+    card.querySelector('[data-act="remove"]').onclick = () => removeWrongItem(item.id);
+    list.appendChild(card);
+  });
+}
+function startWrongRedo(list) {
+  if (!list || !list.length) return;
+  const qs = list.map(it => {
+    const q = normalizeWrongQ(it.q);
+    q._wrongId = it.id;
+    return q;
+  });
+  currentLib = { title: "错题重做", questions: qs };
+  allQuestions = qs.slice();
+  currentCategory = "ALL";
+  currentLevel = "ALL";
+  currentType = "ALL";
+  buildFilterBar();
+  $("libName").textContent = `当前题库：错题重做（${qs.length} 题）`;
+  quizData = qs;
+  idx = 0; score = 0; combo = 0; wrongLog = [];
+  answeredCurrent = false;
+  userAnswer = null;
+  switchMainTab("Quiz");
+  renderQuestion();
+}
+function redoWrongItem(item) { startWrongRedo([item]); }
+function exportWrongBook() {
+  if (!wrongItems.length) { alert("错题本是空的，暂无可导出内容。"); return; }
+  const payload = {
+    version: 1,
+    app: "phy-wrongbook",
+    exportedAt: new Date().toISOString(),
+    items: wrongItems
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "phy_wrongbook.json";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+$("wrongReviewBtn").onclick = () => {
+  const arr = wrongItems.filter(x => !x.mastered && (wrongFilter === "ALL" || (x.category || "综合") === wrongFilter));
+  if (!arr.length) { alert("当前筛选下没有待掌握的错题。"); return; }
+  startWrongRedo(arr);
+};
+$("wrongClearBtn").onclick = clearWrongBook;
+$("wrongExportBtn").onclick = exportWrongBook;
+
+/* ================= 初始化 ================= */
+renderLetters();
+loadBuiltinSongs();
+loadLib(currentLib);
+renderKnowledge();
+bindPhysicsEvents();
+loadWrongBook();
+renderWrongBook();
+</script>
+</body>
+</html>
