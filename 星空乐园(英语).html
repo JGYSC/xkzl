@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>星空乐园(英语) </title>
+<title>英语全能学习乐园 · 真实ABC儿歌动态字母 + 启蒙 + 闯关</title>
 <style>
   :root {
     --ink:#1e293b; --muted:#64748b; --green:#10b981; --mint:#4ecdc4;
@@ -14,14 +14,14 @@
     min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
     background:radial-gradient(circle at 10% 10%,#e0fbfc 0%,transparent 40%),
                radial-gradient(circle at 90% 20%,#fff0f3 0%,transparent 45%),#fef6e4;
-    color:var(--ink); display:flex; justify-content:center; padding:10px;
+    color:var(--ink); display:flex; justify-content:center; padding:14px;
   }
-  .app { width:100%; max-width:600px; display:flex; flex-direction:column; gap:10px; }
+  .app { width:100%; max-width:1280px; display:flex; flex-direction:column; gap:12px; }
 
-  .main-tabs { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .main-tabs { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
   .main-tab {
-    padding:11px 5px; border-radius:16px; border:3px solid var(--ink);
-    font-size:14px; line-height:1.25; font-weight:900; cursor:pointer; background:#fff;
+    padding:11px 8px; border-radius:16px; border:3px solid var(--ink);
+    font-size:16px; font-weight:900; cursor:pointer; background:#fff;
     box-shadow:0 4px 0 var(--ink); transition:0.12s;
   }
   .main-tab.active { background:var(--yellow); transform:translateY(2px); box-shadow:0 2px 0 var(--ink); }
@@ -56,26 +56,6 @@
   .play-zone.active { display:flex; }
   .quiz-zone { display:none; flex-direction:column; gap:10px; }
   .quiz-zone.active { display:flex; }
-
-  /* 单词保卫战游戏板块 */
-  .game-zone { display:none; flex-direction:column; gap:10px; }
-  .game-zone.active { display:flex; }
-  .game-wrap {
-    width:100%; height:min(74vh, 760px); background:#0f172a;
-    border:2.5px solid var(--ink); border-radius:16px; overflow:hidden;
-    box-shadow:0 4px 0 var(--ink); position:relative;
-  }
-  .game-wrap iframe { width:100%; height:100%; border:none; display:block; background:#fff; }
-  .game-loading {
-    position:absolute; inset:0; z-index:2; display:flex; flex-direction:column;
-    align-items:center; justify-content:center; gap:8px; padding:16px;
-    color:#94a3b8; font-size:14px; font-weight:800; text-align:center; background:#0f172a;
-  }
-  .game-loading .spin {
-    width:34px; height:34px; border:4px solid rgba(255,255,255,0.2);
-    border-top-color:var(--yellow); border-radius:50%; animation:spin 0.9s linear infinite;
-  }
-  @keyframes spin { to { transform:rotate(360deg); } }
 
   .sub-tabs { display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; }
   .sub-tab {
@@ -357,6 +337,44 @@
   }
   .import-btn.primary { background:var(--yellow); }
   .import-btn.green { background:#86efac; }
+
+  /* ============ 宽屏（平板横屏 / 电脑）自适应 ============ */
+  @media (min-width:900px) {
+    /* 子标签、题库分类：宽屏自动换行，不再横向滚动 */
+    .sub-tabs, .filter-bar { flex-wrap:wrap; overflow:visible; padding-bottom:0; }
+
+    /* 26 字母：宽屏自动多列，并限制最大宽度居中，避免卡片被拉得过大 */
+    .letters-grid {
+      grid-template-columns:repeat(auto-fill,minmax(72px,1fr));
+      max-width:880px; margin:0 auto;
+    }
+
+    /* 中英配对两栏：限制宽度居中，避免两列被拉得过宽 */
+    .match-grid { max-width:880px; margin:0 auto; }
+
+    /* 选择题选项：宽屏两列（英语选项多为完整句子，两列更易读） */
+    .options-list { grid-template-columns:repeat(2,1fr); }
+
+    /* 翻牌题卡：宽屏降低最小高度；题卡限宽居中，避免题面横跨整屏 */
+    .scene { max-width:980px; margin:0 auto; min-height:500px; }
+    .card, .face { min-height:500px; }
+
+    /* 视频播放器：限制宽度居中，保持 16:9 */
+    .video-wrap { max-width:880px; margin:0 auto; }
+    .song-box { max-height:300px; }
+
+    /* 弹窗加宽 */
+    .modal-box, .import-box { max-width:560px; }
+  }
+
+  /* ============ 小屏（手机）保持原布局 ============ */
+  @media (max-width:480px) {
+    .app { max-width:100%; }
+    .letters-grid { grid-template-columns:repeat(6,1fr); gap:6px; }
+    .options-list { grid-template-columns:1fr; }
+    .sub-tabs, .filter-bar { flex-wrap:nowrap; overflow-x:auto; padding-bottom:2px; }
+    .scene, .card, .face { min-height:560px; }
+  }
 </style>
 </head>
 <body>
@@ -365,7 +383,6 @@
   <div class="main-tabs">
     <button class="main-tab active" id="tabPlay">🌱 基础启蒙乐园</button>
     <button class="main-tab" id="tabQuiz">📝 多题型闯关</button>
-    <button class="main-tab" id="tabGame">🎮 单词保卫战</button>
   </div>
 
   <!-- ================= 基础乐园 ================= -->
@@ -491,26 +508,6 @@
             <button class="action-btn btn-next" id="nextBtn">下一题 ➡️</button>
           </div>
         </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 单词保卫战游戏区 ================= -->
-  <div class="game-zone" id="gameZone">
-    <div class="play-card">
-      <div class="play-title">🎮 单词保卫战 · Word Defense</div>
-      <div class="play-hint">边玩边背单词！进入本板块会自动加载游戏；也可以点「🚀 开始玩」在新窗口打开。若内嵌窗口空白或无法操作，请点「🪟 新窗口打开」。</div>
-      <div class="song-ctrl-row">
-        <button class="lib-btn primary" id="openGameBtn" style="flex:1.5">🚀 开始玩保卫单词</button>
-        <button class="lib-btn blue" id="reloadGameBtn" style="flex:1">🔄 刷新游戏</button>
-        <button class="lib-btn" id="openGameNewBtn" style="flex:1">🪟 新窗口打开</button>
-      </div>
-      <div class="game-wrap" id="gameWrap">
-        <div class="game-loading" id="gameLoading">
-          <div class="spin"></div>
-          <div>⏳ 正在加载「单词保卫战」…</div>
-        </div>
-        <iframe id="gameFrame" title="单词保卫战" allow="autoplay; fullscreen; clipboard-write; encrypted-media" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
   </div>
@@ -790,65 +787,11 @@ function addPlayScore(n = 10) { playScore += n; $("playScoreVal").textContent = 
 /* ================= 分区切换 ================= */
 $("tabPlay").onclick = () => {
   $("tabPlay").classList.add("active"); $("tabQuiz").classList.remove("active");
-  $("tabGame").classList.remove("active");
   $("playZone").classList.add("active"); $("quizZone").classList.remove("active");
-  $("gameZone").classList.remove("active");
 };
 $("tabQuiz").onclick = () => {
   $("tabQuiz").classList.add("active"); $("tabPlay").classList.remove("active");
-  $("tabGame").classList.remove("active");
   $("quizZone").classList.add("active"); $("playZone").classList.remove("active");
-  $("gameZone").classList.remove("active");
-};
-
-/* ================= 单词保卫战游戏板块 ================= */
-const GAME_URL = "https://niannianweike.top/tools/word-defense/";
-let gameFrameLoaded = false;
-
-function loadGameFrame(forceReload = false) {
-  const frame = $("gameFrame");
-  const loading = $("gameLoading");
-  if (!forceReload && frame.src) return;
-  loading.style.display = "flex";
-  loading.innerHTML = '<div class="spin"></div><div>⏳ 正在加载「单词保卫战」…</div>';
-  frame.src = forceReload ? (GAME_URL + (GAME_URL.includes("?") ? "&" : "?") + "t=" + Date.now()) : GAME_URL;
-}
-
-$("tabGame").onclick = () => {
-  $("tabGame").classList.add("active");
-  $("tabPlay").classList.remove("active");
-  $("tabQuiz").classList.remove("active");
-  $("gameZone").classList.add("active");
-  $("playZone").classList.remove("active");
-  $("quizZone").classList.remove("active");
-  loadGameFrame();
-};
-
-$("gameFrame").addEventListener("load", () => {
-  gameFrameLoaded = true;
-  $("gameLoading").style.display = "none";
-});
-
-/* 兜底：10 秒后仍未触发 load，给出新窗口提示 */
-setTimeout(() => {
-  if (!gameFrameLoaded && $("gameZone").classList.contains("active")) {
-    const loading = $("gameLoading");
-    loading.innerHTML = '<div style="font-size:26px">🎮</div><div>游戏加载较慢或被浏览器拦截</div><div style="font-size:12px;font-weight:700;color:#cbd5e1">可点击上方「🪟 新窗口打开」直接游玩</div>';
-  }
-}, 10000);
-
-function openGameInNewWindow() {
-  unlockAllAudio();
-  const win = window.open(GAME_URL, "_blank", "noopener,noreferrer");
-  if (!win) {
-    showPraiseBubble("弹窗被拦截，请点「🪟 新窗口打开」");
-  }
-}
-$("openGameBtn").onclick = openGameInNewWindow;
-$("openGameNewBtn").onclick = openGameInNewWindow;
-$("reloadGameBtn").onclick = () => {
-  gameFrameLoaded = false;
-  loadGameFrame(true);
 };
 
 document.querySelectorAll(".sub-tab").forEach(btn => {
