@@ -2289,7 +2289,7 @@ $("testPraiseBtn").onclick = () => {
 };
 
 /* ===== 远程题库默认地址（可自行修改；与数学/英语工具同一仓库与代理前缀） ===== */
-const DEFAULT_QUESTION_URL = "https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/xkzl/main/星空乐园(物理).json";
+const DEFAULT_QUESTION_URL = "https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/xkzl/main/物理.json";
 const QUESTION_URL_KEY = "phy_question_url_v1";
 function getSavedQuestionUrl() { try { return localStorage.getItem(QUESTION_URL_KEY) || ""; } catch (e) { return ""; } }
 function saveQuestionUrl(u) { try { localStorage.setItem(QUESTION_URL_KEY, u); } catch (e) {} }
