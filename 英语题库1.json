@@ -1,0 +1,2695 @@
+{
+  "title": "人教版八上英语 · 怀化期末知识点自测题库（每知识点6题）",
+  "questions": [
+    {
+      "type": "choice",
+      "category": "Unit 1 不定代词",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点1",
+      "prompt": "Did you go ____ interesting on vacation?",
+      "audioText": "Did you go anywhere interesting on vacation?",
+      "options": [
+        "A. anywhere",
+        "B. somewhere",
+        "C. anything",
+        "D. nothing"
+      ],
+      "answer": "A. anywhere",
+      "explanation": "疑问句中一般用 any- 构成的复合不定代词；anywhere interesting 表示“任何有趣的地方”。",
+      "fullSentence": "Did you go anywhere interesting on vacation?",
+      "cnTip": "你假期去什么有趣的地方了吗？"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 不定代词",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点1",
+      "prompt": "Everyone ____ here now. Let's begin the meeting.",
+      "audioText": "Everyone is here now. Let's begin the meeting.",
+      "options": [
+        "A. are",
+        "B. is",
+        "C. were",
+        "D. be"
+      ],
+      "answer": "B. is",
+      "explanation": "复合不定代词作主语时，谓语动词用第三人称单数。",
+      "fullSentence": "Everyone is here now. Let's begin the meeting.",
+      "cnTip": "现在大家都到了，我们开始开会吧。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 不定代词",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点1",
+      "prompt": "Would you like ________ to drink?（填复合不定代词）",
+      "audioText": "Would you like something to drink?",
+      "answer": "something",
+      "explanation": "表示请求、建议的疑问句中仍用 some- 构成的复合不定代词。",
+      "fullSentence": "Would you like something to drink?",
+      "cnTip": "你想喝点什么吗？"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 不定代词",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点1",
+      "prompt": "There is ____ wrong with my computer. It doesn't work.",
+      "audioText": "There is something wrong with my computer. It doesn't work.",
+      "options": [
+        "A. something",
+        "B. anything",
+        "C. nothing",
+        "D. everything"
+      ],
+      "answer": "A. something",
+      "explanation": "肯定句中用 something；There is something wrong with... 是固定句型，表示“……出毛病了”。",
+      "fullSentence": "There is something wrong with my computer. It doesn't work.",
+      "cnTip": "我的电脑出毛病了，它不能工作了。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 不定代词",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点1",
+      "prompt": "I looked for my pen everywhere, but I couldn't find ________.",
+      "audioText": "I looked for my pen everywhere, but I couldn't find anything.",
+      "answer": "anything",
+      "explanation": "否定句中用 anything，表示“任何东西”。",
+      "fullSentence": "I looked for my pen everywhere, but I couldn't find anything.",
+      "cnTip": "我到处找我的钢笔，但什么也没找到。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 不定代词",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点1",
+      "prompt": "____ can help you with your English. You must study by yourself.",
+      "audioText": "Nobody can help you with your English. You must study by yourself.",
+      "options": [
+        "A. Somebody",
+        "B. Anybody",
+        "C. Nobody",
+        "D. Everybody"
+      ],
+      "answer": "C. Nobody",
+      "explanation": "根据后句“你必须自学”可知，没有人能帮你，用 Nobody。",
+      "fullSentence": "Nobody can help you with your English. You must study by yourself.",
+      "cnTip": "没人能帮你学英语，你必须自学。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 1 一般过去时",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点2",
+      "prompt": "I ____ to the mountains with my family last summer.",
+      "audioText": "I went to the mountains with my family last summer.",
+      "options": [
+        "A. go",
+        "B. goes",
+        "C. went",
+        "D. going"
+      ],
+      "answer": "C. went",
+      "explanation": "last summer 是过去时间标志，谓语动词用过去式 went。",
+      "fullSentence": "I went to the mountains with my family last summer.",
+      "cnTip": "去年夏天我和家人去了山里。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 一般过去时",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点2",
+      "prompt": "She ________ (buy) a new bike yesterday.",
+      "audioText": "She bought a new bike yesterday.",
+      "answer": "bought",
+      "explanation": "yesterday 提示一般过去时，buy 的过去式是 bought。",
+      "fullSentence": "She bought a new bike yesterday.",
+      "cnTip": "她昨天买了一辆新自行车。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 一般过去时",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点2",
+      "prompt": "— Did you visit the museum? — No, I ____.",
+      "audioText": "Did you visit the museum? No, I didn't.",
+      "options": [
+        "A. don't",
+        "B. didn't",
+        "C. wasn't",
+        "D. aren't"
+      ],
+      "answer": "B. didn't",
+      "explanation": "Did 引导的一般过去时疑问句，否定回答用 didn't。",
+      "fullSentence": "Did you visit the museum? No, I didn't.",
+      "cnTip": "你参观博物馆了吗？不，我没有。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 一般过去时",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点2",
+      "prompt": "We ________ (not go) to the beach because it rained.",
+      "audioText": "We didn't go to the beach because it rained.",
+      "answer": "didn't go",
+      "explanation": "一般过去时否定句用 didn't + 动词原形。",
+      "fullSentence": "We didn't go to the beach because it rained.",
+      "cnTip": "因为下雨，我们没去海滩。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 一般过去时",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点2",
+      "prompt": "There ____ many people in the park last Sunday.",
+      "audioText": "There were many people in the park last Sunday.",
+      "options": [
+        "A. is",
+        "B. are",
+        "C. was",
+        "D. were"
+      ],
+      "answer": "D. were",
+      "explanation": "last Sunday 提示过去时，many people 是复数，所以用 were。",
+      "fullSentence": "There were many people in the park last Sunday.",
+      "cnTip": "上周日公园里有很多人。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 一般过去时",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点2",
+      "prompt": "He ________ (take) many photos on his trip last week.",
+      "audioText": "He took many photos on his trip last week.",
+      "answer": "took",
+      "explanation": "last week 提示过去时，take 的过去式是 took。",
+      "fullSentence": "He took many photos on his trip last week.",
+      "cnTip": "他上周旅行时拍了很多照片。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 1 because 与 because of",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点3",
+      "prompt": "We stayed at home ____ the heavy rain.",
+      "audioText": "We stayed at home because of the heavy rain.",
+      "options": [
+        "A. because",
+        "B. because of",
+        "C. so",
+        "D. but"
+      ],
+      "answer": "B. because of",
+      "explanation": "the heavy rain 是名词短语，所以用 because of；because 后接句子。",
+      "fullSentence": "We stayed at home because of the heavy rain.",
+      "cnTip": "因为大雨，我们待在家里。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 because 与 because of",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点3",
+      "prompt": "He didn't go to school ____ he was ill.",
+      "audioText": "He didn't go to school because he was ill.",
+      "options": [
+        "A. because",
+        "B. because of",
+        "C. so",
+        "D. but"
+      ],
+      "answer": "A. because",
+      "explanation": "he was ill 是完整句子，所以用 because。",
+      "fullSentence": "He didn't go to school because he was ill.",
+      "cnTip": "他没去上学，因为他病了。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 because 与 because of",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点3",
+      "prompt": "She was late ________ the traffic jam.（填 because / because of）",
+      "audioText": "She was late because of the traffic jam.",
+      "answer": "because of",
+      "explanation": "the traffic jam 是名词短语，用 because of。",
+      "fullSentence": "She was late because of the traffic jam.",
+      "cnTip": "她因为交通堵塞迟到了。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 because 与 because of",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点3",
+      "prompt": "____ it was raining, we still went out.",
+      "audioText": "Because it was raining, we still went out.",
+      "options": [
+        "A. Because",
+        "B. Because of",
+        "C. So",
+        "D. Although"
+      ],
+      "answer": "A. Because",
+      "explanation": "it was raining 是句子，用 Because；注意 because 与 so 不能同时使用。",
+      "fullSentence": "Because it was raining, we still went out.",
+      "cnTip": "因为在下雨，我们还是出去了。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 because 与 because of",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点3",
+      "prompt": "He can't come ________ he has a bad cold.",
+      "audioText": "He can't come because he has a bad cold.",
+      "answer": "because",
+      "explanation": "he has a bad cold 是完整句子，用 because。",
+      "fullSentence": "He can't come because he has a bad cold.",
+      "cnTip": "他来不了，因为他得了重感冒。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 because 与 because of",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点3",
+      "prompt": "The game was put off ____ the bad weather.",
+      "audioText": "The game was put off because of the bad weather.",
+      "options": [
+        "A. because",
+        "B. because of",
+        "C. so",
+        "D. though"
+      ],
+      "answer": "B. because of",
+      "explanation": "the bad weather 是名词短语，用 because of。",
+      "fullSentence": "The game was put off because of the bad weather.",
+      "cnTip": "比赛因为坏天气被推迟了。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 1 enough",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点4",
+      "prompt": "The boy is ____ to go to school.",
+      "audioText": "The boy is old enough to go to school.",
+      "options": [
+        "A. enough old",
+        "B. old enough",
+        "C. enough young",
+        "D. young enough"
+      ],
+      "answer": "B. old enough",
+      "explanation": "enough 修饰形容词时后置：old enough。",
+      "fullSentence": "The boy is old enough to go to school.",
+      "cnTip": "这个男孩够大了，可以上学了。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 enough",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点4",
+      "prompt": "We have ____ time to finish the work.",
+      "audioText": "We have enough time to finish the work.",
+      "options": [
+        "A. enough",
+        "B. many",
+        "C. a few",
+        "D. few"
+      ],
+      "answer": "A. enough",
+      "explanation": "enough 修饰名词时前置：enough time。",
+      "fullSentence": "We have enough time to finish the work.",
+      "cnTip": "我们有足够的时间完成这项工作。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 enough",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点4",
+      "prompt": "He runs ________ (enough fast / fast enough) to win the race.",
+      "audioText": "He runs fast enough to win the race.",
+      "answer": "fast enough",
+      "explanation": "enough 修饰副词时后置：fast enough。",
+      "fullSentence": "He runs fast enough to win the race.",
+      "cnTip": "他跑得够快，能赢得比赛。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 enough",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点4",
+      "prompt": "There isn't ____ food for the party.",
+      "audioText": "There isn't enough food for the party.",
+      "options": [
+        "A. enough",
+        "B. many",
+        "C. a few",
+        "D. few"
+      ],
+      "answer": "A. enough",
+      "explanation": "enough 修饰名词 food 时前置。",
+      "fullSentence": "There isn't enough food for the party.",
+      "cnTip": "派对没有足够的食物。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 1 enough",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点4",
+      "prompt": "The room is ________ (enough big / big enough) for five people.",
+      "audioText": "The room is big enough for five people.",
+      "answer": "big enough",
+      "explanation": "enough 修饰形容词时后置。",
+      "fullSentence": "The room is big enough for five people.",
+      "cnTip": "这个房间够大，能容纳五个人。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 1 enough",
+      "unit": "U1",
+      "source": "怀化期末模拟 · U1 知识点4",
+      "prompt": "She is not ____ to carry the heavy box.",
+      "audioText": "She is not strong enough to carry the heavy box.",
+      "options": [
+        "A. enough strong",
+        "B. strong enough",
+        "C. enough weak",
+        "D. weak enough"
+      ],
+      "answer": "B. strong enough",
+      "explanation": "enough 修饰形容词后置，strong enough 表示“足够强壮”。",
+      "fullSentence": "She is not strong enough to carry the heavy box.",
+      "cnTip": "她不够强壮，搬不动那个重箱子。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 2 频率副词与 how often",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点1",
+      "prompt": "— ____ do you exercise? — Three times a week.",
+      "audioText": "How often do you exercise? Three times a week.",
+      "options": [
+        "A. How long",
+        "B. How often",
+        "C. How many",
+        "D. How much"
+      ],
+      "answer": "B. How often",
+      "explanation": "对频率提问用 How often。",
+      "fullSentence": "How often do you exercise? Three times a week.",
+      "cnTip": "你多久锻炼一次？一周三次。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 频率副词与 how often",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点1",
+      "prompt": "She ____ goes to bed late. She usually sleeps early.",
+      "audioText": "She hardly ever goes to bed late. She usually sleeps early.",
+      "options": [
+        "A. always",
+        "B. usually",
+        "C. hardly ever",
+        "D. often"
+      ],
+      "answer": "C. hardly ever",
+      "explanation": "后句说“她通常早睡”，所以前句应为“几乎从不晚睡”。",
+      "fullSentence": "She hardly ever goes to bed late. She usually sleeps early.",
+      "cnTip": "她几乎从不晚睡，通常早睡。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 频率副词与 how often",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点1",
+      "prompt": "He ________ (often / hardly ever) plays computer games. He spends too much time on them.",
+      "audioText": "He often plays computer games. He spends too much time on them.",
+      "answer": "often",
+      "explanation": "后句说他花太多时间在游戏上，所以用 often。",
+      "fullSentence": "He often plays computer games. He spends too much time on them.",
+      "cnTip": "他经常玩电脑游戏，花太多时间在上面。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 频率副词与 how often",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点1",
+      "prompt": "My father is ____ busy on weekdays.",
+      "audioText": "My father is always busy on weekdays.",
+      "options": [
+        "A. always",
+        "B. hardly",
+        "C. never",
+        "D. seldom"
+      ],
+      "answer": "A. always",
+      "explanation": "be 动词之后用频率副词 always，表示“总是”。",
+      "fullSentence": "My father is always busy on weekdays.",
+      "cnTip": "我父亲工作日总是很忙。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 频率副词与 how often",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点1",
+      "prompt": "— How often does she visit her grandparents? — ________ (once a week / one time a week).",
+      "audioText": "How often does she visit her grandparents? Once a week.",
+      "answer": "once a week",
+      "explanation": "表示频率用 once a week（每周一次），不能说 one time a week。",
+      "fullSentence": "How often does she visit her grandparents? Once a week.",
+      "cnTip": "她多久看望一次祖父母？每周一次。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 频率副词与 how often",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点1",
+      "prompt": "He ____ eats junk food because he wants to be healthy.",
+      "audioText": "He never eats junk food because he wants to be healthy.",
+      "options": [
+        "A. always",
+        "B. usually",
+        "C. never",
+        "D. often"
+      ],
+      "answer": "C. never",
+      "explanation": "根据“想保持健康”可知他从不吃垃圾食品。",
+      "fullSentence": "He never eats junk food because he wants to be healthy.",
+      "cnTip": "他从不吃垃圾食品，因为他想保持健康。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 2 spend/take/cost/pay",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点2",
+      "prompt": "It ____ me two hours to finish my homework yesterday.",
+      "audioText": "It took me two hours to finish my homework yesterday.",
+      "options": [
+        "A. spent",
+        "B. took",
+        "C. cost",
+        "D. paid"
+      ],
+      "answer": "B. took",
+      "explanation": "It takes/took sb. time to do sth. 是固定句型。",
+      "fullSentence": "It took me two hours to finish my homework yesterday.",
+      "cnTip": "昨天我花了两个小时完成作业。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 spend/take/cost/pay",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点2",
+      "prompt": "She ____ 100 yuan on the new dress.",
+      "audioText": "She spent 100 yuan on the new dress.",
+      "options": [
+        "A. spent",
+        "B. took",
+        "C. cost",
+        "D. paid"
+      ],
+      "answer": "A. spent",
+      "explanation": "sb. spend money on sth. 表示“某人在某物上花钱”。",
+      "fullSentence": "She spent 100 yuan on the new dress.",
+      "cnTip": "她花100元买了这条新裙子。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 spend/take/cost/pay",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点2",
+      "prompt": "The book ________ (cost / spend) me 20 yuan.",
+      "audioText": "The book cost me 20 yuan.",
+      "answer": "cost",
+      "explanation": "sth. cost sb. money 表示“某物花了某人多少钱”。",
+      "fullSentence": "The book cost me 20 yuan.",
+      "cnTip": "这本书花了我20元。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 spend/take/cost/pay",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点2",
+      "prompt": "He ____ 50 yuan for the ticket.",
+      "audioText": "He paid 50 yuan for the ticket.",
+      "options": [
+        "A. spent",
+        "B. took",
+        "C. cost",
+        "D. paid"
+      ],
+      "answer": "D. paid",
+      "explanation": "sb. pay money for sth. 表示“某人为某物付钱”。",
+      "fullSentence": "He paid 50 yuan for the ticket.",
+      "cnTip": "他花50元买了这张票。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 spend/take/cost/pay",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点2",
+      "prompt": "She spends much time ________ (read) English every day.",
+      "audioText": "She spends much time reading English every day.",
+      "answer": "reading",
+      "explanation": "sb. spend time (in) doing sth. 表示“花时间做某事”。",
+      "fullSentence": "She spends much time reading English every day.",
+      "cnTip": "她每天花很多时间读英语。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 spend/take/cost/pay",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点2",
+      "prompt": "It will ____ us three days to get there by train.",
+      "audioText": "It will take us three days to get there by train.",
+      "options": [
+        "A. spend",
+        "B. take",
+        "C. cost",
+        "D. pay"
+      ],
+      "answer": "B. take",
+      "explanation": "It takes sb. time to do sth. 句型，will 后用动词原形 take。",
+      "fullSentence": "It will take us three days to get there by train.",
+      "cnTip": "坐火车到那里将花费我们三天时间。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 2 although/though",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点3",
+      "prompt": "____ he is young, he knows a lot.",
+      "audioText": "Although he is young, he knows a lot.",
+      "options": [
+        "A. Although",
+        "B. Because",
+        "C. So",
+        "D. But"
+      ],
+      "answer": "A. Although",
+      "explanation": "表示让步用 Although，注意不能与 but 连用。",
+      "fullSentence": "Although he is young, he knows a lot.",
+      "cnTip": "虽然他年纪小，但他懂得很多。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 although/though",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点3",
+      "prompt": "____ it was raining, we still went to school.",
+      "audioText": "Though it was raining, we still went to school.",
+      "options": [
+        "A. Because",
+        "B. Though",
+        "C. So",
+        "D. But"
+      ],
+      "answer": "B. Though",
+      "explanation": "Though 表示“虽然”，引导让步状语从句。",
+      "fullSentence": "Though it was raining, we still went to school.",
+      "cnTip": "虽然在下雨，我们还是去上学了。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 although/though",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点3",
+      "prompt": "________ (Although / But) he was tired, he kept working.",
+      "audioText": "Although he was tired, he kept working.",
+      "answer": "Although",
+      "explanation": "Although 引导让步状语从句，不能与 But 同时使用。",
+      "fullSentence": "Although he was tired, he kept working.",
+      "cnTip": "虽然他累了，但他继续工作。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 although/though",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点3",
+      "prompt": "Although he is old, ____ he works hard.",
+      "audioText": "Although he is old, he works hard.",
+      "options": [
+        "A. but",
+        "B. and",
+        "C. /",
+        "D. so"
+      ],
+      "answer": "C. /",
+      "explanation": "Although 不能与 but 连用，所以此处不填。",
+      "fullSentence": "Although he is old, he works hard.",
+      "cnTip": "虽然他年纪大了，但他工作很努力。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 2 although/though",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点3",
+      "prompt": "________ (Though / Because) it was late, they didn't stop working.",
+      "audioText": "Though it was late, they didn't stop working.",
+      "answer": "Though",
+      "explanation": "根据句意“虽然很晚了，他们没停止工作”，用 Though。",
+      "fullSentence": "Though it was late, they didn't stop working.",
+      "cnTip": "虽然很晚了，但他们没有停止工作。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 2 although/though",
+      "unit": "U2",
+      "source": "怀化期末模拟 · U2 知识点3",
+      "prompt": "____ he is only five, he can sing many English songs.",
+      "audioText": "Though he is only five, he can sing many English songs.",
+      "options": [
+        "A. Because",
+        "B. Though",
+        "C. So",
+        "D. But"
+      ],
+      "answer": "B. Though",
+      "explanation": "句意为让步关系，用 Though。",
+      "fullSentence": "Though he is only five, he can sing many English songs.",
+      "cnTip": "虽然他只有五岁，但他会唱很多英文歌。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 3 比较级",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点1",
+      "prompt": "Tom is ____ than his brother.",
+      "audioText": "Tom is taller than his brother.",
+      "options": [
+        "A. tall",
+        "B. taller",
+        "C. tallest",
+        "D. the tallest"
+      ],
+      "answer": "B. taller",
+      "explanation": "than 提示比较级，tall 的比较级是 taller。",
+      "fullSentence": "Tom is taller than his brother.",
+      "cnTip": "汤姆比他哥哥高。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 比较级",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点1",
+      "prompt": "This book is ________ (interesting) than that one.",
+      "audioText": "This book is more interesting than that one.",
+      "answer": "more interesting",
+      "explanation": "interesting 是多音节词，比较级用 more interesting。",
+      "fullSentence": "This book is more interesting than that one.",
+      "cnTip": "这本书比那本更有趣。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 比较级",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点1",
+      "prompt": "She sings ____ than her sister.",
+      "audioText": "She sings better than her sister.",
+      "options": [
+        "A. good",
+        "B. well",
+        "C. better",
+        "D. best"
+      ],
+      "answer": "C. better",
+      "explanation": "than 提示比较级，well 的比较级是 better。",
+      "fullSentence": "She sings better than her sister.",
+      "cnTip": "她唱得比她姐姐好。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 比较级",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点1",
+      "prompt": "The weather is getting ________ and ________ (warm).",
+      "audioText": "The weather is getting warmer and warmer.",
+      "answer": "warmer and warmer",
+      "explanation": "“比较级 + and + 比较级”表示“越来越……”。",
+      "fullSentence": "The weather is getting warmer and warmer.",
+      "cnTip": "天气变得越来越暖和了。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 比较级",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点1",
+      "prompt": "This problem is ____ than that one.",
+      "audioText": "This problem is much easier than that one.",
+      "options": [
+        "A. very easy",
+        "B. much easier",
+        "C. more easy",
+        "D. easiest"
+      ],
+      "answer": "B. much easier",
+      "explanation": "much 可修饰比较级，easy 的比较级是 easier。",
+      "fullSentence": "This problem is much easier than that one.",
+      "cnTip": "这个问题比那个容易得多。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 比较级",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点1",
+      "prompt": "The ________ (hard) you work, the ________ (good) grades you will get.",
+      "audioText": "The harder you work, the better grades you will get.",
+      "answer": "harder; better",
+      "explanation": "“the + 比较级, the + 比较级”表示“越……就越……”。",
+      "fullSentence": "The harder you work, the better grades you will get.",
+      "cnTip": "你越努力，成绩就越好。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 3 as...as",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点2",
+      "prompt": "He is ____ his father.",
+      "audioText": "He is as tall as his father.",
+      "options": [
+        "A. as tall as",
+        "B. taller than",
+        "C. as taller as",
+        "D. the tallest"
+      ],
+      "answer": "A. as tall as",
+      "explanation": "as...as 中间用形容词原级。",
+      "fullSentence": "He is as tall as his father.",
+      "cnTip": "他和他父亲一样高。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 as...as",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点2",
+      "prompt": "This bag is not ____ that one.",
+      "audioText": "This bag is not as heavy as that one.",
+      "options": [
+        "A. as heavy as",
+        "B. as heavier as",
+        "C. heavier",
+        "D. the heaviest"
+      ],
+      "answer": "A. as heavy as",
+      "explanation": "not as...as 中间用原级，表示“不如……”。",
+      "fullSentence": "This bag is not as heavy as that one.",
+      "cnTip": "这个包不如那个重。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 as...as",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点2",
+      "prompt": "She doesn't run ________ (as fast as / faster) her brother.",
+      "audioText": "She doesn't run as fast as her brother.",
+      "answer": "as fast as",
+      "explanation": "否定同级比较用 not as/so + 原级 + as。",
+      "fullSentence": "She doesn't run as fast as her brother.",
+      "cnTip": "她跑得不如她哥哥快。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 as...as",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点2",
+      "prompt": "English is ____ Chinese in some ways.",
+      "audioText": "English is as important as Chinese in some ways.",
+      "options": [
+        "A. as important as",
+        "B. more important",
+        "C. as more important as",
+        "D. the most important"
+      ],
+      "answer": "A. as important as",
+      "explanation": "as...as 中间用原级 important。",
+      "fullSentence": "English is as important as Chinese in some ways.",
+      "cnTip": "在某些方面，英语和中文一样重要。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 as...as",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点2",
+      "prompt": "This room is ________ (as big as / bigger) that one.",
+      "audioText": "This room is as big as that one.",
+      "answer": "as big as",
+      "explanation": "表示“和……一样大”用 as big as。",
+      "fullSentence": "This room is as big as that one.",
+      "cnTip": "这个房间和那个一样大。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 as...as",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点2",
+      "prompt": "He doesn't study ____ his sister.",
+      "audioText": "He doesn't study as hard as his sister.",
+      "options": [
+        "A. as hard as",
+        "B. as harder as",
+        "C. harder",
+        "D. the hardest"
+      ],
+      "answer": "A. as hard as",
+      "explanation": "not as...as 中间用副词原级 hard。",
+      "fullSentence": "He doesn't study as hard as his sister.",
+      "cnTip": "他学习不如他姐姐努力。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 3 both/neither",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点3",
+      "prompt": "____ Tom and Jim are good at English.",
+      "audioText": "Both Tom and Jim are good at English.",
+      "options": [
+        "A. Both",
+        "B. Neither",
+        "C. All",
+        "D. None"
+      ],
+      "answer": "A. Both",
+      "explanation": "both...and... 表示“两者都”，谓语用复数。",
+      "fullSentence": "Both Tom and Jim are good at English.",
+      "cnTip": "汤姆和吉姆都擅长英语。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 both/neither",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点3",
+      "prompt": "____ of the two answers is right.",
+      "audioText": "Neither of the two answers is right.",
+      "options": [
+        "A. Both",
+        "B. Neither",
+        "C. All",
+        "D. None"
+      ],
+      "answer": "B. Neither",
+      "explanation": "neither 表示“两者都不”，作主语时谓语用单数。",
+      "fullSentence": "Neither of the two answers is right.",
+      "cnTip": "两个答案都不对。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 both/neither",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点3",
+      "prompt": "________ (Both / Neither) of them like swimming. They go swimming every weekend.",
+      "audioText": "Both of them like swimming. They go swimming every weekend.",
+      "answer": "Both",
+      "explanation": "后句说他们每周末都去游泳，所以用 Both。",
+      "fullSentence": "Both of them like swimming. They go swimming every weekend.",
+      "cnTip": "他们俩都喜欢游泳，每周末都去。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 both/neither",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点3",
+      "prompt": "Neither he nor I ____ good at math.",
+      "audioText": "Neither he nor I am good at math.",
+      "options": [
+        "A. am",
+        "B. is",
+        "C. are",
+        "D. be"
+      ],
+      "answer": "A. am",
+      "explanation": "neither...nor... 连接主语时谓语遵循就近原则，靠近 I，用 am。",
+      "fullSentence": "Neither he nor I am good at math.",
+      "cnTip": "他和我都不擅长数学。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 3 both/neither",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点3",
+      "prompt": "________ (Both / Neither) of the answers are correct.",
+      "audioText": "Both of the answers are correct.",
+      "answer": "Both",
+      "explanation": "谓语 are 是复数，所以用 Both。",
+      "fullSentence": "Both of the answers are correct.",
+      "cnTip": "两个答案都正确。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 3 both/neither",
+      "unit": "U3",
+      "source": "怀化期末模拟 · U3 知识点3",
+      "prompt": "____ of my parents is a teacher. They are doctors.",
+      "audioText": "Neither of my parents is a teacher. They are doctors.",
+      "options": [
+        "A. Both",
+        "B. Neither",
+        "C. All",
+        "D. None"
+      ],
+      "answer": "B. Neither",
+      "explanation": "后句说他们是医生，所以父母都不是老师，用 Neither。",
+      "fullSentence": "Neither of my parents is a teacher. They are doctors.",
+      "cnTip": "我父母都不是老师，他们是医生。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 4 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点1",
+      "prompt": "This is ____ movie theater in our city.",
+      "audioText": "This is the best movie theater in our city.",
+      "options": [
+        "A. good",
+        "B. better",
+        "C. the best",
+        "D. best"
+      ],
+      "answer": "C. the best",
+      "explanation": "in our city 表示范围，三者以上比较用最高级，good 的最高级是 best，前加 the。",
+      "fullSentence": "This is the best movie theater in our city.",
+      "cnTip": "这是我们城市最好的电影院。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点1",
+      "prompt": "She is ________ (tall) girl in her class.",
+      "audioText": "She is the tallest girl in her class.",
+      "answer": "the tallest",
+      "explanation": "in her class 表示范围，用最高级 the tallest。",
+      "fullSentence": "She is the tallest girl in her class.",
+      "cnTip": "她是班里最高的女孩。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点1",
+      "prompt": "Which radio station is ____ popular in our town?",
+      "audioText": "Which radio station is the most popular in our town?",
+      "options": [
+        "A. more",
+        "B. most",
+        "C. the most",
+        "D. the more"
+      ],
+      "answer": "C. the most",
+      "explanation": "popular 是多音节词，最高级用 the most popular。",
+      "fullSentence": "Which radio station is the most popular in our town?",
+      "cnTip": "我们镇上哪个广播电台最受欢迎？"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点1",
+      "prompt": "He runs ________ (fast) in his class.",
+      "audioText": "He runs fastest in his class.",
+      "answer": "fastest",
+      "explanation": "in his class 表示范围，副词最高级前可省略 the，填 fastest。",
+      "fullSentence": "He runs fastest in his class.",
+      "cnTip": "他在班里跑得最快。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点1",
+      "prompt": "This is one of ____ cities in China.",
+      "audioText": "This is one of the biggest cities in China.",
+      "options": [
+        "A. big",
+        "B. bigger",
+        "C. the biggest",
+        "D. biggest"
+      ],
+      "answer": "C. the biggest",
+      "explanation": "one of + the + 最高级 + 可数名词复数，表示“最……的……之一”。",
+      "fullSentence": "This is one of the biggest cities in China.",
+      "cnTip": "这是中国最大的城市之一。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点1",
+      "prompt": "The Yellow River is the second ________ (long) river in China.",
+      "audioText": "The Yellow River is the second longest river in China.",
+      "answer": "longest",
+      "explanation": "the second + 最高级 + 名词，表示“第二……的……”。",
+      "fullSentence": "The Yellow River is the second longest river in China.",
+      "cnTip": "黄河是中国第二长的河流。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 4 one of + 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点2",
+      "prompt": "Huaihua is one of ____ in Hunan.",
+      "audioText": "Huaihua is one of the most beautiful cities in Hunan.",
+      "options": [
+        "A. the most beautiful city",
+        "B. the most beautiful cities",
+        "C. most beautiful cities",
+        "D. more beautiful cities"
+      ],
+      "answer": "B. the most beautiful cities",
+      "explanation": "one of + the + 最高级 + 可数名词复数。",
+      "fullSentence": "Huaihua is one of the most beautiful cities in Hunan.",
+      "cnTip": "怀化是湖南最美丽的城市之一。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 one of + 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点2",
+      "prompt": "One of my friends ____ from Huaihua.",
+      "audioText": "One of my friends is from Huaihua.",
+      "options": [
+        "A. is",
+        "B. are",
+        "C. am",
+        "D. be"
+      ],
+      "answer": "A. is",
+      "explanation": "one of + 复数名词作主语时，谓语动词用单数。",
+      "fullSentence": "One of my friends is from Huaihua.",
+      "cnTip": "我的一个朋友来自怀化。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 one of + 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点2",
+      "prompt": "This is one of the ________ (good) books I have ever read.",
+      "audioText": "This is one of the best books I have ever read.",
+      "answer": "best",
+      "explanation": "one of + the + 最高级 + 名词复数，good 的最高级是 best。",
+      "fullSentence": "This is one of the best books I have ever read.",
+      "cnTip": "这是我读过的最好的书之一。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 one of + 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点2",
+      "prompt": "Beijing is one of ____ in the world.",
+      "audioText": "Beijing is one of the biggest cities in the world.",
+      "options": [
+        "A. the biggest city",
+        "B. the biggest cities",
+        "C. biggest cities",
+        "D. bigger cities"
+      ],
+      "answer": "B. the biggest cities",
+      "explanation": "one of + the + 最高级 + 可数名词复数。",
+      "fullSentence": "Beijing is one of the biggest cities in the world.",
+      "cnTip": "北京是世界上最大的城市之一。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 one of + 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点2",
+      "prompt": "One of the ________ (student) in our class is from Beijing.",
+      "audioText": "One of the students in our class is from Beijing.",
+      "answer": "students",
+      "explanation": "one of + the + 最高级/复数名词，student 用复数 students。",
+      "fullSentence": "One of the students in our class is from Beijing.",
+      "cnTip": "我们班的一个学生来自北京。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 one of + 最高级",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点2",
+      "prompt": "This restaurant is one of ____ in town.",
+      "audioText": "This restaurant is one of the most popular ones in town.",
+      "options": [
+        "A. the most popular",
+        "B. most popular",
+        "C. more popular",
+        "D. popular"
+      ],
+      "answer": "A. the most popular",
+      "explanation": "one of + the + 最高级，popular 的最高级是 the most popular。",
+      "fullSentence": "This restaurant is one of the most popular ones in town.",
+      "cnTip": "这家餐馆是镇上最受欢迎的餐馆之一。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 4 What's the best...",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点3",
+      "prompt": "— ____ is the best movie theater? — Town Cinema.",
+      "audioText": "Which is the best movie theater? Town Cinema.",
+      "options": [
+        "A. What",
+        "B. Which",
+        "C. Where",
+        "D. How"
+      ],
+      "answer": "B. Which",
+      "explanation": "在特定范围内询问“哪一个最好”用 Which is the best...?",
+      "fullSentence": "Which is the best movie theater? Town Cinema.",
+      "cnTip": "哪家是最好的电影院？城镇影院。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 What's the best...",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点3",
+      "prompt": "— What's the best radio station? — I think ____ 97.5 FM.",
+      "audioText": "What's the best radio station? I think 97.5 FM is the best.",
+      "options": [
+        "A. it is",
+        "B. 97.5 FM is",
+        "C. there is",
+        "D. they are"
+      ],
+      "answer": "B. 97.5 FM is",
+      "explanation": "回答 What's the best...? 可直接用具体名称 + is the best。",
+      "fullSentence": "What's the best radio station? I think 97.5 FM is the best.",
+      "cnTip": "最好的广播电台是哪个？我认为97.5 FM最好。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 What's the best...",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点3",
+      "prompt": "________ (What / Which) do you think is the best clothes store?",
+      "audioText": "Which do you think is the best clothes store?",
+      "answer": "Which",
+      "explanation": "在范围内选择“哪一个”用 Which。",
+      "fullSentence": "Which do you think is the best clothes store?",
+      "cnTip": "你认为哪家服装店最好？"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 What's the best...",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点3",
+      "prompt": "— What's the best cinema? — I think Moon Cinema ____ the best sound.",
+      "audioText": "What's the best cinema? I think Moon Cinema has the best sound.",
+      "options": [
+        "A. have",
+        "B. has",
+        "C. is",
+        "D. are"
+      ],
+      "answer": "B. has",
+      "explanation": "Moon Cinema 是单数主语，谓语用 has。",
+      "fullSentence": "What's the best cinema? I think Moon Cinema has the best sound.",
+      "cnTip": "最好的电影院是哪家？我认为月亮影院有最好的音响。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 4 What's the best...",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点3",
+      "prompt": "— ________ (What / How) is the best supermarket? — I think it's Sun Supermarket.",
+      "audioText": "What is the best supermarket? I think it's Sun Supermarket.",
+      "answer": "What",
+      "explanation": "询问“最好的超市是哪家”用 What is the best...?",
+      "fullSentence": "What is the best supermarket? I think it's Sun Supermarket.",
+      "cnTip": "最好的超市是哪家？我认为是太阳超市。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 4 What's the best...",
+      "unit": "U4",
+      "source": "怀化期末模拟 · U4 知识点3",
+      "prompt": "— ____ is the best restaurant in town? — I think Red House.",
+      "audioText": "Which is the best restaurant in town? I think Red House.",
+      "options": [
+        "A. What",
+        "B. Which",
+        "C. Where",
+        "D. Who"
+      ],
+      "answer": "B. Which",
+      "explanation": "在城镇范围内的餐馆中选择“哪一家”，用 Which。",
+      "fullSentence": "Which is the best restaurant in town? I think Red House.",
+      "cnTip": "镇上最好的餐馆是哪家？我认为是红房子。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 5 动词不定式作宾语",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点1",
+      "prompt": "I want ____ a game show tonight.",
+      "audioText": "I want to watch a game show tonight.",
+      "options": [
+        "A. watch",
+        "B. watches",
+        "C. to watch",
+        "D. watching"
+      ],
+      "answer": "C. to watch",
+      "explanation": "want to do sth. 表示“想要做某事”。",
+      "fullSentence": "I want to watch a game show tonight.",
+      "cnTip": "我今晚想看电视节目。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 动词不定式作宾语",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点1",
+      "prompt": "She decided ____ to the movies with us.",
+      "audioText": "She decided to go to the movies with us.",
+      "options": [
+        "A. go",
+        "B. goes",
+        "C. to go",
+        "D. going"
+      ],
+      "answer": "C. to go",
+      "explanation": "decide to do sth. 表示“决定做某事”。",
+      "fullSentence": "She decided to go to the movies with us.",
+      "cnTip": "她决定和我们一起去看电影。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 动词不定式作宾语",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点1",
+      "prompt": "He hopes ________ (become) a scientist.",
+      "audioText": "He hopes to become a scientist.",
+      "answer": "to become",
+      "explanation": "hope to do sth. 表示“希望做某事”。",
+      "fullSentence": "He hopes to become a scientist.",
+      "cnTip": "他希望成为一名科学家。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 动词不定式作宾语",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点1",
+      "prompt": "They enjoy ____ TV after dinner.",
+      "audioText": "They enjoy watching TV after dinner.",
+      "options": [
+        "A. watch",
+        "B. to watch",
+        "C. watching",
+        "D. watches"
+      ],
+      "answer": "C. watching",
+      "explanation": "enjoy 后接动名词 doing，不接不定式。",
+      "fullSentence": "They enjoy watching TV after dinner.",
+      "cnTip": "他们喜欢晚饭后看电视。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 动词不定式作宾语",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点1",
+      "prompt": "My mother plans ________ (buy) a new TV.",
+      "audioText": "My mother plans to buy a new TV.",
+      "answer": "to buy",
+      "explanation": "plan to do sth. 表示“计划做某事”。",
+      "fullSentence": "My mother plans to buy a new TV.",
+      "cnTip": "我妈妈计划买一台新电视。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 动词不定式作宾语",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点1",
+      "prompt": "He finished ____ his homework before dinner.",
+      "audioText": "He finished doing his homework before dinner.",
+      "options": [
+        "A. do",
+        "B. to do",
+        "C. doing",
+        "D. does"
+      ],
+      "answer": "C. doing",
+      "explanation": "finish 后接动名词 doing，表示“完成做某事”。",
+      "fullSentence": "He finished doing his homework before dinner.",
+      "cnTip": "他晚饭前完成了作业。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 5 plan/hope/decide",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点2",
+      "prompt": "We plan ____ a picnic this Sunday.",
+      "audioText": "We plan to have a picnic this Sunday.",
+      "options": [
+        "A. have",
+        "B. to have",
+        "C. having",
+        "D. has"
+      ],
+      "answer": "B. to have",
+      "explanation": "plan to do sth. 表示“计划做某事”。",
+      "fullSentence": "We plan to have a picnic this Sunday.",
+      "cnTip": "我们计划这个周日去野餐。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 plan/hope/decide",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点2",
+      "prompt": "I hope ____ you soon.",
+      "audioText": "I hope to see you soon.",
+      "options": [
+        "A. see",
+        "B. to see",
+        "C. seeing",
+        "D. saw"
+      ],
+      "answer": "B. to see",
+      "explanation": "hope to do sth. 表示“希望做某事”。",
+      "fullSentence": "I hope to see you soon.",
+      "cnTip": "我希望很快见到你。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 plan/hope/decide",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点2",
+      "prompt": "She decided ________ (not go) out because of the rain.",
+      "audioText": "She decided not to go out because of the rain.",
+      "answer": "not to go",
+      "explanation": "decide not to do sth. 表示“决定不做某事”。",
+      "fullSentence": "She decided not to go out because of the rain.",
+      "cnTip": "因为下雨，她决定不出去。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 plan/hope/decide",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点2",
+      "prompt": "He made a plan ____ English every morning.",
+      "audioText": "He made a plan to read English every morning.",
+      "options": [
+        "A. read",
+        "B. to read",
+        "C. reading",
+        "D. reads"
+      ],
+      "answer": "B. to read",
+      "explanation": "make a plan to do sth. 表示“制定做某事的计划”。",
+      "fullSentence": "He made a plan to read English every morning.",
+      "cnTip": "他制定了每天早上读英语的计划。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 plan/hope/decide",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点2",
+      "prompt": "They hope ________ (visit) the museum next week.",
+      "audioText": "They hope to visit the museum next week.",
+      "answer": "to visit",
+      "explanation": "hope to do sth. 表示“希望做某事”。",
+      "fullSentence": "They hope to visit the museum next week.",
+      "cnTip": "他们希望下周参观博物馆。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 plan/hope/decide",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点2",
+      "prompt": "She decided ____ a new hobby.",
+      "audioText": "She decided to take up a new hobby.",
+      "options": [
+        "A. take up",
+        "B. to take up",
+        "C. taking up",
+        "D. takes up"
+      ],
+      "answer": "B. to take up",
+      "explanation": "decide to do sth. 表示“决定做某事”。",
+      "fullSentence": "She decided to take up a new hobby.",
+      "cnTip": "她决定培养一个新爱好。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 5 What do you think of...",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点3",
+      "prompt": "— ____ do you think of the game show? — I love it.",
+      "audioText": "What do you think of the game show? I love it.",
+      "options": [
+        "A. How",
+        "B. What",
+        "C. Which",
+        "D. Why"
+      ],
+      "answer": "B. What",
+      "explanation": "What do you think of...? 表示“你认为……怎么样？”。",
+      "fullSentence": "What do you think of the game show? I love it.",
+      "cnTip": "你认为这个游戏节目怎么样？我很喜欢。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 What do you think of...",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点3",
+      "prompt": "— How do you like the soap opera? — ____. I can't stand it.",
+      "audioText": "How do you like the soap opera? I can't stand it.",
+      "options": [
+        "A. I love it",
+        "B. I don't mind it",
+        "C. I can't stand it",
+        "D. I like it"
+      ],
+      "answer": "C. I can't stand it",
+      "explanation": "后句说 I can't stand it，说明“无法忍受”。",
+      "fullSentence": "How do you like the soap opera? I can't stand it.",
+      "cnTip": "你觉得这部肥皂剧怎么样？我无法忍受。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 What do you think of...",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点3",
+      "prompt": "________ (What / How) do you like the news?",
+      "audioText": "How do you like the news?",
+      "answer": "How",
+      "explanation": "How do you like...? 表示“你认为……怎么样？”。",
+      "fullSentence": "How do you like the news?",
+      "cnTip": "你觉得这则新闻怎么样？"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 What do you think of...",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点3",
+      "prompt": "— What do you think of talk shows? — ____. They are educational.",
+      "audioText": "What do you think of talk shows? I love them. They are educational.",
+      "options": [
+        "A. I don't mind them",
+        "B. I can't stand them",
+        "C. I love them",
+        "D. I hate them"
+      ],
+      "answer": "C. I love them",
+      "explanation": "后句说“它们有教育意义”，所以是喜欢，用 I love them。",
+      "fullSentence": "What do you think of talk shows? I love them. They are educational.",
+      "cnTip": "你认为脱口秀怎么样？我很喜欢，它们有教育意义。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 5 What do you think of...",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点3",
+      "prompt": "What do you think ________ (of / about) the movie?",
+      "audioText": "What do you think of the movie?",
+      "answer": "of",
+      "explanation": "What do you think of...? 是固定句型，表示“你认为……怎么样？”。",
+      "fullSentence": "What do you think of the movie?",
+      "cnTip": "你认为这部电影怎么样？"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 5 What do you think of...",
+      "unit": "U5",
+      "source": "怀化期末模拟 · U5 知识点3",
+      "prompt": "— How do you like the sitcom? — ____. I watch it every day.",
+      "audioText": "How do you like the sitcom? I love it. I watch it every day.",
+      "options": [
+        "A. I can't stand it",
+        "B. I don't like it",
+        "C. I love it",
+        "D. I don't mind it"
+      ],
+      "answer": "C. I love it",
+      "explanation": "后句说每天都看，说明非常喜欢。",
+      "fullSentence": "How do you like the sitcom? I love it. I watch it every day.",
+      "cnTip": "你觉得这部情景喜剧怎么样？我很喜欢，我每天都看。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 6 be going to",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点1",
+      "prompt": "I ____ going to study computer science.",
+      "audioText": "I am going to study computer science.",
+      "options": [
+        "A. am",
+        "B. is",
+        "C. are",
+        "D. be"
+      ],
+      "answer": "A. am",
+      "explanation": "主语 I 与 am 搭配，be going to 结构。",
+      "fullSentence": "I am going to study computer science.",
+      "cnTip": "我打算学习计算机科学。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 be going to",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点1",
+      "prompt": "She ____ going to be a teacher when she grows up.",
+      "audioText": "She is going to be a teacher when she grows up.",
+      "options": [
+        "A. am",
+        "B. is",
+        "C. are",
+        "D. be"
+      ],
+      "answer": "B. is",
+      "explanation": "主语 She 是第三人称单数，用 is。",
+      "fullSentence": "She is going to be a teacher when she grows up.",
+      "cnTip": "她长大后打算当老师。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 be going to",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点1",
+      "prompt": "They ________ (be) going to have a party tomorrow.",
+      "audioText": "They are going to have a party tomorrow.",
+      "answer": "are",
+      "explanation": "主语 They 是复数，be 动词用 are。",
+      "fullSentence": "They are going to have a party tomorrow.",
+      "cnTip": "他们打算明天举办派对。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 be going to",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点1",
+      "prompt": "— What are you going to do? — I ____ going to watch a movie.",
+      "audioText": "What are you going to do? I am going to watch a movie.",
+      "options": [
+        "A. am",
+        "B. is",
+        "C. are",
+        "D. be"
+      ],
+      "answer": "A. am",
+      "explanation": "主语 I 用 am。",
+      "fullSentence": "What are you going to do? I am going to watch a movie.",
+      "cnTip": "你打算做什么？我打算看电影。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 be going to",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点1",
+      "prompt": "He ________ (not be) going to play computer games tonight.",
+      "audioText": "He is not going to play computer games tonight.",
+      "answer": "isn't",
+      "explanation": "be going to 的否定是 be + not，主语 He 用 isn't。",
+      "fullSentence": "He isn't going to play computer games tonight.",
+      "cnTip": "他今晚不打算玩电脑游戏。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 be going to",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点1",
+      "prompt": "____ you going to join the club?",
+      "audioText": "Are you going to join the club?",
+      "options": [
+        "A. Do",
+        "B. Are",
+        "C. Is",
+        "D. Will"
+      ],
+      "answer": "B. Are",
+      "explanation": "be going to 的一般疑问句把 be 动词提到主语前，主语 you 用 Are。",
+      "fullSentence": "Are you going to join the club?",
+      "cnTip": "你打算加入俱乐部吗？"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 6 want to be + 职业",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点2",
+      "prompt": "— What do you want to be when you grow up? — I want to be ____ engineer.",
+      "audioText": "What do you want to be when you grow up? I want to be an engineer.",
+      "options": [
+        "A. a",
+        "B. an",
+        "C. the",
+        "D. /"
+      ],
+      "answer": "B. an",
+      "explanation": "engineer 以元音音素开头，用 an。",
+      "fullSentence": "What do you want to be when you grow up? I want to be an engineer.",
+      "cnTip": "你长大后想做什么？我想当工程师。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 want to be + 职业",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点2",
+      "prompt": "She wants to be a ____ because she loves cooking.",
+      "audioText": "She wants to be a cook because she loves cooking.",
+      "options": [
+        "A. cook",
+        "B. cooking",
+        "C. cooker",
+        "D. cooks"
+      ],
+      "answer": "A. cook",
+      "explanation": "cook 表示“厨师”；cooker 是“厨具”。",
+      "fullSentence": "She wants to be a cook because she loves cooking.",
+      "cnTip": "她想当厨师，因为她喜欢烹饪。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 want to be + 职业",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点2",
+      "prompt": "He wants to be a ________ (science) when he grows up.",
+      "audioText": "He wants to be a scientist when he grows up.",
+      "answer": "scientist",
+      "explanation": "science 表示“科学”，表示“科学家”用 scientist。",
+      "fullSentence": "He wants to be a scientist when he grows up.",
+      "cnTip": "他长大后想当科学家。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 want to be + 职业",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点2",
+      "prompt": "— ____ do you want to be a pilot? — Because I like flying.",
+      "audioText": "Why do you want to be a pilot? Because I like flying.",
+      "options": [
+        "A. What",
+        "B. Why",
+        "C. How",
+        "D. When"
+      ],
+      "answer": "B. Why",
+      "explanation": "回答用 Because，说明问原因用 Why。",
+      "fullSentence": "Why do you want to be a pilot? Because I like flying.",
+      "cnTip": "你为什么想当飞行员？因为我喜欢飞行。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 want to be + 职业",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点2",
+      "prompt": "My brother wants to be a computer ________ (program) in the future.",
+      "audioText": "My brother wants to be a computer programmer in the future.",
+      "answer": "programmer",
+      "explanation": "computer programmer 表示“计算机程序员”。",
+      "fullSentence": "My brother wants to be a computer programmer in the future.",
+      "cnTip": "我哥哥将来想当计算机程序员。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 want to be + 职业",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点2",
+      "prompt": "I want to be a doctor ____ I want to help sick people.",
+      "audioText": "I want to be a doctor because I want to help sick people.",
+      "options": [
+        "A. so",
+        "B. because",
+        "C. but",
+        "D. or"
+      ],
+      "answer": "B. because",
+      "explanation": "后句是原因，用 because 连接。",
+      "fullSentence": "I want to be a doctor because I want to help sick people.",
+      "cnTip": "我想当医生，因为我想帮助生病的人。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 6 be sure about/make sure",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点3",
+      "prompt": "I'm sure ____ my answer.",
+      "audioText": "I'm sure about my answer.",
+      "options": [
+        "A. about",
+        "B. of",
+        "C. at",
+        "D. for"
+      ],
+      "answer": "A. about",
+      "explanation": "be sure about sth. 表示“对某事有把握”。",
+      "fullSentence": "I'm sure about my answer.",
+      "cnTip": "我对我的答案有把握。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 be sure about/make sure",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点3",
+      "prompt": "____ sure you close the door before you leave.",
+      "audioText": "Make sure you close the door before you leave.",
+      "options": [
+        "A. Be",
+        "B. Make",
+        "C. Take",
+        "D. Do"
+      ],
+      "answer": "B. Make",
+      "explanation": "make sure + 从句表示“确保……”。",
+      "fullSentence": "Make sure you close the door before you leave.",
+      "cnTip": "离开前确保把门关上。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 be sure about/make sure",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点3",
+      "prompt": "He is sure ________ (to / about) win the game.",
+      "audioText": "He is sure to win the game.",
+      "answer": "to",
+      "explanation": "be sure to do sth. 表示“一定会做某事”。",
+      "fullSentence": "He is sure to win the game.",
+      "cnTip": "他一定会赢得比赛。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 be sure about/make sure",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点3",
+      "prompt": "Please make sure ____ the lights when you leave.",
+      "audioText": "Please make sure to turn off the lights when you leave.",
+      "options": [
+        "A. turn off",
+        "B. to turn off",
+        "C. turning off",
+        "D. turns off"
+      ],
+      "answer": "B. to turn off",
+      "explanation": "make sure to do sth. 表示“确保做某事”。",
+      "fullSentence": "Please make sure to turn off the lights when you leave.",
+      "cnTip": "离开时请确保关灯。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 be sure about/make sure",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点3",
+      "prompt": "I'm sure ________ (that / about) he will come.",
+      "audioText": "I'm sure that he will come.",
+      "answer": "that",
+      "explanation": "be sure + that 从句表示“确信……”。",
+      "fullSentence": "I'm sure that he will come.",
+      "cnTip": "我确信他会来。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 be sure about/make sure",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点3",
+      "prompt": "____ sure you don't make the same mistake again.",
+      "audioText": "Make sure you don't make the same mistake again.",
+      "options": [
+        "A. Be",
+        "B. Make",
+        "C. Take",
+        "D. Get"
+      ],
+      "answer": "B. Make",
+      "explanation": "make sure + 从句，表示“确保……”。",
+      "fullSentence": "Make sure you don't make the same mistake again.",
+      "cnTip": "确保你不再犯同样的错误。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 6 take up/make resolutions",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点4",
+      "prompt": "She wants to ____ a new hobby this year.",
+      "audioText": "She wants to take up a new hobby this year.",
+      "options": [
+        "A. take up",
+        "B. take off",
+        "C. take out",
+        "D. take away"
+      ],
+      "answer": "A. take up",
+      "explanation": "take up a hobby 表示“培养一种爱好”。",
+      "fullSentence": "She wants to take up a new hobby this year.",
+      "cnTip": "她今年想培养一个新爱好。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 take up/make resolutions",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点4",
+      "prompt": "He ____ a resolution to study harder.",
+      "audioText": "He made a resolution to study harder.",
+      "options": [
+        "A. made",
+        "B. did",
+        "C. took",
+        "D. had"
+      ],
+      "answer": "A. made",
+      "explanation": "make a resolution 表示“下决心/制定计划”。",
+      "fullSentence": "He made a resolution to study harder.",
+      "cnTip": "他下定决心要更努力学习。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 take up/make resolutions",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点4",
+      "prompt": "I'm going to ________ (take up / make) painting next month.",
+      "audioText": "I'm going to take up painting next month.",
+      "answer": "take up",
+      "explanation": "take up painting 表示“开始学习绘画”。",
+      "fullSentence": "I'm going to take up painting next month.",
+      "cnTip": "我打算下个月开始学绘画。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 take up/make resolutions",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点4",
+      "prompt": "She ____ up a new hobby last year.",
+      "audioText": "She took up a new hobby last year.",
+      "options": [
+        "A. take",
+        "B. takes",
+        "C. took",
+        "D. taking"
+      ],
+      "answer": "C. took",
+      "explanation": "last year 提示过去时，take 的过去式是 took。",
+      "fullSentence": "She took up a new hobby last year.",
+      "cnTip": "她去年培养了一个新爱好。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 6 take up/make resolutions",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点4",
+      "prompt": "He is going to ________ (make / take) a resolution tomorrow.",
+      "audioText": "He is going to make a resolution tomorrow.",
+      "answer": "make",
+      "explanation": "make a resolution 是固定搭配。",
+      "fullSentence": "He is going to make a resolution tomorrow.",
+      "cnTip": "他打算明天制定一个计划。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 6 take up/make resolutions",
+      "unit": "U6",
+      "source": "怀化期末模拟 · U6 知识点4",
+      "prompt": "— What are you going to do? — I'm going to ____ a new hobby.",
+      "audioText": "What are you going to do? I'm going to take up a new hobby.",
+      "options": [
+        "A. take up",
+        "B. take off",
+        "C. put up",
+        "D. get up"
+      ],
+      "answer": "A. take up",
+      "explanation": "take up a new hobby 表示“培养新爱好”。",
+      "fullSentence": "What are you going to do? I'm going to take up a new hobby.",
+      "cnTip": "你打算做什么？我打算培养一个新爱好。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 7 will 将来时",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点1",
+      "prompt": "People ____ live on the moon in the future.",
+      "audioText": "People will live on the moon in the future.",
+      "options": [
+        "A. will",
+        "B. are",
+        "C. do",
+        "D. did"
+      ],
+      "answer": "A. will",
+      "explanation": "in the future 提示将来时，用 will + 动词原形。",
+      "fullSentence": "People will live on the moon in the future.",
+      "cnTip": "未来人们将住在月球上。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 will 将来时",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点1",
+      "prompt": "There ____ more robots in our homes in 50 years.",
+      "audioText": "There will be more robots in our homes in 50 years.",
+      "options": [
+        "A. will have",
+        "B. will be",
+        "C. are",
+        "D. is"
+      ],
+      "answer": "B. will be",
+      "explanation": "there be 句型的将来时用 There will be，不能用 There will have。",
+      "fullSentence": "There will be more robots in our homes in 50 years.",
+      "cnTip": "50年后我们家里会有更多机器人。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 will 将来时",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点1",
+      "prompt": "He ________ (will / is) come back in two days.",
+      "audioText": "He will come back in two days.",
+      "answer": "will",
+      "explanation": "in two days 表示“两天后”，与将来时 will 连用。",
+      "fullSentence": "He will come back in two days.",
+      "cnTip": "他两天后回来。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 will 将来时",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点1",
+      "prompt": "— ____ people use money in 100 years? — No, they won't.",
+      "audioText": "Will people use money in 100 years? No, they won't.",
+      "options": [
+        "A. Do",
+        "B. Are",
+        "C. Will",
+        "D. Did"
+      ],
+      "answer": "C. Will",
+      "explanation": "will 的一般疑问句把 Will 提到主语前。",
+      "fullSentence": "Will people use money in 100 years? No, they won't.",
+      "cnTip": "100年后人们还会用钱吗？不，不会。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 will 将来时",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点1",
+      "prompt": "They ________ (not go) to school next Saturday.",
+      "audioText": "They won't go to school next Saturday.",
+      "answer": "won't go",
+      "explanation": "will 的否定是 won't + 动词原形。",
+      "fullSentence": "They won't go to school next Saturday.",
+      "cnTip": "他们下周六不上学。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 will 将来时",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点1",
+      "prompt": "The weather ____ be fine tomorrow.",
+      "audioText": "The weather will be fine tomorrow.",
+      "options": [
+        "A. will",
+        "B. is",
+        "C. was",
+        "D. are"
+      ],
+      "answer": "A. will",
+      "explanation": "tomorrow 提示将来时，用 will + 动词原形。",
+      "fullSentence": "The weather will be fine tomorrow.",
+      "cnTip": "明天天气将会很好。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 7 few/a few/little/a little",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点2",
+      "prompt": "There are ____ apples in the basket. Let's buy some.",
+      "audioText": "There are few apples in the basket. Let's buy some.",
+      "options": [
+        "A. a few",
+        "B. few",
+        "C. a little",
+        "D. little"
+      ],
+      "answer": "B. few",
+      "explanation": "apples 是可数名词复数；后句说“我们买一些吧”，说明几乎没有，用 few。",
+      "fullSentence": "There are few apples in the basket. Let's buy some.",
+      "cnTip": "篮子里几乎没有苹果了，我们买一些吧。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 few/a few/little/a little",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点2",
+      "prompt": "I have ____ money. I can buy the book.",
+      "audioText": "I have a little money. I can buy the book.",
+      "options": [
+        "A. a few",
+        "B. few",
+        "C. a little",
+        "D. little"
+      ],
+      "answer": "C. a little",
+      "explanation": "money 是不可数名词；后句说能买书，说明有一些钱，用 a little。",
+      "fullSentence": "I have a little money. I can buy the book.",
+      "cnTip": "我有一点钱，可以买这本书。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 few/a few/little/a little",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点2",
+      "prompt": "There is ________ (a little / a few) water in the bottle.",
+      "audioText": "There is a little water in the bottle.",
+      "answer": "a little",
+      "explanation": "water 是不可数名词，用 a little。",
+      "fullSentence": "There is a little water in the bottle.",
+      "cnTip": "瓶子里有一点水。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 few/a few/little/a little",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点2",
+      "prompt": "He has ____ friends here, so he feels lonely.",
+      "audioText": "He has few friends here, so he feels lonely.",
+      "options": [
+        "A. a few",
+        "B. few",
+        "C. a little",
+        "D. little"
+      ],
+      "answer": "B. few",
+      "explanation": "friends 是可数名词复数；感到孤独说明几乎没有朋友，用 few。",
+      "fullSentence": "He has few friends here, so he feels lonely.",
+      "cnTip": "他在这里几乎没有朋友，所以他感到孤独。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 few/a few/little/a little",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点2",
+      "prompt": "There are ________ (a few / a little) students in the classroom.",
+      "audioText": "There are a few students in the classroom.",
+      "answer": "a few",
+      "explanation": "students 是可数名词复数，用 a few。",
+      "fullSentence": "There are a few students in the classroom.",
+      "cnTip": "教室里有几个学生。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 few/a few/little/a little",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点2",
+      "prompt": "There is ____ milk in the glass. It's empty.",
+      "audioText": "There is little milk in the glass. It's empty.",
+      "options": [
+        "A. a few",
+        "B. few",
+        "C. a little",
+        "D. little"
+      ],
+      "answer": "D. little",
+      "explanation": "milk 不可数；杯子空了说明几乎没有牛奶，用 little。",
+      "fullSentence": "There is little milk in the glass. It's empty.",
+      "cnTip": "杯子里几乎没有牛奶了，它是空的。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 7 in 100 years",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点3",
+      "prompt": "He will come back ____ two days.",
+      "audioText": "He will come back in two days.",
+      "options": [
+        "A. after",
+        "B. in",
+        "C. for",
+        "D. at"
+      ],
+      "answer": "B. in",
+      "explanation": "in + 时间段，与将来时连用，表示“在……之后”。",
+      "fullSentence": "He will come back in two days.",
+      "cnTip": "他两天后回来。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 in 100 years",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点3",
+      "prompt": "____ the future, robots will help us do housework.",
+      "audioText": "In the future, robots will help us do housework.",
+      "options": [
+        "A. In",
+        "B. On",
+        "C. At",
+        "D. For"
+      ],
+      "answer": "A. In",
+      "explanation": "in the future 表示“在未来”。",
+      "fullSentence": "In the future, robots will help us do housework.",
+      "cnTip": "在未来，机器人将帮助我们做家务。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 in 100 years",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点3",
+      "prompt": "People will live on the moon ________ (in / after) 100 years.",
+      "audioText": "People will live on the moon in 100 years.",
+      "answer": "in",
+      "explanation": "in + 时间段与将来时连用，表示“在……之后”。",
+      "fullSentence": "People will live on the moon in 100 years.",
+      "cnTip": "100年后人们将住在月球上。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 in 100 years",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点3",
+      "prompt": "The train will arrive ____ ten minutes.",
+      "audioText": "The train will arrive in ten minutes.",
+      "options": [
+        "A. after",
+        "B. in",
+        "C. for",
+        "D. at"
+      ],
+      "answer": "B. in",
+      "explanation": "in + 时间段与将来时连用，表示“十分钟后”。",
+      "fullSentence": "The train will arrive in ten minutes.",
+      "cnTip": "火车十分钟后到达。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 7 in 100 years",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点3",
+      "prompt": "________ (In / After) the future, there will be more robots.",
+      "audioText": "In the future, there will be more robots.",
+      "answer": "In",
+      "explanation": "in the future 是固定短语，表示“在未来”。",
+      "fullSentence": "In the future, there will be more robots.",
+      "cnTip": "未来会有更多机器人。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 7 in 100 years",
+      "unit": "U7",
+      "source": "怀化期末模拟 · U7 知识点3",
+      "prompt": "She will finish the work ____ an hour.",
+      "audioText": "She will finish the work in an hour.",
+      "options": [
+        "A. after",
+        "B. in",
+        "C. for",
+        "D. at"
+      ],
+      "answer": "B. in",
+      "explanation": "in + 时间段与将来时连用，表示“一小时后”。",
+      "fullSentence": "She will finish the work in an hour.",
+      "cnTip": "她将在一小时后完成工作。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 8 祈使句",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点1",
+      "prompt": "____ up the bananas and put them into the blender.",
+      "audioText": "Cut up the bananas and put them into the blender.",
+      "options": [
+        "A. Cut",
+        "B. Cuts",
+        "C. Cutting",
+        "D. To cut"
+      ],
+      "answer": "A. Cut",
+      "explanation": "祈使句用动词原形开头。",
+      "fullSentence": "Cut up the bananas and put them into the blender.",
+      "cnTip": "把香蕉切碎，放进搅拌机里。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 祈使句",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点1",
+      "prompt": "____ turn on the blender yet.",
+      "audioText": "Don't turn on the blender yet.",
+      "options": [
+        "A. Not",
+        "B. Don't",
+        "C. Doesn't",
+        "D. Didn't"
+      ],
+      "answer": "B. Don't",
+      "explanation": "否定祈使句用 Don't + 动词原形。",
+      "fullSentence": "Don't turn on the blender yet.",
+      "cnTip": "先不要打开搅拌机。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 祈使句",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点1",
+      "prompt": "________ (Pour / Pours) the milk into the blender.",
+      "audioText": "Pour the milk into the blender.",
+      "answer": "Pour",
+      "explanation": "祈使句用动词原形开头。",
+      "fullSentence": "Pour the milk into the blender.",
+      "cnTip": "把牛奶倒进搅拌机里。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 祈使句",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点1",
+      "prompt": "First, ____ the water into the pot.",
+      "audioText": "First, pour the water into the pot.",
+      "options": [
+        "A. pour",
+        "B. pours",
+        "C. pouring",
+        "D. to pour"
+      ],
+      "answer": "A. pour",
+      "explanation": "祈使句用动词原形开头。",
+      "fullSentence": "First, pour the water into the pot.",
+      "cnTip": "首先，把水倒进锅里。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 祈使句",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点1",
+      "prompt": "________ (Not / Don't) eat too much junk food.",
+      "audioText": "Don't eat too much junk food.",
+      "answer": "Don't",
+      "explanation": "否定祈使句用 Don't + 动词原形。",
+      "fullSentence": "Don't eat too much junk food.",
+      "cnTip": "不要吃太多垃圾食品。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 祈使句",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点1",
+      "prompt": "____ off the light when you leave the room.",
+      "audioText": "Turn off the light when you leave the room.",
+      "options": [
+        "A. Turn",
+        "B. Turns",
+        "C. Turning",
+        "D. To turn"
+      ],
+      "answer": "A. Turn",
+      "explanation": "祈使句用动词原形开头。",
+      "fullSentence": "Turn off the light when you leave the room.",
+      "cnTip": "离开房间时关灯。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 8 可数/不可数名词",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点2",
+      "prompt": "There are many ____ on the table.",
+      "audioText": "There are many tomatoes on the table.",
+      "options": [
+        "A. tomato",
+        "B. tomatos",
+        "C. tomatoes",
+        "D. tomato's"
+      ],
+      "answer": "C. tomatoes",
+      "explanation": "tomato 是可数名词，复数加 -es。",
+      "fullSentence": "There are many tomatoes on the table.",
+      "cnTip": "桌子上有很多西红柿。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 可数/不可数名词",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点2",
+      "prompt": "I need two ____ of milk.",
+      "audioText": "I need two cups of milk.",
+      "options": [
+        "A. cup",
+        "B. cups",
+        "C. a cup",
+        "D. cupes"
+      ],
+      "answer": "B. cups",
+      "explanation": "two 后接可数名词复数 cups，cups of milk 表示“两杯牛奶”。",
+      "fullSentence": "I need two cups of milk.",
+      "cnTip": "我需要两杯牛奶。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 可数/不可数名词",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点2",
+      "prompt": "There is some ________ (yogurt / yogurts) in the fridge.",
+      "audioText": "There is some yogurt in the fridge.",
+      "answer": "yogurt",
+      "explanation": "yogurt 是不可数名词，没有复数形式。",
+      "fullSentence": "There is some yogurt in the fridge.",
+      "cnTip": "冰箱里有一些酸奶。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 可数/不可数名词",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点2",
+      "prompt": "How much ____ do we need?",
+      "audioText": "How much sugar do we need?",
+      "options": [
+        "A. sugar",
+        "B. sugars",
+        "C. apple",
+        "D. apples"
+      ],
+      "answer": "A. sugar",
+      "explanation": "How much 后接不可数名词，sugar 不可数。",
+      "fullSentence": "How much sugar do we need?",
+      "cnTip": "我们需要多少糖？"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 可数/不可数名词",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点2",
+      "prompt": "I need a ________ (piece / pieces) of bread.",
+      "audioText": "I need a piece of bread.",
+      "answer": "piece",
+      "explanation": "a piece of 表示“一片/一块”，后接不可数名词。",
+      "fullSentence": "I need a piece of bread.",
+      "cnTip": "我需要一片面包。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 可数/不可数名词",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点2",
+      "prompt": "There are some ____ in the salad.",
+      "audioText": "There are some bananas in the salad.",
+      "options": [
+        "A. banana",
+        "B. bananas",
+        "C. milks",
+        "D. water"
+      ],
+      "answer": "B. bananas",
+      "explanation": "banana 是可数名词，some 后接可数名词复数 bananas。",
+      "fullSentence": "There are some bananas in the salad.",
+      "cnTip": "沙拉里有一些香蕉。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 8 turn on/off/up/down",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点3",
+      "prompt": "Please ____ the TV. I want to watch the news.",
+      "audioText": "Please turn on the TV. I want to watch the news.",
+      "options": [
+        "A. turn on",
+        "B. turn off",
+        "C. turn up",
+        "D. turn down"
+      ],
+      "answer": "A. turn on",
+      "explanation": "turn on 表示“打开”。",
+      "fullSentence": "Please turn on the TV. I want to watch the news.",
+      "cnTip": "请打开电视，我想看新闻。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 turn on/off/up/down",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点3",
+      "prompt": "The music is too loud. Please ____.",
+      "audioText": "The music is too loud. Please turn it down.",
+      "options": [
+        "A. turn it on",
+        "B. turn it off",
+        "C. turn it up",
+        "D. turn it down"
+      ],
+      "answer": "D. turn it down",
+      "explanation": "音乐太大声，应调小，用 turn it down；代词 it 放中间。",
+      "fullSentence": "The music is too loud. Please turn it down.",
+      "cnTip": "音乐太大声了，请调小一点。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 turn on/off/up/down",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点3",
+      "prompt": "Please ________ (turn on / turn off) the light before you leave.",
+      "audioText": "Please turn off the light before you leave.",
+      "answer": "turn off",
+      "explanation": "离开前应关灯，用 turn off。",
+      "fullSentence": "Please turn off the light before you leave.",
+      "cnTip": "离开前请关灯。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 turn on/off/up/down",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点3",
+      "prompt": "I can't hear the radio. Please ____.",
+      "audioText": "I can't hear the radio. Please turn it up.",
+      "options": [
+        "A. turn it on",
+        "B. turn it off",
+        "C. turn it up",
+        "D. turn it down"
+      ],
+      "answer": "C. turn it up",
+      "explanation": "听不见说明要调大音量，用 turn it up。",
+      "fullSentence": "I can't hear the radio. Please turn it up.",
+      "cnTip": "我听不见收音机，请调大一点。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 turn on/off/up/down",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点3",
+      "prompt": "He ________ (turn on / turn down) the blender and made the milk shake.",
+      "audioText": "He turned on the blender and made the milk shake.",
+      "answer": "turned on",
+      "explanation": "打开搅拌机用 turn on，过去式为 turned on。",
+      "fullSentence": "He turned on the blender and made the milk shake.",
+      "cnTip": "他打开搅拌机，做了奶昔。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 turn on/off/up/down",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点3",
+      "prompt": "Please ____ the water before you put the noodles in.",
+      "audioText": "Please turn up the water before you put the noodles in.",
+      "options": [
+        "A. turn on",
+        "B. turn off",
+        "C. turn up",
+        "D. turn down"
+      ],
+      "answer": "A. turn on",
+      "explanation": "打开水用 turn on。",
+      "fullSentence": "Please turn on the water before you put the noodles in.",
+      "cnTip": "放面条前请先打开水。"
+    },
+
+    {
+      "type": "choice",
+      "category": "Unit 8 How many/How much",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点4",
+      "prompt": "— ____ bananas do we need? — Three.",
+      "audioText": "How many bananas do we need? Three.",
+      "options": [
+        "A. How much",
+        "B. How many",
+        "C. How long",
+        "D. How often"
+      ],
+      "answer": "B. How many",
+      "explanation": "bananas 是可数名词复数，用 How many 提问数量。",
+      "fullSentence": "How many bananas do we need? Three.",
+      "cnTip": "我们需要多少根香蕉？三根。"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 How many/How much",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点4",
+      "prompt": "— ____ yogurt do you want? — One cup.",
+      "audioText": "How much yogurt do you want? One cup.",
+      "options": [
+        "A. How many",
+        "B. How much",
+        "C. How long",
+        "D. How often"
+      ],
+      "answer": "B. How much",
+      "explanation": "yogurt 是不可数名词，用 How much 提问数量。",
+      "fullSentence": "How much yogurt do you want? One cup.",
+      "cnTip": "你想要多少酸奶？一杯。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 How many/How much",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点4",
+      "prompt": "________ (How many / How much) water do we need?",
+      "audioText": "How much water do we need?",
+      "answer": "How much",
+      "explanation": "water 不可数，用 How much。",
+      "fullSentence": "How much water do we need?",
+      "cnTip": "我们需要多少水？"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 How many/How much",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点4",
+      "prompt": "— ____ apples are there in the basket? — Five.",
+      "audioText": "How many apples are there in the basket? Five.",
+      "options": [
+        "A. How much",
+        "B. How many",
+        "C. How long",
+        "D. How old"
+      ],
+      "answer": "B. How many",
+      "explanation": "apples 是可数名词复数，用 How many。",
+      "fullSentence": "How many apples are there in the basket? Five.",
+      "cnTip": "篮子里有多少个苹果？五个。"
+    },
+    {
+      "type": "fill",
+      "category": "Unit 8 How many/How much",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点4",
+      "prompt": "________ (How many / How much) sugar do you need?",
+      "audioText": "How much sugar do you need?",
+      "answer": "How much",
+      "explanation": "sugar 不可数，用 How much。",
+      "fullSentence": "How much sugar do you need?",
+      "cnTip": "你需要多少糖？"
+    },
+    {
+      "type": "choice",
+      "category": "Unit 8 How many/How much",
+      "unit": "U8",
+      "source": "怀化期末模拟 · U8 知识点4",
+      "prompt": "— ____ is the milk shake? — Ten yuan.",
+      "audioText": "How much is the milk shake? Ten yuan.",
+      "options": [
+        "A. How many",
+        "B. How much",
+        "C. How long",
+        "D. How often"
+      ],
+      "answer": "B. How much",
+      "explanation": "询问价格用 How much。",
+      "fullSentence": "How much is the milk shake? Ten yuan.",
+      "cnTip": "奶昔多少钱？十元。"
+    },
+       {
+      "type": "choice",
+      "category": "作文 · 假期经历",
+      "unit": "U1",
+      "source": "怀化期末常考作文 · 假期经历",
+      "prompt": "书面表达：写一次假期旅行。下列开头最合适的是：",
+      "audioText": "Last summer, I went to Huaihua with my parents. We visited many interesting places and had a great time.",
+      "options": [
+        "A. Last summer, I went to Huaihua with my parents.",
+        "B. Last summer, I go to Huaihua with my parents.",
+        "C. Last summer, I am going to Huaihua.",
+        "D. Last summer, I will go to Huaihua."
+      ],
+      "answer": "A. Last summer, I went to Huaihua with my parents.",
+      "explanation": "写过去假期经历用一般过去时 went。",
+      "fullSentence": "Last summer, I went to Huaihua with my parents. We visited many interesting places and had a great time.",
+      "cnTip": "去年夏天，我和父母去了怀化。我们参观了很多有趣的地方，玩得很开心。"
+    },
+    {
+      "type": "fill",
+      "category": "作文 · 假期经历",
+      "unit": "U1",
+      "source": "怀化期末常考作文 · 假期经历",
+      "prompt": "范文填空：We ________ (visit) many interesting places and had a great time.",
+      "audioText": "We visited many interesting places and had a great time.",
+      "answer": "visited",
+      "explanation": "与 had 并列，用一般过去时 visited。",
+      "fullSentence": "We visited many interesting places and had a great time.",
+      "cnTip": "我们参观了很多有趣的地方，玩得很开心。"
+    },
+    {
+      "type": "choice",
+      "category": "作文 · 人物对比",
+      "unit": "U3",
+      "source": "怀化期末常考作文 · 人物对比",
+      "prompt": "写“我和好朋友的异同”。下列句子正确的是：",
+      "audioText": "My best friend is taller than me, but I am more outgoing than him.",
+      "options": [
+        "A. My best friend is taller than me, but I am more outgoing than him.",
+        "B. My best friend is tall than me, but I am outgoing than him.",
+        "C. My best friend is more tall than me, but I am more outgoing than him.",
+        "D. My best friend is tallest than me, but I am outgoinger than him."
+      ],
+      "answer": "A. My best friend is taller than me, but I am more outgoing than him.",
+      "explanation": "than 前用比较级：taller, more outgoing。",
+      "fullSentence": "My best friend is taller than me, but I am more outgoing than him.",
+      "cnTip": "我最好的朋友比我高，但我比他更外向。"
+    },
+    {
+      "type": "fill",
+      "category": "作文 · 人物对比",
+      "unit": "U3",
+      "source": "怀化期末常考作文 · 人物对比",
+      "prompt": "范文填空：I am ________ (outgoing) than him.",
+      "audioText": "I am more outgoing than him.",
+      "answer": "more outgoing",
+      "explanation": "outgoing 是多音节词，比较级用 more outgoing。",
+      "fullSentence": "I am more outgoing than him.",
+      "cnTip": "我比他更外向。"
+    },
+    {
+      "type": "choice",
+      "category": "作文 · 新年计划",
+      "unit": "U6",
+      "source": "怀化期末常考作文 · 新年计划",
+      "prompt": "写“我的新年计划”。下列句子最合适的是：",
+      "audioText": "I am going to study harder and take up a new hobby next year.",
+      "options": [
+        "A. I am going to study harder and take up a new hobby next year.",
+        "B. I go to study harder and take up a new hobby next year.",
+        "C. I studied harder and take up a new hobby next year.",
+        "D. I was going to study harder and take up a new hobby next year."
+      ],
+      "answer": "A. I am going to study harder and take up a new hobby next year.",
+      "explanation": "next year 提示将来计划，用 be going to + 动词原形。",
+      "fullSentence": "I am going to study harder and take up a new hobby next year.",
+      "cnTip": "明年我打算更努力学习，并培养一个新爱好。"
+    },
+    {
+      "type": "fill",
+      "category": "作文 · 新年计划",
+      "unit": "U6",
+      "source": "怀化期末常考作文 · 新年计划",
+      "prompt": "范文填空：I am going to ________ (take up / take off) a new hobby.",
+      "audioText": "I am going to take up a new hobby.",
+      "answer": "take up",
+      "explanation": "take up a new hobby 表示“培养一个新爱好”。",
+      "fullSentence": "I am going to take up a new hobby.",
+      "cnTip": "我打算培养一个新爱好。"
+    } 
+  ]
+}
