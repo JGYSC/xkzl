@@ -14,11 +14,11 @@
     min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
     background:radial-gradient(circle at 10% 10%,#e0fbfc 0%,transparent 40%),
                radial-gradient(circle at 90% 20%,#fff0f3 0%,transparent 45%),#fef6e4;
-    color:var(--ink); display:flex; justify-content:center; padding:14px;
+    color:var(--ink); display:flex; justify-content:center; padding:10px;
   }
-  .app { width:100%; max-width:1280px; display:flex; flex-direction:column; gap:12px; }
+  .app { width:100%; max-width:600px; display:flex; flex-direction:column; gap:10px; }
 
-  .main-tabs { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .main-tabs { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
   .main-tab {
     padding:11px 8px; border-radius:16px; border:3px solid var(--ink);
     font-size:16px; font-weight:900; cursor:pointer; background:#fff;
@@ -56,6 +56,26 @@
   .play-zone.active { display:flex; }
   .quiz-zone { display:none; flex-direction:column; gap:10px; }
   .quiz-zone.active { display:flex; }
+
+  /* 单词保卫战游戏板块 */
+  .game-zone { display:none; flex-direction:column; gap:10px; }
+  .game-zone.active { display:flex; }
+  .game-wrap {
+    width:100%; height:min(74vh, 760px); background:#0f172a;
+    border:2.5px solid var(--ink); border-radius:16px; overflow:hidden;
+    box-shadow:0 4px 0 var(--ink); position:relative;
+  }
+  .game-wrap iframe { width:100%; height:100%; border:none; display:block; background:#fff; }
+  .game-loading {
+    position:absolute; inset:0; z-index:2; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; gap:8px; padding:16px;
+    color:#94a3b8; font-size:14px; font-weight:800; text-align:center; background:#0f172a;
+  }
+  .game-loading .spin {
+    width:34px; height:34px; border:4px solid rgba(255,255,255,0.2);
+    border-top-color:var(--yellow); border-radius:50%; animation:spin 0.9s linear infinite;
+  }
+  @keyframes spin { to { transform:rotate(360deg); } }
 
   .sub-tabs { display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; }
   .sub-tab {
@@ -102,7 +122,6 @@
   .match-btn.wrong { background:#fecaca; animation:shake 0.3s; }
   @keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-4px)} 75%{transform:translateX(4px)} }
 
-  /* 视频与直播源列表 */
   .video-wrap {
     width:100%; aspect-ratio:16/9; background:#0f172a; border:2.5px solid var(--ink);
     border-radius:14px; overflow:hidden; box-shadow:0 4px 0 var(--ink); position:relative;
@@ -206,6 +225,12 @@
     background:#fff3b0; border:2.5px solid var(--ink); border-radius:16px;
     padding:14px; box-shadow:0 4px 0 var(--ink); font-size:17px; font-weight:800; line-height:1.65;
   }
+  .listen-cn-hint {
+    margin-top:10px; padding:10px 12px; background:#fff;
+    border:2px dashed var(--purple); border-radius:12px;
+    font-size:14px; font-weight:700; color:#475569; line-height:1.55;
+  }
+  .listen-cn-hint b { color:var(--purple); }
   .blank-line {
     display:inline-block; min-width:80px; border-bottom:2.5px dashed var(--purple);
     text-align:center; color:var(--purple); font-weight:900; padding:0 5px;
@@ -302,15 +327,41 @@
     100% { transform:translate(var(--dx), var(--dy)) scale(0); opacity:0; }
   }
 
-  .modal, .import-modal {
+  .modal, .import-modal, .wrong-modal {
     position:fixed; inset:0; background:rgba(15,23,42,0.68); backdrop-filter:blur(4px);
     display:none; align-items:center; justify-content:center; padding:15px; z-index:100;
   }
-  .modal.show, .import-modal.show { display:flex; }
+  .modal.show, .import-modal.show, .wrong-modal.show { display:flex; }
   .modal-box, .import-box {
     width:100%; max-width:420px; background:#fff; border:3px solid var(--ink);
     box-shadow:0 12px 0 var(--ink); border-radius:22px; padding:20px;
     text-align:center; display:flex; flex-direction:column; gap:11px;
+  }
+  .wrong-box {
+    width:100%; max-width:480px; max-height:85vh; background:#fff; border:3px solid var(--ink);
+    box-shadow:0 12px 0 var(--ink); border-radius:22px; padding:16px;
+    display:flex; flex-direction:column; gap:10px; overflow:hidden;
+  }
+  .wrong-head {
+    display:flex; justify-content:space-between; align-items:center;
+    font-size:17px; font-weight:900; color:var(--purple);
+  }
+  .wrong-list {
+    flex:1; overflow-y:auto; display:flex; flex-direction:column; gap:8px;
+    padding-right:2px;
+  }
+  .wrong-item {
+    border:1.5px solid #cbd5e1; border-radius:12px; padding:9px 10px;
+    background:#f8fafc; font-size:13px; line-height:1.5;
+  }
+  .wrong-item .wq { font-weight:800; color:var(--ink); margin-bottom:4px; }
+  .wrong-item .wa { color:var(--red); font-weight:700; }
+  .wrong-item .wc { color:var(--green); font-weight:700; }
+  .wrong-item .wm { font-size:11px; color:var(--muted); margin-top:3px; }
+  .wrong-actions { display:flex; gap:8px; flex-wrap:wrap; }
+  .wrong-actions .import-btn { flex:1; min-width:90px; }
+  .wrong-empty {
+    text-align:center; color:var(--muted); font-size:13px; padding:20px 0;
   }
   .grade-badge {
     width:68px; height:68px; margin:0 auto; border-radius:50%; background:var(--yellow);
@@ -337,44 +388,7 @@
   }
   .import-btn.primary { background:var(--yellow); }
   .import-btn.green { background:#86efac; }
-
-  /* ============ 宽屏（平板横屏 / 电脑）自适应 ============ */
-  @media (min-width:900px) {
-    /* 子标签、题库分类：宽屏自动换行，不再横向滚动 */
-    .sub-tabs, .filter-bar { flex-wrap:wrap; overflow:visible; padding-bottom:0; }
-
-    /* 26 字母：宽屏自动多列，并限制最大宽度居中，避免卡片被拉得过大 */
-    .letters-grid {
-      grid-template-columns:repeat(auto-fill,minmax(72px,1fr));
-      max-width:880px; margin:0 auto;
-    }
-
-    /* 中英配对两栏：限制宽度居中，避免两列被拉得过宽 */
-    .match-grid { max-width:880px; margin:0 auto; }
-
-    /* 选择题选项：宽屏两列（英语选项多为完整句子，两列更易读） */
-    .options-list { grid-template-columns:repeat(2,1fr); }
-
-    /* 翻牌题卡：宽屏降低最小高度；题卡限宽居中，避免题面横跨整屏 */
-    .scene { max-width:980px; margin:0 auto; min-height:500px; }
-    .card, .face { min-height:500px; }
-
-    /* 视频播放器：限制宽度居中，保持 16:9 */
-    .video-wrap { max-width:880px; margin:0 auto; }
-    .song-box { max-height:300px; }
-
-    /* 弹窗加宽 */
-    .modal-box, .import-box { max-width:560px; }
-  }
-
-  /* ============ 小屏（手机）保持原布局 ============ */
-  @media (max-width:480px) {
-    .app { max-width:100%; }
-    .letters-grid { grid-template-columns:repeat(6,1fr); gap:6px; }
-    .options-list { grid-template-columns:1fr; }
-    .sub-tabs, .filter-bar { flex-wrap:nowrap; overflow-x:auto; padding-bottom:2px; }
-    .scene, .card, .face { min-height:560px; }
-  }
+  .import-hint { font-size:12px; color:var(--muted); font-weight:700; line-height:1.45; }
 </style>
 </head>
 <body>
@@ -383,6 +397,7 @@
   <div class="main-tabs">
     <button class="main-tab active" id="tabPlay">🌱 基础启蒙乐园</button>
     <button class="main-tab" id="tabQuiz">📝 多题型闯关</button>
+    <button class="main-tab" id="tabGame">🎮 单词保卫战</button>
   </div>
 
   <!-- ================= 基础乐园 ================= -->
@@ -400,7 +415,6 @@
       <button class="sub-tab" data-play="spellgame">🧩 拼词小游戏</button>
     </div>
 
-    <!-- 1. 字母认读 -->
     <div class="play-card" id="play-letters">
       <div class="play-title">
         <span>🔤 26 个英文字母与自然拼读</span>
@@ -410,7 +424,6 @@
       <div class="letters-grid" id="lettersGrid"></div>
     </div>
 
-    <!-- 2. 数字配对 -->
     <div class="play-card" id="play-numbers" style="display:none">
       <div class="play-title">🔢 中文数字 ↔ 英文单词配对 <button class="lib-btn blue" style="flex:none;padding:5px 10px" id="newMatchBtn">🔄 换一组</button></div>
       <div class="play-hint">先点左边中文数字，再点右边英文单词（或直接点英文听发音），配对成功得分！</div>
@@ -420,7 +433,6 @@
       </div>
     </div>
 
-    <!-- 3. 英文儿歌视频 -->
     <div class="play-card" id="play-songs" style="display:none">
       <div class="play-title">🎬 儿歌视频 · B站BV / 兔小贝直链 / TXT直播源</div>
       <div class="play-hint">
@@ -436,6 +448,7 @@
         <input type="file" id="songFileInput" accept="video/*,audio/*" style="display:none">
         <button class="lib-btn" id="addToListBtn" style="flex:1">➕ 加入列表</button>
         <button class="lib-btn" id="nextSongBtn" style="flex:0.8">⏭️ 下一首</button>
+        <button class="lib-btn primary" id="openVideoClassBtn" style="flex:1">🎥 视频课堂</button>
       </div>
       <div class="video-wrap" id="videoWrap">
         <div class="video-placeholder" id="videoPlaceholder">
@@ -443,10 +456,24 @@
         </div>
       </div>
       <div id="songStatus" style="font-size:12px;color:var(--purple);font-weight:800">当前未播放</div>
+
+      <div id="videoClassPlayerBar" style="display:none;margin-top:8px;border:2px solid var(--ink);border-radius:14px;padding:8px;background:#fff;box-shadow:0 3px 0 var(--ink)">
+        <div id="vcNowPlaying" style="font-size:13px;font-weight:900;color:var(--purple);margin-bottom:6px">当前课程：未选择</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <button class="lib-btn blue" id="vcPrevBtn" style="flex:1">⏮ 上一集</button>
+          <button class="lib-btn primary" id="vcNextBtn" style="flex:1">⏭ 下一集</button>
+          <button class="lib-btn" id="vcPickBtn" style="flex:1">📑 选集</button>
+        </div>
+      </div>
+
       <div class="song-box" id="songBox"></div>
+
+      <div id="videoClassPanel" style="display:none;margin-top:10px">
+        <div class="filter-bar" id="videoClassTabs"></div>
+        <div class="song-box" id="videoClassList"></div>
+      </div>
     </div>
 
-    <!-- 4. 拼词小游戏 -->
     <div class="play-card" id="play-spellgame" style="display:none">
       <div class="play-title">🧩 听音/看中文拼单词 <button class="lib-btn blue" style="flex:none;padding:5px 10px" id="newSpellGameBtn">🔄 下一词</button></div>
       <div class="play-hint" id="spellGameHint">点击下方字母拼单词；点已填字母可撤回修改</div>
@@ -468,6 +495,7 @@
       <button class="lib-btn voice-on" id="voiceToggleBtn">🔊 语音：开</button>
       <button class="lib-btn" id="testPraiseBtn">🎵 试听表扬</button>
       <button class="lib-btn" id="shuffleBtn">🔀 随机</button>
+      <button class="lib-btn" id="openWrongBtn">📕 错题库</button>
       <div class="lib-name" id="libName">当前题库加载中...</div>
     </div>
     <div class="filter-bar" id="filterBar"></div>
@@ -511,6 +539,26 @@
       </div>
     </div>
   </div>
+
+  <!-- ================= 单词保卫战游戏区 ================= -->
+  <div class="game-zone" id="gameZone">
+    <div class="play-card">
+      <div class="play-title">🎮 单词保卫战 · Word Defense</div>
+      <div class="play-hint">边玩边背单词！进入本板块会自动加载游戏；也可以点「🚀 开始玩」在新窗口打开。若内嵌窗口空白或无法操作，请点「🪟 新窗口打开」。</div>
+      <div class="song-ctrl-row">
+        <button class="lib-btn primary" id="openGameBtn" style="flex:1.5">🚀 开始玩保卫单词</button>
+        <button class="lib-btn blue" id="reloadGameBtn" style="flex:1">🔄 刷新游戏</button>
+        <button class="lib-btn" id="openGameNewBtn" style="flex:1">🪟 新窗口打开</button>
+      </div>
+      <div class="game-wrap" id="gameWrap">
+        <div class="game-loading" id="gameLoading">
+          <div class="spin"></div>
+          <div>⏳ 正在加载「单词保卫战」…</div>
+        </div>
+        <iframe id="gameFrame" title="单词保卫战" allow="autoplay; fullscreen; clipboard-write; encrypted-media" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
 </div>
 
 <div class="praise-bubble" id="praiseBubble">非常棒！</div>
@@ -530,17 +578,45 @@
 <div class="import-modal" id="importModal">
   <div class="import-box">
     <div style="font-size:18px;font-weight:900;color:var(--purple);text-align:center">📂 导入多题型题库</div>
-    <div class="import-hint">支持 JSON，包含 questions 数组。</div>
+    <div class="import-hint">支持 JSON，包含 questions 数组。默认已填入内置题库链接，可直接修改。</div>
     <div class="import-row">
       <button class="import-btn primary" id="pickLocalBtn">📱 选择本地文件</button>
       <input type="file" id="fileInput" accept=".json" style="display:none">
     </div>
-    <input class="import-input" id="urlInput" placeholder="或粘贴题库链接 URL (JSON)">
+    <input class="import-input" id="urlInput"
+      value="https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/xkzl/main/英语题库.json"
+      placeholder="题库 JSON 链接 URL">
     <div class="import-row">
       <button class="import-btn green" id="loadUrlBtn">🔗 链接导入</button>
       <button class="import-btn" id="closeImportBtn">关闭</button>
     </div>
     <div class="import-hint" id="importStatus" style="color:var(--purple);font-weight:800;text-align:center"></div>
+  </div>
+</div>
+
+<div class="wrong-modal" id="wrongModal">
+  <div class="wrong-box">
+    <div class="wrong-head">
+      <span>📕 我的错题库</span>
+      <button class="import-btn" id="closeWrongBtn" style="flex:none;padding:6px 10px">关闭</button>
+    </div>
+    <div class="wrong-empty" id="wrongEmpty" style="display:none">暂无错题，继续保持！🎉</div>
+    <div class="wrong-list" id="wrongList"></div>
+    <div class="wrong-actions">
+      <button class="import-btn green" id="practiceWrongBtn">🔁 只练错题</button>
+      <button class="import-btn primary" id="exportWrongBtn">📤 导出错题</button>
+      <button class="import-btn" id="clearWrongBtn">🗑️ 清空错题</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrong-modal" id="vcModal">
+  <div class="wrong-box">
+    <div class="wrong-head">
+      <span id="vcModalTitle">📑 选集</span>
+      <button class="import-btn" id="closeVcBtn" style="flex:none;padding:6px 10px">关闭</button>
+    </div>
+    <div class="wrong-list" id="vcEpisodes"></div>
   </div>
 </div>
 
@@ -563,19 +639,23 @@ const numberPairs = [
   [16,"sixteen"],[17,"seventeen"],[18,"eighteen"],[19,"nineteen"],[20,"twenty"]
 ];
 
-/* 用户提供的真实字母儿歌 MP3 链接 */
 const ABC_SONG_MP3 = "https://mpimg.cn/view.php/89e38dbc4979e39c98ef40c3309bd21e.mp3";
+const DEFAULT_LIB_URL = "https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/xkzl/main/英语题库.json";
+const VIDEO_CLASS_URL = "https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/ysxl/main/英语.json";
 
 const BUILTIN_SONG_TXT = `
 # 格式：儿歌名称,视频直链或B站BV号
 ABC Song（字母歌）,https://www.bilibili.com/video/BV13r9iYFExR
 Twinkle Twinkle little star Song（一闪一闪亮晶晶）,https://resource-cdn.tuxiaobei.com/video/lovSz4uFJ3njvQBf1GDf4Vn5gLTC.mp4
 更多资源请关注公众号[星空资料]，私信"英语儿歌" ,https://resource-cdn.tuxiaobei.com/video/lnc4KYX82p5mmUahZyJAtJex_8AP.mp4
-
 `;
 
 let songList = [];
 let currentSongIdx = 0;
+let videoClassData = { categories: [], map: {} };
+let currentVideoClassCat = "";
+let currentVideoClassItem = null;
+let currentVideoClassPage = 1;
 
 const defaultLib = {
   title: "多题型综合示例题库",
@@ -620,11 +700,26 @@ if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = refreshVoices
 
 function unlockAllAudio() {
   try {
-    const silent = "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA";
-    enAudio.src = silent; enAudio.play().catch(()=>{});
-    cnAudio.src = silent; cnAudio.play().catch(()=>{});
-    abcAudio.src = silent; abcAudio.play().catch(()=>{});
+    if ("speechSynthesis" in window) {
+      const u = new SpeechSynthesisUtterance(" ");
+      u.volume = 0;
+      speechSynthesis.speak(u);
+      speechSynthesis.cancel();
+    }
   } catch {}
+  try {
+    enAudio.muted = true;
+    const p = enAudio.play();
+    if (p && p.then) {
+      p.then(() => {
+        enAudio.pause();
+        enAudio.muted = false;
+      }).catch(() => { enAudio.muted = false; });
+    } else {
+      enAudio.pause();
+      enAudio.muted = false;
+    }
+  } catch { try { enAudio.muted = false; } catch {} }
 }
 
 const praiseSources = {
@@ -689,49 +784,92 @@ function melodyPraise() {
 function speakText(text, btn) {
   if (!text) return;
   const orig = btn ? (btn.dataset.orig || btn.textContent) : "";
-  if (btn) { btn.dataset.orig = orig; btn.textContent = "🔊 播放中..."; }
-  let done = false;
-  const finish = () => { if (!done) { done = true; if (btn) btn.textContent = btn.dataset.orig || "🔊 听发音"; } };
+  if (btn) {
+    btn.dataset.orig = orig;
+    btn.textContent = "🔊 播放中...";
+  }
 
-  try { enAudio.pause(); enAudio.currentTime = 0; } catch {}
+  let done = false;
+  const finish = () => {
+    if (!done) {
+      done = true;
+      if (btn) btn.textContent = btn.dataset.orig || "🔊 听发音";
+    }
+  };
+
+  if ("speechSynthesis" in window) {
+    try {
+      refreshVoices();
+      speechSynthesis.cancel();
+
+      const u = new SpeechSynthesisUtterance(text);
+      const gb = cachedVoices.find(v => v.lang && v.lang.startsWith("en-GB"));
+      const us = cachedVoices.find(v => v.lang && v.lang.startsWith("en-US"));
+      const en = cachedVoices.find(v => v.lang && v.lang.startsWith("en"));
+      if (gb) { u.voice = gb; u.lang = "en-GB"; }
+      else if (us) { u.voice = us; u.lang = "en-US"; }
+      else if (en) { u.voice = en; u.lang = en.lang; }
+      else u.lang = "en-US";
+
+      u.rate = 0.9;
+      u.pitch = 1;
+      u.volume = 1;
+      u.onend = finish;
+      u.onerror = () => playOnlineAudio(text, finish);
+
+      speechSynthesis.speak(u);
+
+      setTimeout(() => {
+        if (!done && !speechSynthesis.speaking) {
+          playOnlineAudio(text, finish);
+        }
+      }, 1500);
+      return;
+    } catch {}
+  }
+
+  playOnlineAudio(text, finish);
+}
+
+function speakCn(text) {
+  if (!text || !("speechSynthesis" in window)) return;
+  try {
+    refreshVoices();
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    const zh = cachedVoices.find(v => v.lang && v.lang.includes("zh"));
+    if (zh) { u.voice = zh; u.lang = zh.lang; } else u.lang = "zh-CN";
+    u.rate = 1.0;
+    u.pitch = 1.0;
+    speechSynthesis.speak(u);
+  } catch {}
+}
+
+function playOnlineAudio(text, finish) {
+  try {
+    enAudio.pause();
+    enAudio.currentTime = 0;
+  } catch {}
+
   const sources = [
     `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=1`,
     `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=2`,
     `https://fanyi.baidu.com/gettts?lan=uk&text=${encodeURIComponent(text)}&spd=3&source=web`
   ];
   let si = 0;
-  const tryAudio = () => {
-    if (done || si >= sources.length) return;
+
+  const tryNext = () => {
+    if (si >= sources.length) { finish(); return; }
     const url = sources[si++];
     try {
       enAudio.src = url;
       enAudio.onended = finish;
-      enAudio.onerror = () => tryAudio();
+      enAudio.onerror = tryNext;
       const p = enAudio.play();
-      if (p && p.catch) p.catch(() => tryAudio());
-    } catch { tryAudio(); }
+      if (p && p.catch) p.catch(() => tryNext());
+    } catch { tryNext(); }
   };
-  tryAudio();
-
-  let ttsStarted = false;
-  if ("speechSynthesis" in window) {
-    try {
-      refreshVoices();
-      const u = new SpeechSynthesisUtterance(text);
-      const gb = cachedVoices.find(v => v.lang && v.lang.startsWith("en-GB"));
-      const en = cachedVoices.find(v => v.lang && v.lang.startsWith("en"));
-      if (gb) { u.voice = gb; u.lang = "en-GB"; }
-      else if (en) { u.voice = en; u.lang = en.lang; }
-      else u.lang = "en-GB";
-      u.rate = 0.9; u.onstart = () => ttsStarted = true; u.onend = finish;
-      setTimeout(() => {
-        if (!done && !ttsStarted && enAudio.paused) {
-          try { speechSynthesis.speak(u); } catch {}
-        }
-      }, 800);
-    } catch {}
-  }
-  setTimeout(finish, 7000);
+  tryNext();
 }
 
 function sfx(freq = 660, type = "sine", dur = 0.09) {
@@ -787,11 +925,66 @@ function addPlayScore(n = 10) { playScore += n; $("playScoreVal").textContent = 
 /* ================= 分区切换 ================= */
 $("tabPlay").onclick = () => {
   $("tabPlay").classList.add("active"); $("tabQuiz").classList.remove("active");
+  $("tabGame").classList.remove("active");
   $("playZone").classList.add("active"); $("quizZone").classList.remove("active");
+  $("gameZone").classList.remove("active");
 };
 $("tabQuiz").onclick = () => {
   $("tabQuiz").classList.add("active"); $("tabPlay").classList.remove("active");
+  $("tabGame").classList.remove("active");
   $("quizZone").classList.add("active"); $("playZone").classList.remove("active");
+  $("gameZone").classList.remove("active");
+  unlockAllAudio();
+};
+
+/* ================= 单词保卫战游戏板块 ================= */
+const GAME_URL = "https://niannianweike.top/tools/word-defense/";
+let gameFrameLoaded = false;
+
+function loadGameFrame(forceReload = false) {
+  const frame = $("gameFrame");
+  const loading = $("gameLoading");
+  if (!forceReload && frame.src) return;
+  loading.style.display = "flex";
+  loading.innerHTML = '<div class="spin"></div><div>⏳ 正在加载「单词保卫战」…</div>';
+  frame.src = forceReload ? (GAME_URL + (GAME_URL.includes("?") ? "&" : "?") + "t=" + Date.now()) : GAME_URL;
+}
+
+$("tabGame").onclick = () => {
+  $("tabGame").classList.add("active");
+  $("tabPlay").classList.remove("active");
+  $("tabQuiz").classList.remove("active");
+  $("gameZone").classList.add("active");
+  $("playZone").classList.remove("active");
+  $("quizZone").classList.remove("active");
+  loadGameFrame();
+};
+
+$("gameFrame").addEventListener("load", () => {
+  gameFrameLoaded = true;
+  $("gameLoading").style.display = "none";
+});
+
+/* 兜底：10 秒后仍未触发 load，给出新窗口提示 */
+setTimeout(() => {
+  if (!gameFrameLoaded && $("gameZone").classList.contains("active")) {
+    const loading = $("gameLoading");
+    loading.innerHTML = '<div style="font-size:26px">🎮</div><div>游戏加载较慢或被浏览器拦截</div><div style="font-size:12px;font-weight:700;color:#cbd5e1">可点击上方「🪟 新窗口打开」直接游玩</div>';
+  }
+}, 10000);
+
+function openGameInNewWindow() {
+  unlockAllAudio();
+  const win = window.open(GAME_URL, "_blank", "noopener,noreferrer");
+  if (!win) {
+    showPraiseBubble("弹窗被拦截，请点「🪟 新窗口打开」");
+  }
+}
+$("openGameBtn").onclick = openGameInNewWindow;
+$("openGameNewBtn").onclick = openGameInNewWindow;
+$("reloadGameBtn").onclick = () => {
+  gameFrameLoaded = false;
+  loadGameFrame(true);
 };
 
 document.querySelectorAll(".sub-tab").forEach(btn => {
@@ -808,7 +1001,7 @@ document.querySelectorAll(".sub-tab").forEach(btn => {
   };
 });
 
-/* ================= 1. 字母认读 + 真实ABC儿歌动态字母 ================= */
+/* ================= 1. 字母认读 ================= */
 let abcHighlightTimer = null;
 let abcHighlightIdx = 0;
 let abcStepDuration = 1000;
@@ -831,11 +1024,6 @@ function renderLetters() {
   });
 }
 
-function clearAbcHighlight() {
-  if (abcHighlightTimer) { clearInterval(abcHighlightTimer); abcHighlightTimer = null; }
-  document.querySelectorAll(".letter-card").forEach(c => c.classList.remove("playing"));
-}
-
 let abcSyncRaf = null;
 
 function clearAbcHighlight() {
@@ -849,9 +1037,8 @@ function startAbcHighlight(totalDurationSec) {
   const cards = [...document.querySelectorAll(".letter-card")];
   if (!cards.length) return;
 
-  // 根据秒表实测调整：
-  const INTRO_SEC = 0.58;   // 点击播放到开始唱 A 约 0.20秒
-  const BODY_SEC = 10.56;   // 从 A 唱到 Z 结束约 14.50 秒
+  const INTRO_SEC = 0.58;
+  const BODY_SEC = 10.56;
 
   let lastIdx = -1;
   const sync = () => {
@@ -897,14 +1084,12 @@ $("abcSongBtn").onclick = () => {
   abcAudio.onended = () => {
     clearAbcHighlight();
     addStar(3);
-    
     $("abcHint").textContent = "播放歌曲时的字母动态只是展示歌曲动态效果⚠️👉点击任意字母卡听字母名 + 代表单词发音；点右上角可再听真实字母歌";
   };
 
   abcAudio.onerror = () => {
     clearAbcHighlight();
     $("abcHint").textContent = "⚠️ 在线字母歌加载失败，已切换为慢速逐字母示范";
-    // 兜底：慢速逐字母朗读（每 1 秒一个）
     let idx = 0;
     const cards = [...document.querySelectorAll(".letter-card")];
     abcHighlightTimer = setInterval(() => {
@@ -927,7 +1112,6 @@ $("abcSongBtn").onclick = () => {
     });
   }
 
-  // 0.9 秒后若还未触发 metadata，也先启动动态高亮（默认1秒/字母）
   setTimeout(() => {
     if (!started && !abcAudio.paused) {
       started = true;
@@ -984,7 +1168,7 @@ function initNumberMatch() {
 }
 $("newMatchBtn").onclick = initNumberMatch;
 
-/* ================= 3. 儿歌视频（B站BV/直链/TXT列表完整保留） ================= */
+/* ================= 3. 儿歌视频 ================= */
 const videoWrap = $("videoWrap");
 const videoPlaceholder = $("videoPlaceholder");
 
@@ -1028,6 +1212,30 @@ function parseSongSource(text, filename = "") {
   }).filter(Boolean);
 }
 
+function parseVideoClassJson(data) {
+  const result = { categories: [], map: {} };
+  if (!data || typeof data !== "object") return result;
+  const infoList = data.VideoClassInfoList || {};
+  const classNames = Array.isArray(data.classNameList)
+    ? data.classNameList
+    : Object.keys(infoList);
+
+  classNames.forEach(cat => {
+    const arr = infoList[cat];
+    if (!Array.isArray(arr)) return;
+    result.categories.push(cat);
+    result.map[cat] = arr.map(item => ({
+      title: item.title || "未命名课程",
+      picUrl: item.picUrl || "",
+      videoCount: item.videoCount || 0,
+      bvid: item.bvid || "",
+      url: item.bvid ? `https://www.bilibili.com/video/${item.bvid}` : (item.url || "")
+    })).filter(x => x.bvid || x.url);
+  });
+
+  return result;
+}
+
 function renderSongList() {
   const box = $("songBox"); box.innerHTML = "";
   if (!songList.length) {
@@ -1060,6 +1268,9 @@ function clearVideoArea() {
 function playSongItem(song) {
   unlockAllAudio();
   stopPlayback();
+  currentVideoClassItem = null;
+  currentVideoClassPage = 1;
+  updateVideoClassPlayerBar();
   const url = song.url || "";
   const bili = extractBiliInfo(url) || extractBiliInfo(song.title || "");
   if (bili) playBilibili(bili.bvid, bili.page, song.title);
@@ -1121,8 +1332,142 @@ function loadBuiltinSongs() {
   $("songStatus").textContent = `✅ 已加载 ${songList.length} 首内置基础儿歌`;
   if (songList.length) playSongItem(songList[0]);
 }
-
 $("loadBuiltinBtn").onclick = loadBuiltinSongs;
+
+async function loadVideoClass() {
+  $("songStatus").textContent = "⏳ 正在加载视频课堂...";
+  try {
+    const res = await fetch(VIDEO_CLASS_URL);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    videoClassData = parseVideoClassJson(data);
+
+    if (!videoClassData.categories.length) {
+      throw new Error("未解析出视频课堂分类");
+    }
+
+    currentVideoClassCat = videoClassData.categories[0];
+    renderVideoClassTabs();
+    renderVideoClassList(currentVideoClassCat);
+
+    $("videoClassPanel").style.display = "block";
+    $("songStatus").textContent = `✅ 视频课堂加载成功，共 ${videoClassData.categories.length} 个分类`;
+    showPraiseBubble("视频课堂加载成功！");
+  } catch (err) {
+    $("videoClassPanel").style.display = "none";
+    $("songStatus").textContent = `❌ 视频课堂加载失败：${err.message}`;
+    showPraiseBubble("视频课堂加载失败，请检查链接");
+  }
+}
+
+function renderVideoClassTabs() {
+  const bar = $("videoClassTabs");
+  bar.innerHTML = "";
+  videoClassData.categories.forEach(cat => {
+    const btn = document.createElement("button");
+    btn.className = "f-btn" + (cat === currentVideoClassCat ? " active" : "");
+    btn.textContent = cat;
+    btn.onclick = () => {
+      currentVideoClassCat = cat;
+      renderVideoClassTabs();
+      renderVideoClassList(cat);
+    };
+    bar.appendChild(btn);
+  });
+}
+
+function renderVideoClassList(cat) {
+  const box = $("videoClassList");
+  box.innerHTML = "";
+  const list = videoClassData.map[cat] || [];
+
+  if (!list.length) {
+    box.innerHTML = `<div style="font-size:12px;color:var(--muted);padding:6px">该分类暂无课程</div>`;
+    return;
+  }
+
+  list.forEach(item => {
+    const div = document.createElement("div");
+    div.className = "song-line";
+    div.innerHTML = `<span>🎥 ${item.title}</span><small>${item.videoCount ? item.videoCount + "集 · " : ""}B站</small>`;
+    div.onclick = () => {
+      currentSongIdx = -1;
+      renderSongList();
+      currentVideoClassItem = item;
+      currentVideoClassPage = 1;
+      updateVideoClassPlayerBar();
+      playBilibili(item.bvid, String(currentVideoClassPage), `${item.title} · 第${currentVideoClassPage}集`);
+    };
+    box.appendChild(div);
+  });
+}
+
+function updateVideoClassPlayerBar() {
+  const bar = $("videoClassPlayerBar");
+  if (!bar) return;
+
+  if (!currentVideoClassItem) {
+    bar.style.display = "none";
+    return;
+  }
+
+  bar.style.display = "block";
+  const total = currentVideoClassItem.videoCount || 1;
+  $("vcNowPlaying").textContent =
+    `当前课程：${currentVideoClassItem.title} · 第 ${currentVideoClassPage} / ${total} 集`;
+
+  $("vcPrevBtn").disabled = currentVideoClassPage <= 1;
+  $("vcNextBtn").disabled = currentVideoClassPage >= total;
+}
+
+function playCurrentVideoClassPage(page) {
+  if (!currentVideoClassItem) return;
+  const total = currentVideoClassItem.videoCount || 1;
+  currentVideoClassPage = Math.min(Math.max(1, page), total);
+  updateVideoClassPlayerBar();
+  playBilibili(
+    currentVideoClassItem.bvid,
+    String(currentVideoClassPage),
+    `${currentVideoClassItem.title} · 第${currentVideoClassPage}集`
+  );
+}
+
+$("vcPrevBtn").onclick = () => {
+  if (!currentVideoClassItem) return;
+  playCurrentVideoClassPage(currentVideoClassPage - 1);
+};
+
+$("vcNextBtn").onclick = () => {
+  if (!currentVideoClassItem) return;
+  playCurrentVideoClassPage(currentVideoClassPage + 1);
+};
+
+$("vcPickBtn").onclick = () => {
+  if (!currentVideoClassItem) return;
+  const total = currentVideoClassItem.videoCount || 1;
+  const box = $("vcEpisodes");
+  box.innerHTML = "";
+
+  for (let i = 1; i <= total; i++) {
+    const btn = document.createElement("button");
+    btn.className = "song-line";
+    btn.style.width = "100%";
+    btn.style.textAlign = "left";
+    btn.innerHTML = `<span>第 ${i} 集</span><small>${i === currentVideoClassPage ? "正在播放" : "点击播放"}</small>`;
+    btn.onclick = () => {
+      $("vcModal").classList.remove("show");
+      playCurrentVideoClassPage(i);
+    };
+    box.appendChild(btn);
+  }
+
+  $("vcModalTitle").textContent = `📑 选集 · ${currentVideoClassItem.title}`;
+  $("vcModal").classList.add("show");
+};
+
+$("closeVcBtn").onclick = () => $("vcModal").classList.remove("show");
+
+$("openVideoClassBtn").onclick = loadVideoClass;
 
 $("playUrlBtn").onclick = async () => {
   const input = $("songUrlInput").value.trim();
@@ -1198,7 +1543,7 @@ $("nextSongBtn").onclick = () => {
   playSongItem(songList[currentSongIdx]);
 };
 
-/* ================= 4. 拼词小游戏（保留撤回） ================= */
+/* ================= 4. 拼词小游戏 ================= */
 let sgTarget = null, sgInput = [], sgPool = [];
 const sgWords = [
   ["apple","苹果"],["banana","香蕉"],["cat","猫"],["dog","狗"],["fish","鱼"],
@@ -1288,7 +1633,7 @@ $("spellResetBtn").onclick = () => {
 $("newSpellGameBtn").onclick = newSpellGame;
 $("spellGameAudioBtn").onclick = () => { unlockAllAudio(); if (sgTarget) speakText(sgTarget.word); };
 
-/* ================= 多题型闯关区（完整保留） ================= */
+/* ================= 多题型闯关区 ================= */
 let currentLib = JSON.parse(JSON.stringify(defaultLib));
 let allQuestions = currentLib.questions.slice();
 let quizData = allQuestions.slice();
@@ -1346,6 +1691,12 @@ function formatPrompt(q) {
   return html;
 }
 
+function buildListenCnHint(q) {
+  const cn = q.listenCn || q.cnTip || q.explanation || "";
+  if (!cn) return "";
+  return `<div class="listen-cn-hint"><b>🎧 听音中文提示：</b>${cn}</div>`;
+}
+
 function renderQuestion() {
   answeredCurrent = false; userAnswer = null;
   const q = quizData[idx];
@@ -1358,7 +1709,12 @@ function renderQuestion() {
 
   $("qTypeBadge").textContent = q.category || "综合题型";
   $("qSource").textContent = q.source || "课时同步";
-  $("promptBox").innerHTML = formatPrompt(q);
+
+  let promptHtml = formatPrompt(q);
+  if (q.options && q.options.length) {
+    promptHtml += buildListenCnHint(q);
+  }
+  $("promptBox").innerHTML = promptHtml;
 
   const bankBox = $("wordBankBox");
   if (q.wordBank && q.wordBank.length) {
@@ -1410,7 +1766,10 @@ function renderQuestion() {
     area.appendChild(tip);
   }
 
-  $("playAudioBtn").onclick = () => { unlockAllAudio(); speakText(q.audioText || q.fullSentence || q.answer, $("playAudioBtn")); };
+  $("playAudioBtn").onclick = () => {
+    unlockAllAudio();
+    speakText(q.audioText || q.fullSentence || q.answer, $("playAudioBtn"));
+  };
 }
 
 function checkMultiReady() {
@@ -1455,6 +1814,7 @@ $("checkBtn").onclick = (e) => {
     triggerPraise(false);
     setTimeout(() => sfx(200, "sawtooth", 0.15), 220);
     wrongLog.push(`第${idx + 1}题（${q.category || ""}）：正确答案 ${Array.isArray(q.answers) ? q.answers.join(" / ") : q.answer}`);
+    addWrongQuestion(q, userAnswer);
     $("resultBanner").className = "result-banner no";
     const shownAns = Array.isArray(q.answers) ? q.answers.join(" / ") : (q.answer || "");
     const shownUser = Array.isArray(userAnswer) ? userAnswer.join(" / ") : (userAnswer || "未填");
@@ -1522,7 +1882,13 @@ $("testPraiseBtn").onclick = () => {
   unlockAllAudio(); showPraiseBubble("非常棒！"); playPraiseSound("非常棒！");
 };
 
-$("openImportBtn").onclick = () => { $("importStatus").textContent = ""; $("importModal").classList.add("show"); };
+$("openImportBtn").onclick = () => {
+  $("importStatus").textContent = "";
+  if (!$("urlInput").value.trim()) {
+    $("urlInput").value = DEFAULT_LIB_URL;
+  }
+  $("importModal").classList.add("show");
+};
 $("closeImportBtn").onclick = () => $("importModal").classList.remove("show");
 $("pickLocalBtn").onclick = () => $("fileInput").click();
 
@@ -1541,7 +1907,11 @@ $("fileInput").onchange = (e) => {
 };
 
 $("loadUrlBtn").onclick = async () => {
-  const url = $("urlInput").value.trim(); if (!url) return;
+  let url = $("urlInput").value.trim();
+  if (!url) {
+    url = DEFAULT_LIB_URL;
+    $("urlInput").value = DEFAULT_LIB_URL;
+  }
   $("importStatus").textContent = "⏳ 正在拉取链接题库...";
   try {
     const res = await fetch(url);
@@ -1550,7 +1920,9 @@ $("loadUrlBtn").onclick = async () => {
     loadLib(lib);
     $("importStatus").textContent = "✅ 链接题库导入成功！";
     setTimeout(() => $("importModal").classList.remove("show"), 600);
-  } catch (err) { $("importStatus").textContent = `❌ 加载失败：${err.message}`; }
+  } catch (err) {
+    $("importStatus").textContent = `❌ 加载失败：${err.message}`;
+  }
 };
 
 function parseImportText(text, filename = "") {
@@ -1574,10 +1946,178 @@ $("downloadTplBtn").onclick = () => {
   URL.revokeObjectURL(a.href);
 };
 
+/* ================= 错题库 ================= */
+const WRONG_KEY = "en_quiz_wrong_bank_v1";
+let wrongBank = [];
+
+function loadWrongBank() {
+  try {
+    wrongBank = JSON.parse(localStorage.getItem(WRONG_KEY) || "[]");
+    if (!Array.isArray(wrongBank)) wrongBank = [];
+  } catch { wrongBank = []; }
+}
+
+function saveWrongBank() {
+  try { localStorage.setItem(WRONG_KEY, JSON.stringify(wrongBank)); } catch {}
+}
+
+function makeWrongKey(q) {
+  return [
+    q.category || "",
+    q.source || "",
+    q.prompt || "",
+    Array.isArray(q.answers) ? q.answers.join("|") : (q.answer || "")
+  ].join("||");
+}
+
+function addWrongQuestion(q, userAnswer) {
+  const key = makeWrongKey(q);
+  const old = wrongBank.find(x => x.key === key);
+  const correct = Array.isArray(q.answers) ? q.answers.join(" / ") : (q.answer || "");
+  const shownUser = Array.isArray(userAnswer) ? userAnswer.join(" / ") : (userAnswer || "未填");
+
+  if (old) {
+    old.wrongCount = (old.wrongCount || 1) + 1;
+    old.userAnswer = shownUser;
+    old.lastWrongTime = Date.now();
+  } else {
+    wrongBank.push({
+      key,
+      question: JSON.parse(JSON.stringify(q)),
+      userAnswer: shownUser,
+      correctAnswer: correct,
+      wrongCount: 1,
+      lastWrongTime: Date.now(),
+      category: q.category || "综合",
+      unit: q.unit || "",
+      source: q.source || ""
+    });
+  }
+  saveWrongBank();
+  renderWrongBank();
+}
+
+function removeWrongByKey(key) {
+  wrongBank = wrongBank.filter(x => x.key !== key);
+  saveWrongBank();
+  renderWrongBank();
+}
+
+function renderWrongBank() {
+  const list = $("wrongList");
+  const empty = $("wrongEmpty");
+  if (!list) return;
+
+  if (!wrongBank.length) {
+    list.innerHTML = "";
+    empty.style.display = "block";
+    return;
+  }
+
+  empty.style.display = "none";
+  list.innerHTML = wrongBank.map((item, i) => {
+    const q = item.question || {};
+    const prompt = (q.prompt || "").replace(/\n/g, "<br>");
+    const fullEn = q.fullSentence || q.audioText || q.answer || "";
+    const fullCn = q.cnTip || "";
+    const explain = q.explanation || "";
+    const correct = item.correctAnswer || (Array.isArray(q.answers) ? q.answers.join(" / ") : (q.answer || ""));
+
+    return `
+      <div class="wrong-item">
+        <div class="wq">${i + 1}. ${prompt}</div>
+        <div class="wa">你的答案：${item.userAnswer || "未填"}</div>
+        <div class="wc">正确答案：${correct}</div>
+        ${fullEn ? `<div class="wm">英文原句：${fullEn}</div>` : ""}
+        ${fullCn ? `<div class="wm">中文翻译：${fullCn}</div>` : ""}
+        ${explain ? `<div class="explain-box" style="margin-top:6px"><b>💡 解析：</b>${explain}</div>` : ""}
+        <div class="wrong-actions" style="margin-top:6px">
+          <button class="import-btn" data-speak="${i}" style="flex:1;padding:6px 8px">🔊 朗读解析</button>
+          <button class="import-btn" data-remove="${item.key}" style="flex:1;padding:6px 8px">🗑️ 移除</button>
+        </div>
+        <div class="wm">${item.category || ""} · 错误 ${item.wrongCount} 次 · ${new Date(item.lastWrongTime).toLocaleString()}</div>
+      </div>
+    `;
+  }).join("");
+
+  list.querySelectorAll("[data-speak]").forEach(btn => {
+    btn.onclick = () => {
+      const i = Number(btn.dataset.speak);
+      const item = wrongBank[i];
+      if (!item) return;
+      const q = item.question || {};
+      const text = [
+        q.prompt || "",
+        "正确答案是：" + (item.correctAnswer || ""),
+        q.cnTip ? "中文意思：" + q.cnTip : "",
+        q.explanation ? "解析：" + q.explanation : ""
+      ].filter(Boolean).join("。");
+      speakCn(text);
+    };
+  });
+
+  list.querySelectorAll("[data-remove]").forEach(btn => {
+    btn.onclick = () => {
+      removeWrongByKey(btn.dataset.remove);
+    };
+  });
+}
+
+function practiceWrongBank() {
+  if (!wrongBank.length) { showPraiseBubble("错题库是空的哦"); return; }
+  const wrongQuestions = wrongBank.map(x => JSON.parse(JSON.stringify(x.question)));
+  currentLib = {
+    title: `错题重练（${wrongQuestions.length}题）`,
+    questions: wrongQuestions
+  };
+  allQuestions = wrongQuestions.slice();
+  currentCategory = "ALL";
+  buildFilterBar();
+  $("libName").textContent = `当前题库：${currentLib.title}`;
+  filterAndStart();
+  $("wrongModal").classList.remove("show");
+  showPraiseBubble("开始错题重练！");
+}
+
+function exportWrongBank() {
+  if (!wrongBank.length) { showPraiseBubble("错题库是空的哦"); return; }
+  const data = {
+    title: "我的错题库",
+    exportedAt: new Date().toISOString(),
+    questions: wrongBank.map(x => x.question)
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "wrong_bank_export.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function clearWrongBank() {
+  if (!wrongBank.length) return;
+  if (!confirm("确定清空错题库吗？")) return;
+  wrongBank = [];
+  saveWrongBank();
+  renderWrongBank();
+}
+
+$("openWrongBtn").onclick = () => {
+  renderWrongBank();
+  $("wrongModal").classList.add("show");
+};
+$("closeWrongBtn").onclick = () => $("wrongModal").classList.remove("show");
+$("practiceWrongBtn").onclick = practiceWrongBank;
+$("exportWrongBtn").onclick = exportWrongBank;
+$("clearWrongBtn").onclick = clearWrongBank;
+
 /* ================= 初始化 ================= */
+$("urlInput").value = DEFAULT_LIB_URL;
 renderLetters();
 loadBuiltinSongs();
 loadLib(currentLib);
+loadWrongBank();
+renderWrongBank();
 </script>
 </body>
 </html>

@@ -1,0 +1,57 @@
+{
+  "classNameList": [ "初中物理"
+     ],
+  "VideoClassInfoList": {
+       
+        "初中物理":[
+        {
+    "title": "八年级物理上册",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/1bedb480003bbbedaa79627ba514aab60b83cd05.jpg@600w_600h_1c.png",
+         "videoCount": 41,
+        "bvid": "BV1EJ3JzhECW"
+      },
+      {
+    "title": "八年级物理动画",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/464aa5a0dad70ab7d2715e3c383b846b4391e619.jpg",
+         "videoCount": 144,
+        "bvid": "BV1VU5jzREts"
+      },
+       {
+    "title": "八年级物理上册必刷题",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/eb42297d12e76e73d5ef28963f132330f98f6954.jpg",
+         "videoCount": 16,
+        "bvid": "BV1qp3kzoEwc"
+      },
+      {
+    "title": "万维物理基础题",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/c844a337a27f61b07031c61091d75847aae51be0.jpg",
+         "videoCount": 33,
+        "bvid": "BV1Q9Ji66EDo"
+      }, 
+      {
+    "title": "初中物理全集",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/3279f6adb663d6582c52f1ee0db262b3d33cac99.jpg",
+         "videoCount": 75,
+        "bvid": "BV12v2zYLE8n"
+      },  
+      {
+    "title": "中考物理总复习",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/9e96ca7d0a496f4370f89285daf81ea6d8fa62ed.png",
+         "videoCount": 77,
+        "bvid": "BV1tN411f7hC"
+      },
+      {
+    "title": "中考物理总复习2",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/cb4f7bd7d30cbd21f2a1c4f76d04189adbb459f2.jpg",
+         "videoCount": 43,
+        "bvid": "BV1vaVwzjES5"
+      },
+        {
+    "title": "中考物理总复习3",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/5ca423e93e612d3d7d0949471c783c2b4577fe72.jpg",
+         "videoCount": 70,
+        "bvid": "BV13i4y1b7jr"
+      }   
+      ]
+      }
+      }

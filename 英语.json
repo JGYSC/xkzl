@@ -1,0 +1,49 @@
+{
+  "classNameList": [  "初中英语" ],
+  "VideoClassInfoList": {
+         "初中英语":[
+     {
+    "title": "初中英语八年级上册暑假超前学",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/555f27e301a5033b6b7d541eded092aba44e5bd1.jpg@600w_600h_1c.png",
+         "videoCount": 33,
+        "bvid": "BV1sgNq6fEpr"
+      },
+       {
+    "title": "初中英语八年级上册同步练习",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/1374edaa9b9bc17fe543d9dd6a6e67a30a646dea.jpg",
+         "videoCount": 73,
+        "bvid": "BV1tmqaBcEDC"
+      }, 
+      {
+    "title": "初中英语八年级上册期末复习",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/4b4aad165a3db010e93d4603b7abf639f276834e.png@1200w_630h",
+         "videoCount": 19,
+        "bvid": "BV19TG4z1E5a"
+      }, 
+      {
+    "title": "初中英语语法与词汇中考题型专练",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/cf43569a329805a981c888d764d7597aa811a9a9.jpg@672w_378h_1c.webp",
+         "videoCount": 24,
+        "bvid": "BV1S6Lc6ZE9Z"
+      },
+    {
+    "title": "英语分级造句训练",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/855b8ede0c2cdce109f169e133a2726d8ef8c96b.jpg@600w_600h_1c.png",
+         "videoCount": 45,
+        "bvid": "BV1uWEC6HEtp"
+      },
+     {
+    "title": "中考英语总复习",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/97f7dbd05f3c4941f3a8e271d1fc57774cdaa98c.jpg",
+         "videoCount": 142,
+        "bvid": "BV1y9kMBqEcN"
+      },
+    {
+    "title": "初中英语单词2500词汇速记",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/a81a9b3644444e0f8d45f885641574006a683764.jpg@672w_378h_1c.webp",
+         "videoCount": 53,
+        "bvid": "BV1TV5y6VEzv"
+      }
+       ]
+        }
+         }
