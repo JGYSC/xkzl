@@ -1,158 +1,2486 @@
 {
-  "classNameList": [
-    "初中生物",
-    "初中历史",
-    "初中道法",
-    "初中地理",
-    "初中小四门"
-      ],
-  "VideoClassInfoList": {
-        
-       "初中历史":[
-        {
-    "title": "2026新改版【人教版历史八年级上册+下册历史｜课本精讲】",
-        "picUrl": "https://i2.hdslb.com/bfs/archive/df825578db9d5e1b8c7cf869638b7c75e3f6eb04.jpg@600w_600h_1c.png",
-         "videoCount": 20,
-        "bvid": "BV1SpNB6zEfM"
-      },
-        {
-    "title": "八年级历史上册",
-        "picUrl": "https://i0.hdslb.com/bfs/archive/ef77bfa3719608a55aec394d7de445a220c95b11.jpg@600w_600h_1c.png",
-         "videoCount": 3,
-        "bvid": "BV18KTg6eEfu"
-      },
-       {
-    "title": "八年级历史上册知识点梳理",
-        "picUrl": "https://i2.hdslb.com/bfs/archive/5df2adde5ac31ce92d05b2f39bc842b05c1f5a18.jpg@600w_600h_1c.png",
-         "videoCount": 21,
-        "bvid": "BV1Tpq6BnEST"
-      },
-     {
-    "title": "八年级历史上册选择题专项训练",
-        "picUrl": "https://i2.hdslb.com/bfs/archive/135b20b1efeea0b60c52a1fdb57c2d166f3f8d6f.jpg",
-         "videoCount": 6,
-        "bvid": "BV1wZBLBVE3M"
-      },
-      {
-    "title": "八年级历史上册材料题专项训练",
-        "picUrl": "https://i0.hdslb.com/bfs/archive/e525227a114c27128b39d1ab60f0592a5165f62f.jpg@600w_600h_1c.png",
-         "videoCount": 31,
-        "bvid": "BV1XDUYBTEjp"
-      },
-       {
-    "title": "中国近代史",
-        "picUrl": "https://i2.hdslb.com/bfs/archive/1bc7d7883dd0883961bcf2bf413f1587ef2042ba.jpg@1200w_630h",
-         "videoCount": 127,
-        "bvid": "BV13TqSBnEQv"
-      },
-       {
-    "title": "中国近代史2",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/723898f8e96f6e74b897b57666ce9e0a132e7704.png@384w_216h_1c.webp",
-         "videoCount": 24,
-        "bvid": "BV1Cp7WziE9F"
-      }  
-      ],
-     "初中道法":[
-         {
-    "title": "八年级道德与法治动画课",
-        "picUrl": "https://i0.hdslb.com/bfs/archive/03a1f80f2309575eb14b370adf59cbf0775e9e68.png@600w_600h_1c.png",
-         "videoCount": 16,
-        "bvid": "BV1dP38zHEbt"
-      },
-        {
-    "title": "初中道法八上 知识梳理朗读",
-        "picUrl": "https://i0.hdslb.com/bfs/archive/23879c48165705dc9793c731641b0665be7b9e3f.jpg@600w_600h_1c.png",
-         "videoCount": 12,
-        "bvid": "BV1ChebzWEMW"
-      },
-       {
-    "title": "八年级上册道德与法治核心知识点梳理",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/867fe4a91f85b804e39b0228ce5ae7c6a642f72f.png@600w_600h_1c.png",
-         "videoCount": 10,
-        "bvid": "BV1p94y1J7Cw"
-      },
-      {
-    "title": "初中道德与法治中考技巧课",
-        "picUrl": "https://i2.hdslb.com/bfs/archive/5af375347a6afc38ba3ee172d5936f24f6116715.jpg", 
-        "videoCount": 113,
-        "bvid": "BV1SdySBPEEH"
-      },
-      {
-    "title": "初中道德与法治中考复习",
-        "picUrl": "https://i0.hdslb.com/bfs/archive/3314c7c9d0c6a746064339a39c4962e89f55dfd5.jpg", 
-         "videoCount": 88,
-        "bvid": "BV16mQ5BMEz1"
-      }  
-      ], 
-        "初中地理":[
-        {
-    "title": "湘教版地理八年级地理上册",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/867fe4a91f85b804e39b0228ce5ae7c6a642f72f.png@600w_600h_1c.png",
-         "videoCount": 36,
-        "bvid": "BV18dkzBiEYS"
-      },
-       {
-    "title": "湘教版地理八年级上册第一,二单元复习",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/b48035ea2d6090fc9de2c297ceac912849c4ab3a.jpg@1280w_720h",
-         "videoCount": 36,
-        "bvid": "BV1aAxDzCEt4"
-      },  
-      {
-    "title": "湘教版地理八年级上册期中复习",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/8dc53e5b21fad665d97fc489df45927f4ef1db28.jpg",
-         "videoCount": 1,
-        "bvid": "BV1fS1XBZEgT"
-      },  
-      {
-    "title": "湘教版地理八年级上册三,四单元复习",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/fa9798e7cd8334145c02d4fe5ca90aeafdd1b8d4.jpg",
-         "videoCount": 1,
-        "bvid": "BV1jnviBEEvX"
-      },  
-      {
-    "title": "湘教版地理八年级上册期末复习",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/b48035ea2d6090fc9de2c297ceac912849c4ab3a.jpg",
-         "videoCount": 1,
-        "bvid": "BV1aAxDzCEt4"
-      },  
-      {
-    "title": "湘教版地理八年级地理上册知识点朗读",
-        "picUrl": "https://i0.hdslb.com/bfs/archive/4fb31b0afc2138f728feb11bacc66f2ecbd9fae0.jpg@600w_600h_1c.png",
-         "videoCount": 16,
-        "bvid": "BV1K3HYz6Ep1"
-      },
-      {
-    "title": "初中地理中考复习动画片",
-        "picUrl": "https://i0.hdslb.com/bfs/archive/38a7a9855f9fa746d7b69e833634eedc2259e1fe.jpg",
-         "videoCount": 61,
-        "bvid": "BV1zh3x6TEBf"
-      }
-      ],
-         "初中生物":[
-        {
-    "title": "八年级生物上册",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/292e2d83de9527b7e147b59bc8215c77f6782ea3.jpg@600w_600h_1c.png",
-         "videoCount": 13,
-        "bvid": "BV1BwVH6tENW"
-      },
-      {
-    "title": "初中生物复习1",
-        "picUrl": "https://i1.hdslb.com/bfs/archive/860d38729f2f322a2e366eabd97781a34f1b1504.jpg",
-         "videoCount": 14,
-        "bvid": "BV1vgM36yEyD"
-      },
-      {
-    "title": "初中生物复习2",
-        "picUrl": "https://i2.hdslb.com/bfs/face/ccc6e8febbcbf3834393b24b2980c66f29e82747.jpg",
-         "videoCount": 34,
-        "bvid": "BV1GwReBHE2B"
-      },
-      {
-    "title": "八年级生物动画",
-        "picUrl": "https://i2.hdslb.com/bfs/archive/75867d452933d60ea9184be79c262c05a9c57896.jpg",
-         "videoCount": 34,
-        "bvid": "BV1cM1pBjEDY"
-      }
-      ]
-      }
-      }
+ "title": "生物期末题库",
+ "description": "怀化八上生物期末题库，按考点6题/点，难度基础/常考/易错/思维四档；选择含判断，填空含多空。",
+ "questions": [
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "腔肠动物与扁形动物",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "腔肠动物的身体呈什么对称？",
+   "explanation": "腔肠动物身体呈辐射对称，便于感知周围环境中来自各个方向的刺激。",
+   "audioText": "腔肠动物的身体呈什么对称？。答案：辐射对称",
+   "options": [
+    "辐射对称",
+    "两侧对称",
+    "上下对称",
+    "左右对称"
+   ],
+   "answer": "辐射对称"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "腔肠动物与扁形动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "下列关于腔肠动物主要特征的叙述，正确的是",
+   "explanation": "腔肠动物体表有刺细胞，有口无肛门，食物残渣仍由口排出。",
+   "audioText": "下列关于腔肠动物主要特征的叙述，正确的是。答案：身体呈辐射对称，有口无肛门",
+   "options": [
+    "身体呈辐射对称，有口无肛门",
+    "身体呈两侧对称，有口有肛门",
+    "体表有角质层，有口有肛门",
+    "身体由许多体节构成"
+   ],
+   "answer": "身体呈辐射对称，有口无肛门"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "腔肠动物与扁形动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "扁形动物的身体呈____对称，有口无肛门。",
+   "explanation": "扁形动物身体呈两侧对称，运动更准确、迅速。",
+   "audioText": "扁形动物的身体呈两侧对称，有口无肛门。",
+   "answer": "两侧"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "腔肠动物与扁形动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "涡虫等扁形动物的消化器官简单，食物残渣由____排出；多数扁形动物营____生活。",
+   "explanation": "扁形动物有口无肛门，食物残渣由口排出；华枝睾吸虫、血吸虫等营寄生生活。",
+   "audioText": "涡虫等扁形动物的消化器官简单，食物残渣由口排出；多数扁形动物营寄生生活。",
+   "answers": [
+    "口",
+    "寄生"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "腔肠动物与扁形动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "腔肠动物和扁形动物都有口无肛门。",
+   "explanation": "两类动物都没有肛门，食物残渣都由口排出。",
+   "audioText": "腔肠动物和扁形动物都有口无肛门。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "腔肠动物与扁形动物",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列动物中属于扁形动物的是",
+   "explanation": "水螅、珊瑚虫、海葵属于腔肠动物，涡虫属于扁形动物。",
+   "audioText": "下列动物中属于扁形动物的是。答案：涡虫",
+   "options": [
+    "涡虫",
+    "水螅",
+    "珊瑚虫",
+    "海葵"
+   ],
+   "answer": "涡虫"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "线形动物与环节动物",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "蛔虫适应寄生生活的重要结构是",
+   "explanation": "角质层可抵抗寄主消化液的侵蚀，是线形动物适应寄生的结构。",
+   "audioText": "蛔虫适应寄生生活的重要结构是。答案：体表有角质层",
+   "options": [
+    "体表有角质层",
+    "体表有外骨骼",
+    "身体呈辐射对称",
+    "有发达的运动器官"
+   ],
+   "answer": "体表有角质层"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "线形动物与环节动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "环节动物身体的主要特征是",
+   "explanation": "蚯蚓、沙蚕等环节动物身体由许多相似的环状体节组成。",
+   "audioText": "环节动物身体的主要特征是。答案：由许多彼此相似的环状体节构成",
+   "options": [
+    "由许多彼此相似的环状体节构成",
+    "体表有坚韧的外骨骼",
+    "身体柔软有外套膜",
+    "身体呈辐射对称"
+   ],
+   "answer": "由许多彼此相似的环状体节构成"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "线形动物与环节动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "蚯蚓靠____和刚毛的配合完成运动，靠湿润的____进行呼吸。",
+   "explanation": "蚯蚓没有专门的呼吸器官，依靠湿润的体壁进行气体交换。",
+   "audioText": "蚯蚓靠肌肉和刚毛的配合完成运动，靠湿润的体壁进行呼吸。",
+   "answers": [
+    "肌肉",
+    "体壁"
+   ]
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "线形动物与环节动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "蛔虫体表有____，可防止被消化液侵蚀；蚯蚓的身体由许多彼此相似的____构成。",
+   "explanation": "蛔虫是线形动物，体表有角质层；蚯蚓是环节动物，身体分节。",
+   "audioText": "蛔虫体表有角质层，可防止被消化液侵蚀；蚯蚓的身体由许多彼此相似的体节构成。",
+   "answers": [
+    "角质层",
+    "体节"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "线形动物与环节动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "蚯蚓身体分节，使它的运动更加灵活、自如。",
+   "explanation": "分节可以使运动更加灵活自如，转向方便。",
+   "audioText": "蚯蚓身体分节，使它的运动更加灵活、自如。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "线形动物与环节动物",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列动物中属于环节动物的是",
+   "explanation": "蛔虫、蛲虫、线虫属于线形动物，沙蚕属于环节动物。",
+   "audioText": "下列动物中属于环节动物的是。答案：沙蚕",
+   "options": [
+    "沙蚕",
+    "蛔虫",
+    "蛲虫",
+    "线虫"
+   ],
+   "answer": "沙蚕"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "软体动物与节肢动物",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "软体动物柔软身体的表面通常有",
+   "explanation": "软体动物身体柔软，表面有外套膜，大多具有贝壳。",
+   "audioText": "软体动物柔软身体的表面通常有。答案：外套膜",
+   "options": [
+    "外套膜",
+    "外骨骼",
+    "角质层",
+    "鳞片"
+   ],
+   "answer": "外套膜"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "软体动物与节肢动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "节肢动物的主要特征是",
+   "explanation": "节肢动物是最大的动物类群，体表外骨骼和分节的附肢是其重要特征。",
+   "audioText": "节肢动物的主要特征是。答案：体表有坚韧的外骨骼，身体和附肢都分节",
+   "options": [
+    "体表有坚韧的外骨骼，身体和附肢都分节",
+    "体表有角质层，有口有肛门",
+    "身体由许多体节构成，用体壁呼吸",
+    "身体柔软，大多有贝壳"
+   ],
+   "answer": "体表有坚韧的外骨骼，身体和附肢都分节"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "软体动物与节肢动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "昆虫身体分为头、胸、腹三部分，体表有____，胸部有三对足和两对翅。",
+   "explanation": "外骨骼既保护身体，又防止体内水分蒸发。",
+   "audioText": "昆虫身体分为头、胸、腹三部分，体表有外骨骼，胸部有三对足和两对翅。",
+   "answer": "外骨骼"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "软体动物与节肢动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "蝗虫的呼吸器官是____，气体进出身体的门户是____。",
+   "explanation": "蝗虫用气管呼吸，气门是气体进出的门户，位于胸腹部。",
+   "audioText": "蝗虫的呼吸器官是气管，气体进出身体的门户是气门。",
+   "answers": [
+    "气管",
+    "气门"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "软体动物与节肢动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "节肢动物的外骨骼能随身体长大而不断长大，不需要蜕皮。",
+   "explanation": "外骨骼不能随身体生长而长大，昆虫等需要定期蜕皮。",
+   "audioText": "节肢动物的外骨骼能随身体长大而不断长大，不需要蜕皮。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "软体动物与节肢动物",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列动物中属于软体动物的是",
+   "explanation": "河蚌有外套膜和贝壳，属于软体动物；蝗虫、蜘蛛、虾属于节肢动物。",
+   "audioText": "下列动物中属于软体动物的是。答案：河蚌",
+   "options": [
+    "河蚌",
+    "蝗虫",
+    "蜘蛛",
+    "虾"
+   ],
+   "answer": "河蚌"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鱼类",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "鱼在水中呼吸的主要器官是",
+   "explanation": "鱼用鳃呼吸，鳃丝密布毛细血管，可与水进行气体交换。",
+   "audioText": "鱼在水中呼吸的主要器官是。答案：鳃",
+   "options": [
+    "鳃",
+    "肺",
+    "皮肤",
+    "气管"
+   ],
+   "answer": "鳃"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鱼类",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "鱼鳃适于气体交换的结构特点是",
+   "explanation": "鳃丝增大了与水的接触面积，毛细血管利于气体交换。",
+   "audioText": "鱼鳃适于气体交换的结构特点是。答案：鳃丝多而细，密布毛细血管",
+   "options": [
+    "鳃丝多而细，密布毛细血管",
+    "鳃丝宽大且坚硬",
+    "鳃内有大量气管",
+    "鳃表面覆盖鳞片"
+   ],
+   "answer": "鳃丝多而细，密布毛细血管"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鱼类",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "鱼的身体呈____型，可减少游泳时水的阻力；体表常有____覆盖。",
+   "explanation": "流线型和鳞片都有利于鱼在水中运动。",
+   "audioText": "鱼的身体呈流线型，可减少游泳时水的阻力；体表常有鳞片覆盖。",
+   "answers": [
+    "流线",
+    "鳞片"
+   ]
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鱼类",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "鱼能感知水流、测定方向的结构是____；控制身体前进方向的主要是____鳍。",
+   "explanation": "侧线是鱼的感觉器官，尾鳍控制前进方向并提供动力。",
+   "audioText": "鱼能感知水流、测定方向的结构是侧线；控制身体前进方向的主要是尾鳍。",
+   "answers": [
+    "侧线",
+    "尾"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鱼类",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "鱼离开水后，鳃丝会粘连在一起，减少与空气的接触面积，容易缺氧死亡。",
+   "explanation": "鳃丝在水中展开，离水后粘连，气体交换受阻。",
+   "audioText": "鱼离开水后，鳃丝会粘连在一起，减少与空气的接触面积，容易缺氧死亡。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鱼类",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列动物中真正属于鱼类的是",
+   "explanation": "海马用鳃呼吸、用鳍游泳，属于鱼类；鲸鱼是哺乳动物，章鱼是软体动物，娃娃鱼是两栖动物。",
+   "audioText": "下列动物中真正属于鱼类的是。答案：海马",
+   "options": [
+    "海马",
+    "鲸鱼",
+    "章鱼",
+    "娃娃鱼"
+   ],
+   "answer": "海马"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "两栖动物与爬行动物",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "两栖动物幼体和成体的呼吸器官分别是",
+   "explanation": "蝌蚪用鳃呼吸，成体用肺呼吸，皮肤裸露且湿润，可辅助呼吸。",
+   "audioText": "两栖动物幼体和成体的呼吸器官分别是。答案：鳃、肺兼皮肤辅助",
+   "options": [
+    "鳃、肺兼皮肤辅助",
+    "肺、鳃",
+    "鳃、气管",
+    "肺、气囊"
+   ],
+   "answer": "鳃、肺兼皮肤辅助"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "两栖动物与爬行动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "爬行动物适应陆地生活的重要特征是",
+   "explanation": "爬行动物的生殖和发育完全摆脱了对水环境的依赖。",
+   "audioText": "爬行动物适应陆地生活的重要特征是。答案：体表覆盖角质鳞片或甲，用肺呼吸，产有坚韧卵壳的卵",
+   "options": [
+    "体表覆盖角质鳞片或甲，用肺呼吸，产有坚韧卵壳的卵",
+    "体表被毛，胎生哺乳",
+    "用鳃呼吸，在水中产卵",
+    "体表有外骨骼，用气管呼吸"
+   ],
+   "answer": "体表覆盖角质鳞片或甲，用肺呼吸，产有坚韧卵壳的卵"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "两栖动物与爬行动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "青蛙的幼体蝌蚪用____呼吸，成体主要用____呼吸，皮肤辅助。",
+   "explanation": "蝌蚪用鳃呼吸；成蛙用肺呼吸，皮肤辅助。",
+   "audioText": "青蛙的幼体蝌蚪用鳃呼吸，成体主要用肺呼吸，皮肤辅助。",
+   "answers": [
+    "鳃",
+    "肺"
+   ]
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "两栖动物与爬行动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "蜥蜴体表覆盖____，卵外有坚韧的____，因此生殖和发育摆脱了对水的依赖。",
+   "explanation": "角质鳞片减少水分散失，坚韧卵壳保护卵并减少水分散失。",
+   "audioText": "蜥蜴体表覆盖角质鳞片，卵外有坚韧的卵壳，因此生殖和发育摆脱了对水的依赖。",
+   "answers": [
+    "角质鳞片",
+    "卵壳"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "两栖动物与爬行动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "两栖动物的生殖和发育已经完全摆脱了对水环境的依赖。",
+   "explanation": "两栖动物的受精和幼体发育仍在水中进行，未摆脱水的限制。",
+   "audioText": "两栖动物的生殖和发育已经完全摆脱了对水环境的依赖。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "两栖动物与爬行动物",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列动物中属于爬行动物的是",
+   "explanation": "青蛙、大鲵、蟾蜍属于两栖动物，蜥蜴属于爬行动物。",
+   "audioText": "下列动物中属于爬行动物的是。答案：蜥蜴",
+   "options": [
+    "蜥蜴",
+    "青蛙",
+    "大鲵",
+    "蟾蜍"
+   ],
+   "answer": "蜥蜴"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鸟类",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "鸟类适于飞行的外部特征是",
+   "explanation": "翼是鸟类的飞行器官，羽毛适于飞行和保温。",
+   "audioText": "鸟类适于飞行的外部特征是。答案：体表覆羽，前肢变成翼，有喙无齿",
+   "options": [
+    "体表覆羽，前肢变成翼，有喙无齿",
+    "体表被毛，胎生哺乳",
+    "体表有外骨骼，三对足",
+    "体表覆盖鳞片，用鳃呼吸"
+   ],
+   "answer": "体表覆羽，前肢变成翼，有喙无齿"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鸟类",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "下列结构中与鸟类飞行生活无直接关系的是",
+   "explanation": "鸟类直肠短、不储存粪便，有利于减轻体重；鸟类一般无膀胱。",
+   "audioText": "下列结构中与鸟类飞行生活无直接关系的是。答案：有发达的膀胱储存尿液",
+   "options": [
+    "身体呈流线型",
+    "胸肌发达",
+    "骨骼轻而坚固",
+    "有发达的膀胱储存尿液"
+   ],
+   "answer": "有发达的膀胱储存尿液"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鸟类",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "鸟类特有的呼吸方式是双重呼吸，____辅助肺完成气体交换。",
+   "explanation": "气囊本身不进行气体交换，只起暂时储存空气和辅助呼吸的作用。",
+   "audioText": "鸟类特有的呼吸方式是双重呼吸，气囊辅助肺完成气体交换。",
+   "answer": "气囊"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鸟类",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "家鸽飞行时气体交换的场所是____，气囊的主要作用是____。",
+   "explanation": "鸟类在吸气和呼气时肺内都进行气体交换，气囊辅助呼吸。",
+   "audioText": "家鸽飞行时气体交换的场所是肺，气囊的主要作用是辅助呼吸。",
+   "answers": [
+    "肺",
+    "辅助呼吸"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鸟类",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "鸟类的气囊内也能进行气体交换。",
+   "explanation": "气囊没有毛细血管，不能进行气体交换，只辅助肺呼吸。",
+   "audioText": "鸟类的气囊内也能进行气体交换。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "鸟类",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列不属于鸟类适于飞行特点的是",
+   "explanation": "体表被毛是哺乳动物的特征，鸟类体表覆羽。",
+   "audioText": "下列不属于鸟类适于飞行特点的是。答案：体表被毛",
+   "options": [
+    "体表被毛",
+    "前肢变成翼",
+    "胸肌发达",
+    "骨骼轻而坚固"
+   ],
+   "answer": "体表被毛"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "哺乳动物",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "哺乳动物最主要的生殖发育特点是",
+   "explanation": "胎生和哺乳提高了后代的成活率，是哺乳动物特有的特征。",
+   "audioText": "哺乳动物最主要的生殖发育特点是。答案：胎生、哺乳",
+   "options": [
+    "胎生、哺乳",
+    "卵生、孵卵",
+    "体外受精、卵生",
+    "变态发育"
+   ],
+   "answer": "胎生、哺乳"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "哺乳动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "哺乳动物牙齿分化的意义是",
+   "explanation": "门齿切断、犬齿撕裂、臼齿磨碎，牙齿分化提高了消化能力。",
+   "audioText": "哺乳动物牙齿分化的意义是。答案：提高摄取和消化食物的能力",
+   "options": [
+    "提高摄取和消化食物的能力",
+    "便于飞行",
+    "适于水中呼吸",
+    "减少水分散失"
+   ],
+   "answer": "提高摄取和消化食物的能力"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "哺乳动物",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "哺乳动物特有的生殖和发育特点是____和____。",
+   "explanation": "胎生、哺乳是哺乳动物区别于其他动物的重要特征。",
+   "audioText": "哺乳动物特有的生殖和发育特点是胎生和哺乳。",
+   "answers": [
+    "胎生",
+    "哺乳"
+   ]
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "哺乳动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "兔的牙齿分化为____齿和____齿，没有犬齿，与其植食性生活相适应。",
+   "explanation": "门齿适于切断食物，臼齿适于磨碎食物；草食动物无犬齿。",
+   "audioText": "兔的牙齿分化为门齿和臼齿，没有犬齿，与其植食性生活相适应。",
+   "answers": [
+    "门",
+    "臼"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "哺乳动物",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "胎生、哺乳大大提高了哺乳动物后代的成活率。",
+   "explanation": "胚胎在母体内发育，母体哺乳为幼崽提供营养和保护。",
+   "audioText": "胎生、哺乳大大提高了哺乳动物后代的成活率。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "哺乳动物",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列动物中属于哺乳动物的是",
+   "explanation": "蝙蝠胎生哺乳，属于哺乳动物；企鹅是鸟类，鳄鱼、海龟是爬行动物。",
+   "audioText": "下列动物中属于哺乳动物的是。答案：蝙蝠",
+   "options": [
+    "蝙蝠",
+    "企鹅",
+    "鳄鱼",
+    "海龟"
+   ],
+   "answer": "蝙蝠"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "动物类群特征对比与进化顺序",
+   "source": "中频",
+   "difficulty": "基础",
+   "prompt": "动物进化的总体趋势不包括",
+   "explanation": "生物进化总体趋势是由简单到复杂、由低等到高等、由水生到陆生。",
+   "audioText": "动物进化的总体趋势不包括。答案：由陆生到水生",
+   "options": [
+    "由陆生到水生",
+    "由简单到复杂",
+    "由低等到高等",
+    "由水生到陆生"
+   ],
+   "answer": "由陆生到水生"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "动物类群特征对比与进化顺序",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "真正适应陆地生活的脊椎动物类群是",
+   "explanation": "爬行动物的生殖和发育摆脱了对水的依赖，是真正适应陆地生活的脊椎动物。",
+   "audioText": "真正适应陆地生活的脊椎动物类群是。答案：爬行动物",
+   "options": [
+    "爬行动物",
+    "两栖动物",
+    "鱼类",
+    "腔肠动物"
+   ],
+   "answer": "爬行动物"
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "动物类群特征对比与进化顺序",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "脊椎动物中体温恒定的两类是____动物和____动物。",
+   "explanation": "鸟类和哺乳类体温恒定，属于恒温动物。",
+   "audioText": "脊椎动物中体温恒定的两类是鸟动物和哺乳动物。",
+   "answers": [
+    "鸟",
+    "哺乳"
+   ]
+  },
+  {
+   "type": "fill",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "动物类群特征对比与进化顺序",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "身体分节且体表有外骨骼的是____动物；身体柔软、体表有外套膜的是____动物。",
+   "explanation": "节肢动物身体和附肢分节、有外骨骼；软体动物有外套膜。",
+   "audioText": "身体分节且体表有外骨骼的是节肢动物；身体柔软、体表有外套膜的是软体动物。",
+   "answers": [
+    "节肢",
+    "软体"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "动物类群特征对比与进化顺序",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "鱼类、两栖类、爬行类、鸟类和哺乳类体内都有由脊椎骨组成的脊柱，都属于脊椎动物。",
+   "explanation": "这五类动物体内都有脊柱，属于脊椎动物。",
+   "audioText": "鱼类、两栖类、爬行类、鸟类和哺乳类体内都有由脊椎骨组成的脊柱，都属于脊椎动物。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第一章 动物的主要类群",
+   "knowledge": "动物类群特征对比与进化顺序",
+   "source": "中频",
+   "difficulty": "思维",
+   "prompt": "下列关于动物类群特征的叙述，正确的是",
+   "explanation": "软体动物有的贝壳退化，两栖动物成体才用肺呼吸，鸟类体温恒定。",
+   "audioText": "下列关于动物类群特征的叙述，正确的是。答案：节肢动物体表有外骨骼",
+   "options": [
+    "节肢动物体表有外骨骼",
+    "软体动物都具有贝壳",
+    "两栖动物终生用肺呼吸",
+    "鸟类体温不恒定"
+   ],
+   "answer": "节肢动物体表有外骨骼"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "运动系统的组成与关节结构",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "哺乳动物的运动系统主要由哪三部分组成？",
+   "explanation": "运动系统由骨、关节和肌肉组成，骨起杠杆作用，关节是支点，肌肉提供动力。",
+   "audioText": "哺乳动物的运动系统主要由哪三部分组成？。答案：骨、关节和肌肉",
+   "options": [
+    "骨、关节和肌肉",
+    "骨、血管和神经",
+    "关节、肌肉和皮肤",
+    "骨、韧带和血管"
+   ],
+   "answer": "骨、关节和肌肉"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "运动系统的组成与关节结构",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "关节中能减少骨与骨之间摩擦、缓冲震动的结构是",
+   "explanation": "关节软骨覆盖在关节面表面，可减少摩擦和缓冲震动。",
+   "audioText": "关节中能减少骨与骨之间摩擦、缓冲震动的结构是。答案：关节软骨",
+   "options": [
+    "关节软骨",
+    "关节囊",
+    "关节头",
+    "关节窝"
+   ],
+   "answer": "关节软骨"
+  },
+  {
+   "type": "fill",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "运动系统的组成与关节结构",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "关节腔内的____由关节囊内壁分泌，可减少骨与骨之间的摩擦。",
+   "explanation": "滑液进入关节腔，使关节运动更加灵活。",
+   "audioText": "关节腔内的滑液由关节囊内壁分泌，可减少骨与骨之间的摩擦。",
+   "answer": "滑液"
+  },
+  {
+   "type": "fill",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "运动系统的组成与关节结构",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "关节的基本结构包括关节面、____和____，关节面表面覆盖关节软骨。",
+   "explanation": "关节囊及韧带使关节牢固，关节腔内有滑液使关节灵活。",
+   "audioText": "关节的基本结构包括关节面、关节囊和关节腔，关节面表面覆盖关节软骨。",
+   "answers": [
+    "关节囊",
+    "关节腔"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "运动系统的组成与关节结构",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "关节软骨可以减少骨与骨之间的摩擦，使关节运动更加灵活。",
+   "explanation": "关节软骨和滑液共同保证关节的灵活性。",
+   "audioText": "关节软骨可以减少骨与骨之间的摩擦，使关节运动更加灵活。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "运动系统的组成与关节结构",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "运动时发生脱臼，是指",
+   "explanation": "脱臼是关节头从关节窝滑脱出来，应及时就医复位。",
+   "audioText": "运动时发生脱臼，是指。答案：关节头从关节窝中滑脱出来",
+   "options": [
+    "关节头从关节窝中滑脱出来",
+    "关节囊破裂",
+    "关节软骨磨损",
+    "骨骼肌断裂"
+   ],
+   "answer": "关节头从关节窝中滑脱出来"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "骨、关节、肌肉的协调配合（屈肘与伸肘）",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "屈肘时，肱二头肌和肱三头肌的状态分别是",
+   "explanation": "屈肘时肱二头肌收缩，肱三头肌舒张。",
+   "audioText": "屈肘时，肱二头肌和肱三头肌的状态分别是。答案：收缩、舒张",
+   "options": [
+    "收缩、舒张",
+    "舒张、收缩",
+    "同时收缩",
+    "同时舒张"
+   ],
+   "answer": "收缩、舒张"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "骨、关节、肌肉的协调配合（屈肘与伸肘）",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "骨骼肌在运动中的作用是",
+   "explanation": "骨骼肌提供动力，骨是杠杆，关节是支点。",
+   "audioText": "骨骼肌在运动中的作用是。答案：受到神经传来的刺激后收缩，牵动骨绕关节活动",
+   "options": [
+    "受到神经传来的刺激后收缩，牵动骨绕关节活动",
+    "起支点作用",
+    "起杠杆作用",
+    "分泌滑液"
+   ],
+   "answer": "受到神经传来的刺激后收缩，牵动骨绕关节活动"
+  },
+  {
+   "type": "fill",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "骨、关节、肌肉的协调配合（屈肘与伸肘）",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "屈肘时，____收缩，____舒张。",
+   "explanation": "屈肘动作由肱二头肌收缩、肱三头肌舒张配合完成。",
+   "audioText": "屈肘时，肱二头肌收缩，肱三头肌舒张。",
+   "answers": [
+    "肱二头肌",
+    "肱三头肌"
+   ]
+  },
+  {
+   "type": "fill",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "骨、关节、肌肉的协调配合（屈肘与伸肘）",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "伸肘时肱三头肌____、肱二头肌____；双手自然下垂时两组肌肉都____。",
+   "explanation": "伸肘时肱三头肌收缩、肱二头肌舒张；自然下垂时二者都舒张。",
+   "audioText": "伸肘时肱三头肌收缩、肱二头肌舒张；双手自然下垂时两组肌肉都舒张。",
+   "answers": [
+    "收缩",
+    "舒张",
+    "舒张"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "骨、关节、肌肉的协调配合（屈肘与伸肘）",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "运动只靠运动系统就能完成，不需要神经系统的控制和其他系统的配合。",
+   "explanation": "运动需要神经系统的控制和调节，还需要消化系统、呼吸系统、循环系统等配合。",
+   "audioText": "运动只靠运动系统就能完成，不需要神经系统的控制和其他系统的配合。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "骨、关节、肌肉的协调配合（屈肘与伸肘）",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "双手用力提重物时，肱二头肌和肱三头肌的状态是",
+   "explanation": "提重物时需要持续用力，两组肌肉同时收缩。",
+   "audioText": "双手用力提重物时，肱二头肌和肱三头肌的状态是。答案：都收缩",
+   "options": [
+    "都收缩",
+    "都舒张",
+    "肱二头肌收缩、肱三头肌舒张",
+    "肱二头肌舒张、肱三头肌收缩"
+   ],
+   "answer": "都收缩"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "先天性行为和学习行为",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "下列属于先天性行为的是",
+   "explanation": "先天性行为是生来就有、由遗传物质决定的行为。",
+   "audioText": "下列属于先天性行为的是。答案：蜘蛛结网",
+   "options": [
+    "蜘蛛结网",
+    "鹦鹉学舌",
+    "老马识途",
+    "大山雀偷喝牛奶"
+   ],
+   "answer": "蜘蛛结网"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "先天性行为和学习行为",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "学习行为的形成基础是",
+   "explanation": "学习行为是在遗传因素基础上，通过环境因素作用，由生活经验和学习获得。",
+   "audioText": "学习行为的形成基础是。答案：遗传因素和生活经验、学习",
+   "options": [
+    "遗传因素和生活经验、学习",
+    "仅由遗传物质决定",
+    "由激素直接决定",
+    "由环境温度决定"
+   ],
+   "answer": "遗传因素和生活经验、学习"
+  },
+  {
+   "type": "fill",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "先天性行为和学习行为",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "一般来说，动物越高等，学习能力越____，学习行为越复杂。",
+   "explanation": "动物越高等，大脑越发达，学习能力越强。",
+   "audioText": "一般来说，动物越高等，学习能力越强，学习行为越复杂。",
+   "answer": "强"
+  },
+  {
+   "type": "fill",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "先天性行为和学习行为",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "蜘蛛结网、蜜蜂采蜜属于____行为；鹦鹉学舌、老马识途属于____行为。",
+   "explanation": "先天性行为由遗传决定，学习行为通过后天学习和经验获得。",
+   "audioText": "蜘蛛结网、蜜蜂采蜜属于先天性行为；鹦鹉学舌、老马识途属于学习行为。",
+   "answers": [
+    "先天性",
+    "学习"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "先天性行为和学习行为",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "先天性行为是动物生存的基础，学习行为使动物更能适应复杂多变的环境。",
+   "explanation": "两类行为共同保证动物的生存和适应。",
+   "audioText": "先天性行为是动物生存的基础，学习行为使动物更能适应复杂多变的环境。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "先天性行为和学习行为",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列动物行为中属于学习行为的是",
+   "explanation": "大山雀偷喝牛奶是通过生活经验和学习获得的行为。",
+   "audioText": "下列动物行为中属于学习行为的是。答案：大山雀偷喝牛奶",
+   "options": [
+    "大山雀偷喝牛奶",
+    "蜘蛛结网",
+    "母鸡孵卵",
+    "孔雀开屏"
+   ],
+   "answer": "大山雀偷喝牛奶"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "社会行为与信息交流",
+   "source": "中频",
+   "difficulty": "基础",
+   "prompt": "社会行为的重要特征不包括",
+   "explanation": "社会行为要求群体内有组织、有分工，有的还形成等级。",
+   "audioText": "社会行为的重要特征不包括。答案：群体内成员各自独立、互不联系",
+   "options": [
+    "群体内成员各自独立、互不联系",
+    "群体内形成一定组织",
+    "成员之间有明确分工",
+    "有的群体形成等级"
+   ],
+   "answer": "群体内成员各自独立、互不联系"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "社会行为与信息交流",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "蚂蚁之间主要依靠什么传递信息？",
+   "explanation": "蚂蚁通过气味（化学信号）进行通讯，蜜蜂还可通过舞蹈动作传递信息。",
+   "audioText": "蚂蚁之间主要依靠什么传递信息？。答案：气味",
+   "options": [
+    "气味",
+    "颜色",
+    "温度",
+    "光线"
+   ],
+   "answer": "气味"
+  },
+  {
+   "type": "fill",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "社会行为与信息交流",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "蜜蜂通过____动作向同伴传递蜜源位置等信息。",
+   "explanation": "蜜蜂的舞蹈动作是一种动作通讯方式。",
+   "audioText": "蜜蜂通过舞蹈动作向同伴传递蜜源位置等信息。",
+   "answer": "舞蹈"
+  },
+  {
+   "type": "fill",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "社会行为与信息交流",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "具有社会行为的动物，群体内部往往形成一定的____，成员之间有明确的____，有的还形成等级。",
+   "explanation": "组织、分工和等级是社会行为的典型特征。",
+   "audioText": "具有社会行为的动物，群体内部往往形成一定的组织，成员之间有明确的分工，有的还形成等级。",
+   "answers": [
+    "组织",
+    "分工"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "社会行为与信息交流",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "具有社会行为的动物，群体成员分工合作，共同维持群体生活。",
+   "explanation": "分工合作有利于群体的生存和繁衍。",
+   "audioText": "具有社会行为的动物，群体成员分工合作，共同维持群体生活。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第二章 动物的运动和行为",
+   "knowledge": "社会行为与信息交流",
+   "source": "中频",
+   "difficulty": "思维",
+   "prompt": "下列动物中具有社会行为的是",
+   "explanation": "狒狒群体有等级和分工，具有社会行为；蝗虫等多为分散活动。",
+   "audioText": "下列动物中具有社会行为的是。答案：狒狒",
+   "options": [
+    "狒狒",
+    "蝗虫",
+    "鲫鱼",
+    "蜗牛"
+   ],
+   "answer": "狒狒"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "维持生态平衡",
+   "source": "中频",
+   "difficulty": "基础",
+   "prompt": "生态平衡是指",
+   "explanation": "生态平衡是一种动态的相对稳定，不是绝对不变。",
+   "audioText": "生态平衡是指。答案：生物的数量和所占比例相对稳定",
+   "options": [
+    "生物的数量和所占比例相对稳定",
+    "生物数量始终不变",
+    "植物数量最多",
+    "动物数量最多"
+   ],
+   "answer": "生物的数量和所占比例相对稳定"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "维持生态平衡",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "人为大量捕杀某种动物，可能导致",
+   "explanation": "动物在维持生态平衡中起重要作用，捕杀会破坏食物链和食物网。",
+   "audioText": "人为大量捕杀某种动物，可能导致。答案：食物链被破坏，生态平衡失调",
+   "options": [
+    "食物链被破坏，生态平衡失调",
+    "生态系统自动恢复平衡",
+    "其他生物数量一定增加",
+    "物质循环停止"
+   ],
+   "answer": "食物链被破坏，生态平衡失调"
+  },
+  {
+   "type": "fill",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "维持生态平衡",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "生态系统中各种生物的数量和所占比例总是维持在相对稳定的状态，这种现象叫做____。",
+   "explanation": "生态平衡是动态平衡，依赖生态系统的自动调节能力。",
+   "audioText": "生态系统中各种生物的数量和所占比例总是维持在相对稳定的状态，这种现象叫做生态平衡。",
+   "answer": "生态平衡"
+  },
+  {
+   "type": "fill",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "维持生态平衡",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "动物在维持____中起重要作用；生态系统具有一定的____能力，但这种能力是有限的。",
+   "explanation": "生态系统有一定自动调节能力，但超过限度就会遭到破坏。",
+   "audioText": "动物在维持生态平衡中起重要作用；生态系统具有一定的自动调节能力，但这种能力是有限的。",
+   "answers": [
+    "生态平衡",
+    "自动调节"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "维持生态平衡",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "因为生态系统有自动调节能力，所以可以随意捕杀动物而不会影响生态平衡。",
+   "explanation": "自动调节能力有一定限度，过度捕杀会破坏生态平衡。",
+   "audioText": "因为生态系统有自动调节能力，所以可以随意捕杀动物而不会影响生态平衡。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "维持生态平衡",
+   "source": "中频",
+   "difficulty": "思维",
+   "prompt": "下列关于动物在生物圈中作用的叙述，错误的是",
+   "explanation": "制造有机物是绿色植物光合作用的功能，动物是消费者。",
+   "audioText": "下列关于动物在生物圈中作用的叙述，错误的是。答案：动物能制造有机物",
+   "options": [
+    "动物能制造有机物",
+    "动物能维持生态平衡",
+    "动物能促进物质循环",
+    "动物能帮助植物传粉和传播种子"
+   ],
+   "answer": "动物能制造有机物"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "促进生态系统的物质循环",
+   "source": "中频",
+   "difficulty": "基础",
+   "prompt": "动物在生态系统中属于",
+   "explanation": "动物不能自己制造有机物，直接或间接以植物为食，是消费者。",
+   "audioText": "动物在生态系统中属于。答案：消费者",
+   "options": [
+    "消费者",
+    "生产者",
+    "分解者",
+    "非生物部分"
+   ],
+   "answer": "消费者"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "促进生态系统的物质循环",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "动物促进物质循环的主要途径是",
+   "explanation": "动物摄取有机物后，通过呼吸作用分解，产生的无机物可被植物重新利用。",
+   "audioText": "动物促进物质循环的主要途径是。答案：通过呼吸作用分解有机物，释放二氧化碳等",
+   "options": [
+    "通过呼吸作用分解有机物，释放二氧化碳等",
+    "通过光合作用制造有机物",
+    "通过蒸腾作用散失水分",
+    "通过吸收作用吸收无机盐"
+   ],
+   "answer": "通过呼吸作用分解有机物，释放二氧化碳等"
+  },
+  {
+   "type": "fill",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "促进生态系统的物质循环",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "动物代谢产生的二氧化碳、尿素等物质可被生产者重新利用，从而促进生态系统的____循环。",
+   "explanation": "动物的呼吸、排泄和遗体分解都参与物质循环。",
+   "audioText": "动物代谢产生的二氧化碳、尿素等物质可被生产者重新利用，从而促进生态系统的物质循环。",
+   "answer": "物质"
+  },
+  {
+   "type": "fill",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "促进生态系统的物质循环",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "动物作为____者，直接或间接以植物为食；其遗体和粪便被____者分解。",
+   "explanation": "消费者取食有机物，分解者将遗体和粪便中的有机物分解为无机物。",
+   "audioText": "动物作为消费者，直接或间接以植物为食；其遗体和粪便被分解者分解。",
+   "answers": [
+    "消费",
+    "分解"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "促进生态系统的物质循环",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "没有动物，生态系统的物质循环就完全无法进行。",
+   "explanation": "生产者和分解者也能参与物质循环，动物的作用是促进而非不可替代。",
+   "audioText": "没有动物，生态系统的物质循环就完全无法进行。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "促进生态系统的物质循环",
+   "source": "中频",
+   "difficulty": "思维",
+   "prompt": "动物促进生态系统物质循环，主要是通过",
+   "explanation": "动物呼吸作用把有机物分解为二氧化碳、水和无机盐等，归还无机环境。",
+   "audioText": "动物促进生态系统物质循环，主要是通过。答案：呼吸作用分解有机物",
+   "options": [
+    "呼吸作用分解有机物",
+    "光合作用合成有机物",
+    "蒸腾作用散失水分",
+    "根的吸收作用"
+   ],
+   "answer": "呼吸作用分解有机物"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "帮助植物传粉、传播种子与生物防治",
+   "source": "低频",
+   "difficulty": "基础",
+   "prompt": "蜜蜂采蜜时对植物的主要作用是",
+   "explanation": "蜜蜂在采蜜过程中把花粉从一朵花带到另一朵花，帮助传粉。",
+   "audioText": "蜜蜂采蜜时对植物的主要作用是。答案：帮助植物传粉",
+   "options": [
+    "帮助植物传粉",
+    "帮助植物传播种子",
+    "破坏植物花朵",
+    "减少植物结果"
+   ],
+   "answer": "帮助植物传粉"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "帮助植物传粉、传播种子与生物防治",
+   "source": "低频",
+   "difficulty": "常考",
+   "prompt": "下列属于生物防治的是",
+   "explanation": "生物防治是利用生物或生物的代谢产物防治病虫害，如以虫治虫。",
+   "audioText": "下列属于生物防治的是。答案：利用瓢虫捕食蚜虫",
+   "options": [
+    "利用瓢虫捕食蚜虫",
+    "大量喷洒农药",
+    "使用除草剂",
+    "人工拔除杂草"
+   ],
+   "answer": "利用瓢虫捕食蚜虫"
+  },
+  {
+   "type": "fill",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "帮助植物传粉、传播种子与生物防治",
+   "source": "低频",
+   "difficulty": "常考",
+   "prompt": "蜜蜂采蜜时帮助植物____；苍耳果实钩挂在动物皮毛上，帮助植物____。",
+   "explanation": "传粉使植物完成受精，传播种子扩大植物的分布范围。",
+   "audioText": "蜜蜂采蜜时帮助植物传粉；苍耳果实钩挂在动物皮毛上，帮助植物传播种子。",
+   "answers": [
+    "传粉",
+    "传播种子"
+   ]
+  },
+  {
+   "type": "fill",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "帮助植物传粉、传播种子与生物防治",
+   "source": "低频",
+   "difficulty": "易错",
+   "prompt": "生物防治可以减少____的使用，有利于保护环境；利用瓢虫防治蚜虫属于____治虫。",
+   "explanation": "生物防治减少化学农药污染，以虫治虫是常见方法。",
+   "audioText": "生物防治可以减少农药的使用，有利于保护环境；利用瓢虫防治蚜虫属于以虫治虫。",
+   "answers": [
+    "农药",
+    "以虫"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "帮助植物传粉、传播种子与生物防治",
+   "source": "低频",
+   "difficulty": "易错",
+   "prompt": "利用天敌昆虫防治害虫属于生物防治，比长期大量使用农药更有利于保护环境。",
+   "explanation": "生物防治具有成本低、污染小、不易使害虫产生抗药性等优点。",
+   "audioText": "利用天敌昆虫防治害虫属于生物防治，比长期大量使用农药更有利于保护环境。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第三章 动物在生物圈中的作用",
+   "knowledge": "帮助植物传粉、传播种子与生物防治",
+   "source": "低频",
+   "difficulty": "思维",
+   "prompt": "下列做法中属于生物防治的是",
+   "explanation": "赤眼蜂寄生玉米螟卵，属于以虫治虫的生物防治。",
+   "audioText": "下列做法中属于生物防治的是。答案：用赤眼蜂防治玉米螟",
+   "options": [
+    "用赤眼蜂防治玉米螟",
+    "喷洒杀虫剂杀死害虫",
+    "用除草剂清除杂草",
+    "用塑料膜覆盖土壤"
+   ],
+   "answer": "用赤眼蜂防治玉米螟"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌的分布与菌落培养",
+   "source": "中频",
+   "difficulty": "基础",
+   "prompt": "菌落是指",
+   "explanation": "菌落由单个微生物繁殖形成，可用于初步区分细菌和真菌。",
+   "audioText": "菌落是指。答案：由一个细菌或真菌繁殖后形成的肉眼可见的集合体",
+   "options": [
+    "由一个细菌或真菌繁殖后形成的肉眼可见的集合体",
+    "一个细菌细胞",
+    "一个真菌孢子",
+    "培养基上的一个小孔"
+   ],
+   "answer": "由一个细菌或真菌繁殖后形成的肉眼可见的集合体"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌的分布与菌落培养",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "下列关于细菌菌落和真菌菌落的比较，正确的是",
+   "explanation": "细菌菌落表面光滑黏稠或粗糙干燥，真菌菌落常呈绒毛状、絮状，颜色多样。",
+   "audioText": "下列关于细菌菌落和真菌菌落的比较，正确的是。答案：细菌菌落一般较小，真菌菌落一般较大",
+   "options": [
+    "细菌菌落一般较小，真菌菌落一般较大",
+    "细菌菌落一般较大，真菌菌落较小",
+    "二者颜色都单一",
+    "二者都呈绒毛状"
+   ],
+   "answer": "细菌菌落一般较小，真菌菌落一般较大"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌的分布与菌落培养",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "将少量细菌或真菌转移到培养基上的过程叫做____。",
+   "explanation": "接种是培养微生物的关键步骤，操作要无菌。",
+   "audioText": "将少量细菌或真菌转移到培养基上的过程叫做接种。",
+   "answer": "接种"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌的分布与菌落培养",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "细菌菌落一般较____，表面光滑黏稠；真菌菌落一般较____，常呈绒毛状或絮状。",
+   "explanation": "菌落大小、形状、颜色可作为区分细菌和真菌的依据。",
+   "audioText": "细菌菌落一般较小，表面光滑黏稠；真菌菌落一般较大，常呈绒毛状或絮状。",
+   "answers": [
+    "小",
+    "大"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌的分布与菌落培养",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "培养基高温灭菌后应冷却再接种，否则高温会杀死待接种的微生物。",
+   "explanation": "高温灭菌可杀灭杂菌，冷却后接种可避免菌种被烫死。",
+   "audioText": "培养基高温灭菌后应冷却再接种，否则高温会杀死待接种的微生物。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌的分布与菌落培养",
+   "source": "中频",
+   "difficulty": "思维",
+   "prompt": "下列关于菌落的叙述，正确的是",
+   "explanation": "真菌菌落较大，细菌菌落较小；一个菌落通常由同种微生物形成。",
+   "audioText": "下列关于菌落的叙述，正确的是。答案：真菌菌落一般比细菌菌落大",
+   "options": [
+    "真菌菌落一般比细菌菌落大",
+    "一个菌落由多种细菌混合形成",
+    "细菌菌落颜色通常十分丰富",
+    "菌落肉眼不可见"
+   ],
+   "answer": "真菌菌落一般比细菌菌落大"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "细菌细胞与动植物细胞相比，最主要的区别是",
+   "explanation": "细菌只有DNA集中的区域，属于原核生物。",
+   "audioText": "细菌细胞与动植物细胞相比，最主要的区别是。答案：没有成形的细胞核",
+   "options": [
+    "没有成形的细胞核",
+    "没有细胞壁",
+    "没有细胞膜",
+    "没有细胞质"
+   ],
+   "answer": "没有成形的细胞核"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "细菌的生殖方式是",
+   "explanation": "细菌通过分裂快速繁殖，环境适宜时繁殖速度很快。",
+   "audioText": "细菌的生殖方式是。答案：分裂生殖",
+   "options": [
+    "分裂生殖",
+    "孢子生殖",
+    "出芽生殖",
+    "有性生殖"
+   ],
+   "answer": "分裂生殖"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "细菌没有成形的____，只有DNA集中的区域。",
+   "explanation": "细菌是原核生物，没有核膜包被的细胞核。",
+   "audioText": "细菌没有成形的细胞核，只有DNA集中的区域。",
+   "answer": "细胞核"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "细菌的生殖方式是____生殖；芽孢是细菌的____，而不是生殖细胞。",
+   "explanation": "芽孢是细菌在不良环境下形成的休眠体，条件适宜时可萌发成细菌。",
+   "audioText": "细菌的生殖方式是分裂生殖；芽孢是细菌的休眠体，而不是生殖细胞。",
+   "answers": [
+    "分裂",
+    "休眠体"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "芽孢是细菌的生殖细胞，一个芽孢可以繁殖出多个细菌。",
+   "explanation": "芽孢是休眠体，不是生殖细胞，一个芽孢只能萌发成一个细菌。",
+   "audioText": "芽孢是细菌的生殖细胞，一个芽孢可以繁殖出多个细菌。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列结构中，细菌不具有的是",
+   "explanation": "细菌有细胞壁、细胞膜、细胞质，但没有成形的细胞核。",
+   "audioText": "下列结构中，细菌不具有的是。答案：成形的细胞核",
+   "options": [
+    "成形的细胞核",
+    "细胞壁",
+    "细胞膜",
+    "细胞质"
+   ],
+   "answer": "成形的细胞核"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "真菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "真菌细胞与细菌细胞相比，最主要的区别是真菌",
+   "explanation": "真菌属于真核生物，细胞内有真正的细胞核。",
+   "audioText": "真菌细胞与细菌细胞相比，最主要的区别是真菌。答案：有成形的细胞核",
+   "options": [
+    "有成形的细胞核",
+    "没有细胞壁",
+    "没有细胞膜",
+    "没有细胞质"
+   ],
+   "answer": "有成形的细胞核"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "真菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "青霉、曲霉等多细胞真菌主要依靠什么繁殖？",
+   "explanation": "真菌通过产生大量孢子繁殖，孢子可随风飘散。",
+   "audioText": "青霉、曲霉等多细胞真菌主要依靠什么繁殖？。答案：孢子",
+   "options": [
+    "孢子",
+    "分裂",
+    "芽孢",
+    "卵生"
+   ],
+   "answer": "孢子"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "真菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "青霉直立菌丝的顶端生有____，成熟后可飘散到各处繁殖。",
+   "explanation": "孢子是真菌的繁殖细胞，数量多、体积小。",
+   "audioText": "青霉直立菌丝的顶端生有孢子，成熟后可飘散到各处繁殖。",
+   "answer": "孢子"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "真菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "酵母菌是____细胞真菌，霉菌和蘑菇是____细胞真菌；真菌细胞内有成形的____。",
+   "explanation": "酵母菌单细胞，霉菌、蘑菇多细胞，二者都有成形细胞核。",
+   "audioText": "酵母菌是单细胞真菌，霉菌和蘑菇是多细胞真菌；真菌细胞内有成形的细胞核。",
+   "answers": [
+    "单",
+    "多",
+    "细胞核"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "真菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "细菌和真菌的细胞内都有成形的细胞核。",
+   "explanation": "细菌没有成形的细胞核，真菌有成形的细胞核。",
+   "audioText": "细菌和真菌的细胞内都有成形的细胞核。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "真菌的结构、营养与生殖",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列生物中属于真菌的是",
+   "explanation": "酵母菌是单细胞真菌；乳酸菌、大肠杆菌、肺炎双球菌都属于细菌。",
+   "audioText": "下列生物中属于真菌的是。答案：酵母菌",
+   "options": [
+    "酵母菌",
+    "乳酸菌",
+    "大肠杆菌",
+    "肺炎双球菌"
+   ],
+   "answer": "酵母菌"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌在自然界中的作用",
+   "source": "中频",
+   "difficulty": "基础",
+   "prompt": "腐生细菌和真菌在生态系统中主要充当",
+   "explanation": "它们把动植物遗体分解成二氧化碳、水和无机盐，供植物重新利用。",
+   "audioText": "腐生细菌和真菌在生态系统中主要充当。答案：分解者",
+   "options": [
+    "分解者",
+    "生产者",
+    "消费者",
+    "非生物部分"
+   ],
+   "answer": "分解者"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌在自然界中的作用",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "下列属于共生现象的是",
+   "explanation": "根瘤菌为豆科植物固氮，植物为根瘤菌提供有机物，二者相互有利。",
+   "audioText": "下列属于共生现象的是。答案：根瘤菌与豆科植物",
+   "options": [
+    "根瘤菌与豆科植物",
+    "链球菌使人患扁桃体炎",
+    "霉菌使面包发霉",
+    "蘑菇分解朽木"
+   ],
+   "answer": "根瘤菌与豆科植物"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌在自然界中的作用",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "根瘤菌与豆科植物相互依赖、彼此有利，这种关系叫做____。",
+   "explanation": "共生双方相互依赖、彼此有利，分开后双方或一方不能独立生活。",
+   "audioText": "根瘤菌与豆科植物相互依赖、彼此有利，这种关系叫做共生。",
+   "answer": "共生"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌在自然界中的作用",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "细菌和真菌能作为____者参与物质循环；有些营____生活的种类会引起动植物和人患病。",
+   "explanation": "腐生种类分解遗体，寄生种类从活的生物体获取营养并致病。",
+   "audioText": "细菌和真菌能作为分解者参与物质循环；有些营寄生生活的种类会引起动植物和人患病。",
+   "answers": [
+    "分解",
+    "寄生"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌在自然界中的作用",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "所有细菌和真菌对人类都是有害的。",
+   "explanation": "许多细菌和真菌对人类有益，如酵母菌、乳酸菌、青霉等。",
+   "audioText": "所有细菌和真菌对人类都是有害的。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌和真菌在自然界中的作用",
+   "source": "中频",
+   "difficulty": "思维",
+   "prompt": "地衣是真菌和藻类共同生活形成的，二者的关系属于",
+   "explanation": "真菌为藻类提供水和无机盐，藻类为真菌提供有机物，属于共生。",
+   "audioText": "地衣是真菌和藻类共同生活形成的，二者的关系属于。答案：共生",
+   "options": [
+    "共生",
+    "寄生",
+    "竞争",
+    "捕食"
+   ],
+   "answer": "共生"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "人类对细菌和真菌的利用（发酵与食品保存）",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "制作酸奶和泡菜主要利用的微生物是",
+   "explanation": "乳酸菌在无氧条件下产生乳酸，使牛奶或蔬菜变酸。",
+   "audioText": "制作酸奶和泡菜主要利用的微生物是。答案：乳酸菌",
+   "options": [
+    "乳酸菌",
+    "酵母菌",
+    "青霉",
+    "醋酸菌"
+   ],
+   "answer": "乳酸菌"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "人类对细菌和真菌的利用（发酵与食品保存）",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "食品保存的基本原理是",
+   "explanation": "脱水、冷藏、真空包装、巴氏消毒等都是为了抑制或杀灭微生物。",
+   "audioText": "食品保存的基本原理是。答案：杀死微生物或抑制其生长繁殖",
+   "options": [
+    "杀死微生物或抑制其生长繁殖",
+    "增加微生物数量",
+    "提高食品含水量",
+    "保持常温"
+   ],
+   "answer": "杀死微生物或抑制其生长繁殖"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "人类对细菌和真菌的利用（发酵与食品保存）",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "酿酒时酵母菌在无氧条件下分解葡萄糖，产生酒精和____。",
+   "explanation": "二氧化碳使面团膨大，酒精是酿酒的产物。",
+   "audioText": "酿酒时酵母菌在无氧条件下分解葡萄糖，产生酒精和二氧化碳。",
+   "answer": "二氧化碳"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "人类对细菌和真菌的利用（发酵与食品保存）",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "制作馒头时，酵母菌产生的____使面团膨大松软；酿酒时在无氧条件下产生____。",
+   "explanation": "酵母菌呼吸产生二氧化碳和酒精，二氧化碳受热膨胀使馒头松软。",
+   "audioText": "制作馒头时，酵母菌产生的二氧化碳使面团膨大松软；酿酒时在无氧条件下产生酒精。",
+   "answers": [
+    "二氧化碳",
+    "酒精"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "人类对细菌和真菌的利用（发酵与食品保存）",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "冷藏可以把食品中的细菌和真菌全部杀死。",
+   "explanation": "低温只能抑制微生物的生长和繁殖，不能全部杀死。",
+   "audioText": "冷藏可以把食品中的细菌和真菌全部杀死。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "人类对细菌和真菌的利用（发酵与食品保存）",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列食品与其发酵微生物的对应，正确的是",
+   "explanation": "酸奶和泡菜利用乳酸菌；面包利用酵母菌；食醋利用醋酸菌。",
+   "audioText": "下列食品与其发酵微生物的对应，正确的是。答案：酸奶—乳酸菌",
+   "options": [
+    "酸奶—乳酸菌",
+    "面包—醋酸菌",
+    "食醋—酵母菌",
+    "泡菜—霉菌"
+   ],
+   "answer": "酸奶—乳酸菌"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌真菌实验与安全常识",
+   "source": "低频",
+   "difficulty": "基础",
+   "prompt": "检测不同环境中的细菌和真菌时，接种前培养基必须",
+   "explanation": "高温灭菌可杀死培养基上原有的杂菌，保证实验结果可靠。",
+   "audioText": "检测不同环境中的细菌和真菌时，接种前培养基必须。答案：高温灭菌",
+   "options": [
+    "高温灭菌",
+    "常温放置",
+    "加入大量水",
+    "用手触摸"
+   ],
+   "answer": "高温灭菌"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌真菌实验与安全常识",
+   "source": "低频",
+   "difficulty": "常考",
+   "prompt": "在洗手前后菌落数量的对照实验中，变量是",
+   "explanation": "除是否洗手外，其他条件应保持一致，形成对照。",
+   "audioText": "在洗手前后菌落数量的对照实验中，变量是。答案：手上是否有细菌",
+   "options": [
+    "手上是否有细菌",
+    "培养温度",
+    "培养基体积",
+    "培养时间"
+   ],
+   "answer": "手上是否有细菌"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌真菌实验与安全常识",
+   "source": "低频",
+   "difficulty": "常考",
+   "prompt": "实验中用无菌棉棒擦拭取样，是为了防止____污染培养基。",
+   "explanation": "无菌操作可避免外来微生物干扰实验结果。",
+   "audioText": "实验中用无菌棉棒擦拭取样，是为了防止杂菌污染培养基。",
+   "answer": "杂菌"
+  },
+  {
+   "type": "fill",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌真菌实验与安全常识",
+   "source": "低频",
+   "difficulty": "易错",
+   "prompt": "接种后的培养基应放在____的环境中恒温培养；同时设置未接种的空白培养基作为____组。",
+   "explanation": "恒温培养为微生物提供适宜条件，空白对照可检验培养基是否被污染。",
+   "audioText": "接种后的培养基应放在适宜温度的环境中恒温培养；同时设置未接种的空白培养基作为对照组。",
+   "answers": [
+    "适宜温度",
+    "对照"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌真菌实验与安全常识",
+   "source": "低频",
+   "difficulty": "易错",
+   "prompt": "实验过程中可以直接用手触摸培养基表面，不会影响实验结果。",
+   "explanation": "手上的杂菌会污染培养基，干扰实验结果。",
+   "audioText": "实验过程中可以直接用手触摸培养基表面，不会影响实验结果。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第四章 细菌和真菌",
+   "knowledge": "细菌真菌实验与安全常识",
+   "source": "低频",
+   "difficulty": "思维",
+   "prompt": "探究洗手前后细菌数量时，实验组和对照组的唯一变量是",
+   "explanation": "对照实验要求除研究变量外，其他条件相同且适宜。",
+   "audioText": "探究洗手前后细菌数量时，实验组和对照组的唯一变量是。答案：手上是否有细菌",
+   "options": [
+    "手上是否有细菌",
+    "培养基温度",
+    "培养时间",
+    "培养基大小"
+   ],
+   "answer": "手上是否有细菌"
+  },
+  {
+   "type": "choice",
+   "category": "第五章 病毒",
+   "knowledge": "病毒的结构、生活与繁殖",
+   "source": "中频",
+   "difficulty": "基础",
+   "prompt": "病毒的结构特点是",
+   "explanation": "病毒结构简单，没有细胞结构，不能独立生活。",
+   "audioText": "病毒的结构特点是。答案：没有细胞结构，由蛋白质外壳和内部遗传物质组成",
+   "options": [
+    "没有细胞结构，由蛋白质外壳和内部遗传物质组成",
+    "有细胞壁和细胞核",
+    "有细胞膜和细胞质",
+    "能独立进行光合作用"
+   ],
+   "answer": "没有细胞结构，由蛋白质外壳和内部遗传物质组成"
+  },
+  {
+   "type": "choice",
+   "category": "第五章 病毒",
+   "knowledge": "病毒的结构、生活与繁殖",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "病毒的生活方式是",
+   "explanation": "病毒必须寄生在活细胞内，利用宿主细胞的物质进行繁殖。",
+   "audioText": "病毒的生活方式是。答案：寄生在活细胞内",
+   "options": [
+    "寄生在活细胞内",
+    "腐生在遗体上",
+    "独立生活",
+    "进行光合作用"
+   ],
+   "answer": "寄生在活细胞内"
+  },
+  {
+   "type": "fill",
+   "category": "第五章 病毒",
+   "knowledge": "病毒的结构、生活与繁殖",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "病毒只能寄生在____细胞内，离开活细胞通常会变成结晶体。",
+   "explanation": "病毒不能独立代谢，必须依靠活细胞增殖。",
+   "audioText": "病毒只能寄生在活细胞内，离开活细胞通常会变成结晶体。",
+   "answer": "活"
+  },
+  {
+   "type": "fill",
+   "category": "第五章 病毒",
+   "knowledge": "病毒的结构、生活与繁殖",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "病毒没有____结构，由____外壳和内部的遗传物质组成。",
+   "explanation": "病毒无细胞结构，蛋白质外壳保护内部遗传物质。",
+   "audioText": "病毒没有细胞结构，由蛋白质外壳和内部的遗传物质组成。",
+   "answers": [
+    "细胞",
+    "蛋白质"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第五章 病毒",
+   "knowledge": "病毒的结构、生活与繁殖",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "病毒可以在普通培养基上独立生活和繁殖。",
+   "explanation": "病毒必须寄生在活细胞内，普通培养基不能提供活细胞。",
+   "audioText": "病毒可以在普通培养基上独立生活和繁殖。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第五章 病毒",
+   "knowledge": "病毒的结构、生活与繁殖",
+   "source": "中频",
+   "difficulty": "思维",
+   "prompt": "下列生物中没有细胞结构的是",
+   "explanation": "流感病毒属于病毒，无细胞结构；其余都有细胞结构。",
+   "audioText": "下列生物中没有细胞结构的是。答案：流感病毒",
+   "options": [
+    "流感病毒",
+    "酵母菌",
+    "大肠杆菌",
+    "草履虫"
+   ],
+   "answer": "流感病毒"
+  },
+  {
+   "type": "choice",
+   "category": "第五章 病毒",
+   "knowledge": "病毒与人类生活的关系",
+   "source": "低频",
+   "difficulty": "基础",
+   "prompt": "疫苗的作用原理是",
+   "explanation": "疫苗通常是减毒或灭活的病毒，可诱发特异性免疫。",
+   "audioText": "疫苗的作用原理是。答案：刺激人体产生相应抗体和记忆细胞",
+   "options": [
+    "刺激人体产生相应抗体和记忆细胞",
+    "直接杀死所有病毒",
+    "替代人体免疫",
+    "使人体不再需要营养"
+   ],
+   "answer": "刺激人体产生相应抗体和记忆细胞"
+  },
+  {
+   "type": "choice",
+   "category": "第五章 病毒",
+   "knowledge": "病毒与人类生活的关系",
+   "source": "低频",
+   "difficulty": "常考",
+   "prompt": "下列属于人类利用病毒的是",
+   "explanation": "利用减毒或灭活病毒制成疫苗，可预防相应传染病。",
+   "audioText": "下列属于人类利用病毒的是。答案：制作疫苗",
+   "options": [
+    "制作疫苗",
+    "用病毒酿酒",
+    "用病毒制作酸奶",
+    "用病毒分解塑料"
+   ],
+   "answer": "制作疫苗"
+  },
+  {
+   "type": "fill",
+   "category": "第五章 病毒",
+   "knowledge": "病毒与人类生活的关系",
+   "source": "低频",
+   "difficulty": "常考",
+   "prompt": "利用病毒研制疫苗，体现了病毒对人类____的一面。",
+   "explanation": "病毒并非都有害，可用于预防疾病和基因工程。",
+   "audioText": "利用病毒研制疫苗，体现了病毒对人类有利的一面。",
+   "answer": "有利"
+  },
+  {
+   "type": "fill",
+   "category": "第五章 病毒",
+   "knowledge": "病毒与人类生活的关系",
+   "source": "低频",
+   "difficulty": "易错",
+   "prompt": "病毒对人类既有____的一面，如引起传染病；也有____的一面，如制作疫苗。",
+   "explanation": "应辩证看待病毒与人类的关系。",
+   "audioText": "病毒对人类既有有害的一面，如引起传染病；也有有利的一面，如制作疫苗。",
+   "answers": [
+    "有害",
+    "有利"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第五章 病毒",
+   "knowledge": "病毒与人类生活的关系",
+   "source": "低频",
+   "difficulty": "易错",
+   "prompt": "所有病毒都会使人患病，对人类只有害处。",
+   "explanation": "病毒可用于制作疫苗、基因工程等，对人类也有有利的一面。",
+   "audioText": "所有病毒都会使人患病，对人类只有害处。。答案：错误",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "错误"
+  },
+  {
+   "type": "choice",
+   "category": "第五章 病毒",
+   "knowledge": "病毒与人类生活的关系",
+   "source": "低频",
+   "difficulty": "思维",
+   "prompt": "下列关于病毒与人类关系的叙述，正确的是",
+   "explanation": "疫苗是人类利用病毒的重要成果，病毒也可引起多种疾病。",
+   "audioText": "下列关于病毒与人类关系的叙述，正确的是。答案：病毒可用于制作疫苗",
+   "options": [
+    "病毒可用于制作疫苗",
+    "病毒都能独立生活",
+    "病毒不会引起疾病",
+    "病毒只对人类有害"
+   ],
+   "answer": "病毒可用于制作疫苗"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物分类的依据与等级",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "生物分类的主要依据是",
+   "explanation": "分类依据包括形态结构、生理功能、生殖方式等，以反映亲缘关系。",
+   "audioText": "生物分类的主要依据是。答案：形态结构和生理功能等特征",
+   "options": [
+    "形态结构和生理功能等特征",
+    "个体大小",
+    "生活环境",
+    "运动速度"
+   ],
+   "answer": "形态结构和生理功能等特征"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物分类的依据与等级",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "生物分类单位从大到小依次是",
+   "explanation": "种是最基本的分类单位，分类单位越大，包含生物越多。",
+   "audioText": "生物分类单位从大到小依次是。答案：界、门、纲、目、科、属、种",
+   "options": [
+    "界、门、纲、目、科、属、种",
+    "种、属、科、目、纲、门、界",
+    "界、纲、门、目、科、种、属",
+    "门、界、纲、科、目、属、种"
+   ],
+   "answer": "界、门、纲、目、科、属、种"
+  },
+  {
+   "type": "fill",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物分类的依据与等级",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "生物分类的七个等级中，最基本的分类单位是____。",
+   "explanation": "同种生物亲缘关系最近，共同特征最多。",
+   "audioText": "生物分类的七个等级中，最基本的分类单位是种。",
+   "answer": "种"
+  },
+  {
+   "type": "fill",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物分类的依据与等级",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "分类单位越大，包含的生物种类越____，生物之间的共同特征越____。",
+   "explanation": "分类单位越大，亲缘关系越远，共同特征越少。",
+   "audioText": "分类单位越大，包含的生物种类越多，生物之间的共同特征越少。",
+   "answers": [
+    "多",
+    "少"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物分类的依据与等级",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "同种生物之间的亲缘关系最密切，共同特征最多。",
+   "explanation": "种是最基本的分类单位。",
+   "audioText": "同种生物之间的亲缘关系最密切，共同特征最多。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物分类的依据与等级",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列分类单位中，生物共同特征最多的是",
+   "explanation": "分类单位越小，共同特征越多，种是最小的分类单位。",
+   "audioText": "下列分类单位中，生物共同特征最多的是。答案：种",
+   "options": [
+    "种",
+    "属",
+    "科",
+    "纲"
+   ],
+   "answer": "种"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性的三个层次",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "生物多样性的三个层次不包括",
+   "explanation": "生物多样性包括种类、基因和生态系统三个层次。",
+   "audioText": "生物多样性的三个层次不包括。答案：生物数量的多样性",
+   "options": [
+    "生物数量的多样性",
+    "生物种类的多样性",
+    "基因的多样性",
+    "生态系统的多样性"
+   ],
+   "answer": "生物数量的多样性"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性的三个层次",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "生物种类多样性的实质是",
+   "explanation": "每个物种都有独特的基因库，种类多样性的实质是基因多样性。",
+   "audioText": "生物种类多样性的实质是。答案：基因的多样性",
+   "options": [
+    "基因的多样性",
+    "生态系统的多样性",
+    "环境的多样性",
+    "数量的多样性"
+   ],
+   "answer": "基因的多样性"
+  },
+  {
+   "type": "fill",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性的三个层次",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "每种生物都是一个丰富的____库，基因多样性是生物多样性的内在形式。",
+   "explanation": "基因多样性决定了物种内的变异和物种间的差异。",
+   "audioText": "每种生物都是一个丰富的基因库，基因多样性是生物多样性的内在形式。",
+   "answer": "基因"
+  },
+  {
+   "type": "fill",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性的三个层次",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "生物多样性的三个层次是____多样性、____多样性和生态系统多样性。",
+   "explanation": "三个层次相互联系，基因多样性是基础。",
+   "audioText": "生物多样性的三个层次是生物种类多样性、基因多样性和生态系统多样性。",
+   "answers": [
+    "生物种类",
+    "基因"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性的三个层次",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "生物种类多样性的实质是基因的多样性。",
+   "explanation": "物种内基因的差异构成基因多样性。",
+   "audioText": "生物种类多样性的实质是基因的多样性。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性的三个层次",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "利用杂交水稻培育高产新品种，主要利用了",
+   "explanation": "杂交育种利用了不同品种间的基因差异。",
+   "audioText": "利用杂交水稻培育高产新品种，主要利用了。答案：基因的多样性",
+   "options": [
+    "基因的多样性",
+    "生态系统的多样性",
+    "生物种类的多样性",
+    "生物数量的多样性"
+   ],
+   "answer": "基因的多样性"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性面临的威胁及原因",
+   "source": "中频",
+   "difficulty": "基础",
+   "prompt": "生物多样性面临威胁的主要原因是",
+   "explanation": "栖息地破坏使生物失去生存环境，是最主要原因。",
+   "audioText": "生物多样性面临威胁的主要原因是。答案：栖息地的破坏和丧失",
+   "options": [
+    "栖息地的破坏和丧失",
+    "生物自身繁殖过快",
+    "生物种类过多",
+    "气候变暖与生物无关"
+   ],
+   "answer": "栖息地的破坏和丧失"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性面临的威胁及原因",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "下列属于外来物种入侵危害的是",
+   "explanation": "外来物种在新环境中常缺少天敌，容易泛滥成灾。",
+   "audioText": "下列属于外来物种入侵危害的是。答案：缺少天敌，大量繁殖，威胁本地物种",
+   "options": [
+    "缺少天敌，大量繁殖，威胁本地物种",
+    "增加本地物种数量",
+    "改善生态平衡",
+    "减少环境污染"
+   ],
+   "answer": "缺少天敌，大量繁殖，威胁本地物种"
+  },
+  {
+   "type": "fill",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性面临的威胁及原因",
+   "source": "中频",
+   "difficulty": "常考",
+   "prompt": "造成生物多样性面临威胁的最主要原因是____的破坏和丧失。",
+   "explanation": "森林砍伐、围湖造田等使栖息地碎片化或消失。",
+   "audioText": "造成生物多样性面临威胁的最主要原因是栖息地的破坏和丧失。",
+   "answer": "栖息地"
+  },
+  {
+   "type": "fill",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性面临的威胁及原因",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "生物多样性面临威胁的原因包括栖息地破坏、____、环境污染和____入侵等。",
+   "explanation": "乱捕滥杀直接减少野生动物数量，外来物种入侵破坏本地生态。",
+   "audioText": "生物多样性面临威胁的原因包括栖息地破坏、乱捕滥杀、环境污染和外来物种入侵等。",
+   "answers": [
+    "乱捕滥杀",
+    "外来物种"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性面临的威胁及原因",
+   "source": "中频",
+   "difficulty": "易错",
+   "prompt": "外来物种入侵会破坏当地生态平衡，威胁本地生物的多样性。",
+   "explanation": "入侵物种缺少天敌，可能挤占本地物种的生存空间。",
+   "audioText": "外来物种入侵会破坏当地生态平衡，威胁本地生物的多样性。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "生物多样性面临的威胁及原因",
+   "source": "中频",
+   "difficulty": "思维",
+   "prompt": "下列做法中会威胁生物多样性的是",
+   "explanation": "随意引进可能造成生物入侵，应严格检疫和管理。",
+   "audioText": "下列做法中会威胁生物多样性的是。答案：随意引进外来物种",
+   "options": [
+    "随意引进外来物种",
+    "建立自然保护区",
+    "退耕还林还草",
+    "禁止乱捕滥猎"
+   ],
+   "answer": "随意引进外来物种"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "保护生物多样性的措施",
+   "source": "高频",
+   "difficulty": "基础",
+   "prompt": "保护生物多样性最有效的措施是",
+   "explanation": "建立自然保护区属于就地保护，能保护生物及其栖息地。",
+   "audioText": "保护生物多样性最有效的措施是。答案：建立自然保护区",
+   "options": [
+    "建立自然保护区",
+    "把动物全部迁入动物园",
+    "大量捕杀天敌",
+    "人工喂养所有野生动物"
+   ],
+   "answer": "建立自然保护区"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "保护生物多样性的措施",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "把濒危物种迁出原地，移入动物园、植物园进行保护，属于",
+   "explanation": "易地保护是就地保护的补充，适用于栖息地已严重破坏的物种。",
+   "audioText": "把濒危物种迁出原地，移入动物园、植物园进行保护，属于。答案：易地保护",
+   "options": [
+    "易地保护",
+    "就地保护",
+    "自然保护",
+    "法律保护"
+   ],
+   "answer": "易地保护"
+  },
+  {
+   "type": "fill",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "保护生物多样性的措施",
+   "source": "高频",
+   "difficulty": "常考",
+   "prompt": "建立自然保护区属于____保护，是保护生物多样性最有效的措施。",
+   "explanation": "就地保护是在生物的原生环境中加以保护。",
+   "audioText": "建立自然保护区属于就地保护，是保护生物多样性最有效的措施。",
+   "answer": "就地"
+  },
+  {
+   "type": "fill",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "保护生物多样性的措施",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "保护生物多样性的措施包括____保护（建立自然保护区）、____保护（迁入动物园或植物园）和建立种质库等。",
+   "explanation": "就地保护最有效，易地保护是补充，种质库可保存遗传资源。",
+   "audioText": "保护生物多样性的措施包括就地保护（建立自然保护区）、易地保护（迁入动物园或植物园）和建立种质库等。",
+   "answers": [
+    "就地",
+    "易地"
+   ]
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "保护生物多样性的措施",
+   "source": "高频",
+   "difficulty": "易错",
+   "prompt": "建立自然保护区是保护生物多样性最有效的措施。",
+   "explanation": "自然保护区保护了物种及其栖息地，属于就地保护。",
+   "audioText": "建立自然保护区是保护生物多样性最有效的措施。。答案：正确",
+   "options": [
+    "正确",
+    "错误"
+   ],
+   "answer": "正确"
+  },
+  {
+   "type": "choice",
+   "category": "第六章 生物的多样性及其保护",
+   "knowledge": "保护生物多样性的措施",
+   "source": "高频",
+   "difficulty": "思维",
+   "prompt": "下列属于就地保护的是",
+   "explanation": "在原栖息地建立保护区属于就地保护，其余为易地保护或法律措施。",
+   "audioText": "下列属于就地保护的是。答案：建立自然保护区",
+   "options": [
+    "建立自然保护区",
+    "把濒危动物迁入动物园",
+    "建立植物种子库",
+    "颁布野生动物保护法"
+   ],
+   "answer": "建立自然保护区"
+  }
+ ]
+}
