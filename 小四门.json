@@ -1,0 +1,158 @@
+{
+  "classNameList": [
+    "初中生物",
+    "初中历史",
+    "初中道法",
+    "初中地理",
+    "初中小四门"
+      ],
+  "VideoClassInfoList": {
+        
+       "初中历史":[
+        {
+    "title": "2026新改版【人教版历史八年级上册+下册历史｜课本精讲】",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/df825578db9d5e1b8c7cf869638b7c75e3f6eb04.jpg@600w_600h_1c.png",
+         "videoCount": 20,
+        "bvid": "BV1SpNB6zEfM"
+      },
+        {
+    "title": "八年级历史上册",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/ef77bfa3719608a55aec394d7de445a220c95b11.jpg@600w_600h_1c.png",
+         "videoCount": 3,
+        "bvid": "BV18KTg6eEfu"
+      },
+       {
+    "title": "八年级历史上册知识点梳理",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/5df2adde5ac31ce92d05b2f39bc842b05c1f5a18.jpg@600w_600h_1c.png",
+         "videoCount": 21,
+        "bvid": "BV1Tpq6BnEST"
+      },
+     {
+    "title": "八年级历史上册选择题专项训练",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/135b20b1efeea0b60c52a1fdb57c2d166f3f8d6f.jpg",
+         "videoCount": 6,
+        "bvid": "BV1wZBLBVE3M"
+      },
+      {
+    "title": "八年级历史上册材料题专项训练",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/e525227a114c27128b39d1ab60f0592a5165f62f.jpg@600w_600h_1c.png",
+         "videoCount": 31,
+        "bvid": "BV1XDUYBTEjp"
+      },
+       {
+    "title": "中国近代史",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/1bc7d7883dd0883961bcf2bf413f1587ef2042ba.jpg@1200w_630h",
+         "videoCount": 127,
+        "bvid": "BV13TqSBnEQv"
+      },
+       {
+    "title": "中国近代史2",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/723898f8e96f6e74b897b57666ce9e0a132e7704.png@384w_216h_1c.webp",
+         "videoCount": 24,
+        "bvid": "BV1Cp7WziE9F"
+      }  
+      ],
+     "初中道法":[
+         {
+    "title": "八年级道德与法治动画课",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/03a1f80f2309575eb14b370adf59cbf0775e9e68.png@600w_600h_1c.png",
+         "videoCount": 16,
+        "bvid": "BV1dP38zHEbt"
+      },
+        {
+    "title": "初中道法八上 知识梳理朗读",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/23879c48165705dc9793c731641b0665be7b9e3f.jpg@600w_600h_1c.png",
+         "videoCount": 12,
+        "bvid": "BV1ChebzWEMW"
+      },
+       {
+    "title": "八年级上册道德与法治核心知识点梳理",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/867fe4a91f85b804e39b0228ce5ae7c6a642f72f.png@600w_600h_1c.png",
+         "videoCount": 10,
+        "bvid": "BV1p94y1J7Cw"
+      },
+      {
+    "title": "初中道德与法治中考技巧课",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/5af375347a6afc38ba3ee172d5936f24f6116715.jpg", 
+        "videoCount": 113,
+        "bvid": "BV1SdySBPEEH"
+      },
+      {
+    "title": "初中道德与法治中考复习",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/3314c7c9d0c6a746064339a39c4962e89f55dfd5.jpg", 
+         "videoCount": 88,
+        "bvid": "BV16mQ5BMEz1"
+      }  
+      ], 
+        "初中地理":[
+        {
+    "title": "湘教版地理八年级地理上册",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/867fe4a91f85b804e39b0228ce5ae7c6a642f72f.png@600w_600h_1c.png",
+         "videoCount": 36,
+        "bvid": "BV18dkzBiEYS"
+      },
+       {
+    "title": "湘教版地理八年级上册第一,二单元复习",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/b48035ea2d6090fc9de2c297ceac912849c4ab3a.jpg@1280w_720h",
+         "videoCount": 36,
+        "bvid": "BV1aAxDzCEt4"
+      },  
+      {
+    "title": "湘教版地理八年级上册期中复习",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/8dc53e5b21fad665d97fc489df45927f4ef1db28.jpg",
+         "videoCount": 1,
+        "bvid": "BV1fS1XBZEgT"
+      },  
+      {
+    "title": "湘教版地理八年级上册三,四单元复习",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/fa9798e7cd8334145c02d4fe5ca90aeafdd1b8d4.jpg",
+         "videoCount": 1,
+        "bvid": "BV1jnviBEEvX"
+      },  
+      {
+    "title": "湘教版地理八年级上册期末复习",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/b48035ea2d6090fc9de2c297ceac912849c4ab3a.jpg",
+         "videoCount": 1,
+        "bvid": "BV1aAxDzCEt4"
+      },  
+      {
+    "title": "湘教版地理八年级地理上册知识点朗读",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/4fb31b0afc2138f728feb11bacc66f2ecbd9fae0.jpg@600w_600h_1c.png",
+         "videoCount": 16,
+        "bvid": "BV1K3HYz6Ep1"
+      },
+      {
+    "title": "初中地理中考复习动画片",
+        "picUrl": "https://i0.hdslb.com/bfs/archive/38a7a9855f9fa746d7b69e833634eedc2259e1fe.jpg",
+         "videoCount": 61,
+        "bvid": "BV1zh3x6TEBf"
+      }
+      ],
+         "初中生物":[
+        {
+    "title": "八年级生物上册",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/292e2d83de9527b7e147b59bc8215c77f6782ea3.jpg@600w_600h_1c.png",
+         "videoCount": 13,
+        "bvid": "BV1BwVH6tENW"
+      },
+      {
+    "title": "初中生物复习1",
+        "picUrl": "https://i1.hdslb.com/bfs/archive/860d38729f2f322a2e366eabd97781a34f1b1504.jpg",
+         "videoCount": 14,
+        "bvid": "BV1vgM36yEyD"
+      },
+      {
+    "title": "初中生物复习2",
+        "picUrl": "https://i2.hdslb.com/bfs/face/ccc6e8febbcbf3834393b24b2980c66f29e82747.jpg",
+         "videoCount": 34,
+        "bvid": "BV1GwReBHE2B"
+      },
+      {
+    "title": "八年级生物动画",
+        "picUrl": "https://i2.hdslb.com/bfs/archive/75867d452933d60ea9184be79c262c05a9c57896.jpg",
+         "videoCount": 34,
+        "bvid": "BV1cM1pBjEDY"
+      }
+      ]
+      }
+      }

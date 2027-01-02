@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>📚 初中政史地生·小四门乐园</title>
+<title>✨星空乐园(小四门)✨</title>
 <style>
   :root{
     --ink:#1e293b; --muted:#64748b; --green:#10b981; --mint:#4ecdc4;
@@ -16,36 +16,59 @@
     background:radial-gradient(circle at 10% 10%,#e0fbfc 0,transparent 40%),radial-gradient(circle at 90% 15%,#fff0f3 0,transparent 45%),#fef6e4;
     color:var(--ink);display:flex;justify-content:center;padding:10px;
   }
-  .app{width:100%;max-width:720px;display:flex;flex-direction:column;gap:10px}
-  .main-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .main-tab{padding:12px 8px;border-radius:16px;border:3px solid var(--ink);font-size:15px;font-weight:900;cursor:pointer;background:#fff;box-shadow:0 4px 0 var(--ink);transition:.12s}
+  .app{width:100%;max-width:720px;display:flex;flex-direction:column;gap:8px}
+
+  .main-tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+  .main-tab{padding:11px 4px;border-radius:16px;border:3px solid var(--ink);font-size:13px;font-weight:900;cursor:pointer;background:#fff;box-shadow:0 4px 0 var(--ink);transition:.12s;white-space:nowrap}
   .main-tab.active{background:var(--yellow);transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}
+
+  .scroll-nav-row{
+    display:flex;gap:7px;overflow-x:auto;padding:2px 2px 6px;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;
+  }
+  .scroll-nav-row::-webkit-scrollbar{display:none}
+  .scroll-nav-btn{
+    flex:0 0 auto;border:2.5px solid var(--ink);background:#fff;border-radius:999px;
+    padding:8px 14px;font-size:13px;font-weight:900;cursor:pointer;white-space:nowrap;
+    box-shadow:0 3px 0 var(--ink);color:var(--ink);transition:.1s;
+  }
+  .scroll-nav-btn:active{transform:translateY(2px);box-shadow:none}
+  .scroll-nav-btn.active{background:var(--mint);transform:translateY(1px);box-shadow:0 2px 0 var(--ink)}
+  .scroll-nav-btn.video{background:#dbeafe}
+  .scroll-nav-btn.video.active{background:var(--blue);color:#fff}
+  .scroll-nav-btn.wrong{background:#fee2e2}
+  .scroll-nav-btn.wrong.active{background:var(--red);color:#fff}
+
+  .lib-bar{display:flex;flex-wrap:wrap;gap:6px;background:rgba(255,255,255,.96);border:2px solid var(--ink);border-radius:14px;padding:7px;box-shadow:0 3px 0 var(--ink)}
+  .lib-btn{flex:1;min-width:78px;border:2px solid var(--ink);background:#fff;border-radius:10px;padding:8px 5px;font-size:12px;font-weight:800;cursor:pointer;color:var(--ink);box-shadow:0 2px 0 var(--ink);transition:.1s;white-space:nowrap}
+  .lib-btn:active{transform:translateY(2px);box-shadow:none}
+  .lib-btn.primary{background:var(--yellow)}
+  .lib-btn.blue{background:#dbeafe}
+  .lib-btn.green{background:#bbf7d0}
+  .lib-btn.purple{background:#ede9fe}
+  .lib-name{width:100%;font-size:12px;font-weight:800;color:var(--purple);text-align:center}
   .top-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
   .stat-card{border-radius:16px;padding:9px 6px;text-align:center;font-weight:800;color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.12)}
   .stat-progress{background:var(--blue)} .stat-score{background:var(--purple)} .stat-combo{background:var(--red)}
-  .stat-val{font-size:15px;line-height:1.1} .stat-lbl{font-size:11px;opacity:.9;font-weight:600}
-  .play-zone,.quiz-zone{display:none;flex-direction:column;gap:10px}
-  .play-zone.active,.quiz-zone.active{display:flex}
+  .stat-val{font-size:16px;line-height:1.1} .stat-lbl{font-size:11px;opacity:.9;font-weight:600}
+  .play-zone,.quiz-zone,.video-zone,.wrong-zone{display:none;flex-direction:column;gap:10px}
+  .play-zone.active,.quiz-zone.active,.video-zone.active,.wrong-zone.active{display:flex}
   .sub-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
   .sub-tab{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap;box-shadow:0 2px 0 var(--ink)}
   .sub-tab.active{background:var(--mint)}
   .play-card{background:#fff;border:3px solid var(--ink);border-radius:22px;box-shadow:0 8px 0 var(--ink);padding:14px;display:flex;flex-direction:column;gap:12px}
-  .play-title{font-size:16px;font-weight:900;color:var(--purple);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+  .play-title{font-size:17px;font-weight:900;color:var(--purple);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
   .play-hint{font-size:13px;color:var(--muted);font-weight:700;line-height:1.55}
   .mode-row{display:flex;gap:6px;flex-wrap:wrap}
   .mode-chip{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:7px 12px;font-weight:900;font-size:13px;cursor:pointer;box-shadow:0 2px 0 var(--ink)}
   .mode-chip.active{background:var(--yellow)}
-  .lib-bar{display:flex;flex-wrap:wrap;gap:6px;background:rgba(255,255,255,.96);border:2px solid var(--ink);border-radius:14px;padding:7px;box-shadow:0 3px 0 var(--ink)}
-  .lib-btn{flex:1;min-width:78px;border:2px solid var(--ink);background:#fff;border-radius:10px;padding:8px 5px;font-size:12px;font-weight:800;cursor:pointer;color:var(--ink);box-shadow:0 2px 0 var(--ink);white-space:nowrap}
-  .lib-btn.primary{background:var(--yellow)} .lib-btn.blue{background:#dbeafe} .lib-btn.green{background:#bbf7d0} .lib-btn.purple{background:#ede9fe} .lib-btn.danger{background:#fecaca;color:#991b1b}
-  .lib-name{width:100%;font-size:12px;font-weight:800;color:var(--purple);text-align:center;line-height:1.5}
   .filter-bar{display:flex;gap:5px;overflow-x:auto;padding-bottom:2px}
   .f-btn{border:1.5px solid var(--ink);background:#fff;border-radius:999px;padding:5px 11px;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
   .f-btn.active{background:var(--purple);color:#fff}
   .progress-wrap{width:100%;height:11px;background:#fff;border-radius:999px;overflow:hidden;border:2px solid var(--ink);box-shadow:0 2px 0 var(--ink)}
   .progress-fill{height:100%;width:0;background:repeating-linear-gradient(45deg,var(--yellow),var(--yellow) 10px,#ff9f1c 10px,#ff9f1c 20px);transition:width .35s}
-  .scene{width:100%;min-height:540px;perspective:1400px}
-  .card{width:100%;min-height:540px;position:relative;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.34,1.45,.64,1)}
+  .scene{width:100%;min-height:520px;perspective:1400px}
+  .card{width:100%;min-height:520px;position:relative;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.34,1.45,.64,1)}
   .card.flipped{transform:rotateY(180deg)}
   .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:24px;padding:15px;display:flex;flex-direction:column;gap:11px;overflow-y:auto}
   .front{background:#fff;border:3px solid var(--ink);box-shadow:0 9px 0 var(--ink)}
@@ -53,88 +76,111 @@
   .q-header{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#e0f2fe;border:2px solid var(--ink);border-radius:14px;padding:8px 10px;font-size:13px;font-weight:800}
   .q-type-badge{background:var(--green);color:#fff;padding:3px 9px;border-radius:999px;border:1.5px solid var(--ink);font-size:12px;white-space:nowrap}
   .audio-mini-btn{background:var(--yellow);color:var(--ink);border:2px solid var(--ink);border-radius:10px;padding:5px 10px;font-size:12px;font-weight:900;cursor:pointer;box-shadow:0 3px 0 var(--ink);white-space:nowrap}
-  .prompt-box{background:#fff3b0;border:2.5px solid var(--ink);border-radius:16px;padding:16px;box-shadow:0 4px 0 var(--ink);font-size:21px;font-weight:900;line-height:1.6;text-align:center;word-break:break-word}
+  .prompt-box{background:#fff3b0;border:2.5px solid var(--ink);border-radius:16px;padding:16px;box-shadow:0 4px 0 var(--ink);font-size:24px;font-weight:950;line-height:1.55;text-align:center;word-break:break-word}
   .options-list{display:grid;grid-template-columns:1fr;gap:9px}
-  .opt-btn{display:flex;align-items:center;gap:10px;width:100%;padding:12px 13px;border-radius:15px;border:2.5px solid var(--ink);background:#f8fafc;color:var(--ink);font-size:16px;font-weight:800;cursor:pointer;text-align:left;box-shadow:0 4px 0 var(--ink)}
+  .opt-btn{display:flex;align-items:center;gap:10px;width:100%;padding:12px 13px;border-radius:15px;border:2.5px solid var(--ink);background:#f8fafc;color:var(--ink);font-size:18px;font-weight:900;cursor:pointer;text-align:left;box-shadow:0 4px 0 var(--ink);transition:.13s}
   .opt-btn.selected{background:#dbeafe;border-color:var(--blue);box-shadow:0 4px 0 var(--blue);transform:translateX(3px)}
   .opt-badge{width:28px;height:28px;border-radius:8px;background:var(--yellow);border:2px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:950;flex-shrink:0}
   .input-area{display:flex;flex-direction:column;gap:8px}
-  .fill-input{width:100%;padding:14px;border-radius:14px;border:2.5px solid var(--ink);font-size:18px;font-weight:800;outline:none;background:#fff;color:var(--purple);text-align:center}
+  .fill-input{width:100%;padding:14px;border-radius:14px;border:2.5px solid var(--ink);font-size:18px;font-weight:900;outline:none;background:#fff;color:var(--purple);text-align:center}
   .fill-input:focus{border-color:var(--blue)}
   .hint-tip{font-size:13px;color:var(--muted);font-weight:700;line-height:1.45;text-align:center}
   .check-btn{width:100%;padding:14px;border-radius:16px;border:3px solid var(--ink);background:var(--mint);color:var(--ink);font-size:17px;font-weight:950;cursor:pointer;box-shadow:0 5px 0 var(--ink);margin-top:auto}
   .check-btn:disabled{opacity:.45;cursor:not-allowed}
+  .check-btn:not(:disabled):active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
   .result-banner{border-radius:16px;padding:13px;border:2.5px solid var(--ink);box-shadow:0 4px 0 var(--ink);text-align:center;font-weight:950}
   .result-banner.ok{background:#6ee7b7;color:#064e3b}
   .result-banner.no{background:#fda4af;color:#881337}
-  .result-title{font-size:19px}.result-sub{font-size:13px;margin-top:4px}
+  .result-title{font-size:20px}.result-sub{font-size:13px;margin-top:4px}
   .analysis-card{background:#fff;border:2.5px solid var(--ink);border-radius:16px;padding:13px;box-shadow:0 4px 0 var(--ink);display:flex;flex-direction:column;gap:9px}
-  .ans-line{font-size:16px;font-weight:950;color:var(--purple);background:#f3e8ff;padding:9px 11px;border-radius:10px;border:1.5px solid var(--purple);line-height:1.55}
-  .explain-box{background:#fffbeb;border-left:5px solid var(--yellow);padding:10px 11px;border-radius:10px;font-size:14px;line-height:1.65;color:#334155}
+  .ans-line{font-size:17px;font-weight:950;color:var(--purple);background:#f3e8ff;padding:9px 11px;border-radius:10px;border:1.5px solid var(--purple)}
+  .explain-box{background:#fffbeb;border-left:5px solid var(--yellow);padding:10px 11px;border-radius:10px;font-size:14px;line-height:1.6;color:#334155}
   .back-actions{display:flex;gap:9px;margin-top:auto}
   .action-btn{flex:1;padding:12px;border-radius:14px;border:2.5px solid var(--ink);font-size:15px;font-weight:950;cursor:pointer;box-shadow:0 4px 0 var(--ink)}
   .btn-replay{background:#fde68a}.btn-next{background:var(--blue);color:#fff}
-  .praise-bubble{position:fixed;top:18%;left:50%;transform:translateX(-50%) scale(.7);background:linear-gradient(135deg,#ffbe0b,#ff6b6b);color:#fff;padding:12px 24px;border-radius:999px;border:3px solid var(--ink);box-shadow:0 6px 0 var(--ink);font-size:21px;font-weight:950;opacity:0;pointer-events:none;z-index:150;transition:.25s;white-space:nowrap}
+  .praise-bubble{position:fixed;top:18%;left:50%;transform:translateX(-50%) scale(.7);background:linear-gradient(135deg,#ffbe0b,#ff6b6b);color:#fff;padding:12px 24px;border-radius:999px;border:3px solid var(--ink);box-shadow:0 6px 0 var(--ink);font-size:22px;font-weight:950;opacity:0;pointer-events:none;z-index:150;transition:.25s;white-space:nowrap}
   .praise-bubble.show{opacity:1;transform:translateX(-50%) scale(1)}
   .modal,.import-modal{position:fixed;inset:0;background:rgba(15,23,42,.68);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:15px;z-index:100}
   .modal.show,.import-modal.show{display:flex}
-  .modal-box,.import-box{width:100%;max-width:460px;background:#fff;border:3px solid var(--ink);box-shadow:0 12px 0 var(--ink);border-radius:22px;padding:20px;text-align:center;display:flex;flex-direction:column;gap:11px;max-height:90vh;overflow-y:auto}
+  .modal-box,.import-box{width:100%;max-width:440px;background:#fff;border:3px solid var(--ink);box-shadow:0 12px 0 var(--ink);border-radius:22px;padding:20px;text-align:center;display:flex;flex-direction:column;gap:11px;max-height:90vh;overflow-y:auto}
   .grade-badge{width:68px;height:68px;margin:0 auto;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);box-shadow:0 4px 0 var(--ink);display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:950}
   .score-pill{background:var(--yellow);border:2px solid var(--ink);border-radius:14px;padding:10px;font-size:18px;font-weight:950}
-  .review-list{text-align:left;font-size:13px;max-height:160px;overflow-y:auto;background:#f8fafc;border-radius:12px;padding:10px;line-height:1.6;border:1.5px solid #cbd5e1}
+  .review-list{text-align:left;font-size:13px;max-height:150px;overflow-y:auto;background:#f8fafc;border-radius:12px;padding:10px;line-height:1.6;border:1.5px solid #cbd5e1}
   .import-input{width:100%;border:2px solid var(--ink);border-radius:12px;padding:10px;font-size:14px;font-weight:700}
   .import-row{display:flex;gap:8px}
   .import-btn{flex:1;border:2px solid var(--ink);border-radius:12px;padding:10px;font-size:14px;font-weight:900;cursor:pointer;box-shadow:0 3px 0 var(--ink);background:#fff}
-  .import-btn.primary{background:var(--yellow)}.import-btn.green{background:#86efac}.import-btn.danger{background:#fecaca;color:#991b1b}
+  .import-btn.primary{background:var(--yellow)}.import-btn.green{background:#86efac}
+  .import-btn.danger{background:#fecaca;color:#991b1b}
+  .mini-danger-btn{border:1.5px solid #ef4444;background:#fff;color:#dc2626;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap}
+  .mini-danger-btn:hover{background:#fee2e2}
   .import-hint{font-size:12px;color:var(--muted);font-weight:700;line-height:1.55;text-align:left}
   .format-box{text-align:left;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:10px;font-size:12px;line-height:1.55;white-space:pre-wrap;max-height:190px;overflow:auto}
   .video-wrap{width:100%;aspect-ratio:16/9;background:#0f172a;border:2.5px solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:0 4px 0 var(--ink);position:relative}
   .video-wrap video,.video-wrap iframe{width:100%;height:100%;object-fit:contain;background:#000;display:block;border:none}
   .video-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#94a3b8;font-size:13px;font-weight:800;gap:6px;text-align:center;padding:12px;pointer-events:none}
+  .song-box{background:#f0fdf4;border:2px dashed var(--green);border-radius:14px;padding:10px;max-height:210px;overflow-y:auto}
   .song-line{padding:8px 10px;border-radius:10px;margin-bottom:5px;cursor:pointer;border:1.5px solid #d1fae5;background:#fff;font-size:14px;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:8px}
-  .song-line:hover{background:#dcfce7}
+  .song-line:hover{background:#dcfce7}.song-line.playing{background:#fef08a;border-color:var(--ink)}
   .song-line small{font-size:11px;color:var(--muted);font-weight:700;white-space:nowrap}
   .video-remote-box{background:#eff6ff;border:2px dashed #60a5fa;border-radius:14px;padding:10px;margin-top:10px}
   .video-remote-row{display:flex;gap:8px;flex-wrap:wrap}
+  .video-remote-row .fill-input{flex:1;min-width:220px;font-size:14px;padding:10px;text-align:left}
   .video-remote-status{font-size:12px;font-weight:800;color:#1d4ed8;margin:8px 2px 0;line-height:1.5;word-break:break-all}
   .video-cat-row{display:flex;gap:7px;overflow-x:auto;padding:8px 2px 2px}
   .video-cat-chip{flex:0 0 auto;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:6px 11px;font-size:12px;font-weight:900;cursor:pointer}
   .video-cat-chip.active{background:#fde68a}
   .video-list{max-height:300px;overflow-y:auto;margin-top:9px;display:grid;gap:8px}
   .video-card{display:flex;gap:10px;align-items:center;border:2px solid #dbeafe;background:#fff;border-radius:13px;padding:8px;cursor:pointer;text-align:left;width:100%}
+  .video-card:hover{background:#f0f9ff;border-color:#60a5fa}
+  .video-card.playing{background:#fef9c3;border-color:var(--ink)}
+  .video-thumb{width:82px;height:52px;flex:0 0 82px;border-radius:9px;object-fit:cover;background:#dbeafe;display:flex;align-items:center;justify-content:center;font-size:22px}
   .video-card-text{min-width:0;flex:1}
   .video-card-title{font-size:13px;font-weight:950;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .video-card-meta{font-size:11px;color:var(--muted);font-weight:800;margin-top:4px}
   .video-episode-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:7px}
-  .video-episode{border:1.5px solid #bfdbfe;background:#fff;border-radius:10px;padding:8px;font-size:12px;font-weight:800;cursor:pointer;line-height:1.35;text-align:left}
-  .video-episode.playing{background:#fef08a;border-color:var(--ink)}
+  .video-episode{border:1.5px solid #bfdbfe;background:#fff;border-radius:10px;padding:8px;font-size:12px;font-weight:850;cursor:pointer;line-height:1.35;text-align:left}
+  .video-episode:hover{background:#eff6ff}.video-episode.playing{background:#fef08a;border-color:var(--ink)}
   .video-episode b{display:block;color:#2563eb;margin-bottom:3px}
   .video-nav-row{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
   .video-nav-row .lib-btn{flex:0 0 auto;min-width:96px}
-  .kp-list{display:flex;flex-direction:column;gap:9px}
-  .kp-card{border:2px solid var(--ink);border-radius:14px;background:#fff;box-shadow:0 3px 0 var(--ink);overflow:hidden}
-  .kp-head{padding:11px 13px;font-weight:950;font-size:15px;cursor:pointer;background:#f8fafc;display:flex;justify-content:space-between;align-items:center;gap:8px}
-  .kp-head .tag{font-size:11px;background:var(--yellow);border:1px solid var(--ink);border-radius:999px;padding:2px 8px;white-space:nowrap}
-  .kp-body{padding:10px 13px 13px;font-size:14px;line-height:1.75;color:#334155;display:none;border-top:1.5px dashed #cbd5e1;white-space:pre-wrap}
-  .kp-body.show{display:block}
-  .memory-item{border:2px solid var(--ink);border-radius:14px;padding:11px 13px;background:#f0fdf4;font-size:14px;line-height:1.7;font-weight:700;position:relative;cursor:pointer}
-  .memory-item .mask{position:absolute;inset:0;border-radius:12px;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;font-weight:950;color:var(--purple);font-size:14px;cursor:pointer;padding:8px;text-align:center}
-  .memory-item .mask.hide{display:none}
-  .memory-item small{display:block;font-size:12px;color:var(--muted);font-weight:800;margin-bottom:4px}
-  .material-box{background:#faf5ff;border:2px dashed var(--purple);border-radius:14px;padding:12px;font-size:15px;line-height:1.75;white-space:pre-wrap;font-weight:700;color:#334155}
-  .answer-box{background:#ecfeff;border:2px dashed var(--blue);border-radius:14px;padding:12px;font-size:14px;line-height:1.75;white-space:pre-wrap;font-weight:700;color:#0f172a;display:none}
-  .answer-box.show{display:block}
-  .empty-tip{text-align:center;color:var(--muted);font-weight:800;font-size:14px;padding:20px 10px;line-height:1.7}
-  @media(max-width:480px){.prompt-box{font-size:18px}.play-title{font-size:15px}}
+  .material-box{border:2.5px dashed var(--purple);border-radius:18px;background:#faf5ff;padding:14px;font-size:15px;font-weight:800;line-height:1.7;color:#1e293b}
+  .answer-card{background:#fffbeb;border-left:5px solid var(--yellow);padding:12px;border-radius:12px;font-size:14px;line-height:1.7;display:none}
+  .answer-card.show{display:block}
+  .demo-controls{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}
+  .demo-btn{flex:1;min-width:120px;border:2px solid var(--ink);border-radius:12px;padding:9px 8px;font-size:13px;font-weight:950;cursor:pointer;box-shadow:0 3px 0 var(--ink);background:#fff}
+  .demo-btn.primary{background:#fde68a}
+  .wrong-card{background:#fff;border:2.5px solid var(--ink);border-radius:16px;padding:12px;box-shadow:0 4px 0 var(--ink);display:flex;flex-direction:column;gap:8px}
+  .wrong-card .w-prompt{font-size:16px;font-weight:950;line-height:1.5}
+  .wrong-card .w-meta{font-size:12px;color:var(--muted);font-weight:800}
+  .wrong-card .w-ans{font-size:13px;font-weight:800;color:#334155}
+  .wrong-card .w-ans b{color:#16a34a}
+  .wrong-card .w-ans b.bad{color:#dc2626}
+  .wrong-card .w-actions{display:flex;gap:7px;flex-wrap:wrap}
+  .wrong-card.mastered{opacity:.62;border-color:#16a34a}
+  .wrong-empty{background:#fff;border:2.5px dashed var(--muted);border-radius:16px;padding:20px;text-align:center;color:var(--muted);font-weight:800}
+  @media(max-width:480px){
+    .main-tab{font-size:12px;padding:10px 3px}
+    .prompt-box{font-size:21px}
+    .demo-btn{min-width:90px;font-size:12px}
+    .scroll-nav-btn{font-size:12px;padding:7px 12px}
+  }
 </style>
 </head>
 <body>
 <div class="app">
+  <!-- 第一行：2个主板块 -->
   <div class="main-tabs">
-    <button class="main-tab active" id="tabPlay">📖 小四门学习乐园</button>
-    <button class="main-tab" id="tabQuiz">📝 单元检测 / 期末复习</button>
+    <button class="main-tab active" id="tabPlay">📚 小四门学习乐园</button>
+    <button class="main-tab" id="tabQuiz">📝 单元检测/期末复习</button>
   </div>
 
+  <!-- 第二行：可左右滑动导航栏（视频课堂 + 错题库） -->
+  <div class="scroll-nav-row" id="scrollNavRow">
+    <button class="scroll-nav-btn video" id="tabVideo">🎬 视频课堂</button>
+    <button class="scroll-nav-btn wrong" id="tabWrong">📕 错题库</button>
+  </div>
+
+  <!-- 小四门学习乐园 -->
   <div class="play-zone active" id="playZone">
     <div class="top-bar">
       <div class="stat-card stat-progress"><div class="stat-val" id="starVal">⭐ 0</div><div class="stat-lbl">学习星星</div></div>
@@ -142,92 +188,83 @@
       <div class="stat-card stat-combo"><div class="stat-val" id="voiceStatus">🔊 开</div><div class="stat-lbl">语音朗读</div></div>
     </div>
 
-    <div class="sub-tabs">
-      <button class="sub-tab active" data-play="kp">📚 知识点</button>
-      <button class="sub-tab" data-play="memory">🧠 必背/常考点</button>
+    <div class="sub-tabs" id="playSubTabs">
+      <button class="sub-tab active" data-play="knowledge">📚 知识点</button>
+      <button class="sub-tab" data-play="must">🧠 必背/常考点</button>
       <button class="sub-tab" data-play="short">✍️ 简答题</button>
-      <button class="sub-tab" data-play="material">📄 材料题</button>
-      <button class="sub-tab" data-play="video">🎬 视频课堂</button>
+      <button class="sub-tab" data-play="material">📄 材料题练习</button>
     </div>
 
-    <div class="play-card" id="play-kp">
-      <div class="play-title"><span>📚 知识点速查</span><button class="lib-btn primary" style="flex:none;padding:7px 12px" id="speakKpBtn">🔊 读选中</button></div>
-      <div class="play-hint">按科目筛选，点击条目展开要点；支持从 JSON 题库的 knowledge 字段导入。</div>
-      <div class="mode-row" id="kpSubjectRow"></div>
-      <div class="kp-list" id="kpList"></div>
+    <div class="play-card" id="play-knowledge">
+      <div class="play-title"><span>📚 知识点</span><button class="lib-btn blue" style="flex:none;padding:7px 12px" id="newKnowledgeBtn">🔄 换一题</button></div>
+      <div class="play-hint">点击可听知识点朗读，支持从 JSON 题库导入。</div>
+      <div class="mode-row" id="knowledgeFilterRow">
+        <button class="mode-chip active" data-cat="全部">全部</button>
+        <button class="mode-chip" data-cat="历史">历史</button>
+        <button class="mode-chip" data-cat="地理">地理</button>
+        <button class="mode-chip" data-cat="生物">生物</button>
+        <button class="mode-chip" data-cat="道法">道法</button>
+      </div>
+      <div class="material-box" id="knowledgeBox">加载中...</div>
+      <div class="demo-controls">
+        <button class="demo-btn primary" id="speakKnowledgeBtn">🔊 读知识点</button>
+      </div>
     </div>
 
-    <div class="play-card" id="play-memory" style="display:none">
-      <div class="play-title"><span>🧠 必背 / 常考点自测</span><button class="lib-btn blue" style="flex:none;padding:7px 12px" id="resetMemoryBtn">↺ 全部显示</button></div>
-      <div class="play-hint">点击遮罩显示答案，支持从 JSON 题库的 memory 字段导入。</div>
-      <div class="mode-row" id="memorySubjectRow"></div>
-      <div class="kp-list" id="memoryList"></div>
+    <div class="play-card" id="play-must" style="display:none">
+      <div class="play-title"><span>🧠 必背/常考点</span><button class="lib-btn blue" style="flex:none;padding:7px 12px" id="newMustBtn">🔄 换一题</button></div>
+      <div class="play-hint">常考必背知识点，支持朗读与切换分类。</div>
+      <div class="mode-row" id="mustFilterRow">
+        <button class="mode-chip active" data-cat="全部">全部</button>
+        <button class="mode-chip" data-cat="历史">历史</button>
+        <button class="mode-chip" data-cat="地理">地理</button>
+        <button class="mode-chip" data-cat="生物">生物</button>
+        <button class="mode-chip" data-cat="道法">道法</button>
+      </div>
+      <div class="material-box" id="mustBox">加载中...</div>
+      <div class="demo-controls">
+        <button class="demo-btn primary" id="speakMustBtn">🔊 读考点</button>
+      </div>
     </div>
 
     <div class="play-card" id="play-short" style="display:none">
-      <div class="play-title"><span>✍️ 简答题练习</span><button class="lib-btn blue" style="flex:none;padding:7px 12px" id="newShortBtn">🔄 换一题</button></div>
-      <div class="play-hint">先口头作答，再点“看参考答案”。支持从 JSON 题库的 short 字段导入。</div>
-      <div class="mode-row" id="shortSubjectRow"></div>
-      <div class="material-box" id="shortQ"></div>
-      <div class="answer-box" id="shortA"></div>
-      <div class="import-row">
-        <button class="check-btn" id="showShortBtn" style="margin-top:0">👀 看参考答案</button>
-        <button class="lib-btn blue" id="speakShortBtn" style="padding:10px;flex:0 0 90px">🔊 读题</button>
+      <div class="play-title"><span>✍️ 简答题</span><button class="lib-btn blue" style="flex:none;padding:7px 12px" id="newShortBtn">🔄 换一题</button></div>
+      <div class="play-hint">先思考，再展开参考答案。</div>
+      <div class="mode-row" id="shortFilterRow">
+        <button class="mode-chip active" data-cat="全部">全部</button>
+        <button class="mode-chip" data-cat="历史">历史</button>
+        <button class="mode-chip" data-cat="地理">地理</button>
+        <button class="mode-chip" data-cat="生物">生物</button>
+        <button class="mode-chip" data-cat="道法">道法</button>
+      </div>
+      <div class="material-box" id="shortQuestionBox">加载中...</div>
+      <div class="answer-card" id="shortAnswerBox"></div>
+      <div class="demo-controls">
+        <button class="demo-btn primary" id="showShortAnswerBtn">👀 看参考答案</button>
+        <button class="demo-btn" id="speakShortBtn">🔊 读题</button>
       </div>
     </div>
 
     <div class="play-card" id="play-material" style="display:none">
       <div class="play-title"><span>📄 材料题练习</span><button class="lib-btn blue" style="flex:none;padding:7px 12px" id="newMaterialBtn">🔄 换一题</button></div>
       <div class="play-hint">阅读材料后思考问题，再展开参考答案。支持从 JSON 题库的 material 字段导入。</div>
-      <div class="mode-row" id="materialSubjectRow"></div>
-      <div class="material-box" id="materialQ"></div>
-      <div class="answer-box" id="materialA"></div>
-      <div class="import-row">
-        <button class="check-btn" id="showMaterialBtn" style="margin-top:0">👀 看参考答案</button>
-        <button class="lib-btn blue" id="speakMaterialBtn" style="padding:10px;flex:0 0 90px">🔊 读材料</button>
+      <div class="mode-row" id="materialFilterRow">
+        <button class="mode-chip active" data-cat="全部">全部</button>
+        <button class="mode-chip" data-cat="历史">历史</button>
+        <button class="mode-chip" data-cat="地理">地理</button>
+        <button class="mode-chip" data-cat="生物">生物</button>
+        <button class="mode-chip" data-cat="道法">道法</button>
       </div>
-    </div>
-
-    <div class="play-card" id="play-video" style="display:none">
-      <div class="play-title"><span>🎬 小四门视频课堂</span><button class="lib-btn blue" style="flex:none;padding:7px 12px" id="videoClearBtn">🧹 清空</button></div>
-      <div class="play-hint">支持 B 站 BV 号/链接、MP4、WebM、M3U8 直链、本地视频；远程 JSON 清单导入方式与数学工具完全一致。</div>
-      <div class="video-wrap" id="videoWrap"><div class="video-placeholder" id="videoPlaceholder">还没有选择视频<br>粘贴链接或选择本地文件</div></div>
-      <div class="input-area">
-        <input class="fill-input" id="videoUrlInput" placeholder="粘贴 B 站链接、BV 号或视频直链">
-        <div class="import-row">
-          <button class="import-btn primary" id="playUrlVideoBtn">▶️ 播放链接</button>
-          <button class="import-btn green" id="pickVideoBtn">📁 本地视频</button>
-          <input type="file" id="videoFileInput" accept="video/*,.m3u8,.mp4,.webm,.mov" style="display:none">
-        </div>
-      </div>
-      <div class="video-remote-box">
-        <div class="play-title" style="font-size:14px;margin-bottom:7px"><span>📚 远程视频清单（JSON）</span></div>
-        <div class="video-remote-row">
-          <input class="fill-input" id="videoJsonUrlInput" placeholder="粘贴远程 JSON 地址">
-          <button class="import-btn primary" id="loadVideoJsonBtn">🔗 载入清单</button>
-          <button class="import-btn green" id="pickVideoJsonBtn">📂 本地 JSON</button>
-          <button class="import-btn danger" id="clearVideoCatalogBtn">🧹 清空导入</button>
-          <input type="file" id="videoJsonFileInput" accept=".json,application/json" style="display:none">
-        </div>
-        <div class="video-remote-status" id="videoJsonStatus">可载入与数学工具相同格式的 JSON 清单。</div>
-        <div class="video-cat-row" id="videoCategoryRow" style="display:none"></div>
-        <div class="video-list" id="videoCatalogList" style="display:none"></div>
-        <div class="video-nav-row" id="videoNavRow" style="display:none">
-          <button class="lib-btn blue" id="videoPrevBtn">⏮ 上一个</button>
-          <button class="lib-btn primary" id="videoNextBtn">下一个 ⏭</button>
-          <button class="lib-btn purple" id="videoBackCatalogBtn">📋 返回列表</button>
-        </div>
-      </div>
-      <div class="song-box" id="videoHistoryBox" style="display:none">
-        <div class="play-title" style="font-size:14px;margin-bottom:7px;display:flex;align-items:center;justify-content:space-between;gap:8px">
-          <span>最近播放</span>
-          <button class="lib-btn danger" style="flex:none;padding:4px 10px;font-size:12px" id="clearVideoHistoryBtn">清空历史</button>
-        </div>
-        <div id="videoHistoryList"></div>
+      <div class="material-box" id="materialBox">加载中...</div>
+      <div class="answer-card" id="materialAnswerBox"></div>
+      <div class="demo-controls">
+        <button class="demo-btn primary" id="showMaterialAnswerBtn">👀 看参考答案</button>
+        <button class="demo-btn" id="speakMaterialBtn">🔊 读材料</button>
       </div>
     </div>
   </div>
 
+  <!-- 单元检测/期末复习 -->
   <div class="quiz-zone" id="quizZone">
     <div class="lib-bar">
       <button class="lib-btn primary" id="openImportBtn">📂 导入题库</button>
@@ -252,6 +289,7 @@
             <button class="audio-mini-btn" id="playAudioBtn">🔊 读题</button>
           </div>
           <div class="prompt-box" id="promptBox"></div>
+          <div id="visualBox"></div>
           <div id="answerArea"></div>
           <button class="check-btn" id="checkBtn" disabled>🔍 检查答案</button>
         </div>
@@ -272,6 +310,68 @@
       </div>
     </div>
   </div>
+
+  <!-- 视频课堂 -->
+  <div class="video-zone" id="videoZone">
+    <div class="lib-bar">
+      <button class="lib-btn primary" id="videoRemoteBtn">📂 远程清单</button>
+      <button class="lib-btn blue" id="videoLocalBtn">📁 本地导入</button>
+      <button class="lib-btn green" id="videoDefaultBtn">↺ 默认清单</button>
+      <button class="lib-btn purple" id="videoClearCatalogBtn">🧹 清空清单</button>
+      <div class="lib-name" id="videoLibName">小四门视频课堂</div>
+    </div>
+    <div class="play-card">
+      <div class="play-title"><span>🎬 小四门视频课堂</span><button class="lib-btn blue" style="flex:none;padding:7px 12px" id="videoClearBtn">🧹 清空播放器</button></div>
+      <div class="play-hint">支持 B 站 BV/链接、MP4、WebM、M3U8 等视频直链，也支持导入小四门.json 课程清单。</div>
+      <div class="video-wrap" id="videoWrap"><div class="video-placeholder" id="videoPlaceholder">还没有选择视频<br>点击下方按钮导入清单</div></div>
+      <div class="input-area">
+        <input class="fill-input" id="videoUrlInput" placeholder="粘贴 B 站链接、BV 号或视频直链">
+        <div class="import-row">
+          <button class="import-btn primary" id="playUrlVideoBtn">▶️ 播放链接</button>
+          <button class="import-btn green" id="pickVideoBtn">📁 本地视频</button>
+          <input type="file" id="videoFileInput" accept="video/*,.m3u8,.mp4,.webm,.mov" style="display:none">
+        </div>
+      </div>
+      <div class="video-remote-box">
+        <div class="play-title" style="font-size:14px;margin-bottom:7px"><span>📚 远程课程清单（小四门.json）</span></div>
+        <div class="video-remote-row">
+          <input class="fill-input" id="videoJsonUrlInput" placeholder="粘贴远程清单地址（.json）">
+          <button class="import-btn primary" id="loadVideoJsonBtn">🔗 载入清单</button>
+          <button class="import-btn green" id="pickVideoJsonBtn">📂 本地清单</button>
+          <button class="import-btn" id="resetVideoJsonBtn">↺ 恢复默认</button>
+          <button class="import-btn danger" id="clearVideoCatalogBtn2">🧹 清空导入内容</button>
+          <input type="file" id="videoJsonFileInput" accept=".json,application/json" style="display:none">
+        </div>
+        <div class="video-remote-status" id="videoJsonStatus">正在准备默认远程清单…</div>
+        <div class="video-cat-row" id="videoCategoryRow" style="display:none"></div>
+        <div class="video-list" id="videoCatalogList" style="display:none"></div>
+        <div class="video-nav-row" id="videoNavRow" style="display:none">
+          <button class="lib-btn blue" id="videoPrevBtn">⏮ 上一集</button>
+          <button class="lib-btn primary" id="videoNextBtn">下一集 ⏭</button>
+          <button class="lib-btn purple" id="videoBackCatalogBtn">📋 返回列表</button>
+        </div>
+      </div>
+      <div class="song-box" id="videoHistoryBox" style="display:none">
+        <div class="play-title" style="font-size:14px;margin-bottom:7px;display:flex;align-items:center;justify-content:space-between;gap:8px">
+          <span>最近播放</span>
+          <button class="mini-danger-btn" id="clearVideoHistoryBtn">清空历史</button>
+        </div>
+        <div id="videoHistoryList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 错题库 -->
+  <div class="wrong-zone" id="wrongZone">
+    <div class="lib-bar">
+      <button class="lib-btn primary" id="wrongReviewBtn">🔁 重做错题</button>
+      <button class="lib-btn blue" id="wrongClearBtn">🧹 清空错题</button>
+      <button class="lib-btn green" id="wrongExportBtn">📤 导出</button>
+      <div class="lib-name" id="wrongCountLabel">错题库：共 0 题</div>
+    </div>
+    <div class="filter-bar" id="wrongFilterBar"></div>
+    <div id="wrongList" style="display:flex;flex-direction:column;gap:9px"></div>
+  </div>
 </div>
 
 <div class="praise-bubble" id="praiseBubble">非常棒！</div>
@@ -291,7 +391,7 @@
 <div class="import-modal" id="importModal">
   <div class="import-box">
     <div style="font-size:18px;font-weight:950;color:var(--purple);text-align:center">📂 导入小四门题库</div>
-    <div class="import-hint">支持 JSON：对象可包含 <b>title、knowledge、memory、short、material、questions</b> 任意组合；<b>questions</b> 支持 choice / input / multi。也可以直接是题目数组。</div>
+    <div class="import-hint">支持 JSON。可导入 questions、knowledge、must、short、material 字段。</div>
     <div class="import-row">
       <button class="import-btn primary" id="pickLocalBtn">📱 选择本地文件</button>
       <input type="file" id="fileInput" accept=".json,application/json,.txt" style="display:none">
@@ -307,46 +407,28 @@
 </div>
 
 <script>
-const byId = id => document.getElementById(id);
-const $ = byId;
-const praiseList = ["非常棒！","太厉害了！","答对啦！","真聪明！","完美！","继续加油！"];
-let voiceEnabled = true, stars = 0, playScore = 0;
-let currentLib, allQuestions = [], quizData = [], currentCategory = "ALL";
-let idx = 0, score = 0, combo = 0, wrongLog = [], userAnswer = null, answeredCurrent = false;
-
-/* 四个板块的可导入数据 */
-let KNOWLEDGE_DB = [];
-let MEMORY_DB = [];
-let SHORT_DB = [];
-let MATERIAL_DB = [];
-
-let kpSubject = "全部", kpSelected = null;
-let memorySubject = "全部";
-let shortSubject = "全部", currentShort = null;
-let materialSubject = "全部", currentMaterial = null;
-
-function randInt(min,max){ return Math.floor(Math.random()*(max-min+1))+min; }
-function shuffle(arr){
-  const a=arr.slice();
-  for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
-  return a;
-}
-function escapeHtml(value){
-  return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
-}
+/* ================= 基础 ================= */
+const byId=id=>document.getElementById(id);
+function randInt(min,max){return Math.floor(Math.random()*(max-min+1))+min;}
+function shuffle(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+let voiceEnabled=true,stars=0,playScore=0;
+let currentLib,allQuestions=[],quizData=[],currentCategory="ALL";
+let idx=0,score=0,combo=0,userAnswer=null,answeredCurrent=false,wrongLog=[];
 
 /* ================= 语音 ================= */
-let audioToken=0, ttsTimer=null, voiceReady=false, speechAudio=null;
+let audioToken=0,ttsTimer=null,speechAudio=null;
 function stopSpeak(){
   audioToken++;
   if(ttsTimer){clearTimeout(ttsTimer);ttsTimer=null;}
-  if(speechAudio){try{speechAudio.pause();speechAudio.currentTime=0;}catch{}speechAudio=null;}
+  if(speechAudio){try{speechAudio.pause();speechAudio.currentTime=0;}catch{} speechAudio=null;}
   if("speechSynthesis" in window){try{speechSynthesis.cancel();}catch{}}
 }
 function getChineseVoice(){
   if(!("speechSynthesis" in window))return null;
   const voices=speechSynthesis.getVoices()||[];
-  return voices.find(v=>/zh[-_]CN/i.test(v.lang)) || voices.find(v=>/^zh/i.test(v.lang)) || null;
+  return voices.find(v=>/zh[-_]CN/i.test(v.lang)) ||
+         voices.find(v=>/^zh/i.test(v.lang)) ||
+         voices.find(v=>/chinese|mandarin|中文|普通话/i.test(v.name+v.lang)) || null;
 }
 function speakWithTTS(text,onDone){
   if(!("speechSynthesis" in window)){if(onDone)onDone(false);return;}
@@ -361,8 +443,13 @@ function speakWithTTS(text,onDone){
     u.onend=()=>done(true);
     u.onerror=()=>done(false);
     speechSynthesis.speak(u);
-    ttsTimer=setTimeout(()=>{if(!finished){try{speechSynthesis.cancel();}catch{}done(false);}},Math.max(8000,String(text).length*360+3500));
-  }catch(err){if(onDone)onDone(false);}
+    ttsTimer=setTimeout(()=>{
+      if(!finished){
+        try{speechSynthesis.cancel();}catch{}
+        done(false);
+      }
+    },Math.max(8000,String(text).length*360+3500));
+  }catch{ if(onDone)onDone(false); }
 }
 function speakOnline(text,token,onDone){
   const q=encodeURIComponent(text);
@@ -375,24 +462,28 @@ function speakOnline(text,token,onDone){
     if(token!==audioToken)return;
     if(index>=urls.length){speakWithTTS(text,onDone);return;}
     const audio=new Audio(urls[index++]);
-    speechAudio=audio;audio.preload="auto";
+    speechAudio=audio;
+    audio.preload="auto";
     let settled=false;
-    const fail=()=>{if(settled||token!==audioToken)return;settled=true;try{audio.pause();}catch{}tryNext();};
-    audio.onended=()=>{if(token!==audioToken)return;settled=true;speechAudio=null;onDone(true);};
+    const fail=()=>{
+      if(settled||token!==audioToken)return;
+      settled=true;
+      try{audio.pause();}catch{}
+      tryNext();
+    };
+    audio.onended=()=>{
+      if(token!==audioToken)return;
+      settled=true;speechAudio=null;onDone(true);
+    };
     audio.onerror=fail;
-    const p=audio.play();if(p&&p.catch)p.catch(fail);
+    const playPromise=audio.play();
+    if(playPromise&&playPromise.catch)playPromise.catch(fail);
   };
   tryNext();
 }
 function cleanSpeechText(text){
-  return String(text||"")
+  return String(text??"")
     .replace(/<[^>]*>/g,"")
-    .replace(/[＝=]/g,"等于")
-    .replace(/[＋+]/g,"加")
-    .replace(/[－−-]/g,"减")
-    .replace(/[×xX]/g,"乘")
-    .replace(/[÷/]/g,"除以")
-    .replace(/°/g,"度")
     .replace(/\s+/g," ")
     .trim();
 }
@@ -402,23 +493,23 @@ function splitSpeech(text){
   return parts.length?parts:[clean];
 }
 function speak(text){
-  if(!voiceEnabled||!text)return Promise.resolve(false);
+  if(!voiceEnabled||!text)return;
+  if(navigator.userActivation && !navigator.userActivation.hasBeenActive)return;
   stopSpeak();
   const token=audioToken;
   const parts=splitSpeech(text);
   let i=0;
   const nextPart=()=>{
-    if(token!==audioToken)return Promise.resolve(false);
-    if(i>=parts.length)return Promise.resolve(true);
+    if(token!==audioToken)return;
+    if(i>=parts.length)return;
     const part=parts[i++];
-    return new Promise(resolve=>{
-      speakOnline(part,token,ok=>{
-        if(token!==audioToken){resolve(false);return;}
-        setTimeout(()=>resolve(nextPart()),ok?220:0);
-      });
+    speakOnline(part,token,ok=>{
+      if(token!==audioToken)return;
+      if(ok)setTimeout(nextPart,260);
+      else nextPart();
     });
   };
-  return nextPart();
+  nextPart();
 }
 function sfx(freq=660,type="sine",dur=.09){
   try{
@@ -430,177 +521,421 @@ function sfx(freq=660,type="sine",dur=.09){
     osc.connect(gain);gain.connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+dur);
   }catch{}
 }
-function praise(ok,ev){
-  const event=ev||window.event;
-  if(ok){
-    const msg=praiseList[randInt(0,praiseList.length-1)];
-    byId("praiseBubble").textContent=msg;byId("praiseBubble").classList.add("show");
-    setTimeout(()=>byId("praiseBubble").classList.remove("show"),1100);
-    speak(msg);sfx(880,"sine",.12);
-  }else{
-    byId("praiseBubble").textContent="没关系，再想一想";byId("praiseBubble").classList.add("show");
-    setTimeout(()=>byId("praiseBubble").classList.remove("show"),1100);
-    speak("没关系，再想一想");sfx(200,"sawtooth",.14);
-  }
+function praise(ok){
+  const bubble=byId("praiseBubble");
+  bubble.textContent=ok?"非常棒！":"没关系，再想一想";
+  bubble.classList.add("show");
+  setTimeout(()=>bubble.classList.remove("show"),1000);
+  speak(bubble.textContent);
+  sfx(ok?880:220,ok?"sine":"sawtooth",.12);
 }
 function addStar(n=1){stars+=n;byId("starVal").textContent=`⭐ ${stars}`;}
 function addPlayScore(n=10){playScore+=n;byId("playScoreVal").textContent=`${playScore} 分`;}
 
-/* ================= 主区域切换 ================= */
-byId("tabPlay").onclick=()=>{
-  byId("tabPlay").classList.add("active");byId("tabQuiz").classList.remove("active");
-  byId("playZone").classList.add("active");byId("quizZone").classList.remove("active");
+/* ================= 错题库 ================= */
+const WRONG_KEY="fourWrongBookV2";
+let wrongItems=[],wrongFilter="ALL";
+function loadWrongBook(){try{const raw=JSON.parse(localStorage.getItem(WRONG_KEY)||"null");wrongItems=(raw&&Array.isArray(raw.items))?raw.items:[];}catch{wrongItems=[];}}
+function saveWrongBook(){try{localStorage.setItem(WRONG_KEY,JSON.stringify({version:1,items:wrongItems}));}catch{}}
+function wrongId(obj){const key=[obj.source||"quiz",obj.prompt,obj.correctAnswer].join("|");let h=0;for(let i=0;i<key.length;i++)h=(h*31+key.charCodeAt(i))>>>0;return "w_"+h.toString(36);}
+function addWrongItem(obj){
+  if(!obj||!obj.prompt)return;
+  const id=wrongId(obj),now=Date.now();
+  const exist=wrongItems.find(x=>x.id===id);
+  if(exist){exist.wrongCount=(exist.wrongCount||1)+1;exist.lastWrongAt=now;exist.userAnswer=obj.userAnswer??exist.userAnswer;exist.mastered=false;}
+  else{wrongItems.unshift({id,source:obj.source||"quiz",category:obj.category||"综合",prompt:String(obj.prompt),correctAnswer:String(obj.correctAnswer??""),userAnswer:String(obj.userAnswer??""),explanation:obj.explanation||"",options:Array.isArray(obj.options)?obj.options.slice():null,type:obj.type||"input",wrongCount:1,lastWrongAt:now,mastered:false});}
+  saveWrongBook();renderWrongBook();
+}
+function removeWrongItem(id){wrongItems=wrongItems.filter(x=>x.id!==id);saveWrongBook();renderWrongBook();}
+function markMastered(id){const it=wrongItems.find(x=>x.id===id);if(it){it.mastered=true;saveWrongBook();renderWrongBook();}}
+function clearWrongBook(){if(!wrongItems.length)return;if(!confirm("确定清空全部错题吗？"))return;wrongItems=[];saveWrongBook();renderWrongBook();}
+function renderWrongFilters(){
+  const bar=byId("wrongFilterBar");bar.innerHTML="";
+  [["ALL","全部"],["quiz","题库闯关"],["play","乐园练习"]].forEach(([val,label])=>{
+    const b=document.createElement("button");b.className="f-btn"+(wrongFilter===val?" active":"");b.textContent=label;
+    b.onclick=()=>{wrongFilter=val;renderWrongBook();};bar.appendChild(b);
+  });
+}
+function renderWrongBook(){
+  renderWrongFilters();
+  const list=byId("wrongList");
+  const arr=wrongItems.filter(x=>wrongFilter==="ALL"||x.source===wrongFilter);
+  byId("wrongCountLabel").textContent=`错题库：共 ${wrongItems.length} 题 · 待掌握 ${wrongItems.filter(x=>!x.mastered).length} 题`;
+  if(!arr.length){list.innerHTML=`<div class="wrong-empty">🎉 当前筛选下没有错题</div>`;return;}
+  list.innerHTML="";
+  arr.forEach(item=>{
+    const card=document.createElement("div");card.className="wrong-card"+(item.mastered?" mastered":"");
+    card.innerHTML=`
+      <div class="w-meta">${item.category} · ${item.source==="quiz"?"题库闯关":"乐园练习"} · 答错 ${item.wrongCount} 次</div>
+      <div class="w-prompt">${item.prompt.replace(/\n/g,"<br>")}</div>
+      <div class="w-ans">你的答案：<b class="bad">${item.userAnswer||"未填写"}</b>　正确答案：<b>${item.correctAnswer}</b></div>
+      ${item.explanation?`<div class="explain-box">💡 ${item.explanation}</div>`:""}
+      <div class="w-actions">
+        <button class="mini-danger-btn" data-act="redo">🔁 重做</button>
+        <button class="mini-danger-btn" data-act="master">✔️ 标记掌握</button>
+        <button class="mini-danger-btn" data-act="remove">🗑 移除</button>
+      </div>`;
+    card.querySelector('[data-act="redo"]').onclick=()=>redoWrongItem(item);
+    card.querySelector('[data-act="master"]').onclick=()=>markMastered(item.id);
+    card.querySelector('[data-act="remove"]').onclick=()=>removeWrongItem(item.id);
+    list.appendChild(card);
+  });
+}
+function redoWrongItem(item){
+  const q={type:item.options?"choice":"input",category:item.category,source:"错题重做",prompt:item.prompt,explanation:item.explanation||"再认真看一遍。"};
+  if(item.options)q.options=item.options;else q.answer=item.correctAnswer;
+  currentLib={title:"错题重做",questions:[q]};allQuestions=[q];currentCategory="ALL";
+  byId("libName").textContent="当前题库：错题重做（1 题）";
+  buildFilterBar();quizData=[q];idx=0;score=0;combo=0;wrongLog=[];
+  switchMainTab("Quiz");renderQuestion();
+}
+byId("wrongReviewBtn").onclick=()=>{
+  const arr=wrongItems.filter(x=>!x.mastered&&(wrongFilter==="ALL"||x.source===wrongFilter));
+  if(!arr.length){alert("当前没有待掌握的错题。");return;}
+  const qs=arr.map(item=>{
+    const q={type:item.options?"choice":"input",category:item.category,source:"错题重做",prompt:item.prompt,explanation:item.explanation||"再认真看一遍。"};
+    if(item.options)q.options=item.options;else q.answer=item.correctAnswer;
+    return q;
+  });
+  currentLib={title:"错题重做",questions:qs};allQuestions=qs;currentCategory="ALL";
+  byId("libName").textContent=`当前题库：错题重做（${qs.length} 题）`;
+  buildFilterBar();quizData=qs;idx=0;score=0;combo=0;wrongLog=[];
+  switchMainTab("Quiz");renderQuestion();
 };
-byId("tabQuiz").onclick=()=>{
-  byId("tabQuiz").classList.add("active");byId("tabPlay").classList.remove("active");
-  byId("quizZone").classList.add("active");byId("playZone").classList.remove("active");
+byId("wrongClearBtn").onclick=clearWrongBook;
+byId("wrongExportBtn").onclick=()=>{
+  if(!wrongItems.length){alert("错题库为空。");return;}
+  const blob=new Blob([JSON.stringify({version:1,items:wrongItems},null,2)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="小四门错题库.json";a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };
-document.querySelectorAll(".sub-tab").forEach(btn=>{
+
+/* ================= 主切换 ================= */
+function updateNavActive(name){
+  byId("tabPlay").classList.toggle("active",name==="Play");
+  byId("tabQuiz").classList.toggle("active",name==="Quiz");
+  byId("tabVideo").classList.toggle("active",name==="Video");
+  byId("tabWrong").classList.toggle("active",name==="Wrong");
+}
+function switchMainTab(name){
+  ["Play","Quiz","Video","Wrong"].forEach(k=>{
+    byId(k.toLowerCase()+"Zone").classList.toggle("active",k===name);
+  });
+  updateNavActive(name);
+  if(name==="Wrong")renderWrongBook();
+  if(name==="Video")initVideoTab();
+}
+byId("tabPlay").onclick=()=>switchMainTab("Play");
+byId("tabQuiz").onclick=()=>switchMainTab("Quiz");
+byId("tabVideo").onclick=()=>switchMainTab("Video");
+byId("tabWrong").onclick=()=>switchMainTab("Wrong");
+
+/* ================= 小四门数据 ================= */
+const defaultLib={
+  title:"小四门默认题库",
+  knowledge:[
+    {cat:"历史",text:"秦朝是中国历史上第一个统一的多民族封建国家，秦始皇统一文字、货币、度量衡。"},
+    {cat:"地理",text:"地球表面约71%是海洋，29%是陆地；太平洋是面积最大的大洋。"},
+    {cat:"生物",text:"植物细胞特有结构包括细胞壁、叶绿体、液泡；光合作用主要在叶绿体中进行。"},
+    {cat:"道法",text:"未成年人是指未满18周岁的公民，受未成年人保护法特殊保护。"}
+  ],
+  must:[
+    {cat:"历史",text:"商鞅变法：奖励耕战、确立县制、统一度量衡，使秦国国力大增。"},
+    {cat:"地理",text:"我国地势西高东低，呈三级阶梯分布；长江是我国第一长河。"},
+    {cat:"生物",text:"呼吸作用在线粒体中进行，公式：有机物+氧气→二氧化碳+水+能量。"},
+    {cat:"道法",text:"公民基本权利包括受教育权、人身自由、言论自由等。"}
+  ],
+  short:[
+    {cat:"历史",q:"简述秦始皇统一六国的历史意义。",a:"结束了长期分裂割据局面，建立了中国历史上第一个统一的多民族封建国家，有利于经济文化交流。"},
+    {cat:"地理",q:"简述我国气候的主要特征。",a:"气候复杂多样，季风气候显著。"},
+    {cat:"生物",q:"简述光合作用的意义。",a:"制造有机物、储存能量、维持大气中氧气和二氧化碳平衡。"},
+    {cat:"道法",q:"为什么未成年人需要特殊保护？",a:"未成年人身心发育尚未成熟，自我保护能力较弱，需要国家和社会特殊保护。"}
+  ],
+  material:[
+    {cat:"历史",material:"【历史】材料：1901年条约规定赔款4.5亿两，划定使馆界，严禁人民反帝。问题：条约名称？对中国社会性质的影响？",a:"《辛丑条约》；使中国完全沦为半殖民地半封建社会。"},
+    {cat:"地理",material:"【地理】材料：某地夏季高温多雨，冬季寒冷干燥。问题：判断气候类型并说明特征。",a:"温带季风气候；夏季高温多雨，冬季寒冷干燥。"},
+    {cat:"生物",material:"【生物】材料：植物叶片在光下产生氧气。问题：该过程名称及场所？",a:"光合作用；叶绿体。"},
+    {cat:"道法",material:"【道法】材料：网络既能便利生活，也可能带来诈骗。问题：青少年如何正确使用网络？",a:"提高媒介素养，遵守网络规则，不沉迷，防诈骗，传播正能量。"}
+  ],
+  questions:[
+    {type:"choice",category:"历史",source:"小四门",prompt:"我国历史上第一个统一的封建王朝是？",options:["夏朝","商朝","秦朝","汉朝"],answer:"秦朝",explanation:"公元前221年，秦始皇统一六国，建立秦朝。"},
+    {type:"choice",category:"地理",source:"小四门",prompt:"地球上面积最大的大洋是？",options:["大西洋","印度洋","太平洋","北冰洋"],answer:"太平洋",explanation:"太平洋是地球上面积最大的大洋。"},
+    {type:"choice",category:"生物",source:"小四门",prompt:"植物进行光合作用的主要场所是？",options:["线粒体","叶绿体","细胞核","液泡"],answer:"叶绿体",explanation:"叶绿体是植物进行光合作用的场所。"},
+    {type:"choice",category:"道法",source:"小四门",prompt:"我国法律规定，未成年人是指未满多少周岁的公民？",options:["14周岁","16周岁","18周岁","20周岁"],answer:"18周岁",explanation:"未成年人保护法规定未成年人是指未满18周岁的公民。"}
+  ]
+};
+
+let gameData={knowledge:[],must:[],short:[],material:[]};
+let curKnowledge=null,curMust=null,curShort=null,curMaterial=null;
+let knowledgeCat="全部",mustCat="全部",shortCat="全部",materialCat="全部";
+
+function normalizeLibData(data){
+  const out={knowledge:[],must:[],short:[],material:[],questions:[]};
+  if(Array.isArray(data)){
+    out.questions=data;
+    data.forEach(q=>{
+      if(q.material){out.material.push({cat:q.category||"综合",material:q.material,a:q.answer||q.answers||"",explanation:q.explanation||""});}
+      else if(q.type==="short"||q.shortAnswer){out.short.push({cat:q.category||"综合",q:q.prompt||q.question||"",a:q.shortAnswer||q.answer||"",explanation:q.explanation||""});}
+      else if(q.knowledge){out.knowledge.push({cat:q.category||"综合",text:q.knowledge});}
+    });
+    return out;
+  }
+  if(data&&typeof data==="object"){
+    out.questions=Array.isArray(data.questions)?data.questions.slice():[];
+    out.knowledge=Array.isArray(data.knowledge)?data.knowledge.slice():[];
+    out.must=Array.isArray(data.must)?data.must.slice():[];
+    out.short=Array.isArray(data.short)?data.short.slice():[];
+    out.material=Array.isArray(data.material)?data.material.slice():[];
+    out.questions.forEach(q=>{
+      if(q.material&&!out.material.some(m=>m.material===q.material))out.material.push({cat:q.category||"综合",material:q.material,a:q.answer||q.answers||"",explanation:q.explanation||""});
+    });
+  }
+  return out;
+}
+function pickByCat(arr,cat){
+  if(!arr.length)return null;
+  const list=cat==="全部"?arr:arr.filter(x=>x.cat===cat);
+  if(!list.length)return arr[randInt(0,arr.length-1)];
+  return list[randInt(0,list.length-1)];
+}
+function newKnowledge(){
+  curKnowledge=pickByCat(gameData.knowledge,knowledgeCat)||{cat:"提示",text:"暂无知识点，请导入小四门.json。"};
+  byId("knowledgeBox").innerHTML=`【${curKnowledge.cat}】${curKnowledge.text}`;
+}
+function newMust(){
+  curMust=pickByCat(gameData.must,mustCat)||{cat:"提示",text:"暂无必背考点，请导入小四门.json。"};
+  byId("mustBox").innerHTML=`【${curMust.cat}】${curMust.text}`;
+}
+function newShort(){
+  curShort=pickByCat(gameData.short,shortCat)||{cat:"提示",q:"暂无简答题，请导入小四门.json。",a:""};
+  byId("shortQuestionBox").innerHTML=`【${curShort.cat}】${curShort.q}`;
+  const ans=byId("shortAnswerBox");ans.classList.remove("show");ans.innerHTML=`参考答案：${curShort.a||"暂无"}`;
+}
+function newMaterial(){
+  curMaterial=pickByCat(gameData.material,materialCat)||{cat:"提示",material:"暂无材料题，请导入小四门.json。",a:""};
+  byId("materialBox").innerHTML=curMaterial.material;
+  const ans=byId("materialAnswerBox");ans.classList.remove("show");ans.innerHTML=`参考答案：${curMaterial.a||"暂无"}`;
+}
+
+document.querySelectorAll("#playSubTabs .sub-tab").forEach(btn=>{
   btn.onclick=()=>{
-    document.querySelectorAll(".sub-tab").forEach(b=>b.classList.remove("active"));
+    document.querySelectorAll("#playSubTabs .sub-tab").forEach(b=>b.classList.remove("active"));
     btn.classList.add("active");
     const type=btn.dataset.play;
-    ["kp","memory","short","material","video"].forEach(k=>byId("play-"+k).style.display=k===type?"flex":"none");
-    if(type==="kp") renderKP();
-    if(type==="memory") renderMemory();
-    if(type==="short") newShort();
-    if(type==="material") newMaterial();
-    if(type==="video") renderVideoHistory();
+    ["knowledge","must","short","material"].forEach(k=>byId("play-"+k).style.display=k===type?"flex":"none");
+    if(type==="knowledge")newKnowledge();
+    if(type==="must")newMust();
+    if(type==="short")newShort();
+    if(type==="material")newMaterial();
   };
 });
-
-/* ================= 通用：取某板块的科目列表 ================= */
-function getSubjects(arr){
-  const set=new Set();
-  arr.forEach(item=>{ if(item && item.subject) set.add(String(item.subject)); });
-  return [...set];
-}
-function renderSubjectRow(rowId, arr, current, onPick){
-  const row=byId(rowId);row.innerHTML="";
-  const subs=["全部",...getSubjects(arr)];
-  subs.forEach(s=>{
-    const b=document.createElement("button");
-    b.className="mode-chip"+(current===s?" active":"");
-    b.textContent=s;
-    b.onclick=()=>onPick(s);
-    row.appendChild(b);
+function bindCatRow(rowId,setter,rerender){
+  document.querySelectorAll(`#${rowId} .mode-chip`).forEach(btn=>{
+    btn.onclick=()=>{
+      document.querySelectorAll(`#${rowId} .mode-chip`).forEach(b=>b.classList.remove("active"));
+      btn.classList.add("active");setter(btn.dataset.cat);rerender();
+    };
   });
 }
-function filterBySubject(arr, subject){
-  if(!subject||subject==="全部") return arr.slice();
-  return arr.filter(item=>String(item.subject||"")===subject);
-}
+bindCatRow("knowledgeFilterRow",v=>knowledgeCat=v,newKnowledge);
+bindCatRow("mustFilterRow",v=>mustCat=v,newMust);
+bindCatRow("shortFilterRow",v=>shortCat=v,newShort);
+bindCatRow("materialFilterRow",v=>materialCat=v,newMaterial);
 
-/* ================= 知识点 ================= */
-function renderKP(){
-  renderSubjectRow("kpSubjectRow", KNOWLEDGE_DB, kpSubject, s=>{kpSubject=s;renderKP();});
-  const list=byId("kpList");list.innerHTML="";
-  const data=filterBySubject(KNOWLEDGE_DB, kpSubject);
-  if(!data.length){
-    list.innerHTML=`<div class="empty-tip">暂无知识点数据。<br>可在“📂 导入题库”中导入包含 knowledge 字段的 JSON。</div>`;
-    return;
-  }
-  data.forEach((item,i)=>{
-    const card=document.createElement("div");card.className="kp-card";
-    const head=document.createElement("div");head.className="kp-head";
-    head.innerHTML=`<span>${escapeHtml(item.title||`知识点 ${i+1}`)}</span><span class="tag">${escapeHtml(item.subject||"综合")}</span>`;
-    const body=document.createElement("div");body.className="kp-body";
-    const unit=item.unit?`<div style="font-size:12px;color:#64748b;font-weight:800;margin-bottom:4px">${escapeHtml(item.unit)}</div>`:"";
-    body.innerHTML=unit+escapeHtml(item.body||"");
-    head.onclick=()=>{body.classList.toggle("show");kpSelected=item;};
-    card.append(head,body);list.appendChild(card);
-  });
-}
-byId("speakKpBtn").onclick=()=>{
-  if(!kpSelected){speak("请先点击一个知识点");return;}
-  speak(`${kpSelected.title||""}。${kpSelected.body||""}`);
-};
-
-/* ================= 必背 ================= */
-function renderMemory(){
-  renderSubjectRow("memorySubjectRow", MEMORY_DB, memorySubject, s=>{memorySubject=s;renderMemory();});
-  const list=byId("memoryList");list.innerHTML="";
-  const data=filterBySubject(MEMORY_DB, memorySubject);
-  if(!data.length){
-    list.innerHTML=`<div class="empty-tip">暂无必背/常考点数据。<br>可导入包含 memory 字段的 JSON。</div>`;
-    return;
-  }
-  data.forEach(item=>{
-    const div=document.createElement("div");div.className="memory-item";
-    const q=item.q||item.question||item.title||"";
-    const a=item.a||item.answer||item.body||"";
-    div.innerHTML=`<small>${escapeHtml(item.subject||"综合")}</small><div><b>问：</b>${escapeHtml(q)}</div><div><b>答：</b>${escapeHtml(a)}</div>`;
-    const mask=document.createElement("div");mask.className="mask";mask.textContent="点击显示答案（先自己背一背）";
-    mask.onclick=e=>{e.stopPropagation();mask.classList.add("hide");speak(a);};
-    div.appendChild(mask);
-    div.onclick=()=>speak(`${q}。${a}`);
-    list.appendChild(div);
-  });
-}
-byId("resetMemoryBtn").onclick=()=>renderMemory();
-
-/* ================= 简答题 ================= */
-function newShort(){
-  renderSubjectRow("shortSubjectRow", SHORT_DB, shortSubject, s=>{shortSubject=s;newShort();});
-  const data=filterBySubject(SHORT_DB, shortSubject);
-  const box=byId("shortQ"), ans=byId("shortA");
-  ans.classList.remove("show");
-  if(!data.length){
-    currentShort=null;
-    box.textContent="暂无简答题数据，可导入包含 short 字段的 JSON。";
-    ans.textContent="";
-    return;
-  }
-  currentShort=data[randInt(0,data.length-1)];
-  box.textContent=`【${currentShort.subject||"综合"}】${currentShort.q||currentShort.question||""}`;
-  ans.textContent=`参考答案：${currentShort.a||currentShort.answer||""}`;
-}
+byId("newKnowledgeBtn").onclick=newKnowledge;
+byId("newMustBtn").onclick=newMust;
 byId("newShortBtn").onclick=newShort;
-byId("showShortBtn").onclick=()=>{
-  byId("shortA").classList.add("show");
-  addStar(1);addPlayScore(5);
-  if(currentShort) speak(currentShort.a||currentShort.answer||"");
-};
-byId("speakShortBtn").onclick=()=>{if(currentShort) speak(currentShort.q||currentShort.question||"");};
-
-/* ================= 材料题 ================= */
-function newMaterial(){
-  renderSubjectRow("materialSubjectRow", MATERIAL_DB, materialSubject, s=>{materialSubject=s;newMaterial();});
-  const data=filterBySubject(MATERIAL_DB, materialSubject);
-  const box=byId("materialQ"), ans=byId("materialA");
-  ans.classList.remove("show");
-  if(!data.length){
-    currentMaterial=null;
-    box.textContent="暂无材料题数据，可导入包含 material 字段的 JSON。";
-    ans.textContent="";
-    return;
-  }
-  currentMaterial=data[randInt(0,data.length-1)];
-  box.textContent=`【${currentMaterial.subject||"综合"}】${currentMaterial.q||currentMaterial.question||""}`;
-  ans.textContent=`参考答案：${currentMaterial.a||currentMaterial.answer||""}`;
-}
 byId("newMaterialBtn").onclick=newMaterial;
-byId("showMaterialBtn").onclick=()=>{
-  byId("materialA").classList.add("show");
-  addStar(1);addPlayScore(5);
-  if(currentMaterial) speak(currentMaterial.a||currentMaterial.answer||"");
+byId("showShortAnswerBtn").onclick=()=>byId("shortAnswerBox").classList.toggle("show");
+byId("showMaterialAnswerBtn").onclick=()=>byId("materialAnswerBox").classList.toggle("show");
+byId("speakKnowledgeBtn").onclick=()=>curKnowledge&&speak(curKnowledge.text);
+byId("speakMustBtn").onclick=()=>curMust&&speak(curMust.text);
+byId("speakShortBtn").onclick=()=>curShort&&speak(curShort.q);
+byId("speakMaterialBtn").onclick=()=>curMaterial&&speak(curMaterial.material);
+byId("voiceStatus").onclick=()=>{
+  voiceEnabled=!voiceEnabled;
+  byId("voiceStatus").textContent=voiceEnabled?"🔊 开":"🔇 关";
+  byId("voiceToggleBtn").textContent=voiceEnabled?"🔊 语音：开":"🔇 语音：关";
+  if(!voiceEnabled)stopSpeak();
 };
-byId("speakMaterialBtn").onclick=()=>{if(currentMaterial) speak(currentMaterial.q||currentMaterial.question||"");};
 
-/* ================= 视频课堂（沿用原工具逻辑） ================= */
+/* ================= 题库闯关 ================= */
+function buildFilterBar(){
+  const cats=["ALL",...new Set(allQuestions.map(q=>q.category||q.type||"综合"))];
+  const bar=byId("filterBar");bar.innerHTML="";
+  cats.forEach(cat=>{
+    const b=document.createElement("button");b.className="f-btn"+(cat===currentCategory?" active":"");
+    b.textContent=cat==="ALL"?"全部":cat;
+    b.onclick=()=>{currentCategory=cat;buildFilterBar();filterAndStart();};
+    bar.appendChild(b);
+  });
+}
+function filterAndStart(shuffleMode=false){
+  quizData=currentCategory==="ALL"?allQuestions.slice():allQuestions.filter(q=>(q.category||q.type||"综合")===currentCategory);
+  if(shuffleMode)quizData=shuffle(quizData);
+  idx=0;score=0;combo=0;wrongLog=[];renderQuestion();
+}
+function loadLib(lib){
+  const normalized=normalizeLibData(lib);
+  gameData=normalized;
+  currentLib=Array.isArray(lib)?{title:"自定义小四门题库",questions:normalized.questions}:lib;
+  allQuestions=normalized.questions.slice();currentCategory="ALL";
+  buildFilterBar();
+  byId("libName").textContent=`当前题库：${(currentLib.title||"小四门题库")}（共 ${allQuestions.length} 题）`;
+  newKnowledge();newMust();newShort();newMaterial();
+  if(allQuestions.length){filterAndStart();}
+  else{byId("promptBox").textContent="题库已导入，当前没有选择题。可切换到“小四门学习乐园”查看知识点/必背/简答/材料题。";}
+}
+function renderQuestion(){
+  answeredCurrent=false;userAnswer=null;
+  if(!quizData.length){byId("promptBox").textContent="当前筛选没有题目。";return;}
+  const q=quizData[idx];
+  byId("card").classList.remove("flipped");
+  byId("progVal").textContent=`${idx+1}/${quizData.length}`;
+  byId("scoreVal").textContent=`${score} 分`;
+  byId("comboVal").textContent=`🔥 ${combo}`;
+  byId("progFill").style.width=`${(idx/quizData.length)*100}%`;
+  byId("qTypeBadge").textContent=q.category||q.type||"题目";
+  byId("qSource").textContent=q.source||"小四门";
+  byId("promptBox").innerHTML=String(q.prompt||"").replace(/\n/g,"<br>");
+  byId("answerArea").innerHTML="";
+  byId("checkBtn").disabled=true;
+
+  if(q.type==="choice"){
+    const box=document.createElement("div");box.className="options-list";
+    (q.options||[]).forEach((opt,i)=>{
+      const btn=document.createElement("button");btn.className="opt-btn";
+      btn.innerHTML=`<span class="opt-badge">${String.fromCharCode(65+i)}</span><span>${opt}</span>`;
+      btn.onclick=()=>{
+        document.querySelectorAll("#answerArea .opt-btn").forEach(x=>x.classList.remove("selected"));
+        btn.classList.add("selected");userAnswer=opt;byId("checkBtn").disabled=false;
+      };
+      box.appendChild(btn);
+    });
+    byId("answerArea").appendChild(box);
+  }else{
+    const input=document.createElement("input");input.className="fill-input";input.placeholder="输入答案";
+    input.oninput=()=>{userAnswer=input.value.trim();byId("checkBtn").disabled=!userAnswer;};
+    byId("answerArea").appendChild(input);
+  }
+}
+byId("checkBtn").onclick=()=>{
+  if(answeredCurrent||!quizData.length)return;
+  const q=quizData[idx];
+  const correct=String(q.answer??q.answers??"").trim();
+  const ok=String(userAnswer??"").trim()===correct;
+  answeredCurrent=true;
+  if(ok){score+=10;combo++;addStar(1);addPlayScore(10);praise(true);}
+  else{
+    combo=0;praise(false);
+    addWrongItem({
+      source:"quiz",category:q.category||"综合",prompt:q.prompt,
+      correctAnswer:correct,userAnswer:String(userAnswer??""),
+      explanation:q.explanation||"",options:q.options||null,type:q.type||"input"
+    });
+  }
+  byId("resultBanner").className="result-banner "+(ok?"ok":"no");
+  byId("resultTitle").textContent=ok?"✅ 回答正确！":"❌ 回答错误";
+  byId("resultSub").textContent=ok?`得分 +10 · 连击 ${combo}`:"看看解析，记住这个知识点。";
+  byId("ansLine").textContent=`正确答案：${correct}`;
+  byId("explainBox").textContent=q.explanation||"暂无解析。";
+  byId("card").classList.add("flipped");
+  byId("scoreVal").textContent=`${score} 分`;
+  byId("comboVal").textContent=`🔥 ${combo}`;
+  byId("progFill").style.width=`${((idx+1)/quizData.length)*100}%`;
+};
+byId("nextBtn").onclick=()=>{
+  if(idx<quizData.length-1){idx++;renderQuestion();}
+  else{finishQuiz();}
+};
+byId("replayBackBtn").onclick=()=>{
+  const q=quizData[idx];if(q)speak(`${q.prompt}。正确答案是${q.answer||q.answers}。${q.explanation||""}`);
+};
+byId("playAudioBtn").onclick=()=>{const q=quizData[idx];if(q)speak(q.prompt);};
+byId("shuffleBtn").onclick=()=>filterAndStart(true);
+byId("voiceToggleBtn").onclick=()=>{
+  voiceEnabled=!voiceEnabled;
+  byId("voiceToggleBtn").textContent=voiceEnabled?"🔊 语音：开":"🔇 语音：关";
+  byId("voiceStatus").textContent=voiceEnabled?"🔊 开":"🔇 关";
+  if(!voiceEnabled)stopSpeak();
+};
+function finishQuiz(){
+  const total=quizData.length,correctCount=Math.round(score/10);
+  const acc=total?Math.round(correctCount/total*100):0;
+  let grade="C",comment="继续加油！";
+  if(acc>=90){grade="S";comment="太厉害了，小四门小达人！";}
+  else if(acc>=75){grade="A";comment="非常棒，掌握得很扎实！";}
+  else if(acc>=60){grade="B";comment="不错，再复习一下错题吧！";}
+  byId("gradeBadge").textContent=grade;
+  byId("gradeComment").textContent=comment;
+  byId("finalScore").textContent=`得分：${score} 分`;
+  byId("finalAcc").textContent=`正确率：${acc}%（答对 ${correctCount}/${total} 题）`;
+  byId("reviewList").innerHTML=wrongLog.length?wrongLog.map(w=>`<div>❌ ${w.prompt}<br>正确答案：${w.answer}</div>`).join("<br>"):"🎉 本局没有错题！";
+  byId("modal").classList.add("show");
+}
+byId("restartBtn").onclick=()=>{byId("modal").classList.remove("show");filterAndStart();};
+
+/* ================= 题库导入 ================= */
+const modal=byId("importModal");
+byId("openImportBtn").onclick=()=>modal.classList.add("show");
+byId("closeImportBtn").onclick=()=>modal.classList.remove("show");
+byId("formatBox").textContent=`{
+  "title": "小四门题库",
+  "knowledge": [{"cat":"历史","text":"..."}],
+  "must": [{"cat":"地理","text":"..."}],
+  "short": [{"cat":"生物","q":"...","a":"..."}],
+  "material": [{"cat":"历史","material":"...","a":"..."}],
+  "questions": [
+    {"type":"choice","category":"历史","prompt":"...","options":["A","B"],"answer":"A","explanation":"..."}
+  ]
+}`;
+byId("pickLocalBtn").onclick=()=>byId("fileInput").click();
+byId("fileInput").onchange=e=>{
+  const file=e.target.files[0];if(!file)return;
+  const reader=new FileReader();
+  reader.onload=()=>{
+    try{
+      const data=JSON.parse(String(reader.result||""));
+      loadLib(data);modal.classList.remove("show");
+    }catch(err){byId("importStatus").textContent="JSON 解析失败："+err.message;}
+  };
+  reader.readAsText(file,"utf-8");e.target.value="";
+};
+byId("loadUrlBtn").onclick=async()=>{
+  const url=byId("urlInput").value.trim();if(!url)return;
+  byId("importStatus").textContent="正在加载远程题库...";
+  try{
+    const res=await fetch(url,{cache:"no-store"});
+    if(!res.ok)throw new Error("HTTP "+res.status);
+    const data=await res.json();
+    loadLib(data);modal.classList.remove("show");
+  }catch(err){byId("importStatus").textContent="加载失败："+err.message;}
+};
+byId("downloadTplBtn").onclick=()=>{
+  const blob=new Blob([JSON.stringify(defaultLib,null,2)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="小四门题库模板.json";a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+
+/* ================= 视频课堂 ================= */
+const DEFAULT_VIDEO_JSON_URL="https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/xkzl/main/小四门.json";
+const VIDEO_URL_KEY="fourVideoCatalogUrl";
 const videoWrap=byId("videoWrap"),videoPlaceholder=byId("videoPlaceholder");
-let videoHistory=[];
-let videoCatalog=[];
-let videoCategories=[];
-let currentVideoCategory="";
-let currentPlaylist=[];
-let currentVideoIndex=-1;
-let hlsScriptLoading=null;
-let videoJsonMeta=null;
+let videoCatalog=[],videoCategories=[],currentVideoCategory="",currentPlaylist=[],currentVideoIndex=-1;
+let videoHistory=[],videoJsonMeta=null,hlsScriptLoading=null,videoInited=false;
 
+function getSavedVideoCatalogUrl(){try{return localStorage.getItem(VIDEO_URL_KEY)||"";}catch{return "";}}
+function saveVideoCatalogUrl(url){try{localStorage.setItem(VIDEO_URL_KEY,url||"");}catch{}}
+function escapeHtml(v){return String(v??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
+function cleanUrlValue(u){
+  let s=String(u??"").trim();if(!s)return "";
+  if(/^https?:\/\//i.test(s))return s;
+  const m=s.match(/https?:\/\/\S+/i);if(m)return m[0];
+  const bv=s.match(/BV[0-9A-Za-z]{10}/i);if(bv)return bv[0];
+  return s;
+}
 function normalizeBilibiliUrl(input){
-  const raw=String(input||"").trim();
-  if(!raw)return "";
+  const raw=String(input||"").trim();if(!raw)return "";
   const bv=raw.match(/BV[0-9A-Za-z]{10}/i);
   if(bv)return `https://player.bilibili.com/player.html?bvid=${bv[0]}&autoplay=1&high_quality=1`;
   if(/bilibili\.com|b23\.tv/i.test(raw)){
@@ -636,13 +971,18 @@ function attachHls(video,url){
     const hls=new Hls({enableWorker:true});
     hls.loadSource(url);hls.attachMedia(video);
     hls.on(Hls.Events.MANIFEST_PARSED,()=>video.play().catch(()=>{}));
-    hls.on(Hls.Events.ERROR,(_,data)=>{if(data?.fatal){videoPlaceholder.style.display="flex";videoPlaceholder.innerHTML="M3U8 加载失败。";}});
+    hls.on(Hls.Events.ERROR,(_,data)=>{
+      if(data?.fatal){videoPlaceholder.style.display="flex";videoPlaceholder.innerHTML="M3U8 加载失败，请检查链接或跨域权限。";}
+    });
     video._hlsInstance=hls;
-  }).catch(err=>{videoPlaceholder.style.display="flex";videoPlaceholder.innerHTML=`M3U8 播放失败：${escapeHtml(err.message)}`;});
+  }).catch(err=>{
+    videoPlaceholder.style.display="flex";
+    videoPlaceholder.innerHTML=`M3U8 播放失败：${escapeHtml(err.message)}`;
+  });
 }
 function addVideoHistory(title,url){
-  videoHistory.unshift({title,url});videoHistory=videoHistory.slice(0,8);
-  try{localStorage.setItem("s4VideoHistory",JSON.stringify(videoHistory));}catch{}
+  videoHistory.unshift({title,url});videoHistory=videoHistory.slice(0,10);
+  try{localStorage.setItem("fourVideoHistory",JSON.stringify(videoHistory));}catch{}
   renderVideoHistory();
 }
 function renderVideoHistory(){
@@ -657,15 +997,15 @@ function renderVideoHistory(){
   });
 }
 function clearVideoHistory(){
-  if(!videoHistory.length)return;
+  if(!videoHistory.length){byId("videoJsonStatus").textContent="当前没有播放历史。";return;}
   if(!confirm("确定清空最近播放记录吗？"))return;
-  videoHistory=[];try{localStorage.removeItem("s4VideoHistory");}catch{}
+  videoHistory=[];try{localStorage.removeItem("fourVideoHistory");}catch{}
   renderVideoHistory();
 }
 function playVideoUrl(raw,title,playlist=null,index=-1){
-  const normalizedUrl=normalizeBilibiliUrl(raw);
-  if(!normalizedUrl)return;
-  const url=normalizedUrl;
+  const cleaned=cleanUrlValue(raw);
+  const url=normalizeBilibiliUrl(cleaned);
+  if(!url)return;
   clearVideo();
   currentPlaylist=Array.isArray(playlist)?playlist:[];
   currentVideoIndex=Number.isInteger(index)?index:-1;
@@ -680,17 +1020,21 @@ function playVideoUrl(raw,title,playlist=null,index=-1){
   }else if(isDirect||/^https?:\/\//i.test(url)){
     const video=document.createElement("video");
     video.controls=true;video.autoplay=true;video.playsInline=true;
-    video.onerror=()=>{videoPlaceholder.style.display="flex";videoPlaceholder.innerHTML="视频加载失败。";};
+    video.onerror=()=>{videoPlaceholder.style.display="flex";videoPlaceholder.innerHTML="视频加载失败，请检查链接是否有效或是否允许跨域。";};
     videoWrap.appendChild(video);
-    if(isM3u8)attachHls(video,url);else{video.src=url;video.play().catch(()=>{});}
+    if(isM3u8)attachHls(video,url);
+    else{video.src=url;video.play().catch(()=>{});}
     video.addEventListener("ended",()=>{
       if(currentPlaylist.length>1&&currentVideoIndex>=0&&currentVideoIndex<currentPlaylist.length-1)playCatalogItem(currentVideoIndex+1);
     });
   }else{
-    videoPlaceholder.style.display="flex";videoPlaceholder.innerHTML="无法识别视频地址。";return;
+    videoPlaceholder.style.display="flex";
+    videoPlaceholder.innerHTML="无法识别视频地址，请粘贴完整链接、BV 号或选择本地文件。";
+    return;
   }
   videoPlaceholder.style.display="none";
   addVideoHistory(title||url,url);
+  renderCatalogSelection();
 }
 function normalizeVideoCatalog(data){
   const items=[];
@@ -702,8 +1046,15 @@ function normalizeVideoCatalog(data){
   if(Array.isArray(data)){
     data.forEach((item,i)=>{
       if(!item||typeof item!=="object")return;
-      const url=item.url||item.videoUrl||item.playUrl||item.src||item.link||item.bvid||item.bv;
-      pushCourse(item.category||item.type||"视频清单",item.title||item.name||`视频 ${i+1}`,url,{cover:item.picUrl||item.cover||item.poster||"",count:item.videoCount||item.episodeCount||"",episodes:item.episodes||item.list||[]});
+      const url=cleanUrlValue(item.url||item.videoUrl||item.playUrl||item.src||item.link||item.bvid||item.bv);
+      pushCourse(item.category||item.type||"视频清单",item.title||item.name||`视频 ${i+1}`,url,{
+        cover:item.picUrl||item.cover||item.poster||item.thumb||"",
+        count:item.videoCount||item.episodeCount||"",
+        episodes:(item.episodes||item.list||[]).map((ep,j)=>({
+          num:ep.num??j+1,title:ep.title||ep.name||`第 ${j+1} 集`,
+          url:cleanUrlValue(ep.url||ep.videoUrl||ep.playUrl||ep.src||ep.link||"")
+        })).filter(ep=>ep.url)
+      });
     });
   }else if(data&&typeof data==="object"){
     const classMap=data.VideoClassInfoList||data.videoClassInfoList||data.classInfoList||data.categories;
@@ -713,8 +1064,11 @@ function normalizeVideoCatalog(data){
         list.forEach((item,i)=>{
           if(!item||typeof item!=="object")return;
           const bv=item.bvid||item.bv||item.bvidStr||"";
-          const url=item.url||item.videoUrl||item.playUrl||item.link||bv;
-          pushCourse(category,item.title||item.name||`课程 ${i+1}`,url,{cover:item.picUrl||item.cover||"",count:item.videoCount||item.count||"",kind:"bilibili"});
+          const url=cleanUrlValue(item.url||item.videoUrl||item.playUrl||item.link||bv);
+          pushCourse(category,item.title||item.name||`课程 ${i+1}`,url,{
+            cover:item.picUrl||item.cover||item.poster||"",
+            count:item.videoCount||item.count||"",kind:"bilibili"
+          });
         });
       });
     }
@@ -722,8 +1076,13 @@ function normalizeVideoCatalog(data){
     if(Array.isArray(series)){
       series.forEach((s,i)=>{
         if(!s||typeof s!=="object")return;
-        const episodes=Array.isArray(s.episodes)?s.episodes.map((ep,j)=>({num:ep.num??j+1,title:ep.title||ep.name||`第 ${j+1} 集`,url:ep.url||ep.videoUrl||ep.playUrl||ep.src||ep.link||""})).filter(ep=>ep.url):[];
-        pushCourse(s.category||s.type||"课程系列",s.title||s.name||`系列 ${i+1}`,s.detailPage||s.url||s.playUrl||"",{cover:s.cover||s.picUrl||"",count:episodes.length,kind:"series",episodes});
+        const category=s.category||s.type||s.group||"课程系列";
+        const title=s.title||s.name||`系列 ${i+1}`;
+        const episodes=Array.isArray(s.episodes)?s.episodes.map((ep,j)=>({
+          num:ep.num??j+1,title:ep.title||ep.name||`第 ${j+1} 集`,
+          url:cleanUrlValue(ep.url||ep.videoUrl||ep.playUrl||ep.src||ep.link||"")
+        })).filter(ep=>ep.url):[];
+        pushCourse(category,title,cleanUrlValue(s.detailPage||s.url||s.playUrl||""),{cover:s.cover||s.picUrl||s.poster||"",count:episodes.length,kind:"series",episodes});
       });
     }
     if(!items.length){
@@ -731,13 +1090,46 @@ function normalizeVideoCatalog(data){
       if(Array.isArray(list)){
         list.forEach((item,i)=>{
           if(!item||typeof item!=="object")return;
-          const url=item.url||item.videoUrl||item.playUrl||item.src||item.link;
+          const url=cleanUrlValue(item.url||item.videoUrl||item.playUrl||item.src||item.link);
           pushCourse(item.category||"视频清单",item.title||item.name||`视频 ${i+1}`,url,{cover:item.cover||item.picUrl||"",count:item.episodeCount||""});
         });
       }
     }
   }
   return items.filter(item=>item.url||item.episodes.length);
+}
+async function loadVideoCatalogFromText(text){
+  const trimmed=String(text||"").trim();
+  if(!trimmed)throw new Error("清单内容为空");
+  let items=[];
+  if(trimmed.startsWith("{")||trimmed.startsWith("[")){
+    const data=JSON.parse(trimmed);
+    items=normalizeVideoCatalog(data);
+    videoJsonMeta=data;
+  }else{
+    const lines=trimmed.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+    items=lines.map((line,i)=>{
+      let title="",url="";
+      if(line.includes("|")){const [a,b]=line.split("|");title=a.trim();url=cleanUrlValue(b);}
+      else{url=cleanUrlValue(line);title=line;}
+      return {category:"TXT 清单",title:title||`视频 ${i+1}`,url,cover:"",count:"",kind:"video",episodes:[]};
+    }).filter(x=>x.url);
+    videoJsonMeta={format:"txt"};
+  }
+  if(!items.length)throw new Error("未识别到任何视频地址");
+  videoCatalog=items;currentVideoCategory="__ALL__";currentPlaylist=[];currentVideoIndex=-1;
+  renderVideoCategories();renderVideoCatalog();
+  return items.length;
+}
+async function loadVideoJsonFromUrl(url){
+  const status=byId("videoJsonStatus");
+  status.textContent="正在读取远程清单...";
+  const res=await fetch(url,{cache:"no-store"});
+  if(!res.ok)throw new Error("HTTP "+res.status);
+  const text=await res.text();
+  const count=await loadVideoCatalogFromText(text);
+  saveVideoCatalogUrl(url);
+  status.textContent=`✅ 已载入 ${count} 个视频。点击条目即可播放。`;
 }
 function renderVideoCategories(){
   const row=byId("videoCategoryRow");
@@ -759,29 +1151,34 @@ function renderVideoCategories(){
   });
 }
 function renderVideoCatalog(){
-  const box=byId("videoCatalogList");
-  if(!videoCatalog.length){box.style.display="none";return;}
+  const box=byId("videoCatalogList"),nav=byId("videoNavRow");
+  if(!videoCatalog.length){box.style.display="none";nav.style.display="none";return;}
   const list=currentVideoCategory==="__ALL__"?videoCatalog:videoCatalog.filter(x=>x.category===currentVideoCategory);
   box.style.display="grid";box.innerHTML="";
   list.forEach(item=>{
     const card=document.createElement("button");card.className="video-card";
+    const thumb=item.cover?`<img class="video-thumb" src="${escapeHtml(item.cover)}" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="video-thumb" style="display:none">🎬</div>`:`<div class="video-thumb">🎬</div>`;
     const meta=item.count?`${escapeHtml(item.count)} 个视频`:(item.kind==="bilibili"?"B 站课程":"视频");
-    card.innerHTML=`<div class="video-card-text"><div class="video-card-title">${escapeHtml(item.title)}</div><div class="video-card-meta">${escapeHtml(item.category)} · ${meta}</div></div>`;
+    card.innerHTML=`${thumb}<div class="video-card-text"><div class="video-card-title">${escapeHtml(item.title)}</div><div class="video-card-meta">${escapeHtml(item.category)} · ${meta}</div></div>`;
     card.onclick=()=>openCatalogItem(item);
     box.appendChild(card);
   });
 }
-async function openCatalogItem(item){
+function openCatalogItem(item){
   if(item.episodes&&item.episodes.length){
     currentPlaylist=item.episodes;currentVideoIndex=0;
     renderEpisodeList(item);playCatalogItem(0);
   }else if(item.url){
     currentPlaylist=[{title:item.title,url:item.url}];currentVideoIndex=0;
+    byId("videoCatalogList").style.display="grid";
     playCatalogItem(0);
   }
 }
 function renderEpisodeList(item){
   const box=byId("videoCatalogList");box.style.display="grid";box.innerHTML="";
+  const head=document.createElement("div");head.className="video-card";head.style.cursor="default";
+  head.innerHTML=`<div class="video-card-text"><div class="video-card-title">${escapeHtml(item.title)}</div><div class="video-card-meta">共 ${item.episodes.length} 集 · 点击分集播放</div></div>`;
+  box.appendChild(head);
   const grid=document.createElement("div");grid.className="video-episode-grid";
   item.episodes.forEach((ep,i)=>{
     const btn=document.createElement("button");
@@ -798,399 +1195,100 @@ function playCatalogItem(index){
   const ep=currentPlaylist[currentVideoIndex];
   byId("videoNavRow").style.display=currentPlaylist.length>1?"flex":"none";
   playVideoUrl(ep.url,ep.title,currentPlaylist,currentVideoIndex);
+  const box=byId("videoCatalogList");
+  box.querySelectorAll(".video-episode").forEach((el,i)=>el.classList.toggle("playing",i===currentVideoIndex));
 }
-async function loadVideoJsonFromUrl(url){
-  const status=byId("videoJsonStatus");
-  status.textContent="正在读取远程 JSON...";
-  const res=await fetch(url,{cache:"no-store"});
-  if(!res.ok)throw new Error(`HTTP ${res.status}`);
-  const data=JSON.parse(await res.text());
-  const items=normalizeVideoCatalog(data);
-  if(!items.length)throw new Error("未识别到视频课程或分集地址");
-  videoJsonMeta=data;videoCatalog=items;currentVideoCategory="__ALL__";currentPlaylist=[];currentVideoIndex=-1;
-  renderVideoCategories();renderVideoCatalog();
-  status.textContent=`✅ 已载入 ${items.length} 个课程/分类。`;
+function renderCatalogSelection(){
+  const box=byId("videoCatalogList");if(!box)return;
+  box.querySelectorAll(".video-episode").forEach((el,i)=>el.classList.toggle("playing",i===currentVideoIndex));
 }
 function clearImportedVideoCatalog(){
   if(!videoCatalog.length){byId("videoJsonStatus").textContent="当前没有已导入的视频清单。";return;}
   if(!confirm("确定清空当前导入的视频清单吗？"))return;
   videoCatalog=[];videoCategories=[];currentVideoCategory="";currentPlaylist=[];currentVideoIndex=-1;videoJsonMeta=null;
-  byId("videoCategoryRow").style.display="none";byId("videoCatalogList").style.display="none";byId("videoCatalogList").innerHTML="";byId("videoNavRow").style.display="none";
+  byId("videoCategoryRow").style.display="none";
+  byId("videoCatalogList").style.display="none";byId("videoCatalogList").innerHTML="";
+  byId("videoNavRow").style.display="none";
   byId("videoJsonStatus").textContent="✅ 已清空当前导入的视频清单。";
 }
-function loadVideoJsonFile(file){
-  const reader=new FileReader();
-  reader.onload=()=>{
-    try{
-      const data=JSON.parse(String(reader.result||""));
-      const items=normalizeVideoCatalog(data);
-      if(!items.length)throw new Error("未识别到视频课程或分集地址");
-      videoJsonMeta=data;videoCatalog=items;currentVideoCategory="__ALL__";currentPlaylist=[];currentVideoIndex=-1;
-      renderVideoCategories();renderVideoCatalog();
-      byId("videoJsonStatus").textContent=`✅ 已从本地文件载入 ${items.length} 个课程/分类。`;
-    }catch(err){byId("videoJsonStatus").textContent=`❌ 解析失败：${err.message}`;}
-  };
-  reader.onerror=()=>{byId("videoJsonStatus").textContent="❌ 文件读取失败。";};
-  reader.readAsText(file,"utf-8");
+function initVideoTab(){
+  byId("videoJsonUrlInput").value=getSavedVideoCatalogUrl()||DEFAULT_VIDEO_JSON_URL;
+  renderVideoHistory();
+  if(!videoInited){
+    videoInited=true;
+    loadVideoJsonFromUrl(DEFAULT_VIDEO_JSON_URL).catch(err=>{
+      byId("videoJsonStatus").textContent=`❌ 默认清单加载失败：${err.message}。可点击“本地导入”或更换链接。`;
+    });
+  }
 }
-byId("playUrlVideoBtn").onclick=()=>{const url=byId("videoUrlInput").value.trim();if(!url)return;playVideoUrl(url,url);};
+byId("videoRemoteBtn").onclick=()=>byId("loadVideoJsonBtn").click();
+byId("videoLocalBtn").onclick=()=>byId("pickVideoJsonBtn").click();
+byId("videoDefaultBtn").onclick=()=>{
+  byId("videoJsonUrlInput").value=DEFAULT_VIDEO_JSON_URL;
+  saveVideoCatalogUrl(DEFAULT_VIDEO_JSON_URL);
+  byId("videoJsonStatus").textContent="已恢复默认远程清单地址，点击“载入清单”生效。";
+};
+byId("videoClearCatalogBtn").onclick=clearImportedVideoCatalog;
+byId("clearVideoCatalogBtn2").onclick=clearImportedVideoCatalog;
+byId("playUrlVideoBtn").onclick=()=>{
+  const url=byId("videoUrlInput").value.trim();
+  if(!url){videoPlaceholder.style.display="flex";videoPlaceholder.textContent="请先粘贴视频链接或 BV 号。";return;}
+  playVideoUrl(url,url);
+};
 byId("videoUrlInput").addEventListener("keydown",e=>{if(e.key==="Enter")byId("playUrlVideoBtn").click();});
 byId("pickVideoBtn").onclick=()=>byId("videoFileInput").click();
 byId("videoFileInput").onchange=e=>{
   const file=e.target.files[0];if(!file)return;
   clearVideo();
-  const video=document.createElement("video");video.controls=true;video.autoplay=true;video.playsInline=true;
-  video.src=URL.createObjectURL(file);videoWrap.appendChild(video);videoPlaceholder.style.display="none";
-  addVideoHistory(file.name,video.src);video.play().catch(()=>{});e.target.value="";
+  const video=document.createElement("video");
+  video.controls=true;video.autoplay=true;video.playsInline=true;
+  video.src=URL.createObjectURL(file);
+  videoWrap.appendChild(video);videoPlaceholder.style.display="none";
+  addVideoHistory(file.name,video.src);video.play().catch(()=>{});
+  e.target.value="";
 };
 byId("videoClearBtn").onclick=()=>{clearVideo();byId("videoUrlInput").value="";};
 byId("loadVideoJsonBtn").onclick=async()=>{
   const url=byId("videoJsonUrlInput").value.trim();
-  if(!url){byId("videoJsonStatus").textContent="请先粘贴远程 JSON 地址。";return;}
+  if(!url){byId("videoJsonStatus").textContent="请先粘贴远程清单地址。";return;}
   try{await loadVideoJsonFromUrl(url);}
-  catch(err){byId("videoJsonStatus").textContent=`❌ 远程 JSON 加载失败：${err.message}`;}
+  catch(err){byId("videoJsonStatus").textContent=`❌ 远程清单加载失败：${err.message}`;}
 };
+byId("videoJsonUrlInput").addEventListener("change",e=>saveVideoCatalogUrl(e.target.value.trim()));
 byId("videoJsonUrlInput").addEventListener("keydown",e=>{if(e.key==="Enter")byId("loadVideoJsonBtn").click();});
 byId("pickVideoJsonBtn").onclick=()=>byId("videoJsonFileInput").click();
-byId("clearVideoCatalogBtn").onclick=clearImportedVideoCatalog;
+byId("videoJsonFileInput").onchange=e=>{
+  const file=e.target.files?.[0];if(!file)return;
+  const reader=new FileReader();
+  reader.onload=async()=>{
+    try{
+      const count=await loadVideoCatalogFromText(String(reader.result||""));
+      byId("videoJsonStatus").textContent=`✅ 已从本地文件载入 ${count} 个视频（${file.name}）。`;
+    }catch(err){byId("videoJsonStatus").textContent=`❌ 解析失败：${err.message}`;}
+  };
+  reader.readAsText(file,"utf-8");e.target.value="";
+};
+byId("resetVideoJsonBtn").onclick=()=>{
+  byId("videoJsonUrlInput").value=DEFAULT_VIDEO_JSON_URL;
+  saveVideoCatalogUrl(DEFAULT_VIDEO_JSON_URL);
+  byId("videoJsonStatus").textContent="已恢复默认远程清单地址，点击“载入清单”生效。";
+};
 byId("clearVideoHistoryBtn").onclick=clearVideoHistory;
-byId("videoJsonFileInput").onchange=e=>{const f=e.target.files?.[0];if(f)loadVideoJsonFile(f);e.target.value="";};
 byId("videoPrevBtn").onclick=()=>{if(currentVideoIndex>0)playCatalogItem(currentVideoIndex-1);};
 byId("videoNextBtn").onclick=()=>{if(currentVideoIndex>=0&&currentVideoIndex<currentPlaylist.length-1)playCatalogItem(currentVideoIndex+1);};
-byId("videoBackCatalogBtn").onclick=()=>{currentPlaylist=[];currentVideoIndex=-1;renderVideoCatalog();byId("videoNavRow").style.display="none";};
-try{videoHistory=JSON.parse(localStorage.getItem("s4VideoHistory")||"[]");}catch{videoHistory=[];}
-
-/* ================= 内置示例题库（八上历史期末综合复习） ================= */
-const defaultLib={
-  title:"人教版八上历史期末综合复习题库",
-  knowledge:[
-    {subject:"历史",unit:"八上·第一单元",title:"鸦片战争（1840—1842）",body:"英国为打开中国市场发动鸦片战争。1842年《南京条约》：割香港岛、赔款2100万银元、开放广州厦门福州宁波上海五处通商口岸、协定关税。中国开始沦为半殖民地半封建社会，是中国近代史的开端。"},
-    {subject:"历史",unit:"八上·第一单元",title:"第二次鸦片战争（1856—1860）",body:"英法联军发动，1860年火烧圆明园。沙俄趁火打劫，割占中国北方150多万平方千米领土。《天津条约》《北京条约》使中国半殖民地化程度进一步加深。"},
-    {subject:"历史",unit:"八上·第一单元",title:"太平天国运动（1851—1864）",body:"洪秀全金田起义，定都天京，颁布《天朝田亩制度》。1864年天京陷落，运动失败。是中国历史上规模宏大的农民战争，沉重打击了清朝统治和外国侵略势力。"},
-    {subject:"历史",unit:"八上·第二单元",title:"洋务运动（19世纪60—90年代）",body:"以“自强”“求富”为口号，创办江南制造总局、轮船招商局等。是中国近代化的开端，但只学西方技术、不改变封建制度，甲午战败后破产。"},
-    {subject:"历史",unit:"八上·第二单元",title:"甲午中日战争与《马关条约》（1894—1895）",body:"黄海海战邓世昌殉国。1895年《马关条约》：割辽东半岛、台湾全岛及澎湖列岛，赔款2亿两，允许日本在通商口岸开设工厂。半殖民地化程度大大加深。"},
-    {subject:"历史",unit:"八上·第二单元",title:"戊戌变法（1898）",body:"康有为、梁启超领导，百日维新。裁冗官、废八股，起到思想启蒙作用。谭嗣同等戊戌六君子流血牺牲。"},
-    {subject:"历史",unit:"八上·第二单元",title:"义和团运动与八国联军侵华（1900—1901）",body:"义和团“扶清灭洋”。1901年《辛丑条约》：赔款4.5亿两，严禁人民反帝，划定使馆界。中国完全陷入半殖民地半封建社会深渊。"},
-    {subject:"历史",unit:"八上·第三单元",title:"中国同盟会（1905）",body:"孙中山在日本东京成立，首个全国性资产阶级革命政党。指导思想“三民主义”：民族、民权、民生。"},
-    {subject:"历史",unit:"八上·第三单元",title:"辛亥革命（1911）",body:"武昌起义爆发，推翻清朝统治，结束两千多年君主专制制度。颁布《中华民国临时约法》。革命果实被袁世凯窃取，未改变社会性质。"},
-    {subject:"历史",unit:"八上·第四单元",title:"五四运动（1919）",body:"导火线：巴黎和会中国外交失败。口号“外争主权，内除国贼”。工人阶级登上历史舞台，是中国新民主主义革命的开端。"},
-    {subject:"历史",unit:"八上·第四单元",title:"中国共产党诞生（1921）",body:"中共一大在上海召开（后转嘉兴南湖）。开天辟地，中国革命面貌焕然一新。"},
-    {subject:"历史",unit:"八上·第五单元",title:"国共合作与北伐战争（1924—1927）",body:"第一次国共合作，黄埔军校建立。北伐目的是推翻北洋军阀统治，完成反帝反封建任务。国民党内反动集团背叛革命，合作破裂。"},
-    {subject:"历史",unit:"八上·第五单元",title:"毛泽东开辟井冈山道路（1927—）",body:"南昌起义打响武装反抗第一枪。秋收起义后，毛泽东率部上井冈山，开辟“农村包围城市、武装夺取政权”的道路。1928年朱毛会师，创建红四军。"},
-    {subject:"历史",unit:"八上·第五单元",title:"红军长征与遵义会议（1934—1936）",body:"遵义会议（1935）纠正“左”倾错误，确立毛泽东领导地位，是生死攸关的转折点。长征胜利保存了革命火种。"},
-    {subject:"历史",unit:"八上·第六单元",title:"从九一八事变到西安事变（1931—1936）",body:"九一八事变后局部抗战开始。西安事变和平解决，揭开国共由内战到联合抗日的序幕，抗日民族统一战线初步形成。"},
-    {subject:"历史",unit:"八上·第六单元",title:"七七事变与全民族抗战（1937—1945）",body:"七七事变标志全民族抗战开始。国共第二次合作，正面战场与敌后战场共同抗敌。1945年8月15日日本投降，近代首次反侵略完全胜利。"},
-    {subject:"历史",unit:"八上·第七单元",title:"国民党挑起内战与人民解放战争胜利",body:"1946年国民党发动内战。刘邓大军挺进大别山揭开战略进攻序幕。三大战役、渡江战役后南京解放，国民党统治覆灭。"}
-  ],
-  memory:[
-    {subject:"历史",q:"鸦片战争《南京条约》内容（巧记：割港赔款五口通商）",a:"割香港岛；赔款2100万银元；开放广厦福宁上五处；协定关税。口诀：南京条约割港岛，赔款两千一百万，广厦福宁五口岸，协定关税主权断。"},
-    {subject:"历史",q:"第二次鸦片战争火烧圆明园是谁干的？（易错）",a:"英法联军。不是八国联军！沙俄是趁火打劫割地，不是烧园子的。"},
-    {subject:"历史",q:"洋务运动的口号与性质（巧记：自强求富只学器物）",a:"口号“自强”“求富”。性质：封建统治阶级的自救运动。只学西方技术，不改变封建制度，最终破产。"},
-    {subject:"历史",q:"《马关条约》内容（巧记：辽台澎，二亿两，设厂通商）",a:"割辽东半岛、台湾全岛及澎湖列岛；赔款2亿两；允许日本在通商口岸开设工厂；增开通商口岸。影响：半殖民地化大大加深。"},
-    {subject:"历史",q:"《辛丑条约》影响（巧记：赔款最多、使馆界、严禁反帝）",a:"赔款4.5亿两；划定北京东交民巷为使馆界；清政府保证严禁人民参加反帝活动。中国完全陷入半殖民地半封建社会深渊。"},
-    {subject:"历史",q:"辛亥革命的历史意义与局限（巧记：废帝王，未变性质）",a:"推翻清朝统治，结束两千多年君主专制制度，建立中华民国。局限：果实被袁世凯窃取，未改变半殖民地半封建性质。"},
-    {subject:"历史",q:"五四运动的口号与历史地位（巧记：外争主权内除贼，工人阶级登舞台）",a:"口号“外争主权，内除国贼”。工人阶级登上历史舞台，是中国新民主主义革命的开端。"},
-    {subject:"历史",q:"遵义会议的意义（巧记：生死攸关转折点）",a:"纠正军事和组织上“左”的错误，肯定毛泽东正确主张，确立毛泽东领导地位。是中国共产党历史上生死攸关的转折点。"},
-    {subject:"历史",q:"抗日战争的起止与胜利意义（巧记：九一八局部，七七全面，八一五胜利）",a:"1931年九一八局部抗战开始；1937年七七事变全民族抗战开始；1945年8月15日日本投降。近代以来第一次取得反侵略完全胜利。"},
-    {subject:"历史",q:"人民解放战争胜利的关键战役（巧记：挺进大别山→三大战役→渡江）",a:"刘邓大军挺进大别山揭开战略进攻序幕；辽沈、淮海、平津三大战役主力被歼；渡江战役解放南京，国民党统治覆灭。"}
-  ],
-  short:[
-    {subject:"历史",q:"简述鸦片战争对中国社会性质的影响。",a:"中国开始沦为半殖民地半封建社会；自然经济逐步解体；中国近代史由此开端。"},
-    {subject:"历史",q:"简述洋务运动为什么最终失败。",a:"根本目的是维护清朝封建统治；只学习西方先进技术（器物），不改变封建制度；甲午中日战争北洋舰队全军覆没，标志洋务运动破产。"},
-    {subject:"历史",q:"简述辛亥革命的历史意义与局限性。",a:"意义：推翻清朝统治，结束两千多年君主专制制度，建立中华民国，颁布《中华民国临时约法》。局限：革命果实被袁世凯窃取，未改变中国半殖民地半封建社会性质。"},
-    {subject:"历史",q:"简述五四运动的历史意义。",a:"是一场彻底反帝反封建的爱国运动；工人阶级登上历史舞台；促进了马克思主义传播；是中国新民主主义革命的开端。"},
-    {subject:"历史",q:"简述遵义会议的历史意义。",a:"纠正了博古、李德在军事上和组织上的“左”倾错误；肯定了毛泽东的正确军事主张；确立了毛泽东在党和红军中的领导地位；是中国共产党历史上生死攸关的转折点。"},
-    {subject:"历史",q:"简述抗日战争胜利的历史意义。",a:"是中国近代以来第一次取得反侵略斗争的完全胜利；洗雪了民族耻辱；开辟了中华民族伟大复兴的光明前景；为世界反法西斯战争胜利作出重大贡献。"}
-  ],
-  material:[
-    {subject:"历史",q:"材料：1840年英国发动侵华战争，1842年签订《南京条约》。问题：这场战争是什么？对中国社会性质有何影响？",a:"鸦片战争。影响：中国开始沦为半殖民地半封建社会，是中国近代史的开端。"},
-    {subject:"历史",q:"材料：1860年英法联军攻入北京，火烧圆明园。问题：这是哪次战争？沙俄在此期间做了什么？",a:"第二次鸦片战争。沙俄趁火打劫，割占中国北方150多万平方千米领土。"},
-    {subject:"历史",q:"材料：“自强”“求富”，创办江南制造总局、轮船招商局。问题：这是哪一运动？其性质是什么？",a:"洋务运动。性质：封建统治阶级的自救运动。是中国近代化的开端。"},
-    {subject:"历史",q:"材料：1895年签订条约，割辽东半岛、台湾全岛及澎湖列岛，赔款2亿两，允许日本在通商口岸开设工厂。问题：条约名称？影响？",a:"《马关条约》。影响：中国半殖民地化程度大大加深。"},
-    {subject:"历史",q:"材料：1901年条约规定赔款4.5亿两，划定使馆界，严禁人民反帝。问题：条约名称？对中国社会性质的影响？",a:"《辛丑条约》。影响：中国完全陷入半殖民地半封建社会的深渊。"},
-    {subject:"历史",q:"材料：1919年北京学生喊出“外争主权，内除国贼”。问题：这是什么运动？其历史地位？",a:"五四运动。历史地位：工人阶级登上历史舞台，是中国新民主主义革命的开端。"},
-    {subject:"历史",q:"材料：1921年中共一大在上海召开，后转嘉兴南湖。问题：中共诞生的历史意义？",a:"开天辟地，中国革命面貌焕然一新；有了坚强的领导核心，中国人民有了主心骨。"},
-    {subject:"历史",q:"材料：1935年遵义会议纠正“左”倾错误，确立毛泽东领导地位。问题：会议意义？",a:"是中国共产党历史上生死攸关的转折点；挽救了党、挽救了红军、挽救了中国革命。"},
-    {subject:"历史",q:"材料：1931年九一八事变，1937年七七事变，1945年日本投降。问题：局部抗战与全民族抗战分别从哪一事件开始？抗战胜利意义？",a:"局部抗战：九一八事变。全民族抗战：七七事变。胜利意义：近代首次反侵略完全胜利。"},
-    {subject:"历史",q:"材料：1947年刘邓大军挺进大别山，随后三大战役、渡江战役。问题：挺进大别山的意义？渡江战役结果？",a:"挺进大别山揭开战略进攻序幕。渡江战役解放南京，国民党统治覆灭。"}
-  ],
-  questions:[
-    {type:"choice",category:"第一单元",source:"期末复习",prompt:"中国近代史的开端是（ ）。",options:["鸦片战争","第二次鸦片战争","甲午中日战争","辛亥革命"],answer:"鸦片战争",explanation:"1840年鸦片战争后中国开始沦为半殖民地半封建社会，是中国近代史的开端。",knowledge:"鸦片战争"},
-    {type:"choice",category:"第一单元",source:"期末复习",prompt:"火烧圆明园的侵略者是（ ）。",options:["英法联军","八国联军","沙俄","日本"],answer:"英法联军",explanation:"1860年英法联军攻入北京，火烧圆明园。沙俄是趁火打劫割地。",knowledge:"第二次鸦片战争"},
-    {type:"choice",category:"第二单元",source:"期末复习",prompt:"洋务运动的口号是（ ）。",options:["自强、求富","扶清灭洋","民主、科学","外争主权、内除国贼"],answer:"自强、求富",explanation:"洋务运动前期“自强”，后期“求富”。",knowledge:"洋务运动"},
-    {type:"choice",category:"第二单元",source:"期末复习",prompt:"使中国完全陷入半殖民地半封建社会深渊的条约是（ ）。",options:["《南京条约》","《马关条约》","《辛丑条约》","《北京条约》"],answer:"《辛丑条约》",explanation:"1901年《辛丑条约》签订后，中国完全陷入半殖民地半封建社会深渊。",knowledge:"辛丑条约"},
-    {type:"choice",category:"第三单元",source:"期末复习",prompt:"辛亥革命的历史功绩是（ ）。",options:["结束君主专制制度","改变中国社会性质","完成反帝反封建任务","建立社会主义制度"],answer:"结束君主专制制度",explanation:"辛亥革命推翻清朝统治，结束两千多年君主专制制度，但未改变社会性质。",knowledge:"辛亥革命"},
-    {type:"choice",category:"第四单元",source:"期末复习",prompt:"中国新民主主义革命的开端是（ ）。",options:["五四运动","中共一大","辛亥革命","南昌起义"],answer:"五四运动",explanation:"五四运动中工人阶级登上历史舞台，是中国新民主主义革命的开端。",knowledge:"五四运动"},
-    {type:"choice",category:"第五单元",source:"期末复习",prompt:"中国共产党历史上生死攸关的转折点是（ ）。",options:["遵义会议","中共一大","八七会议","瓦窑堡会议"],answer:"遵义会议",explanation:"1935年遵义会议纠正“左”倾错误，确立毛泽东领导地位，是生死攸关的转折点。",knowledge:"遵义会议"},
-    {type:"choice",category:"第六单元",source:"期末复习",prompt:"全民族抗战开始的标志是（ ）。",options:["九一八事变","七七事变","西安事变","八一三事变"],answer:"七七事变",explanation:"1937年七七事变标志全民族抗战开始。九一八事变是局部抗战开始。",knowledge:"抗日战争"},
-    {type:"input",category:"第一单元",source:"期末复习",prompt:"《南京条约》割让给英国的是哪一岛屿？",answer:"香港岛",explanation:"《南京条约》割香港岛给英国。注意不是香港全境。",knowledge:"南京条约"},
-    {type:"input",category:"第二单元",source:"期末复习",prompt:"甲午中日战争中，致远舰管带是谁？",answer:"邓世昌",explanation:"黄海海战中致远舰管带邓世昌指挥官兵英勇战斗，与舰同沉。",knowledge:"甲午中日战争"},
-    {type:"input",category:"第五单元",source:"期末复习",prompt:"毛泽东开辟的中国革命道路是什么？（输入如：农村包围城市）",answer:"农村包围城市",explanation:"井冈山道路：农村包围城市、武装夺取政权。",knowledge:"井冈山道路"},
-    {type:"multi",category:"第二单元",source:"期末复习",prompt:"依次填写：《马关条约》割让的中国领土（写出两个主要地区）、允许日本在通商口岸开设什么？",answers:["辽东半岛","台湾"],explanation:"《马关条约》割辽东半岛、台湾全岛及澎湖列岛；允许日本在通商口岸开设工厂。",knowledge:"马关条约"},
-    {type:"multi",category:"第六单元",source:"期末复习",prompt:"依次填写：局部抗战开始的标志事件、全民族抗战开始的标志事件。",answers:["九一八事变","七七事变"],explanation:"1931年九一八事变局部抗战开始；1937年七七事变全民族抗战开始。",knowledge:"抗日战争"}
-  ]
+byId("videoBackCatalogBtn").onclick=()=>{
+  currentPlaylist=[];currentVideoIndex=-1;
+  renderVideoCategories();renderVideoCatalog();
+  byId("videoNavRow").style.display="none";
 };
-
-/* ================= 题库导入（支持四个板块 + questions） ================= */
-function applyLibData(lib, filename=""){
-  if(Array.isArray(lib)) lib={title:filename||"导入题库",questions:lib};
-  if(!lib||typeof lib!=="object") throw new Error("题库必须是 JSON 对象或题目数组。");
-
-  const hasKnowledge=Array.isArray(lib.knowledge);
-  const hasMemory=Array.isArray(lib.memory);
-  const hasShort=Array.isArray(lib.short);
-  const hasMaterial=Array.isArray(lib.material);
-  const hasQuestions=Array.isArray(lib.questions);
-
-  if(!hasKnowledge&&!hasMemory&&!hasShort&&!hasMaterial&&!hasQuestions){
-    throw new Error("JSON 中没有可识别的字段：需要 knowledge / memory / short / material / questions 至少一个数组。");
-  }
-
-  if(hasKnowledge){
-    KNOWLEDGE_DB=lib.knowledge.slice();
-    kpSubject="全部";kpSelected=null;renderKP();
-  }
-  if(hasMemory){
-    MEMORY_DB=lib.memory.slice();
-    memorySubject="全部";renderMemory();
-  }
-  if(hasShort){
-    SHORT_DB=lib.short.slice();
-    shortSubject="全部";newShort();
-  }
-  if(hasMaterial){
-    MATERIAL_DB=lib.material.slice();
-    materialSubject="全部";newMaterial();
-  }
-  if(hasQuestions&&lib.questions.length){
-    currentLib=lib;
-    allQuestions=lib.questions.slice();
-    currentCategory="ALL";
-    buildFilterBar();
-    filterAndStart();
-  }
-
-  const parts=[];
-  if(hasKnowledge)parts.push(`知识点 ${lib.knowledge.length}`);
-  if(hasMemory)parts.push(`必背 ${lib.memory.length}`);
-  if(hasShort)parts.push(`简答 ${lib.short.length}`);
-  if(hasMaterial)parts.push(`材料 ${lib.material.length}`);
-  if(hasQuestions)parts.push(`检测题 ${lib.questions.length}`);
-  byId("libName").textContent=`当前题库：${lib.title||filename||"自定义题库"}（${parts.join(" / ")}）`;
-  return `已导入：${parts.join("，")}`;
-}
-
-function buildFilterBar(){
-  const cats=["ALL",...new Set(allQuestions.map(q=>q.category||q.type||"综合"))];
-  const bar=byId("filterBar");bar.innerHTML="";
-  cats.forEach(cat=>{
-    const b=document.createElement("button");
-    b.className="f-btn"+(cat===currentCategory?" active":"");
-    b.textContent=cat==="ALL"?"全部":cat;
-    b.onclick=()=>{currentCategory=cat;document.querySelectorAll(".f-btn").forEach(x=>x.classList.remove("active"));b.classList.add("active");filterAndStart();};
-    bar.appendChild(b);
-  });
-}
-function filterAndStart(shuffleMode=false){
-  quizData=currentCategory==="ALL"?allQuestions.slice():allQuestions.filter(q=>(q.category||q.type||"综合")===currentCategory);
-  if(shuffleMode) quizData=shuffle(quizData);
-  idx=0;score=0;combo=0;wrongLog=[];
-  if(!quizData.length){
-    byId("promptBox").textContent="当前筛选下没有检测题，可切换到其他分类或导入含 questions 的题库。";
-    byId("answerArea").innerHTML="";byId("checkBtn").disabled=true;
-    return;
-  }
-  renderQuestion();
-}
-function renderQuestion(){
-  answeredCurrent=false;userAnswer=null;
-  const q=quizData[idx];
-  byId("card").classList.remove("flipped");
-  byId("progVal").textContent=`${idx+1}/${quizData.length}`;
-  byId("scoreVal").textContent=`${score} 分`;byId("comboVal").textContent=`🔥 ${combo}`;
-  byId("progFill").style.width=`${(idx/quizData.length)*100}%`;
-  byId("qTypeBadge").textContent=q.category||q.type||"小四门";
-  byId("qSource").textContent=q.source||"单元检测";
-  byId("promptBox").innerHTML=escapeHtml(q.prompt||"").replace(/\n/g,"<br>");
-  const area=byId("answerArea");area.innerHTML="";byId("checkBtn").disabled=true;
-
-  if(Array.isArray(q.options)&&q.options.length){
-    area.className="options-list";
-    const letters=["A","B","C","D","E","F"];
-    q.options.forEach((opt,i)=>{
-      const b=document.createElement("button");b.className="opt-btn";
-      b.innerHTML=`<span class="opt-badge">${letters[i]}</span><span>${escapeHtml(opt)}</span>`;
-      b.onclick=()=>{
-        if(answeredCurrent)return;
-        document.querySelectorAll(".opt-btn").forEach(x=>x.classList.remove("selected"));
-        b.classList.add("selected");userAnswer=String(opt);byId("checkBtn").disabled=false;sfx(520,"triangle",.05);
-      };
-      area.appendChild(b);
-    });
-  }else if(Array.isArray(q.answers)&&q.answers.length>1){
-    area.className="input-area";
-    const wrap=document.createElement("div");wrap.className="multi-inputs";
-    q.answers.forEach((_,i)=>{
-      const inp=document.createElement("input");inp.className="fill-input";inp.placeholder=`第 ${i+1} 空`;
-      inp.oninput=()=>{
-        const vals=[...area.querySelectorAll(".fill-input")].map(x=>x.value.trim());
-        userAnswer=vals;byId("checkBtn").disabled=vals.some(v=>!v);
-      };
-      wrap.appendChild(inp);
-    });
-    area.appendChild(wrap);
-    const tip=document.createElement("div");tip.className="hint-tip";tip.textContent=`本题有 ${q.answers.length} 个答案，请依次填写。`;area.appendChild(tip);
-  }else{
-    area.className="input-area";
-    const inp=document.createElement("input");inp.className="fill-input";inp.placeholder="输入答案";
-    inp.oninput=()=>{userAnswer=inp.value.trim();byId("checkBtn").disabled=!userAnswer;};
-    inp.onkeydown=e=>{if(e.key==="Enter"&&userAnswer)byId("checkBtn").click();};
-    area.appendChild(inp);
-    const tip=document.createElement("div");tip.className="hint-tip";tip.textContent="输入答案后，点击检查或按回车。";area.appendChild(tip);
-  }
-  byId("playAudioBtn").onclick=()=>speak(q.audioText||q.prompt||q.answer);
-}
-function normalizeAnswer(v){return String(v??"").replace(/\s+/g,"").replace(/，/g,",").replace(/（/g,"(").replace(/）/g,")").trim();}
-function checkAnswer(ev){
-  if(answeredCurrent)return;
-  const q=quizData[idx];let ok=false;
-  if(Array.isArray(q.options)){
-    ok=normalizeAnswer(userAnswer)===normalizeAnswer(q.answer);
-  }else if(Array.isArray(q.answers)){
-    const vals=Array.isArray(userAnswer)?userAnswer.map(normalizeAnswer):[];
-    ok=q.answers.every((a,i)=>normalizeAnswer(a)===vals[i]);
-  }else{
-    const expected=normalizeAnswer(q.answer);
-    const given=normalizeAnswer(userAnswer);
-    ok=given===expected || (!Number.isNaN(Number(given))&&!Number.isNaN(Number(expected))&&Number(given)===Number(expected));
-  }
-  answeredCurrent=true;
-  if(ok){
-    combo++;const gained=10+Math.min(combo-1,3)*2;score+=gained;praise(true,ev);
-    byId("resultBanner").className="result-banner ok";
-    byId("resultTitle").textContent=`🎉 回答正确！+${gained} 分`;
-    byId("resultSub").textContent=combo>=2?`🔥 ${combo} 连击！`:"记忆准确！";
-  }else{
-    combo=0;praise(false,ev);
-    const shown=Array.isArray(q.answers)?q.answers.join(" / "):q.answer;
-    const given=Array.isArray(userAnswer)?userAnswer.join(" / "):(userAnswer||"未填写");
-    wrongLog.push(`第${idx+1}题（${q.category||"小四门"}）：你的答案 ${given}，正确答案 ${shown}`);
-    byId("resultBanner").className="result-banner no";
-    byId("resultTitle").textContent=`😢 答错啦！你的答案：${given}`;
-    byId("resultSub").textContent=`正确答案：${shown}`;
-  }
-  const correct=Array.isArray(q.answers)?q.answers.join(" / "):q.answer;
-  byId("ansLine").textContent=`✅ 正确答案：${correct}`;
-  const knowledge=q.knowledge||q.category||"知识点";
-  const explanation=q.explanation||"结合教材再复习一遍。";
-  const tip=q.tip?`<br><b>⚠️ 易错提醒：</b>${q.tip}`:"";
-  byId("explainBox").innerHTML=`<b>🎯 知识点：</b>${escapeHtml(knowledge)}<br><b>💡 解析：</b>${escapeHtml(explanation)}${tip}`;
-  byId("scoreVal").textContent=`${score} 分`;byId("comboVal").textContent=`🔥 ${combo}`;
-  byId("progFill").style.width=`${((idx+1)/quizData.length)*100}%`;
-  setTimeout(()=>byId("card").classList.add("flipped"),180);
-}
-byId("checkBtn").onclick=checkAnswer;
-byId("replayBackBtn").onclick=()=>{const q=quizData[idx];speak(q.audioText||q.prompt||q.answer);};
-byId("nextBtn").onclick=()=>{
-  sfx(660,"triangle",.06);stopSpeak();
-  if(idx<quizData.length-1){idx++;renderQuestion();}else finishQuiz();
-};
-function finishQuiz(){
-  const acc=Math.round(((quizData.length-wrongLog.length)/quizData.length)*100);
-  let grade="C",comment="继续加油，多背几遍！";
-  if(acc===100){grade="S";comment="满分通关！太厉害了！";}
-  else if(acc>=85){grade="A";comment="非常棒，离满分只差一点点！";}
-  else if(acc>=70){grade="B";comment="表现不错，错题再看一遍！";}
-  byId("gradeBadge").textContent=grade;byId("gradeComment").textContent=comment;
-  byId("finalScore").textContent=`总分：${score} 分`;
-  byId("finalAcc").textContent=`正确率：${acc}% · 错题数：${wrongLog.length}`;
-  byId("reviewList").innerHTML=wrongLog.length?"📝 错题回顾：<br>"+wrongLog.map(escapeHtml).join("<br>"):"🌟 全对通关！记忆很扎实！";
-  byId("modal").classList.add("show");speak("练习完成");
-}
-byId("restartBtn").onclick=()=>{byId("modal").classList.remove("show");filterAndStart();};
-byId("shuffleBtn").onclick=()=>filterAndStart(true);
-byId("voiceToggleBtn").onclick=()=>{
-  voiceEnabled=!voiceEnabled;
-  byId("voiceToggleBtn").textContent=voiceEnabled?"🔊 语音：开":"🔇 语音：关";
-  byId("voiceToggleBtn").className="lib-btn "+(voiceEnabled?"green":"");
-  byId("voiceStatus").textContent=voiceEnabled?"🔊 开":"🔇 关";
-  if(!voiceEnabled)stopSpeak();
-};
-
-/* ================= 模板 ================= */
-const sampleFormat={
-  title:"小四门题库模板（可含 knowledge / memory / short / material / questions）",
-  knowledge:[
-    {subject:"历史",unit:"八上·第一单元",title:"鸦片战争",body:"1840—1842年，中国开始沦为半殖民地半封建社会。"}
-  ],
-  memory:[
-    {subject:"历史",q:"《南京条约》内容",a:"割香港岛、赔款2100万银元、开五处通商口岸、协定关税。"}
-  ],
-  short:[
-    {subject:"历史",q:"简述五四运动的历史意义。",a:"彻底反帝反封建爱国运动；工人阶级登台；新民主主义革命开端。"}
-  ],
-  material:[
-    {subject:"历史",q:"材料：1919年学生喊出“外争主权，内除国贼”。问题：这是什么运动？",a:"五四运动。"}
-  ],
-  questions:[
-    {type:"choice",category:"历史",source:"单元检测",prompt:"中国近代史的开端是？",options:["鸦片战争","辛亥革命","五四运动"],answer:"鸦片战争",explanation:"鸦片战争后中国开始沦为半殖民地半封建社会。",knowledge:"鸦片战争"},
-    {type:"input",category:"地理",prompt:"我国陆地面积约多少万平方千米？",answer:"960",explanation:"约960万平方千米。"},
-    {type:"multi",category:"生物",prompt:"依次填写：运动系统由骨、什么和肌肉组成？先天性行为由什么决定？",answers:["关节","遗传物质"],explanation:"运动系统：骨、关节、肌肉；先天性行为由遗传物质决定。"}
-  ]
-};
-byId("formatBox").textContent=JSON.stringify(sampleFormat,null,2);
-
-function parseImportText(text,filename=""){
-  const trimmed=text.trim();
-  let data;
-  try{data=JSON.parse(trimmed);}
-  catch(err){throw new Error("不是有效的 JSON，请检查括号、引号和逗号。");}
-  return data;
-}
-byId("openImportBtn").onclick=()=>{byId("importStatus").textContent="";byId("importModal").classList.add("show");};
-byId("closeImportBtn").onclick=()=>byId("importModal").classList.remove("show");
-byId("pickLocalBtn").onclick=()=>byId("fileInput").click();
-byId("fileInput").onchange=e=>{
-  const file=e.target.files[0];if(!file)return;
-  const reader=new FileReader();
-  reader.onload=()=>{
-    try{
-      const data=parseImportText(reader.result,file.name);
-      const msg=applyLibData(data,file.name);
-      byId("importStatus").textContent=`✅ ${msg}`;
-      setTimeout(()=>byId("importModal").classList.remove("show"),800);
-    }catch(err){byId("importStatus").textContent=`❌ 导入失败：${err.message}`;}
-  };
-  reader.readAsText(file,"UTF-8");
-};
-byId("loadUrlBtn").onclick=async()=>{
-  const url=byId("urlInput").value.trim();if(!url){byId("importStatus").textContent="请先粘贴题库链接。";return;}
-  byId("importStatus").textContent="⏳ 正在拉取远程题库...";
-  try{
-    const res=await fetch(url);
-    if(!res.ok)throw new Error(`HTTP ${res.status}`);
-    const data=parseImportText(await res.text(),url);
-    const msg=applyLibData(data,url);
-    byId("importStatus").textContent=`✅ ${msg}`;
-    setTimeout(()=>byId("importModal").classList.remove("show"),800);
-  }catch(err){
-    byId("importStatus").textContent=`❌ 加载失败：${err.message}。若链接禁止跨域访问，可改为下载后本地导入。`;
-  }
-};
-byId("downloadTplBtn").onclick=()=>{
-  const blob=new Blob([JSON.stringify(sampleFormat,null,2)],{type:"application/json;charset=utf-8"});
-  const a=document.createElement("a");
-  a.href=URL.createObjectURL(blob);a.download="s4_full_question_template.json";a.click();
-  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
-};
+try{videoHistory=JSON.parse(localStorage.getItem("fourVideoHistory")||"[]");}catch{videoHistory=[];}
 
 /* ================= 初始化 ================= */
-try{
-  applyLibData(defaultLib,"内置题库");
-}catch(err){
-  console.warn(err);
-}
-renderVideoHistory();
+loadWrongBook();
+loadLib(defaultLib);
+renderWrongBook();
+byId("videoJsonUrlInput").value=DEFAULT_VIDEO_JSON_URL;
+newKnowledge();newMust();newShort();newMaterial();
 </script>
 </body>
 </html>
