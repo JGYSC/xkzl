@@ -164,20 +164,113 @@
     .demo-btn{min-width:90px;font-size:12px}
     .scroll-nav-btn{font-size:12px;padding:7px 12px}
   }
+
+  /* 1. body 允许纵向/横向自适应，防止子元素撑破 */
+  html,body{
+    width:100%;overflow-x:hidden;
+    -webkit-text-size-adjust:100%;
+  }
+  body{
+    padding:clamp(6px, 2vw, 12px);
+    align-items:flex-start;
+  }
+
+  /* 2. app 宽度自适应电脑/平板，手机100% */
+  .app{
+    width:100%;
+    max-width:min(96vw, 820px);
+    min-width:0;
+  }
+
+  /* 3. 顶部主导航电脑端4列、手机端2列自适应 */
+  .main-tabs{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+    gap:clamp(5px,1.2vw,8px);
+  }
+
+  /* 4. 第二行滑动导航不撑破 */
+  .scroll-nav-row{
+    width:100%;max-width:100%;overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+
+  /* 5. 通用网格/统计卡自适应 */
+  .top-bar{
+    grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+  }
+
+  /* 6. 选项/答案按钮随屏宽伸缩 */
+  .options-list{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));}
+  .opt-btn{font-size:clamp(15px, 2.8vw, 18px);}
+
+  /* 7. 弹窗/导入框适配手机和小屏 */
+  .modal-box,.import-box{
+    width:min(100%, 460px);
+    max-height:88vh;
+  }
+
+  /* 8. 视频区域自适应 */
+  .video-wrap{width:100%;aspect-ratio:16/9;}
+
+  /* 9. 文字与按钮字号自适应 */
+  .prompt-box{font-size:clamp(18px, 4.2vw, 24px);}
+  .big-display{font-size:clamp(34px, 8vw, 54px);}
+  .lib-btn,.main-tab,.scroll-nav-btn{
+    font-size:clamp(11px, 2.6vw, 13px);
+  }
+
+  /* 10. 翻转卡片高度自适应，避免小屏溢出 */
+  .scene,.card{min-height:clamp(430px, 72vh, 560px);}
+  .face{padding:clamp(10px, 2.5vw, 15px);}
+
+  /* 11. 媒体查询兜底：手机窄屏 */
+  @media(max-width:600px){
+    .app{max-width:100%;}
+    .main-tabs{grid-template-columns:repeat(2,1fr);}
+    .top-bar{grid-template-columns:repeat(3,1fr);}
+    .video-remote-row{flex-direction:column;}
+    .video-remote-row .fill-input{min-width:0;width:100%;}
+    .import-row{flex-wrap:wrap;}
+    .import-btn{min-width:120px;}
+    .demo-controls{flex-wrap:wrap;}
+    .demo-btn{min-width:0;flex:1 1 45%;}
+    .face{border-radius:18px;}
+  }
+
+  /* 12. 媒体查询兜底：电脑宽屏优化 */
+  @media(min-width:900px){
+    .app{max-width:840px;}
+    .main-tabs{grid-template-columns:repeat(4,1fr);}
+    .scene,.card{min-height:540px;}
+  }
+
+  /* 13. 顶部四板块合并为一行：手机/电脑均单行等宽 */
+  .main-tabs{
+    grid-template-columns:repeat(4,1fr);
+    gap:clamp(4px,1.2vw,8px);
+  }
+  .main-tab{
+    padding:clamp(8px,2vw,11px) 2px;
+    font-size:clamp(10px,2.7vw,13px);
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .main-tab.nav-video{background:#dbeafe;}
+  .main-tab.nav-video.active{background:var(--blue);color:#fff;}
+  .main-tab.nav-wrong{background:#fee2e2;}
+  .main-tab.nav-wrong.active{background:var(--red);color:#fff;}
 </style>
 </head>
 <body>
 <div class="app">
-  <!-- 第一行：2个主板块 -->
-  <div class="main-tabs">
-    <button class="main-tab active" id="tabPlay">📚 小四门学习乐园</button>
-    <button class="main-tab" id="tabQuiz">📝 单元检测/期末复习</button>
-  </div>
-
-  <!-- 第二行：可左右滑动导航栏（视频课堂 + 错题库） -->
-  <div class="scroll-nav-row" id="scrollNavRow">
-    <button class="scroll-nav-btn video" id="tabVideo">🎬 视频课堂</button>
-    <button class="scroll-nav-btn wrong" id="tabWrong">📕 错题库</button>
+  <!-- 顶部导航：四个板块合并为一行 -->
+  <div class="main-tabs" id="mainTabs">
+    <button class="main-tab active" id="tabPlay">📚 学习乐园</button>
+    <button class="main-tab" id="tabQuiz">📝 多题型闯关</button>
+    <button class="main-tab nav-video" id="tabVideo">🎬 视频课堂</button>
+    <button class="main-tab nav-wrong" id="tabWrong">📕 错题库</button>
   </div>
 
   <!-- 小四门学习乐园 -->
@@ -264,7 +357,7 @@
     </div>
   </div>
 
-  <!-- 单元检测/期末复习 -->
+  <!-- 多题型闯关-->
   <div class="quiz-zone" id="quizZone">
     <div class="lib-bar">
       <button class="lib-btn primary" id="openImportBtn">📂 导入题库</button>
@@ -396,11 +489,12 @@
       <button class="import-btn primary" id="pickLocalBtn">📱 选择本地文件</button>
       <input type="file" id="fileInput" accept=".json,application/json,.txt" style="display:none">
     </div>
-    <input class="import-input" id="urlInput" placeholder="或粘贴远程题库 URL（JSON）">
+    <input class="import-input" id="urlInput" placeholder="或粘贴远程题库 URL（JSON）" value="https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/xkzl/main/小四门题库.json">
     <div class="import-row">
-      <button class="import-btn green" id="loadUrlBtn">🔗 链接导入</button>
-      <button class="import-btn" id="closeImportBtn">关闭</button>
-    </div>
+  <button class="import-btn green" id="loadUrlBtn">🔗 链接导入</button>
+  <button class="import-btn" id="resetQuizUrlBtn">↺ 默认题库</button>
+  <button class="import-btn" id="closeImportBtn">关闭</button>
+</div> 
     <div class="import-hint" id="importStatus" style="color:var(--purple);font-weight:800;text-align:center"></div>
     <div class="format-box" id="formatBox"></div>
   </div>
@@ -641,6 +735,33 @@ const defaultLib={
   ],
   must:[
     {cat:"历史",text:"商鞅变法：奖励耕战、确立县制、统一度量衡，使秦国国力大增。"},
+    {cat:"历史",text:"秦朝创立大一统中央集权制度：最高统治者称皇帝，中央设三公，地方推行郡县制；统一文字、货币、度量衡。"},
+    {cat:"历史",text:"汉武帝巩固大一统：颁布推恩令削弱诸侯国，罢黜百家、独尊儒术，实行盐铁官营、统一铸造五铢钱。"},
+    {cat:"历史",text:"北魏孝文帝改革：迁都洛阳，推行穿汉服、说汉语、改汉姓、与汉族通婚等汉化措施，促进了民族交融。"},
+    {cat:"历史",text:"科举制：隋炀帝时正式创立进士科，唐朝不断完善，以分科考试选拔官员，打破了门阀对仕途的垄断。"},
+    {cat:"历史",text:"唐太宗统治时期出现贞观之治，唐玄宗前期出现开元盛世，是唐朝的两个治世局面。"},
+    {cat:"历史",text:"经济重心南移从唐朝中期开始，到南宋时最后完成，民间流传苏湖熟、天下足的说法。"},
+    {cat:"历史",text:"明太祖废除丞相制度，明成祖设立内阁；清朝雍正帝设立军机处，标志君主专制进一步强化并达到顶峰。"},
+    {cat:"历史",text:"郑和下西洋：1405至1433年七下西洋，最远到达非洲东海岸和红海沿岸，是世界航海史上的壮举。"},
+    {cat:"历史",text:"鸦片战争（1840—1842）后签订《南京条约》，中国开始沦为半殖民地半封建社会，是中国近代史的开端。"},
+    {cat:"历史",text:"《马关条约》（1895）大大加深了中国的半殖民地化程度；《辛丑条约》（1901）使中国完全沦为半殖民地半封建社会。"},
+    {cat:"历史",text:"洋务运动（19世纪60—90年代）以自强、求富为口号，创办近代军事和民用工业，是中国近代化的开端。"},
+    {cat:"历史",text:"戊戌变法（1898）是一场资产阶级改良运动，主张学习西方政治制度、实行君主立宪，最终因资产阶级软弱而失败。"},
+    {cat:"历史",text:"辛亥革命（1911）推翻了清王朝的统治，结束了中国两千多年的君主专制制度，使民主共和观念深入人心。"},
+    {cat:"历史",text:"新文化运动（1915年起）以民主与科学为口号，是一次伟大的思想解放运动，为五四运动作了思想准备。"},
+    {cat:"历史",text:"五四运动（1919）是一场彻底反帝反封建的爱国革命运动，是中国新民主主义革命的开端。"},
+    {cat:"历史",text:"中共一大（1921年）在上海召开，标志着中国共产党的诞生，是中国历史上开天辟地的大事变。"},
+    {cat:"历史",text:"遵义会议（1935）挽救了党、挽救了红军、挽救了中国革命，是党的历史上生死攸关的转折点。"},
+    {cat:"历史",text:"1931年九一八事变是中国人民抗日战争的起点，1937年七七事变标志着全民族抗战的开始；1945年抗日战争取得完全胜利。"},
+    {cat:"历史",text:"1949年10月1日中华人民共和国成立，开辟了中国历史新纪元，中国人民从此站起来了。"},
+    {cat:"历史",text:"中共十一届三中全会（1978）作出把党和国家工作中心转移到经济建设上来、实行改革开放的伟大决策，是新中国成立以来党的历史上具有深远意义的伟大转折。"},
+    {cat:"历史",text:"文艺复兴14世纪兴起于意大利，核心思想是人文主义，是一场资产阶级性质的思想解放运动。"},
+    {cat:"历史",text:"新航路开辟中，哥伦布于1492年发现美洲新大陆，世界开始连为一个整体，资本主义世界市场的雏形开始出现。"},
+    {cat:"历史",text:"英国《权利法案》（1689）限制国王权力、确立议会主权，逐渐形成君主立宪制。"},
+    {cat:"历史",text:"美国《独立宣言》（1776）宣告北美13个殖民地脱离英国独立，标志着美国的诞生，被称为第一个人权宣言。"},
+    {cat:"历史",text:"第一次工业革命以瓦特改良蒸汽机为标志，人类进入蒸汽时代；第二次工业革命以电力广泛应用为标志，人类进入电气时代。"},
+    {cat:"历史",text:"美国南北战争（1861—1865）中林肯颁布《解放黑人奴隶宣言》，维护了国家统一、废除了奴隶制度。"},
+    {cat:"历史",text:"俄国十月革命（1917）是人类历史上第一次取得胜利的社会主义革命，建立了世界上第一个社会主义国家。"},
     {cat:"地理",text:"我国地势西高东低，呈三级阶梯分布；长江是我国第一长河。"},
     {cat:"生物",text:"呼吸作用在线粒体中进行，公式：有机物+氧气→二氧化碳+水+能量。"},
     {cat:"道法",text:"公民基本权利包括受教育权、人身自由、言论自由等。"}
@@ -915,6 +1036,14 @@ byId("downloadTplBtn").onclick=()=>{
   const blob=new Blob([JSON.stringify(defaultLib,null,2)],{type:"application/json"});
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="小四门题库模板.json";a.click();
   setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+
+
+/*恢复默认远程题库地址 */
+byId("resetQuizUrlBtn").onclick = () => {
+  byId("urlInput").value = DEFAULT_QUIZ_URL;
+  try { localStorage.setItem(QUIZ_URL_KEY, DEFAULT_QUIZ_URL); } catch {}
+  byId("importStatus").textContent = "已恢复默认题库远程地址。";
 };
 
 /* ================= 视频课堂 ================= */
@@ -1285,6 +1414,19 @@ try{videoHistory=JSON.parse(localStorage.getItem("fourVideoHistory")||"[]");}cat
 
 /* ================= 初始化 ================= */
 loadWrongBook();
+
+/* 远程题库地址配置（可随时修改） */
+const DEFAULT_QUIZ_URL = "https://gh-proxy.org/https://raw.githubusercontent.com/JGYSC/xkzl/main/小四门题库.json";
+const QUIZ_URL_KEY = "fourQuizRemoteUrl";
+try {
+  const savedQuizUrl = localStorage.getItem(QUIZ_URL_KEY);
+  byId("urlInput").value = savedQuizUrl || DEFAULT_QUIZ_URL;
+} catch {
+  byId("urlInput").value = DEFAULT_QUIZ_URL;
+}
+byId("urlInput").addEventListener("change", e => {
+  try { localStorage.setItem(QUIZ_URL_KEY, e.target.value.trim()); } catch {}
+});
 loadLib(defaultLib);
 renderWrongBook();
 byId("videoJsonUrlInput").value=DEFAULT_VIDEO_JSON_URL;
